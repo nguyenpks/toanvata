@@ -1,6 +1,6 @@
 # DÀN Ý KHỐI LỚP 8 – Website "Toán và Tiếng Anh"
 
-> **Trạng thái: GV cho soạn (26/11/2026), các điểm Q1–Q11 chưa trả lời – tạm theo đề xuất.** Đã soạn: **Bài 1–14 (Chương I, II, III)**.
+> **Trạng thái: GV cho soạn (26/11/2026), các điểm Q1–Q11 chưa trả lời – tạm theo đề xuất.** Đã soạn: **Bài 1–17 (Chương I, II, III, IV)**.
 > Tài liệu chuyên ngành: *Tài liệu hướng dẫn triển khai dạy học cấp THCS bằng tiếng Anh – Môn Toán – Khối 8* (Bộ GD&ĐT, Hà Nội 2026), gọi tắt **TLTA**. Số trang ghi theo mục lục TLTA.
 > Sách giáo khoa: **Toán 8 – Kết nối tri thức với cuộc sống (KNTT)**, 2 tập. Thứ tự **39 bài, 10 chương** của TLTA **trùng khớp hoàn toàn** với KNTT (đã đối chiếu tên từng bài, xem bảng ở mục 1).
 
@@ -659,3 +659,28 @@ Nguyên tắc: **kiến thức, kí hiệu theo SGK KNTT**; TLTA dùng cho tiế
 | g8-quadrilaterals-05 | rhombus (pl. rhombi); square; adjacent sides; angle bisector | hình thoi; hình vuông; hai cạnh kề; tia phân giác |
 
 (Đã có sẵn trên web, dùng lại: parallelogram – hình bình hành; diagonal – đường chéo; midpoint – trung điểm; hypotenuse – cạnh huyền; perpendicular – vuông góc; parallel – song song; trapezoid – hình thang.)
+
+## Kết quả soạn Bài 15–17 (01/12/2026) – Chương IV. Định lí Thalès
+
+| Bài | Mã bài | Trang | Ví dụ (NB / TH / VT / V) | A / B / C | D1–D4 | Hình lý thuyết | Kiểm thử |
+|---|---|---|---|---|---|---|---|
+| 15 | `g8-thales-01` | `lessons/grade8/thales/triangle-proportionality.html` | 5 (1 / 2 / 1 / 1) | 3 / 2 / 2 | 3 / 3 / 3 / 3 | tam giác có \(DE\parallel BC\); sơ đồ đo bề rộng sông | đạt |
+| 16 | `g8-thales-02` | `.../triangle-midsegments.html` | 5 (1 / 2 / 1 / 1) | 3 / 2 / 2 | 3 / 3 / 3 / 3 | đường trung bình; sơ đồ đo khoảng cách qua hồ | đạt |
+| 17 | `g8-thales-03` | `.../angle-bisector-theorem.html` | 5 (1 / 2 / 1 / 1) | 3 / 2 / 2 | 3 / 3 / 3 / 3 | tam giác có phân giác \(AD\) (vẽ đúng tỉ lệ) | đạt |
+
+- Bộ câu hỏi riêng: `tools/sp_g8c.py` (hình tĩnh; hình phân giác vẽ đúng tỉ lệ ba cạnh, điểm \(D\) tính từ tọa độ thật). Mọi số liệu tam giác đều thỏa bất đẳng thức tam giác; diện tích mảnh vườn luôn nhỏ hơn \(\tfrac12 AB\cdot AC\).
+- Kiểm đáp án: đọc lại từng câu của cả 3 bài (171 câu) và tính lại. Sửa trước khi giao: câu "mảnh vườn" từng sinh diện tích lớn hơn mức có thể có của tam giác; câu "tam giác cân" từng sinh tam giác đều; phương án nhiễu là số thập phân vô hạn đã bị loại.
+- Thuật ngữ theo quyết định của GV: *Thales’ theorem (Triangle Proportionality Theorem)* ở lần đầu (Q2); *midsegment (midline)* (Q1).
+- Phạm vi kiến thức: Bài 15 bám theo dàn ý (đoạn thẳng tỉ lệ, định lí Thalès, định lí đảo), **chưa dùng hệ quả** \(\tfrac{DE}{BC}=\tfrac{AD}{AB}\); bài đo bề rộng sông dựng hoàn toàn bằng định lí Thalès. Nếu GV muốn thêm hệ quả, bổ sung vào lý thuyết và ví dụ Bài 15.
+- Ví dụ theo TLTA Lesson 15–17 (đổi số liệu): \(AD=6,\ DB=4,\ AE=7{,}5\) → \(EC=5\); đường thẳng song song với hai đáy hình thang (phần tự luyện); \(MN=2x+3,\ BC=6x-2\) → \(x=4\); đo \(PQ\) qua hồ (Exercise 6); \(AB=12,\ AC=18,\ BC=20\) → \(8\) và \(12\); mảnh đất chu vi 70 m.
+- Thứ tự bài: `lessonOrder` 150–170, `lessonNo` 15–17.
+
+**Thuật ngữ mới (Bài 15–17)**
+
+| Bài | Tiếng Anh | Tiếng Việt |
+|---|---|---|
+| g8-thales-01 | ratio of two segments; proportional segments; proportion; corresponding segments; Thales’ theorem (Triangle Proportionality Theorem); converse of Thales’ theorem; cross products | tỉ số của hai đoạn thẳng; đoạn thẳng tỉ lệ; tỉ lệ thức; đoạn thẳng tương ứng; định lí Thalès; định lí Thalès đảo; tích chéo |
+| g8-thales-02 | midsegment (midline) of a triangle; Triangle Midsegment Theorem; half the length; perimeter | đường trung bình; định lí đường trung bình; bằng nửa; chu vi |
+| g8-thales-03 | angle bisector of a triangle; Triangle-Angle-Bisector Theorem; adjacent sides (of an angle); divide in the ratio; auxiliary line | đường phân giác của tam giác; tính chất đường phân giác; hai cạnh kề; chia theo tỉ số; đường kẻ phụ |
+
+(Đã có sẵn trên web, dùng lại: endpoint – đầu mút; midpoint – trung điểm.)
