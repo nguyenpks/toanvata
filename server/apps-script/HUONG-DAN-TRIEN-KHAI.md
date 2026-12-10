@@ -54,3 +54,10 @@ Lệnh `node tests/apps-script-sim.js 8799` chạy chính tệp `Code.gs` với 
 - Sau khi dán mã mới, cần chạy hàm **kiemTraNganHang** một lần để cấp quyền đọc Drive (bấm Cho phép), rồi triển khai **phiên bản mới**.
 - Cấu trúc đề: Phần I gồm 12 câu (3 điểm), Phần II gồm 4 câu đúng/sai (4 điểm), Phần III gồm 6 câu trả lời ngắn (3 điểm). Tỉ lệ mức độ: Nhận biết 40%, Thông hiểu 40%, Vận dụng 20%. Đạt từ 7 điểm.
 - Đáp án và lời giải chỉ hiện cho học sinh sau hạn nộp. Giáo viên xem được ngay qua nút "Xem bài" và "xem đề mẫu".
+
+## Đề kiểm tra Toán 10 (bản 11/12/2026)
+
+- Dựng từ ngân hàng câu hỏi Toán 10 HK1, HK2 của giáo viên (tệp gốc để ở `exam-bank/src/`, không đưa lên GitHub) bằng `python tools/exam/build.py 30 g10`.
+- Có đề cho 25 bài: Bài 1–6, 10–27 và bài Đếm bằng biểu đồ Venn. Chưa có đề cho Bài 7–9 (vectơ không dùng tọa độ) và bài Làm quen với đại số, vì ngân hàng chưa có câu phù hợp.
+- Ô thiếu câu trong ngân hàng được bù bằng hàm sinh trong `tools/exam/g10x.py`. Phần lớn là các câu đúng/sai của bài không có câu đúng/sai trong ngân hàng.
+- Tải các tệp `exam-bank/g10-*.json` lên cùng thư mục Drive với ngân hàng đề lớp 12. Không cần sửa mã máy chủ.

@@ -5,7 +5,7 @@ Ra: exam-bank/<mã bài>.json (thư mục ngoài website, đã có trong .gitign
 Tải các tệp exam-bank/*.json lên thư mục Drive "Ngân hàng đề kiểm tra" để máy chủ Apps Script dùng."""
 import sys, os, json, random, hashlib, traceback, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import core, g12, g12b, g12c, g12d, g12e, g12f, g12g
+import core, g12, g12b, g12c, g12d, g12e, g12f, g12g, g10bank, g10x
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SETS = {}
 SETS.update(g12.LESSONS)   # g12b, g12c… tự đăng kí vào g12.LESSONS qua @lesson
@@ -52,10 +52,35 @@ def build(lid, gens, K):
     return slots, problems
 
 
+G10 = {}
+
+
+def build_g10(lid, K):
+    """Toán 10: dựng ô từ ngân hàng câu hỏi của giáo viên (g10bank) + hàm sinh bù (g10x)."""
+    if 'B' not in G10:
+        G10['B'] = g10bank.load()
+    raw, probs = g10bank.build_lesson(lid, G10['B'], g10x.X, K)
+    slots = []
+    for si, (part, lv, items) in enumerate(raw):
+        vs, seen = [], set()
+        for it in items:
+            it = clean(it)
+            key = json.dumps(it, ensure_ascii=False, sort_keys=True)
+            if key in seen:
+                continue
+            seen.add(key)
+            it['id'] = hashlib.md5(key.encode()).hexdigest()[:10]
+            vs.append(it)
+        slots.append({'slot': si + 1, 'part': part, 'lv': lv, 'variants': vs})
+    return slots, probs
+
+
 def main():
     a = sys.argv[1:]
     K = int(a[0]) if a and a[0].isdigit() else 30
     ids = [x for x in a if not x.isdigit()] or list(SETS)
+    if ids == ['g10']:
+        ids = list(g10bank.LESSONS)
     L = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'lessons.json'), encoding='utf-8'))}
     no = json.load(open(os.path.join(ROOT, 'config', 'model.json'), encoding='utf-8')).get('lessonNo', {})
     outd = os.path.join(ROOT, 'exam-bank'); os.makedirs(outd, exist_ok=True)
@@ -63,9 +88,9 @@ def main():
     idx = json.load(open(idxp, encoding='utf-8')) if os.path.exists(idxp) else {}
     allp = []
     for lid in ids:
-        slots, probs = build(lid, SETS[lid], K)
+        slots, probs = build_g10(lid, K) if lid in g10bank.LESSONS else build(lid, SETS[lid], K)
         allp += probs
-        bank = {'id': lid, 'grade': L[lid]['grade'], 'no': no.get(lid), 'title': L[lid]['title'], 'plan': 'I:12(8NB+4TH) II:4x4 III:6(4TH+2VD)', 'slots': slots}
+        bank = {'id': lid, 'grade': L[lid]['grade'], 'no': no.get(lid), 'title': L[lid]['title'], 'plan': 'I:12(8NB+4TH) II:4x4 III:6(4TH+2VD)', 'source': 'ngân hàng GV + sinh bù' if lid in g10bank.LESSONS else 'sinh', 'slots': slots}
         json.dump(bank, open(os.path.join(outd, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         idx[lid] = {'grade': L[lid]['grade'], 'no': no.get(lid), 'title': L[lid]['title'], 'variants': sum(len(s['variants']) for s in slots)}
         print('%-18s %5d biến thể' % (lid, idx[lid]['variants']))
