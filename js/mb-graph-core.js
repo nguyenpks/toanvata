@@ -1,4 +1,4 @@
-/* MathBridge – lõi toán học của hệ thống đồ thị (không phụ thuộc thư viện vẽ, chạy được cả trong Node để kiểm thử).
+/* Toán và Tiếng Anh – lõi toán học của hệ thống đồ thị (không phụ thuộc thư viện vẽ, chạy được cả trong Node để kiểm thử).
    - compile(expr, params): đọc biểu thức như  (x^2-1)/(x-2), 2sin(3x), abs(x), sqrt(x), ln(x), 2^x ...
    - plotPieces(f, xmin, xmax, ymin, ymax, n): lấy mẫu đồ thị, NGẮT nhánh tại điểm gián đoạn/tiệm cận (không nối qua).
    - roots / intersections / extrema / inflections: tìm điểm đặc biệt bằng đổi dấu + chia đôi, loại các "nghiệm giả" ở tiệm cận.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""MathBridge – hình vẽ TĨNH bằng LaTeX (XeLaTeX) → SVG.
+"""Toán và Tiếng Anh – hình vẽ TĨNH bằng LaTeX (XeLaTeX) → SVG.
 
     Đồ thị hàm số, dữ liệu : PGFPlots (pgfplotstable sẵn dùng cho bảng dữ liệu)
     Hình học phẳng          : tkz-euclide (+ thư viện TikZ angles, quotes, calc)

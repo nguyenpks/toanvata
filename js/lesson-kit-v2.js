@@ -1,4 +1,4 @@
-/* MathBridge – bộ tương tác bài học v2 (theo quy định ba mức học tập, Phần III–V).
+/* Toán và Tiếng Anh – bộ tương tác bài học v2 (theo quy định ba mức học tập, Phần III–V).
    Khác bản v1: (a) mức học chuyển tự do, lưu LocalStorage khóa "mathbridge_learning_mode" (level1|level2|level3);
    (b) Mức 1: thuật ngữ in đậm + tooltip tiếng Anh; (c) Mức 2: mỗi khối có nút dịch riêng; (d) Mức 3: không có tiếng Việt;
    (e) đổi mức không xóa bài làm, không đặt lại điểm, không mất vị trí đang đọc.

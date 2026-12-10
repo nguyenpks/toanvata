@@ -1,4 +1,4 @@
-/* MathBridge – bộ tương tác dùng chung cho bài học (AI số 2).
+/* Toán và Tiếng Anh – bộ tương tác dùng chung cho bài học (AI số 2).
    Không dùng LocalStorage và không ghi hoàn thành bài: việc đó chỉ do js/lesson-bridge.js (khi học sinh bấm nút).
    Chức năng:
    1. Nút hiện/ẩn  : <button data-reveal="id" data-show-label=".." data-hide-label="..">  (lời giải, bản dịch)

@@ -1,4 +1,4 @@
-/* MathBridge – tính dữ liệu cho hình vẽ tĩnh (PGFPlots / TikZ) bằng chính lõi toán của web (js/mb-graph-core.js).
+/* Toán và Tiếng Anh – tính dữ liệu cho hình vẽ tĩnh (PGFPlots / TikZ) bằng chính lõi toán của web (js/mb-graph-core.js).
    Vào (stdin): JSON danh sách việc  [{graph: cfg} | {curve: {f, view}}]
    Ra  (stdout): JSON danh sách kết quả: nhánh đồ thị (đã ngắt tại tiệm cận/gián đoạn), điểm đặc biệt, khoảng đơn điệu,
    tiếp tuyến, tiệm cận đứng / ngang / xiên tự phát hiện (để vẽ nét đứt). */

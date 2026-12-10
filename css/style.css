@@ -162,3 +162,14 @@ body.gated #view{max-width:880px;margin:0 auto;padding:32px 16px}
 .acct-guest{font-size:13px;color:var(--muted);margin-right:8px}
 .gate>p{margin-left:auto;margin-right:auto}
 .pass-card{margin-top:16px}.pass-card h2{margin:0 0 4px;font-size:18px}.ok-msg{color:var(--ok);margin:0;min-height:1.2em}
+
+/* 10/12/2026: thanh tiêu đề trên điện thoại – thay ô tìm kiếm bằng nút kính lúp (mở trang Chương trình học có ô Từ khóa) */
+.search-btn{display:none;place-items:center;text-decoration:none;color:var(--accent-deep)}
+@media (max-width:620px){#searchForm{display:none}.top .search-btn{display:grid;margin-left:auto}.acct-guest{display:none}.brand{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+/* Khối giới thiệu ba mức ngôn ngữ ở trang chủ */
+.levels-intro{margin-top:6px}
+.levels-intro>p{max-width:62ch}
+.grid.levels{margin:10px 0 12px}
+.card.lv h3{margin:4px 0 6px}
+.lv-no{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--accent-deep);border-radius:99px;padding:2px 10px}
+@media (max-width:899px){.brand small{display:none}.brand{white-space:nowrap}}

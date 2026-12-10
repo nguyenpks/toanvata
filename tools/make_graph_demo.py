@@ -62,7 +62,7 @@ D.append(sec('11. Hình không gian (TikZ → SVG, hình tĩnh): chóp S.ABCD', 
   'polygons': [['A', 'B', 'C', 'D']], 'segments': [['S', 'A'], ['S', 'B'], ['S', 'C'], ['S', 'D']]}, alt=('Pyramid S.ABCD', ''))))
 page = '''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thử nghiệm hệ thống đồ thị và hình vẽ – MathBridge</title>
+<title>Thử nghiệm hệ thống đồ thị và hình vẽ – Toán và Tiếng Anh</title>
 <link rel="stylesheet" href="../css/lesson.css"><link rel="stylesheet" href="../css/lesson-kit-v2.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsxgraph@1.9.2/distrib/jsxgraph.css"><link rel="stylesheet" href="../css/mb-graph.css">
 <style>body{max-width:980px;margin:0 auto;padding:16px}h2{margin-top:28px}</style></head>

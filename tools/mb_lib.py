@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Thư viện sinh bài học MathBridge theo quy định ba mức học tập (v2).
+"""Thư viện sinh bài học Toán và Tiếng Anh theo quy định ba mức học tập (v2).
 Mỗi đoạn nội dung viết MỘT lần với cặp (en, vi) -> cùng kiến thức, công thức, ví dụ, câu hỏi, đáp án ở cả ba mức.
 Thuật ngữ trong chuỗi tiếng Việt đánh dấu [[thuật ngữ]] hoặc [[hiển thị|khóa]]; thư viện tra data/vocab.json để gắn từ tiếng Anh
 cho tooltip (bảo đảm một thuật ngữ luôn ứng với đúng một từ tiếng Anh trong toàn bộ bài)."""

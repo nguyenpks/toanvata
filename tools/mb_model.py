@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""BỘ DỰNG BÀI HỌC DUY NHẤT của MathBridge (dùng cho mọi khối lớp 1-12).
+"""BỘ DỰNG BÀI HỌC DUY NHẤT của website Toán và Tiếng Anh (dùng cho mọi khối lớp 1-12).
 
 Nguyên tắc: bài học = NỘI DUNG (do người viết nhập, theo từng lớp) + MÔ HÌNH (config/model.json, dùng chung).
   - Nội dung chỉ gồm: tiêu đề, mục tiêu, từ vựng, lý thuyết, ví dụ, bài tập... KHÔNG chứa bố cục, số mục, tên mục, số lớp.

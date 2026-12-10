@@ -1,4 +1,4 @@
-/* MathBridge – hệ thống biểu diễn đồ thị và hình vẽ Toán học.
+/* Toán và Tiếng Anh – hệ thống biểu diễn đồ thị và hình vẽ Toán học.
    Mỗi hình là một khối  <div class="mbg" data-mbg='{...JSON...}'>  do tools/mb_lib.py (GRAPH/GEO/GEO3D) sinh ra.
    Công nghệ: JSXGraph (đồ thị, hình học, 3D). Tùy chọn engine "geogebra" / "desmos" cho hình phức tạp.
    Toán học (đọc biểu thức, ngắt nhánh tại tiệm cận, nghiệm, cực trị, điểm uốn) nằm ở js/mb-graph-core.js.

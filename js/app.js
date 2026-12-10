@@ -77,16 +77,24 @@
         <h3><a href="#/courses?stage=${st.id}">${st.name}</a></h3><p class="range">${st.range}</p><p>${st.desc}</p>
         <div class="gchips">${chips}</div>${has ? bar(sx.pct) + `<small>${sx.done}/${sx.total} bài đã hoàn thành</small>` : '<small>Đang biên soạn nội dung.</small>'}</div>`; }).join('');
     const all = stats();
+    const DEMO = (byId('g10-vec-05') && !byId('g10-vec-05').locked) ? 'g10-vec-05' : ((live()[0] || {}).id || '');
     return `<div class="home"><div class="home-art" aria-hidden="true">${A.back}</div>
     <section class="hero card yellow"><div class="hero-art" aria-hidden="true">${A.hero}</div><div class="hero-text">
-      <h1 class="slogan">Toán Thật Dễ</h1>
+      <h1 class="slogan">Toán và Tiếng Anh</h1>
       <p class="lead">Hiểu Toán bằng tiếng Việt, làm quen Toán bằng tiếng Anh!</p>
       <p class="steps-line">Học từng bước – Hiểu bản chất – Tự tin khám phá.</p>
       <div class="row"><a class="btn" href="#/dashboard">Vào học thôi</a><a class="btn ghost" href="#/courses">Xem các bài học</a></div></div></section>
+    <section class="levels-intro" aria-labelledby="lvTitle"><h2 id="lvTitle">Học Toán theo ba mức ngôn ngữ</h2>
+      <p class="muted">Mỗi bài học có ba cách trình bày trên cùng một trang. Em tự chọn mức phù hợp và đổi mức bằng một nút bấm; nội dung Toán giữ nguyên.</p>
+      <div class="grid levels">
+        <div class="card blue lv"><span class="lv-no">Mức 1</span><h3>Tiếng Việt</h3><p>Lời giảng bằng tiếng Việt, thuật ngữ tiếng Anh in đậm đi kèm.</p></div>
+        <div class="card mint lv"><span class="lv-no">Mức 2</span><h3>Song ngữ</h3><p>Đọc bằng tiếng Anh; bấm 🌐 VI để xem bản dịch tiếng Việt của từng đoạn khi cần.</p></div>
+        <div class="card lavender lv"><span class="lv-no">Mức 3</span><h3>English Only</h3><p>Toàn bộ bài học bằng tiếng Anh, sẵn sàng cho đề Toán tiếng Anh.</p></div></div>
+      <div class="row"><a class="btn" href="#/lesson/${encodeURIComponent(DEMO)}">Xem thử một bài</a></div></section>
     <h2>Chọn cấp học của bạn</h2><div class="grid stages">${cards}</div>
     <h2>Phương pháp học</h2><div class="grid">
       <div class="card blue"><h3>Học thuật ngữ trước</h3><p>Làm quen từ khóa tiếng Anh cùng nghĩa tiếng Việt trước khi vào bài.</p></div>
-      <div class="card mint"><h3>Đọc tiếng Anh, hiểu bằng tiếng Việt</h3><p>Tài liệu viết bằng tiếng Anh đơn giản, kèm giải thích tiếng Việt.</p></div>
+      <div class="card mint"><h3>Lời giải hai thứ tiếng</h3><p>Mỗi câu luyện tập có đáp án và lời giải bằng tiếng Việt và tiếng Anh.</p></div>
       <div class="card lavender"><h3>Tự xác nhận hoàn thành</h3><p>Bài chỉ được tính hoàn thành khi bạn bấm xác nhận.</p></div></div>
     <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Bấm xác nhận khi đã học xong để cập nhật tiến độ.</li></ol>
     <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div></div>`;
@@ -236,7 +244,7 @@
   const GUEST = 'mathbridge_guest';
   function isGuest() { try { return sessionStorage.getItem(GUEST) === '1'; } catch (e) { return true; } }
   function setGuest(on) { try { if (on) sessionStorage.setItem(GUEST, '1'); else sessionStorage.removeItem(GUEST); } catch (e) { /* bị chặn: bỏ qua */ } }
-  function needGate() { return A.enabled && !A.user() && !isGuest(); }
+  function needGate() { return false; }   // 10/12/2026: vào thẳng trang chủ ở chế độ khách; đăng nhập bằng nút góc trên hoặc menu Tài khoản
   function gateView() {
     return `<section class="gate" aria-labelledby="gateTitle">
       <div class="gate-brand">TOÁN VÀ TIẾNG ANH<small>Toán thật dễ, Tiếng Anh thật hay</small></div>
@@ -265,7 +273,7 @@
     if (!A.enabled) { el.innerHTML = ''; return; }
     const u = A.user();
     el.innerHTML = u ? `<a class="acct-chip" href="#/login" title="Tài khoản"><span class="acct-dot">${esc((u.ten.split(' ').pop() || '?')[0])}</span><span class="acct-name">${esc(u.ten.split(' ').slice(-2).join(' '))}</span></a>`
-      : `${isGuest() ? '<span class="acct-guest">Khách</span>' : ''}<a class="btn small ghost" href="#/login">Đăng nhập</a>`;
+      : `<span class="acct-guest">Khách</span><a class="btn small ghost" href="#/login">Đăng nhập</a>`;
   }
 
   /* ===== ĐIỀU HƯỚNG ===== */
