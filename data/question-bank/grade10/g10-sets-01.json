@@ -232,20 +232,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "How do we read \\(x\\in A\\) in English?",
-   "en": "How do we read \\(x\\in A\\) in English?",
-   "vi": "Ký hiệu \\(x\\in A\\) đọc bằng tiếng Anh như thế nào?",
+   "form": "How do we read \\(x\\in A\\)?",
+   "en": "How do we read \\(x\\in A\\)?",
+   "vi": "Ký hiệu \\(x\\in A\\) đọc là",
    "options": [
-    "\\(\\text{x contains A}\\)",
-    "\\(\\text{x is a subset of A}\\)",
-    "\\(\\text{x belongs to A}\\)",
-    "\\(\\text{x equals A}\\)"
+    "x là tập con của A",
+    "A thuộc x",
+    "x thuộc A",
+    "x không thuộc A"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. “x belongs to A” or “x is an element of A”.",
-   "explain_vi": "Đáp án c. “x belongs to A” hoặc “x is an element of A” (x thuộc A).",
+   "explain_en": "Answer: c. “x belongs to A”.",
+   "explain_vi": "Đáp án c. \\(x\\in A\\) đọc là “x thuộc A”: x là một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b> của A.",
    "images": [],
-   "id": "f76803e707f6",
+   "id": "dc5172057d36",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -255,20 +255,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "Which instruction means “Tìm giao của \\(A\\) và \\(B\\)”?",
-   "en": "Which instruction means “Tìm giao của \\(A\\) và \\(B\\)”?",
-   "vi": "Câu lệnh nào có nghĩa “Tìm giao của \\(A\\) và \\(B\\)”?",
+   "form": "Which operation gives the elements that are in both \\(A\\) and \\(B\\)?",
+   "en": "Which operation gives the elements that are in both \\(A\\) and \\(B\\)?",
+   "vi": "Phép toán nào cho tập các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b> thuộc cả \\(A\\) và \\(B\\)?",
    "options": [
-    "\\(\\text{Find the union of }A\\text{ and }B.\\)",
-    "\\(\\text{Find the intersection of }A\\text{ and }B.\\)",
-    "\\(\\text{Find the difference of }A\\text{ and }B.\\)",
-    "\\(\\text{Find the complement of }A.\\)"
+    "Hợp",
+    "Giao",
+    "Hiệu",
+    "Phần bù"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. Intersection = giao; union = hợp; difference = hiệu; complement = phần bù.",
-   "explain_vi": "Đáp án b. intersection = giao; union = hợp; difference = hiệu; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
+   "explain_en": "Answer: b. The intersection \\(A\\cap B\\) contains the elements in both sets.",
+   "explain_vi": "Đáp án b. Giao \\(A\\cap B\\) gồm các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b> thuộc cả \\(A\\) và \\(B\\).",
    "images": [],
-   "id": "93d384bce7ae",
+   "id": "8a1bbce9ec7f",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -473,7 +473,7 @@
    ],
    "answer": "b",
    "explain_en": "Answer: b. The intersection has the elements that are in both sets: 4 and 6. (a) is the union; (d) repeats elements.",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection\">Giao</b> gồm các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b> thuộc cả hai tập: 4 và 6. Đáp án a là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"union\">hợp</b>; d sai vì viết lặp.",
+   "explain_vi": "Đáp án b. Giao gồm các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b> thuộc cả hai tập: 4 và 6. Đáp án a là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"union\">hợp</b>; d sai vì viết lặp.",
    "images": [],
    "id": "c9bb972f6c2b",
    "status": "đang dùng",
@@ -1381,6 +1381,52 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "How do we read \\(x\\in A\\) in English?",
+   "en": "How do we read \\(x\\in A\\) in English?",
+   "vi": "Ký hiệu \\(x\\in A\\) đọc bằng tiếng Anh như thế nào?",
+   "options": [
+    "\\(\\text{x contains A}\\)",
+    "\\(\\text{x is a subset of A}\\)",
+    "\\(\\text{x belongs to A}\\)",
+    "\\(\\text{x equals A}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. “x belongs to A” or “x is an element of A”.",
+   "explain_vi": "Đáp án c. “x belongs to A” hoặc “x is an element of A” (x thuộc A).",
+   "images": [],
+   "id": "f76803e707f6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which instruction means “Tìm giao của \\(A\\) và \\(B\\)”?",
+   "en": "Which instruction means “Tìm giao của \\(A\\) và \\(B\\)”?",
+   "vi": "Câu lệnh nào có nghĩa “Tìm giao của \\(A\\) và \\(B\\)”?",
+   "options": [
+    "\\(\\text{Find the union of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the intersection of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the difference of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the complement of }A.\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Intersection = giao; union = hợp; difference = hiệu; complement = phần bù.",
+   "explain_vi": "Đáp án b. intersection = giao; union = hợp; difference = hiệu; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
+   "images": [],
+   "id": "93d384bce7ae",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {

@@ -16,21 +16,21 @@ goals = [
  (r'read and write set notation: \(a\in A\), \(A\subset B\), \(\{x\mid\dots\}\);', r'đọc và viết ký hiệu [[tập hợp]]: \(a\in A\), \(A\subset B\), \(\{x\mid\dots\}\);'),
  (r'find the union, intersection, difference and complement of sets;', r'tìm [[hợp]], [[giao]], [[hiệu]] và [[phần bù]] của các tập hợp;'),
  (r'write intervals in interval notation and show them on a number line;', r'viết các [[khoảng]] và biểu diễn chúng trên [[trục số]];'),
- (r'understand English instructions such as “Find \(A\cap B\)”.', r'hiểu các yêu cầu bằng tiếng Anh như “Find \(A\cap B\)”.')]
+ (r'understand English instructions such as “Find \(A\cap B\)”.', r'đọc đúng ký hiệu và yêu cầu của bài toán tập hợp, ví dụ “Tìm \(A\cap B\)”.')]
 
 vocab = [
  (r'<b>set</b> – a collection of different objects. “A is a set of three numbers.”', r'[[Tập hợp]] – một nhóm các đối tượng khác nhau. “A là một tập hợp gồm ba số.”'),
  (r'<b>element</b> – an object that is in a set. “2 is an element of A.”', r'[[Phần tử]] – đối tượng nằm trong một tập hợp. “2 là một phần tử của A.”'),
  (r'<b>subset</b> – a set whose elements are all in another set. “{1, 2} is a subset of {1, 2, 3}.”', r'[[Tập con]] – tập hợp mà mọi phần tử đều thuộc một tập hợp khác. “{1, 2} là tập con của {1, 2, 3}.”'),
  (r'<b>empty set</b> – a set with no elements. “The empty set has no elements.”', r'[[Tập rỗng]] – tập hợp không có phần tử nào.'),
- (r'<b>union</b> – all elements that are in A, or in B, or in both. “Find the union of A and B.”', r'[[Hợp]] – gồm các phần tử thuộc A, hoặc thuộc B, hoặc thuộc cả hai. “Find the union of A and B.”'),
- (r'<b>intersection</b> – all elements that are in both A and B. “The intersection has one element.”', r'[[Giao]] – gồm các phần tử thuộc cả A và B. “The intersection has one element.”'),
- (r'<b>difference</b> – elements that are in A but not in B. “Find the difference A minus B.”', r'[[Hiệu]] – gồm các phần tử thuộc A nhưng không thuộc B. “Find the difference A minus B.”'),
- (r'<b>complement</b> – elements of the big set E that are not in A. “Find the complement of A in R.”', r'[[Phần bù]] – các phần tử của tập lớn E mà không thuộc A. “Find the complement of A in R.”'),
- (r'<b>interval</b> – the set of all real numbers between two numbers. “The interval from 1 to 3.”', r'[[Khoảng]] – tập các số thực nằm giữa hai số. “The interval from 1 to 3.”'),
- (r'<b>open interval</b> – an interval that does not contain its endpoints. “1 is not in the open interval (1, 3).”', r'[[Khoảng|khoảng (không chứa đầu mút)]] – khoảng không chứa đầu mút. “1 không thuộc khoảng (1, 3).”'),
- (r'<b>closed interval</b> – an interval that contains both endpoints. “3 is in the closed interval [1, 3].”', r'[[Đoạn|đoạn (chứa hai đầu mút)]] – khoảng chứa cả hai đầu mút. “3 thuộc đoạn [1, 3].”'),
- (r'<b>half-open interval</b> – an interval that contains only one endpoint. “[1, 3) is a half-open interval.”', r'[[Nửa khoảng]] – khoảng chỉ chứa một đầu mút. “[1, 3) là một nửa khoảng.”'),
+ (r'<b>union</b> – all elements that are in A, or in B, or in both. “Find the union of A and B.”', r'[[Hợp]] – gồm các phần tử thuộc A, hoặc thuộc B, hoặc thuộc cả hai. Ví dụ: “Tìm hợp của A và B.”'),
+ (r'<b>intersection</b> – all elements that are in both A and B. “The intersection has one element.”', r'[[Giao]] – gồm các phần tử thuộc cả A và B. Ví dụ: “Giao của A và B có một phần tử.”'),
+ (r'<b>difference</b> – elements that are in A but not in B. “Find the difference A minus B.”', r'[[Hiệu]] – gồm các phần tử thuộc A nhưng không thuộc B. Ví dụ: “Tìm hiệu \(A\setminus B\).”'),
+ (r'<b>complement</b> – elements of the big set E that are not in A. “Find the complement of A in R.”', r'[[Phần bù]] – các phần tử của tập lớn E mà không thuộc A. Ví dụ: “Tìm phần bù của A trong ℝ.”'),
+ (r'<b>interval</b> – the set of all real numbers between two numbers. “The interval from 1 to 3.”', r'[[Khoảng]], [[đoạn|đoạn (chứa hai đầu mút)]], [[nửa khoảng]] (gọi chung) – các tập số thực nằm giữa hai số, biểu diễn được trên trục số.'),
+ (r'<b>open interval</b> – an interval that does not contain its endpoints. “1 is not in the open interval (1, 3).”', r'[[Khoảng (mở)|khoảng (không chứa đầu mút)]] – không chứa đầu mút. “1 không thuộc khoảng \((1;3)\).”'),
+ (r'<b>closed interval</b> – an interval that contains both endpoints. “3 is in the closed interval [1, 3].”', r'[[Đoạn|đoạn (chứa hai đầu mút)]] – chứa cả hai đầu mút. “3 thuộc đoạn \([1;3]\).”'),
+ (r'<b>half-open interval</b> – an interval that contains only one endpoint. “[1, 3) is a half-open interval.”', r'[[Nửa khoảng]] – chỉ chứa một đầu mút. “\([1;3)\) là một nửa khoảng.”'),
  (r'<b>infinity</b> – a symbol for “without end”. It is not a real number. “x is greater than 2.”', r'[[Vô cực]] – ký hiệu cho “không có điểm dừng”; không phải là một số thực.')]
 
 phrases = [
@@ -145,18 +145,18 @@ _PR1 = [
   SHORT(11, (r'In a group of 30 students, 18 like Math, 15 like English and 6 like both. How many students like neither subject?', r'Trong nhóm 30 học sinh, 18 em thích Toán, 15 em thích Tiếng Anh và 6 em thích cả hai. Có bao nhiêu em không thích môn nào?'), '3', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 3. \(n(M\cup E)=18+15-6=27\), so \(30-27=3\) students like neither.', r'Đáp số: 3. \(n(M\cup E)=18+15-6=27\), nên \(30-27=3\) em không thích môn nào.'))]),
  (('D. Mathematical English', 'D. Tiếng Anh Toán học'), [
-  MCQ(12, (r'Which instruction means “Tìm giao của \(A\) và \(B\)”?', r'Câu lệnh nào có nghĩa “Tìm giao của \(A\) và \(B\)”?'),
-      [r'\text{Find the union of }A\text{ and }B.', r'\text{Find the intersection of }A\text{ and }B.', r'\text{Find the difference of }A\text{ and }B.', r'\text{Find the complement of }A.'], 'b',
-      (r'Answer: b. Intersection = giao; union = hợp; difference = hiệu; complement = phần bù.', r'Đáp án b. intersection = giao; union = hợp; difference = hiệu; complement = phần bù.')),
-  MCQ(13, (r'How do we read \(x\in A\) in English?', r'Ký hiệu \(x\in A\) đọc bằng tiếng Anh như thế nào?'),
-      [r'\text{x contains A}', r'\text{x is a subset of A}', r'\text{x belongs to A}', r'\text{x equals A}'], 'c',
-      (r'Answer: c. “x belongs to A” or “x is an element of A”.', r'Đáp án c. “x belongs to A” hoặc “x is an element of A” (x thuộc A).'))]),
+  MCQ(12, (r'Which operation gives the elements that are in both \(A\) and \(B\)?', r'Phép toán nào cho tập các phần tử thuộc cả \(A\) và \(B\)?'),
+      [r'§Hợp', r'§Giao', r'§Hiệu', r'§Phần bù'], 'b',
+      (r'Answer: b. The intersection \(A\cap B\) contains the elements in both sets.', r'Đáp án b. Giao \(A\cap B\) gồm các phần tử thuộc cả \(A\) và \(B\).')),
+  MCQ(13, (r'How do we read \(x\in A\)?', r'Ký hiệu \(x\in A\) đọc là'),
+      [r'§x là tập con của A', r'§A thuộc x', r'§x thuộc A', r'§x không thuộc A'], 'c',
+      (r'Answer: c. “x belongs to A”.', r'Đáp án c. \(x\in A\) đọc là “x thuộc A”: x là một phần tử của A.'))]),
  (('E. Problem Solving and Explanation (not scored)', 'E. Tự luận và giải thích (không tính điểm)'), [
-  T(r'Let \(A=[-1,4)\) and \(B=(2,7)\). (a) Find \(A\cap B\), \(A\cup B\) and \(A\setminus B\). (b) Is \(4\) an element of \(A\cap B\)? Explain in simple English.', r'Cho \(A=[-1,4)\) và \(B=(2,7)\). (a) Tìm \(A\cap B\), \(A\cup B\), \(A\setminus B\). (b) \(4\) có thuộc \(A\cap B\) không? Giải thích bằng tiếng Anh đơn giản.') +
-  REVEAL(T(r'(a) \(A\cap B=(2,4)\); \(A\cup B=[-1,7)\); \(A\setminus B=[-1,2]\). The sets overlap on \((2,4)\). The union starts at \(-1\) (included in \(A\)) and ends at 7 (not included in \(B\)). For the difference, we keep the numbers of \(A\) that are not in \(B\), so \(x\le2\); 2 is kept because \(2\notin B\).', r'(a) \(A\cap B=(2,4)\); \(A\cup B=[-1,7)\); \(A\setminus B=[-1,2]\). Hai tập chồng nhau trên \((2,4)\). Hợp bắt đầu từ \(-1\) (lấy, vì thuộc \(A\)) và kết thúc ở 7 (không lấy, vì \(B\) mở). Với hiệu, giữ các số của \(A\) không thuộc \(B\), tức \(x\le2\); số 2 được giữ vì \(2\notin B\).') +
-         T(r'(b) No. The number 4 is not in \(A\) because \(A\) has a round bracket at 4. So 4 is not in \(A\cap B\).', r'(b) Không. Số 4 không thuộc \(A\) (ngoặc tròn ở 4) nên không thuộc \(A\cap B\). Câu trả lời tiếng Anh mẫu: “No. 4 is not in A because A has a round bracket at 4.”')),
-  T(r'In 2–3 simple English sentences, explain why \((1,3)\) and \([1,3]\) are different sets.', r'Viết 2–3 câu tiếng Anh đơn giản để giải thích vì sao \((1,3)\) và \([1,3]\) là hai tập khác nhau.') +
-  REVEAL(T(r'Sample answer: “The interval \((1,3)\) does not include 1 and 3, because round brackets mean the endpoints are not included. The interval \([1,3]\) includes both 1 and 3. For example, 1 is in \([1,3]\) but not in \((1,3)\).”', r'Câu trả lời mẫu (giữ bằng tiếng Anh). Hãy so sánh: bài của bạn đã nêu được “đầu mút có/không thuộc tập hợp” và một ví dụ cụ thể chưa?'))])]
+  T(r'Let \(A=[-1,4)\) and \(B=(2,7)\). (a) Find \(A\cap B\), \(A\cup B\) and \(A\setminus B\). (b) Is \(4\) an element of \(A\cap B\)? Explain.', r'Cho \(A=[-1;4)\) và \(B=(2;7)\). (a) Tìm \(A\cap B\), \(A\cup B\), \(A\setminus B\). (b) \(4\) có thuộc \(A\cap B\) không? Giải thích.') +
+  REVEAL(T(r'(a) \(A\cap B=(2,4)\); \(A\cup B=[-1,7)\); \(A\setminus B=[-1,2]\). (b) No. 4 is not in \(A\) (round bracket at 4), so it is not in \(A\cap B\).', r'(a) \(A\cap B=(2;4)\); \(A\cup B=[-1;7)\); \(A\setminus B=[-1;2]\). Hai tập chồng nhau trên \((2;4)\). Hợp bắt đầu từ \(-1\) (lấy, vì thuộc \(A\)) và kết thúc ở 7 (không lấy, vì \(B\) mở). Với hiệu, giữ các số của \(A\) không thuộc \(B\), tức \(x\le2\); số 2 được giữ vì \(2\notin B\).') +
+         T(r'(b) No. The number 4 is not in \(A\) because \(A\) has a round bracket at 4.', r'(b) Không. Số 4 không thuộc \(A\) (ngoặc tròn ở 4) nên không thuộc \(A\cap B\).')),
+  T(r'In 2–3 sentences, explain why \((1,3)\) and \([1,3]\) are different sets.', r'Viết 2–3 câu giải thích vì sao \((1;3)\) và \([1;3]\) là hai tập khác nhau.') +
+  REVEAL(T(r'Sample answer: “\((1,3)\) does not include 1 and 3; \([1,3]\) includes both. For example, 1 is in \([1,3]\) but not in \((1,3)\).”', r'Câu trả lời mẫu: “Khoảng \((1;3)\) không chứa 1 và 3 vì ngoặc tròn nghĩa là không lấy đầu mút. Đoạn \([1;3]\) chứa cả 1 và 3. Ví dụ, số 1 thuộc \([1;3]\) nhưng không thuộc \((1;3)\).”'))])]
 
 # ----- Bài tập: mỗi mức một bộ riêng, cùng dạng, khác số liệu (LEVEL_PRACTICE) -----
 _T = [g[0] for g in _PR1]
@@ -167,7 +167,7 @@ S2 = [
   MCQ(2, (r'Which set-builder notation describes the interval \([-3,4)\)?', r'Cách viết nào mô tả đoạn nửa khoảng \([-3,4)\) bằng tính chất đặc trưng?'), [r'\{x\in\mathbb{R}\mid-3\lt x\lt4\}', r'\{x\in\mathbb{R}\mid-3\le x\le4\}', r'\{x\in\mathbb{R}\mid-3\le x\lt4\}', r'\{x\in\mathbb{R}\mid-3\lt x\le4\}'], 'c',
       (r'Answer: c. The square bracket at \(-3\) means included (\(\le\)). The round bracket at 4 means not included (\(\lt\)).', r'Đáp án c. Ngoặc vuông ở \(-3\): lấy (\(\le\)). Ngoặc tròn ở 4: không lấy (\(\lt\)).')),
   MCQ(3, (r'Let \(A=\{2,4,6\}\) and \(B=\{4,6,8\}\). What is \(A\cap B\)?', r'Cho \(A=\{2,4,6\}\), \(B=\{4,6,8\}\). Tìm \(A\cap B\).'), [r'\{2,4,6,8\}', r'\{4,6\}', r'\{2,8\}', r'\{4,6,4,6\}'], 'b',
-      (r'Answer: b. The intersection has the elements that are in both sets: 4 and 6. (a) is the union; (d) repeats elements.', r'Đáp án b. [[Giao]] gồm các phần tử thuộc cả hai tập: 4 và 6. Đáp án a là [[hợp]]; d sai vì viết lặp.')),
+      (r'Answer: b. The intersection has the elements that are in both sets: 4 and 6. (a) is the union; (d) repeats elements.', r'Đáp án b. Giao gồm các phần tử thuộc cả hai tập: 4 và 6. Đáp án a là [[hợp]]; d sai vì viết lặp.')),
   MCQ(4, (r'What is \([0,5)\cap(2,9)\)?', r'Tìm \([0,5)\cap(2,9)\).'), [r'(2,5)', r'[2,5)', r'(2,5]', r'[0,9)'], 'a',
       (r'Answer: a. We need \(0\le x\lt5\) and \(2\lt x\lt9\), so \(2\lt x\lt5\). 2 is not included since \(2\notin(2,9)\); 5 is not included since \(5\notin[0,5)\).', r'Đáp án a. Cần \(0\le x\lt5\) và \(2\lt x\lt9\), nên \(2\lt x\lt5\). Số 2 không lấy vì \(2\notin(2,9)\); số 5 không lấy vì \(5\notin[0,5)\).')),
   MCQ(5, (r'Which of these sets is empty?', r'Tập hợp nào sau đây là tập rỗng?'), [r'\{x\in\mathbb{Z}\mid |x|\le0\}', r'\{x\in\mathbb{R}\mid x^2\ge0\}', r'\{\varnothing\}', r'\{x\in\mathbb{R}\mid x^2\lt0\}'], 'd',
@@ -224,12 +224,14 @@ S3 = [
   T(r'In 2–3 simple English sentences, explain why \([1,4)\) and \([1,4]\) are different sets.', r'Viết 2–3 câu tiếng Anh đơn giản để giải thích vì sao \([1,4)\) và \([1,4]\) là hai tập khác nhau.') +
   REVEAL(T(r'Sample answer: “The interval \([1,4]\) includes 4, but the interval \([1,4)\) does not include 4. Both include 1. So the number 4 is in the first set and not in the second set.”', r'Câu trả lời mẫu (giữ bằng tiếng Anh). Hãy so sánh: bài của bạn đã nêu được “đầu mút nào có/không thuộc tập hợp” và một ví dụ cụ thể chưa?'))]]
 pr = LEVEL_PRACTICE(_T, {1: S1, 2: S2, 3: S3})
+# Mức 1 chỉ dùng tiếng Việt: nhóm D ở Mức 1 là thuật ngữ, không phải tiếng Anh
+pr = [((('D. Terminology', 'D. Thuật ngữ Toán học') if (lv == [1] and t[0].startswith('D.')) else t), it, lv) for t, it, lv in pr]
 
 mistakes = [
  (r'<b>Wrong symbol.</b> Writing \(\{2\}\in\{1,2,3\}\) or thinking \(\varnothing=\{0\}\). Correct: \(2\in\{1,2,3\}\) or \(\{2\}\subset\{1,2,3\}\); \(\varnothing\) has no element, \(\{0\}\) has one.', r'<b>Sai ký hiệu.</b> Viết \(\{2\}\in\{1,2,3\}\) hoặc nghĩ \(\varnothing=\{0\}\). Đúng: \(2\in\{1,2,3\}\) hoặc \(\{2\}\subset\{1,2,3\}\); \(\varnothing\) không có phần tử, \(\{0\}\) có một phần tử.'),
  (r'<b>Counting.</b> Using \(n(A\cup B)=n(A)+n(B)\) without subtracting the common part; mixing up \(A\setminus B\) and \(B\setminus A\). Correct: \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\).', r'<b>Đếm sai.</b> Tính \(n(A\cup B)=n(A)+n(B)\) mà không trừ phần chung; nhầm \(A\setminus B\) với \(B\setminus A\). Đúng: \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\).'),
- (r'<b>English terms.</b> Confusing union and intersection; thinking “or” means “only one of them”. In Math, “or” includes “both”.', r'<b>Thuật ngữ tiếng Anh.</b> Nhầm [[hợp]] với [[giao]]; nghĩ “or” nghĩa là “chỉ một trong hai”. Trong Toán, “or” gồm cả trường hợp “cả hai”.'),
- (r'<b>Reading the question.</b> Answering “football” when the question asks “football only”; ignoring “in \(\mathbb{R}\)” or “in \(\mathbb{N}\)”. “Only” means difference.', r'<b>Đọc đề.</b> Trả lời “bóng đá” khi đề hỏi “chỉ bóng đá” (football only); bỏ qua “trong \(\mathbb{R}\)” hoặc “trong \(\mathbb{N}\)”. “Only” nghĩa là hiệu.'),
+ (r'<b>English terms.</b> Confusing union and intersection; thinking “or” means “only one of them”. In Math, “or” includes “both”.', r'<b>Nhầm thuật ngữ.</b> Nhầm [[hợp]] với [[giao]]; nghĩ “hoặc” nghĩa là “chỉ một trong hai”. Trong Toán, “hoặc” gồm cả trường hợp “cả hai”.'),
+ (r'<b>Reading the question.</b> Answering “football” when the question asks “football only”; ignoring “in \(\mathbb{R}\)” or “in \(\mathbb{N}\)”. “Only” means difference.', r'<b>Đọc đề.</b> Trả lời “bóng đá” khi đề hỏi “chỉ bóng đá”; bỏ qua “trong \(\mathbb{R}\)” hoặc “trong \(\mathbb{N}\)”. “Chỉ …” nghĩa là hiệu.'),
  (r'<b>Writing solutions.</b> \([2,+\infty]\); \((3,1)\); no final answer. Correct: \([2,+\infty)\); \((1,3)\); write the final answer in the form the question asks for.', r'<b>Trình bày.</b> \([2,+\infty]\); \((3,1)\); không viết kết luận. Đúng: \([2,+\infty)\); \((1,3)\); viết kết luận đúng dạng đề yêu cầu.')]
 
 summary = [

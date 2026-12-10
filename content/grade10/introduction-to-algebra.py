@@ -12,12 +12,12 @@ assert 3*4-2 == 10 and (7-2)+(3-1) == 7 and 2*(-1)**2-3*(-1)+1 == 6 and 2*(-2)**
 assert (2*2+6)-(2-4) == 12 and 3**2-2*3+3 == 6
 
 goals = [
- (r'read algebraic expressions aloud in English;', r'đọc to các [[biểu thức đại số]] bằng tiếng Anh;'),
+ (r'read algebraic expressions aloud in English;', r'đọc thành lời các [[biểu thức đại số]];'),
  (r'name the parts of an expression: variable, constant, coefficient and term;', r'gọi tên các thành phần: [[biến số]], [[hằng số]], [[hệ số]] và [[hạng tử]];'),
  (r'simplify an expression by combining like terms;', r'[[rút gọn]] biểu thức bằng cách gộp các [[hạng tử đồng dạng|các hạng tử đồng dạng]];'),
  (r'evaluate an expression by substituting numbers;', r'[[tính giá trị]] biểu thức bằng cách [[thay số|thay vào]];'),
  (r'expand brackets with the distributive property;', r'[[khai triển]] dấu ngoặc bằng [[tính chất phân phối]];'),
- (r'translate English phrases into algebraic expressions.', r'chuyển các cụm từ tiếng Anh thành biểu thức đại số.')]
+ (r'translate English phrases into algebraic expressions.', r'chuyển các cụm từ bằng lời thành biểu thức đại số.')]
 
 vocab = [
  (r'<b>algebraic expression</b> – numbers, letters and operations written together. “3x + 5 is an algebraic expression.”', r'[[Biểu thức đại số]] – các số, chữ cái và phép toán viết cùng nhau. “3x + 5 là một biểu thức đại số.”'),
@@ -27,10 +27,10 @@ vocab = [
  (r'<b>coefficient</b> – the number multiplied by the variable. “The coefficient of x in 3x is 3.”', r'[[Hệ số]] – số nhân với biến. “Hệ số của x trong 3x là 3.”'),
  (r'<b>like terms</b> – terms with the same variable part. “3x and 5x are like terms.”', r'[[Hạng tử đồng dạng|các hạng tử đồng dạng]] – các hạng tử có cùng phần biến. “3x và 5x là hạng tử đồng dạng.”'),
  (r'<b>power</b>, <b>base</b>, <b>exponent</b> – in \(2^5\), 2 is the base, 5 is the exponent and \(2^5\) is a power.', r'[[Lũy thừa]], [[cơ số]], [[số mũ]] – trong \(2^5\), 2 là cơ số, 5 là số mũ và \(2^5\) là một lũy thừa.'),
- (r'<b>simplify</b> – make an expression shorter and simpler. “Simplify the expression.”', r'[[Rút gọn]] – viết biểu thức ngắn gọn hơn. “Simplify the expression.”'),
- (r'<b>evaluate</b> – find the value of an expression. “Evaluate the expression when x = 3.”', r'[[Tính giá trị]] của biểu thức. “Evaluate the expression when x = 3.”'),
- (r'<b>substitute</b> – replace a letter by a number. “Substitute x = 2 into the expression.”', r'[[Thay vào]] – thay chữ cái bằng một số. “Substitute x = 2 into the expression.”'),
- (r'<b>expand</b> – remove brackets by multiplying. “Expand the brackets.”', r'[[Khai triển]] – bỏ dấu ngoặc bằng cách nhân. “Expand the brackets.”'),
+ (r'<b>simplify</b> – make an expression shorter and simpler. “Simplify the expression.”', r'[[Rút gọn]] – viết biểu thức ngắn gọn hơn. “Rút gọn biểu thức \(3x+2x\) được \(5x\).”'),
+ (r'<b>evaluate</b> – find the value of an expression. “Evaluate the expression when x = 3.”', r'[[Tính giá trị]] của biểu thức. “Tính giá trị của \(2x+1\) khi \(x=3\).”'),
+ (r'<b>substitute</b> – replace a letter by a number. “Substitute x = 2 into the expression.”', r'[[Thay vào]] – thay chữ cái bằng một số. “Thay \(x=2\) vào biểu thức.”'),
+ (r'<b>expand</b> – remove brackets by multiplying. “Expand the brackets.”', r'[[Khai triển]] – bỏ dấu ngoặc bằng cách nhân. “Khai triển \(2(x+1)\) được \(2x+2\).”'),
  (r'<b>distributive property</b> – the rule \(a(b+c)=ab+ac\).', r'[[Tính chất phân phối]] – quy tắc \(a(b+c)=ab+ac\).'),
  (r'<b>order of operations</b> – the order in which we do calculations.', r'[[Thứ tự thực hiện các phép tính]] – thứ tự ta làm các phép tính.')]
 
@@ -50,7 +50,7 @@ parts_tab = TBL([TI('Expression', 'Biểu thức'), TI('Terms', 'Các hạng t�
  [r'\(5x+2\)', r'\(5x,\ 2\)', r'\(5\)', r'\(2\)'],
  [r'\(x^2-4x\)', r'\(x^2,\ -4x\)', r'\(1,\ -4\)', TI('none', 'không có')],
  [r'\(4x^2-3x+7\)', r'\(4x^2,\ -3x,\ 7\)', r'\(4,\ -3\)', r'\(7\)']])
-words_tab = TBL([TI('English phrase', 'Cụm từ tiếng Anh'), TI('Expression', 'Biểu thức')], [
+words_tab = TBL([TI('English phrase', 'Cụm từ'), TI('Expression', 'Biểu thức')], [
  [TI('the sum of \\(x\\) and 5', 'tổng của \\(x\\) và 5'), r'\(x+5\)'],
  [TI('5 less than \\(x\\)', '\\(x\\) giảm đi 5'), r'\(x-5\)'],
  [TI('twice a number \\(n\\)', 'gấp đôi một số \\(n\\)'), r'\(2n\)'],
@@ -72,7 +72,7 @@ theory = ('<h3>5.1 %s</h3>' % TI('Expressions and their parts', 'Biểu thức v
  BOX('mint', ('Rule', 'Quy tắc'), M(r'a(b+c)=ab+ac\qquad a(b-c)=ab-ac'),
    T(r'A minus sign in front of a bracket changes every sign inside: \(-(x-3)=-x+3\).', r'Dấu trừ đứng trước ngoặc làm đổi dấu mọi số hạng trong ngoặc: \(-(x-3)=-x+3\).')) +
  '<h3>5.6 %s</h3>' % TI('From words to expressions', 'Từ lời nói đến biểu thức') + words_tab +
- BOX('yellow', ('Watch out!', 'Lưu ý'), T(r'“5 less than \(x\)” is \(x-5\), not \(5-x\). The word “than” reverses the order.', r'“5 less than \(x\)” là \(x-5\), không phải \(5-x\). Từ “than” đảo thứ tự lại.')))
+ BOX('yellow', ('Watch out!', 'Lưu ý'), T(r'“5 less than \(x\)” is \(x-5\), not \(5-x\). The word “than” reverses the order.', r'“\(x\) giảm đi 5” là \(x-5\), không phải \(5-x\). Chú ý: lấy \(x\) trừ đi 5.')))
 
 ex = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Parts of an expression', 'Các thành phần của biểu thức'),
   T(r'For \(4x^2-3x+7\), name the terms, the coefficients, the constant term and the degree.', r'Với \(4x^2-3x+7\), hãy nêu các hạng tử, hệ số, hạng tử tự do và bậc.'),
@@ -89,10 +89,10 @@ ex += EXAMPLE(2, ('Basic', 'Cơ bản'), ('Combining like terms', 'Gộp hạng 
    T(r'We do not combine \(a^2\) and \(7a\) because they are not like terms.', r'Không gộp \(a^2\) và \(7a\) vì chúng không đồng dạng.')],
   r'(a) \(2x+7\); (b) \(a^2+7a\)')
 ex += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('From words to algebra', 'Từ lời nói đến đại số'),
-  T(r'Write an algebraic expression for (a) “five less than three times a number \(x\)” and (b) “the product of 4 and the sum of \(x\) and 2”.', r'Viết biểu thức đại số cho (a) “five less than three times a number \(x\)” và (b) “the product of 4 and the sum of \(x\) and 2”.'),
-  (r'Read the phrase in small pieces. “Than” tells us the order: the number after “less than” comes first.', r'Đọc cụm từ theo từng đoạn nhỏ. “Than” cho biết thứ tự: số đứng sau “less than” viết trước.'),
-  [T(r'(a) “three times a number \(x\)” is \(3x\). “Five less than” it is \(3x-5\).', r'(a) “three times a number \(x\)” là \(3x\). “Five less than” nó là \(3x-5\).'),
-   T(r'(b) “the sum of \(x\) and 2” is \(x+2\). “The product of 4 and” it is \(4(x+2)\), with brackets.', r'(b) “the sum of \(x\) and 2” là \(x+2\). “The product of 4 and” nó là \(4(x+2)\), có dấu ngoặc.')],
+  T(r'Write an algebraic expression for (a) “five less than three times a number \(x\)” and (b) “the product of 4 and the sum of \(x\) and 2”.', r'Viết biểu thức đại số cho (a) “ba lần số \(x\) giảm đi 5” và (b) “tích của 4 với tổng của \(x\) và 2”.'),
+  (r'Read the phrase in small pieces. “Than” tells us the order: the number after “less than” comes first.', r'Đọc cụm từ theo từng đoạn nhỏ và viết từng phần trước khi ghép lại.'),
+  [T(r'(a) “three times a number \(x\)” is \(3x\). “Five less than” it is \(3x-5\).', r'(a) “ba lần số \(x\)” là \(3x\). Giảm đi 5 được \(3x-5\).'),
+   T(r'(b) “the sum of \(x\) and 2” is \(x+2\). “The product of 4 and” it is \(4(x+2)\), with brackets.', r'(b) “tổng của \(x\) và 2” là \(x+2\). Tích của 4 với tổng đó là \(4(x+2)\), có dấu ngoặc.')],
   r'(a) \(3x-5\); (b) \(4(x+2)\)')
 ex += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Evaluating with a negative number', 'Tính giá trị với số âm'),
   T(r'Evaluate \(2x^2-3x+1\) when \(x=-2\).', r'Tính giá trị của \(2x^2-3x+1\) khi \(x=-2\).'),
@@ -117,8 +117,8 @@ _PR1 = [
       (r'Answer: a. \(4a-a=3a\) and \(3b+2b=5b\).', r'Đáp án a. \(4a-a=3a\) và \(3b+2b=5b\).')),
   MCQ(3, (r'Evaluate \(x^2-2x+3\) when \(x=3\).', r'Tính giá trị của \(x^2-2x+3\) khi \(x=3\).'), [r'6', r'12', r'0', r'18'], 'a',
       (r'Answer: a. \(3^2-2\cdot3+3=9-6+3=6\).', r'Đáp án a. \(3^2-2\cdot3+3=9-6+3=6\).')),
-  MCQ(4, (r'Which expression means “seven less than \(y\)”?', r'Biểu thức nào có nghĩa “seven less than \(y\)”?'), [r'7-y', r'y-7', r'7y', r'y+7'], 'b',
-      (r'Answer: b. “Seven less than \(y\)” is \(y-7\).', r'Đáp án b. “Seven less than \(y\)” là \(y-7\).')),
+  MCQ(4, (r'Which expression means “seven less than \(y\)”?', r'Biểu thức nào biểu diễn “\(y\) giảm đi 7”?'), [r'7-y', r'y-7', r'7y', r'y+7'], 'b',
+      (r'Answer: b. “Seven less than \(y\)” is \(y-7\).', r'Đáp án b. “\(y\) giảm đi 7” là \(y-7\).')),
   MCQ(5, (r'Expand \(-2(x-3)\).', r'Khai triển \(-2(x-3)\).'), [r'-2x-6', r'-2x+6', r'2x-6', r'-2x+3'], 'b',
       (r'Answer: b. \(-2\cdot x=-2x\) and \(-2\cdot(-3)=+6\).', r'Đáp án b. \(-2\cdot x=-2x\) và \(-2\cdot(-3)=+6\).'))]),
  (('B. True or False', 'B. Đúng hoặc sai'), [
@@ -135,17 +135,17 @@ _PR1 = [
   SHORT(12, (r'Expand and simplify \(2(x+3)-(x-4)\), then evaluate the result when \(x=2\).', r'Khai triển và rút gọn \(2(x+3)-(x-4)\), rồi tính giá trị của kết quả khi \(x=2\).'), '12', 'number', ('Enter a number.', 'Nhập một số.'),
         (r'Answer: 12. \(2x+6-x+4=x+10\). When \(x=2\), \(x+10=12\).', r'Đáp số: 12. \(2x+6-x+4=x+10\). Khi \(x=2\) thì \(x+10=12\).'))]),
  (('D. Mathematical English', 'D. Tiếng Anh Toán học'), [
-  MCQ(13, (r'Which instruction means “Rút gọn biểu thức”?', r'Câu lệnh nào có nghĩa “Rút gọn biểu thức”?'),
-      [r'\text{Simplify the expression.}', r'\text{Evaluate the expression.}', r'\text{Expand the brackets.}', r'\text{Solve the equation.}'], 'a',
-      (r'Answer: a. Simplify = rút gọn; evaluate = tính giá trị; expand = khai triển; solve = giải.', r'Đáp án a. simplify = rút gọn; evaluate = tính giá trị; expand = khai triển; solve = giải.')),
-  MCQ(14, (r'How do we read \(x^3\) in English?', r'Ký hiệu \(x^3\) đọc bằng tiếng Anh như thế nào?'),
-      [r'\text{x cubed}', r'\text{x squared}', r'\text{x times three}', r'\text{x plus three}'], 'a',
-      (r'Answer: a. \(x^3\) is “x cubed” or “x to the power of three”.', r'Đáp án a. \(x^3\) đọc là “x cubed” hoặc “x to the power of three”.'))]),
+  MCQ(13, (r'Which operation “simplifies” \(3x+2x\) to \(5x\)?', r'Biến đổi \(3x+2x=5x\) là'),
+      [r'§rút gọn biểu thức', r'§tính giá trị biểu thức', r'§khai triển dấu ngoặc', r'§giải phương trình'], 'a',
+      (r'Answer: a. We combine like terms, so we simplify.', r'Đáp án a. Gộp các hạng tử đồng dạng là rút gọn biểu thức.')),
+  MCQ(14, (r'In \(x^3\), the number 3 is the:', r'Trong \(x^3\), số 3 là'),
+      [r'§số mũ', r'§cơ số', r'§hệ số', r'§hằng số'], 'a',
+      (r'Answer: a. 3 is the exponent and \(x\) is the base.', r'Đáp án a. 3 là số mũ, \(x\) là cơ số.'))]),
  (('E. Explanation (not scored)', 'E. Giải thích (không tính điểm)'), [
-  T(r'Write an expression for “the sum of twice a number \(n\) and five”.', r'Viết biểu thức cho “the sum of twice a number \(n\) and five”.') +
-  REVEAL(T(r'“Twice a number \(n\)” is \(2n\). “The sum of … and five” gives \(2n+5\).', r'“Twice a number \(n\)” là \(2n\). “The sum of … and five” cho \(2n+5\).')),
-  T(r'In 1–2 simple English sentences, explain why we cannot combine \(3x\) and \(3x^2\).', r'Viết 1–2 câu tiếng Anh đơn giản giải thích vì sao không gộp được \(3x\) và \(3x^2\).') +
-  REVEAL(T(r'Sample answer: “They are not like terms. The variable parts are different: one has x and the other has x squared.”', r'Câu trả lời mẫu (giữ bằng tiếng Anh). Hãy kiểm tra: bài của bạn đã nói “phần biến khác nhau” chưa?'))])]
+  T(r'Write an expression for “the sum of twice a number \(n\) and five”.', r'Viết biểu thức cho “tổng của hai lần số \(n\) và 5”.') +
+  REVEAL(T(r'“Twice a number \(n\)” is \(2n\). The sum with five is \(2n+5\).', r'“Hai lần số \(n\)” là \(2n\). Cộng thêm 5 được \(2n+5\).')),
+  T(r'In 1–2 sentences, explain why we cannot combine \(3x\) and \(3x^2\).', r'Viết 1–2 câu giải thích vì sao không gộp được \(3x\) và \(3x^2\).') +
+  REVEAL(T(r'Sample answer: “They are not like terms: the variable parts \(x\) and \(x^2\) are different.”', r'Câu trả lời mẫu: “Hai hạng tử này không đồng dạng vì phần biến khác nhau: một hạng tử chứa \(x\), hạng tử kia chứa \(x^2\).”'))])]
 
 # ----- Bài tập: mỗi mức một bộ riêng, cùng dạng, khác số liệu (LEVEL_PRACTICE) -----
 _T = [g[0] for g in _PR1]
@@ -215,25 +215,26 @@ S3 = [
   T(r'In 1–2 simple English sentences, explain why \(x^2\cdot x^3=x^5\) and not \(x^6\).', r'Viết 1–2 câu tiếng Anh đơn giản giải thích vì sao \(x^2\cdot x^3=x^5\) chứ không phải \(x^6\).') +
   REVEAL(T(r'Sample answer: “x squared is x times x, and x cubed is x times x times x. Together there are five x. When we multiply powers, we add the exponents.”', r'Câu trả lời mẫu (giữ bằng tiếng Anh). Hãy kiểm tra: bài của bạn đã nói “cộng các số mũ” hoặc “có tất cả năm thừa số x” chưa?'))]]
 pr = LEVEL_PRACTICE(_T, {1: S1, 2: S2, 3: S3})
+pr = [((('D. Terminology', 'D. Thuật ngữ Toán học') if (lv == [1] and t[0].startswith('D.')) else t), it, lv) for t, it, lv in pr]
 
 mistakes = [
  (r'<b>Sign errors with brackets.</b> \(-(x-3)=-x+3\), not \(-x-3\). The minus sign changes every sign inside.', r'<b>Sai dấu khi có ngoặc.</b> \(-(x-3)=-x+3\), không phải \(-x-3\). Dấu trừ đổi dấu mọi số hạng trong ngoặc.'),
  (r'<b>Combining unlike terms.</b> \(3x+2x^2\) cannot be written as \(5x^3\).', r'<b>Gộp hạng tử không đồng dạng.</b> \(3x+2x^2\) không thể viết thành \(5x^3\).'),
  (r'<b>Rules of powers.</b> \(x^2\cdot x^3=x^5\), not \(x^6\); \((x^3)^2=x^6\), not \(x^5\).', r'<b>Quy tắc lũy thừa.</b> \(x^2\cdot x^3=x^5\), không phải \(x^6\); \((x^3)^2=x^6\), không phải \(x^5\).'),
  (r'<b>Negative numbers.</b> When \(x=-2\), \(x^2=(-2)^2=4\), not \(-4\). Use brackets.', r'<b>Số âm.</b> Khi \(x=-2\), \(x^2=(-2)^2=4\), không phải \(-4\). Hãy dùng ngoặc.'),
- (r'<b>“Less than”.</b> “5 less than \(x\)” is \(x-5\), not \(5-x\).', r'<b>“Less than”.</b> “5 less than \(x\)” là \(x-5\), không phải \(5-x\).')]
+ (r'<b>“Less than”.</b> “5 less than \(x\)” is \(x-5\), not \(5-x\).', r'<b>“Giảm đi”.</b> “\(x\) giảm đi 5” là \(x-5\), không phải \(5-x\).')]
 summary = [
  (r'An expression has terms; each term has a coefficient and a variable part; a constant has no variable.', r'Biểu thức có các [[hạng tử]]; mỗi hạng tử có [[hệ số]] và phần biến; [[hằng số]] không có biến.'),
  (r'Combine like terms: add or subtract the coefficients only.', r'Gộp [[hạng tử đồng dạng|các hạng tử đồng dạng]]: chỉ cộng hoặc trừ các hệ số.'),
  (r'\(x^m\cdot x^n=x^{m+n}\), \((x^m)^n=x^{mn}\), \(x^0=1\) for \(x\ne0\).', r'\(x^m\cdot x^n=x^{m+n}\), \((x^m)^n=x^{mn}\), \(x^0=1\) với \(x\ne0\).'),
  (r'\(a(b+c)=ab+ac\); a minus sign before a bracket changes every sign inside.', r'\(a(b+c)=ab+ac\); dấu trừ trước ngoặc đổi dấu mọi số hạng trong ngoặc.'),
- (r'Words to algebra: sum \(+\), product \(\cdot\), quotient \(\div\), “less than” reverses the order.', r'Từ lời sang đại số: sum \(+\), product \(\cdot\), quotient \(\div\); “less than” đảo thứ tự.')]
+ (r'Words to algebra: sum \(+\), product \(\cdot\), quotient \(\div\), “less than” reverses the order.', r'Từ lời sang đại số: tổng \(+\), tích \(\cdot\), thương \(\div\); “\(x\) giảm đi \(a\)” là \(x-a\).')]
 checks = [
  (r'I can name the terms, coefficients and constant of an expression.', r'Tôi gọi được tên các [[hạng tử]], [[hệ số]] và [[hằng số]] của biểu thức.'),
  (r'I can simplify an expression by combining like terms.', r'Tôi [[rút gọn]] được biểu thức bằng cách gộp hạng tử đồng dạng.'),
  (r'I can evaluate an expression, including with negative numbers.', r'Tôi [[tính giá trị]] được biểu thức, kể cả với số âm.'),
  (r'I can expand brackets with the distributive property.', r'Tôi [[khai triển]] được ngoặc bằng tính chất phân phối.'),
- (r'I can translate simple English phrases into expressions.', r'Tôi chuyển được các cụm từ tiếng Anh đơn giản thành biểu thức.'),
+ (r'I can translate simple English phrases into expressions.', r'Tôi chuyển được các cụm từ bằng lời đơn giản thành biểu thức.'),
  STD_SUMMARY_CHECK_EN()]
 
 build('g10-algebra-01', 'Introduction to Algebra', 'Làm quen với đại số', CAT,

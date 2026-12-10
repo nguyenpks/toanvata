@@ -103,7 +103,7 @@
    "type": "mcq",
    "form": "Which expression means “seven less than \\(y\\)”?",
    "en": "Which expression means “seven less than \\(y\\)”?",
-   "vi": "Biểu thức nào có nghĩa “seven less than \\(y\\)”?",
+   "vi": "Biểu thức nào biểu diễn “\\(y\\) giảm đi 7”?",
    "options": [
     "\\(7-y\\)",
     "\\(y-7\\)",
@@ -112,7 +112,7 @@
    ],
    "answer": "b",
    "explain_en": "Answer: b. “Seven less than \\(y\\)” is \\(y-7\\).",
-   "explain_vi": "Đáp án b. “Seven less than \\(y\\)” là \\(y-7\\).",
+   "explain_vi": "Đáp án b. “\\(y\\) giảm đi 7” là \\(y-7\\).",
    "images": [],
    "id": "c42033e59524",
    "status": "đang dùng",
@@ -250,20 +250,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "How do we read \\(x^#\\) in English?",
-   "en": "How do we read \\(x^3\\) in English?",
-   "vi": "Ký hiệu \\(x^3\\) đọc bằng tiếng Anh như thế nào?",
+   "form": "In \\(x^#\\), the number # is the:",
+   "en": "In \\(x^3\\), the number 3 is the:",
+   "vi": "Trong \\(x^3\\), số 3 là",
    "options": [
-    "\\(\\text{x cubed}\\)",
-    "\\(\\text{x squared}\\)",
-    "\\(\\text{x times three}\\)",
-    "\\(\\text{x plus three}\\)"
+    "số mũ",
+    "cơ số",
+    "hệ số",
+    "hằng số"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. \\(x^3\\) is “x cubed” or “x to the power of three”.",
-   "explain_vi": "Đáp án a. \\(x^3\\) đọc là “x cubed” hoặc “x to the power of three”.",
+   "explain_en": "Answer: a. 3 is the exponent and \\(x\\) is the base.",
+   "explain_vi": "Đáp án a. 3 là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>, \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"base\">cơ số</b>.",
    "images": [],
-   "id": "4085693edc3b",
+   "id": "30e19abb3423",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -273,20 +273,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "Which instruction means “Rút gọn biểu thức”?",
-   "en": "Which instruction means “Rút gọn biểu thức”?",
-   "vi": "Câu lệnh nào có nghĩa “<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an expression\">Rút gọn biểu thức</b>”?",
+   "form": "Which operation “simplifies” \\(#x+#x\\) to \\(#x\\)?",
+   "en": "Which operation “simplifies” \\(3x+2x\\) to \\(5x\\)?",
+   "vi": "Biến đổi \\(3x+2x=5x\\) là",
    "options": [
-    "\\(\\text{Simplify the expression.}\\)",
-    "\\(\\text{Evaluate the expression.}\\)",
-    "\\(\\text{Expand the brackets.}\\)",
-    "\\(\\text{Solve the equation.}\\)"
+    "rút gọn biểu thức",
+    "tính giá trị biểu thức",
+    "khai triển dấu ngoặc",
+    "giải phương trình"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Simplify = rút gọn; evaluate = tính giá trị; expand = khai triển; solve = giải.",
-   "explain_vi": "Đáp án a. simplify = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b>; evaluate = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>; expand = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b>; solve = giải.",
+   "explain_en": "Answer: a. We combine like terms, so we simplify.",
+   "explain_vi": "Đáp án a. Gộp <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like terms\">các hạng tử đồng dạng</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an expression\">rút gọn biểu thức</b>.",
    "images": [],
-   "id": "50bccb8b16a2",
+   "id": "387f800a0568",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -862,6 +862,52 @@
    "images": [],
    "id": "7f41079bf320",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "How do we read \\(x^#\\) in English?",
+   "en": "How do we read \\(x^3\\) in English?",
+   "vi": "Ký hiệu \\(x^3\\) đọc bằng tiếng Anh như thế nào?",
+   "options": [
+    "\\(\\text{x cubed}\\)",
+    "\\(\\text{x squared}\\)",
+    "\\(\\text{x times three}\\)",
+    "\\(\\text{x plus three}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(x^3\\) is “x cubed” or “x to the power of three”.",
+   "explain_vi": "Đáp án a. \\(x^3\\) đọc là “x cubed” hoặc “x to the power of three”.",
+   "images": [],
+   "id": "4085693edc3b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which instruction means “Rút gọn biểu thức”?",
+   "en": "Which instruction means “Rút gọn biểu thức”?",
+   "vi": "Câu lệnh nào có nghĩa “<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an expression\">Rút gọn biểu thức</b>”?",
+   "options": [
+    "\\(\\text{Simplify the expression.}\\)",
+    "\\(\\text{Evaluate the expression.}\\)",
+    "\\(\\text{Expand the brackets.}\\)",
+    "\\(\\text{Solve the equation.}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Simplify = rút gọn; evaluate = tính giá trị; expand = khai triển; solve = giải.",
+   "explain_vi": "Đáp án a. simplify = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b>; evaluate = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>; expand = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b>; solve = giải.",
+   "images": [],
+   "id": "50bccb8b16a2",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]

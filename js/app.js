@@ -135,7 +135,7 @@
     const ql = q.toLowerCase();
     const list = live().filter((l) => inScope(l) && (!cat || l.category === cat) &&
       (!ql || [l.title, l.description, l.category, (l.tags || []).join(' ')].join(' ').toLowerCase().includes(ql)));
-    let out = `<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Trang chủ</a> / <span>Chương trình học</span></nav><h1>Chương trình học</h1>
+    let out = `<h1>Chương trình học</h1>
     <form id="filterForm" class="filters">
       <label class="field">Từ khóa<input type="search" name="q" value="${esc(q)}" placeholder="Tên bài, từ khóa…"></label>
       <label class="field">Cấp học<select name="stage"><option value="">Tất cả</option>${STAGES.map((st) => `<option value="${st.id}"${stg && st.id === stg.id ? ' selected' : ''}>${st.name}</option>`).join('')}</select></label>
@@ -160,7 +160,7 @@
   function lessonView(id) {
     const l = byId(id);
     if (!l || l.locked || GRADES.indexOf(l.grade) < 0) return `<h1>Không tìm thấy bài học</h1>${box(`Không có bài học "${esc(id)}". <a href="#/courses">Quay lại chương trình học</a>.`)}`;
-    if (l.locked) return `<nav class="crumb"><a href="#/">Trang chủ</a> / <a href="#/courses?grade=${l.grade}">Lớp ${l.grade}</a></nav><h1>${esc(l.title)}</h1>${box(`Bài này đang <b>tạm khóa</b>: ${esc(l.lockNote || '')}. <a href="#/courses?grade=${l.grade}">Quay lại danh sách bài</a>.`)}`;
+    if (l.locked) return `<h1>${esc(l.title)}</h1>${box(`Bài này đang <b>tạm khóa</b>: ${esc(l.lockNote || '')}. <a href="#/courses?grade=${l.grade}">Quay lại danh sách bài</a>.`)}`;
     currentId = id;
     const sib = byGrade(l.grade), i = sib.indexOf(l), prev = sib[i - 1], next = sib[i + 1];
     const preL = (l.prerequisites || []).filter((id) => { const q = byId(id); return q && !q.locked; });
