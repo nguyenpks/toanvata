@@ -49,6 +49,8 @@ def texsvg(body, pre=PRE):
     h = hashlib.md5(tex.encode('utf-8')).hexdigest()[:16]
     os.makedirs(OUT, exist_ok=True)
     fn = os.path.join(OUT, h + '.svg')
+    if not os.path.exists(fn) and os.environ.get('MB_NO_TEX'):   # tools/mastery_pool.py: không vẽ hình cho biến thể (câu có hình bị bỏ)
+        return h + '.svg'
     if not os.path.exists(fn):
         tmp = tempfile.mkdtemp()
         try:

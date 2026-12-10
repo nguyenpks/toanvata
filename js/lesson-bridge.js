@@ -5,6 +5,7 @@
   'use strict';
   var id = document.body.getAttribute('data-lesson-id');
   if (!id) return;
+  return;   // 10/12/2026: bỏ nút tự xác nhận – bài chỉ hoàn thành khi đạt từ 90% bài Kiểm tra qua bài (js/mastery.js)
   var box = document.createElement('div');
   box.className = 'mb-complete';
   var btn = document.createElement('button');

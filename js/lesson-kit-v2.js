@@ -2,7 +2,8 @@
    Khác bản v1: (a) mức học chuyển tự do, lưu LocalStorage khóa "mathbridge_learning_mode" (level1|level2|level3);
    (b) Mức 1: thuật ngữ in đậm + tooltip tiếng Anh; (c) Mức 2: mỗi khối có nút dịch riêng; (d) Mức 3: không có tiếng Việt;
    (e) đổi mức không xóa bài làm, không đặt lại điểm, không mất vị trí đang đọc.
-   Hoàn thành bài: học sinh bấm nút (js/lesson-bridge.js) hoặc tự động khi làm đúng từ 70% số câu luyện tập của mức đang học (autoComplete). */
+   Hoàn thành bài (10/12/2026): chỉ khi đạt từ 90% bài Kiểm tra qua bài (js/mastery.js, nạp tự động ở cuối tệp này).
+   Luyện tập: làm câu nào chấm câu đó, hiện đáp án và lời giải; KHÔNG làm lại câu đã trả lời (bài làm lưu trên trình duyệt). */
 (function () {
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -58,6 +59,7 @@
     });
   }
   window.mbTypeset = typeset;   // cho nội dung động (lời giải mở ra) và kiểm thử
+  window.mbFit = function () { fit(); };
   if (window.ResizeObserver) new ResizeObserver(function () { fit(); wrapWideSoon(); }).observe(document.body);
   window.addEventListener('resize', wrapWideSoon);
   document.addEventListener('click', wrapWideSoon, true);   // nút chọn mức / mở lời giải có thể làm hiện công thức đang ẩn
@@ -101,6 +103,7 @@
   }
   function same(x, y) { return x === y || Math.abs(x - y) < 1e-9; }
   /* Trả về: 'ok' | 'bad' | 'unreadable' */
+  window.mbGrade = function (v, k, kind) { return grade(v, k, kind); };
   function grade(value, key, kind) {
     var alts = key.split('|');
     var i, v, k;
@@ -158,7 +161,7 @@
     if (act === 'check' && item) check(item);
     else if (act === 'retry' && item) retry(item);
     else if (act === 'finish') finish(a.closest('.mbl-quiz'));
-    else if (act === 'resetall') $$('.mbl-item', a.closest('.mbl-quiz')).forEach(retry);
+    else if (act === 'resetall') { /* 10/12/2026: bỏ "Làm lại" cả bài luyện tập */ }
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && e.target.classList && e.target.classList.contains('mbl-input') && e.target.tagName === 'INPUT') {
@@ -186,9 +189,11 @@
     $$('input', item).forEach(function (i) { i.disabled = on; });
     var c = $('[data-act="check"]', item), r = $('[data-act="retry"]', item);
     if (c) c.hidden = on;
-    if (r) r.hidden = !on;
+    if (r) r.hidden = true;   // 10/12/2026: không cho làm lại câu đã trả lời
   }
-  function check(item) {
+  function check(item, restoring) {
+    if (item.closest('.mbl-test')) return;                      // câu của bài Kiểm tra qua bài: chấm khi nộp cả bài (js/mastery.js)
+    if (item.hasAttribute('data-state')) return;                // đã trả lời: không chấm lại
     var type = item.getAttribute('data-type'), key = item.getAttribute('data-answer');
     var result;
     if (type === 'short') {
@@ -216,9 +221,29 @@
     var ex = $('.mbl-explain', item);
     if (ex) { ex.hidden = false; typeset(ex); }
     lock(item, true);
+    if (!restoring) savePractice(item);
     updateScore(item.closest('.mbl-quiz'));
-    autoComplete(item.closest('.mbl-quiz'));
     fit();
+  }
+  /* ---------- (10/12/2026) Lưu bài làm phần Luyện tập: tải lại trang vẫn giữ câu đã trả lời, không làm lại được ---------- */
+  var PKEY = 'tvta_practice:' + (document.body.getAttribute('data-lesson-id') || location.pathname);
+  function pItems() { return $$('.mbl-quiz .mbl-item'); }
+  function pLoad() { try { return JSON.parse(localStorage.getItem(PKEY) || '{}') || {}; } catch (e) { return {}; } }
+  function savePractice(item) {
+    var i = pItems().indexOf(item); if (i < 0) return;
+    var v = item.getAttribute('data-type') === 'short' ? ($('.mbl-input', item) || {}).value : (($('input:checked', item) || {}).value);
+    if (v == null) return;
+    var d = pLoad(); d[i] = { v: v, a: item.getAttribute('data-answer') };
+    try { localStorage.setItem(PKEY, JSON.stringify(d)); } catch (e) { /* bị chặn: vẫn học bình thường */ }
+  }
+  function restorePractice() {
+    var d = pLoad(), list = pItems();
+    Object.keys(d).forEach(function (k) {
+      var it = list[+k], r = d[k]; if (!it || !r || r.a !== it.getAttribute('data-answer')) return;
+      if (it.getAttribute('data-type') === 'short') { var inp = $('.mbl-input', it); if (inp) inp.value = r.v; }
+      else { var o = $$('input', it).filter(function (x) { return x.value === r.v; })[0]; if (o) o.checked = true; else return; }
+      check(it, true);
+    });
   }
   function retry(item) {
     item.removeAttribute('data-state');
@@ -442,7 +467,7 @@
     var vh = 0; try { vh = vt.scroller.innerHeight; } catch (e) { vh = window.innerHeight; }
     var span = Math.max(1, ar.height - vh * 0.6), pct = Math.max(0, Math.min(1, (vt.top - ar.top) / span));
     $('.mbl-read-bar i', box).style.width = Math.round(pct * 100) + '%';
-    if (!secCache) secCache = $$('article h2[id]');
+    secCache = $$('article h2[id]');   // tính lại mỗi lần: mục Kiểm tra qua bài được chèn sau khi tải
     var cur = null;
     for (var i = 0; i < secCache.length; i++) { if (!shown(secCache[i])) continue; if (secCache[i].getBoundingClientRect().top <= vt.top + 24) cur = secCache[i]; else break; }
     var lab = $('.mbl-read-sec', box);
@@ -453,31 +478,6 @@
     } else lab.textContent = '';
   }
   window.addEventListener('scroll', function () { try { if (!window.frameElement) readProgress(); } catch (e) { readProgress(); } }, { passive: true });
-
-  /* ---------- (10/12/2026) Tự ghi hoàn thành bài khi làm đúng từ 70% số câu luyện tập của mức đang học ---------- */
-  var AUTO = 0.7, autoDone = false;
-  function autoComplete(q) {
-    if (autoDone || !q) return;
-    var c = counts(q);
-    if (c.total < 5 || c.right < Math.ceil(AUTO * c.total)) return;
-    var id = document.body.getAttribute('data-lesson-id'); if (!id) return;
-    autoDone = true;
-    var sent = false;
-    try {
-      if (window.parent !== window) { window.parent.postMessage({ type: 'mathbridge:lesson-complete', lessonId: id, auto: true }, window.location.origin); sent = true; }
-    } catch (e) { /* bỏ qua */ }
-    if (!sent && window.MathBridgeProgress) { try { window.MathBridgeProgress.markComplete(id); sent = true; } catch (e) { /* bỏ qua */ } }
-    var pct = Math.round(100 * c.right / c.total);
-    var note = document.createElement('div');
-    note.className = 'mbl-auto-done'; note.setAttribute('role', 'status');
-    note.innerHTML = '<span class="mbl-auto-ico" aria-hidden="true">🎉</span>' + txb(
-      'Great job! ' + c.right + ' / ' + c.total + ' correct (' + pct + '%). This lesson is now marked as complete.',
-      'Tuyệt vời! Em làm đúng ' + c.right + ' / ' + c.total + ' câu (' + pct + '%). Bài học đã được ghi hoàn thành.');
-    var s = $('.mbl-score', q);
-    if (s && s.parentNode) s.parentNode.insertBefore(note, s.nextSibling); else q.appendChild(note);
-    var mb = $('.mb-complete span'); if (mb) mb.textContent = level === 3 ? 'Completion saved automatically.' : 'Đã tự ghi hoàn thành.';
-    fit();
-  }
 
   /* ---------- Tooltip thuật ngữ (Mức 1: rê chuột, chạm, hoặc focus bàn phím) ---------- */
   var tip = document.createElement('div');
@@ -586,9 +586,20 @@
   document.body.setAttribute('data-level', String(level));
   paintLevels();
   splitLabels();
+  restorePractice();
+  $$('.mbl-quiz').forEach(updateScore);
   stickBar();
   renumber();
   readProgress();
+  window.mbRenumber = renumber;
+  window.mbLevel = function () { return level; };
+  window.mbTxb = txb; window.mbTxi = txi;
+  /* Bài Kiểm tra qua bài (js/mastery.js): nạp cùng thư mục với tệp này */
+  (function () {
+    var me = document.querySelector('script[src*="lesson-kit-v2.js"]'); if (!me || !document.body.getAttribute('data-lesson-id')) return;
+    var sc = document.createElement('script'); sc.src = me.getAttribute('src').replace(/lesson-kit-v2\.js.*$/, 'mastery.js?v=20261210'); sc.defer = true;
+    document.body.appendChild(sc);
+  })();
   window.addEventListener('DOMContentLoaded', relabelBridge);
   window.addEventListener('load', relabelBridge);
 })();

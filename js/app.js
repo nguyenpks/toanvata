@@ -96,8 +96,8 @@
     <h2>Phương pháp học</h2><div class="grid">
       <div class="card blue"><h3>Học thuật ngữ trước</h3><p>Làm quen từ khóa tiếng Anh cùng nghĩa tiếng Việt trước khi vào bài.</p></div>
       <div class="card mint"><h3>Lời giải hai thứ tiếng</h3><p>Mỗi câu luyện tập có đáp án và lời giải bằng tiếng Việt và tiếng Anh.</p></div>
-      <div class="card lavender"><h3>Luyện tập chấm ngay</h3><p>Làm đúng từ 70% câu luyện tập, bài học tự ghi hoàn thành.</p></div></div>
-    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: đúng từ 70% số câu là bài tự ghi hoàn thành (hoặc bấm xác nhận khi đã học xong).</li></ol>
+      <div class="card lavender"><h3>Kiểm tra qua bài</h3><p>Đề 20 câu (Nhận biết – Thông hiểu – Vận dụng), đạt từ 90% mới qua bài; chưa đạt thì làm đề mới tương đương.</p></div></div>
+    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: mỗi câu xem ngay đáp án và lời giải.</li><li>Làm bài Kiểm tra qua bài: đạt từ 90% là hoàn thành bài học.</li></ol>
     <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div></div>`;
   }
 
@@ -166,8 +166,8 @@
   function completeUI() {
     const b = $('#completeBox'); if (!b || !currentId) return;
     b.innerHTML = P.isComplete(currentId)
-      ? '<span class="chip ok big">Bạn đã đánh dấu hoàn thành bài này</span>'
-      : `<button class="btn" data-action="complete" data-id="${esc(currentId)}">Đánh dấu đã hoàn thành</button><small class="muted">Hoặc làm đúng từ 70% câu luyện tập, bài sẽ tự ghi hoàn thành.</small>`;
+      ? '<span class="chip ok big">✓ Em đã qua bài này (Kiểm tra qua bài đạt từ 90%)</span>'
+      : `<span class="chip">Chưa hoàn thành</span><small class="muted">Bài được ghi hoàn thành khi em đạt từ 90% bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài học.</small>`;
   }
   function afterLesson(l) {
     completeUI();
@@ -364,6 +364,9 @@
       setGuest(true); acctUI(); render();
     } else if (b.dataset.action === 'logout') {
       b.disabled = true; A.logout().then(() => { setGuest(false); acctUI(); go('/'); render(); });
+    } else if (b.dataset.action === 'gotest') {
+      e.preventDefault();
+      try { const f = $('#lessonFrame'), t = f && f.contentDocument.getElementById('ktqb'); if (t) window.scrollTo({ top: window.pageYOffset + f.getBoundingClientRect().top + t.getBoundingClientRect().top - 140, behavior: 'smooth' }); } catch (err) { /* bỏ qua */ }
     } else if (b.dataset.action === 'reset') {
       if (confirm('Xóa toàn bộ tiến độ đã lưu trên trình duyệt này?')) { P.reset(); render(); }
     }
