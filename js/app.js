@@ -157,8 +157,8 @@
     const preL = (l.prerequisites || []).filter((id) => { const q = byId(id); return q && !q.locked; });
     const pre = preL.length ? `<p><b>Cần học trước:</b> ${preL.map(link).join(', ')}</p>` : '';
     /* 10/12/2026: tên bài, mức độ, thời gian đã có ngay đầu bài học (trong khung) nên ở đây chỉ giữ đường dẫn và bài cần học trước */
-    return `<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Trang chủ</a> / <a href="#/courses">Chương trình học</a> / <a href="#/courses?grade=${l.grade}">Lớp ${l.grade}</a> / <a href="#/courses?grade=${l.grade}&category=${encodeURIComponent(l.category)}">${esc(l.category)}</a> / <span aria-current="page">Bài ${esc(l.no || '')}</span></nav>
-    ${pre ? `<div class="pre-line">${pre}</div>` : ''}
+    /* 10/12/2026: bỏ đường dẫn phía trên; số bài (theo SGK) được ghi ngay vào tên bài trong khung – xem numberTitle() */
+    return `${pre ? `<div class="pre-line">${pre}</div>` : ''}
     <div id="frameWrap"><iframe id="lessonFrame" src="${esc(l.path)}" title="${esc(l.title)}"></iframe></div>
     <div id="completeBox" class="row"></div>
     <div class="row pager">${prev ? `<a class="btn ghost" href="#/lesson/${encodeURIComponent(prev.id)}">Bài trước</a>` : ''}<a class="btn ghost" href="#/courses?grade=${l.grade}">Danh sách bài</a>${next ? `<a class="btn" href="#/lesson/${encodeURIComponent(next.id)}">Bài tiếp theo</a>` : ''}</div>`;
@@ -175,9 +175,26 @@
     fetch(l.path, { method: 'HEAD' }).then((r) => {
       if (!r.ok) $('#frameWrap').innerHTML = box('Bài học này chưa có nội dung (không tìm thấy file ' + esc(l.path) + ').');
     }).catch(() => {});
+    if (f) {
+      f.addEventListener('load', () => numberTitle(f, l));
+      try { if (f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.querySelector('h1')) numberTitle(f, l); } catch (e) { /* bỏ qua */ }
+    }
     if (f) f.addEventListener('load', () => {
       try { if (!f.style.height || f.style.height === '0px') f.style.height = (f.contentDocument.documentElement.scrollHeight + 8) + 'px'; } catch (e) { /* giữ chiều cao mặc định */ }
     });
+  }
+
+  /* Thêm "Bài n." (Mức 3: "Lesson n.") trước tên bài trong khung, n theo số bài SGK (config/model.json lessonNo) */
+  function numberTitle(f, l) {
+    try {
+      const d = f.contentDocument, h = d && d.querySelector('h1');
+      if (!h || !l.no || h.querySelector('.les-no')) return;
+      const en = h.querySelector('.en'), vi = h.querySelector('.vi');
+      const tag = (t) => { const s = d.createElement('span'); s.className = 'les-no'; s.textContent = t; return s; };
+      if (en && vi) { en.insertBefore(tag('Lesson ' + l.no + '. '), en.firstChild); vi.insertBefore(tag('Bài ' + l.no + '. '), vi.firstChild); }
+      else h.insertBefore(tag('Bài ' + l.no + '. '), h.firstChild);
+      if (f.contentWindow.mbFit) f.contentWindow.mbFit();
+    } catch (e) { /* bỏ qua */ }
   }
 
   function vocabView(p) {
