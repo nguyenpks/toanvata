@@ -2,7 +2,7 @@
    Khác bản v1: (a) mức học chuyển tự do, lưu LocalStorage khóa "mathbridge_learning_mode" (level1|level2|level3);
    (b) Mức 1: thuật ngữ in đậm + tooltip tiếng Anh; (c) Mức 2: mỗi khối có nút dịch riêng; (d) Mức 3: không có tiếng Việt;
    (e) đổi mức không xóa bài làm, không đặt lại điểm, không mất vị trí đang đọc.
-   Hoàn thành bài (10/12/2026): chỉ khi đạt từ 90% bài Kiểm tra qua bài (js/mastery.js, nạp tự động ở cuối tệp này).
+   Hoàn thành bài (10/12/2026): chỉ khi đạt từ 70% bài Kiểm tra qua bài (js/mastery.js, nạp tự động ở cuối tệp này).
    Luyện tập: làm câu nào chấm câu đó, hiện đáp án và lời giải; KHÔNG làm lại câu đã trả lời (bài làm lưu trên trình duyệt). */
 (function () {
   'use strict';

@@ -25,6 +25,7 @@ class Range {
   cell(i, j) { const row = this.sh.d[this.r - 1 + i] || []; const v = row[this.c - 1 + j]; return v == null ? '' : v; }
   getValues() { return Array.from({ length: this.nr }, (_, i) => Array.from({ length: this.nc }, (_, j) => this.cell(i, j))); }
   getDisplayValues() { return this.getValues().map((r) => r.map(fmt)); }
+  getValue() { return this.cell(0, 0); }
   setValues(v) { v.forEach((row, i) => row.forEach((x, j) => { const R = this.r - 1 + i; while (this.sh.d.length <= R) this.sh.d.push([]); this.sh.d[R][this.c - 1 + j] = x; })); return this; }
   setValue(x) { return this.setValues([[x]]); }
   setFormulas() { return this; } clearContent() { return this; }
@@ -62,12 +63,17 @@ function makeEnv() {
       DigestAlgorithm: { SHA_256: 'SHA_256' }, Charset: { UTF_8: 'UTF_8' },
       formatDate: (d) => { const p = (n) => String(n).padStart(2, '0'); return `${String(d.getFullYear()).slice(2)}${p(d.getMonth() + 1)}${p(d.getDate())}${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}${p(Math.floor(Math.random() * 100))}`; },
     },
+    DriveApp: { getFolderById: () => {
+      const dir = path.join(__dirname, '..', 'exam-bank'), files = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+      const mk = (names) => { let i = 0; return { hasNext: () => i < names.length, next: () => { const n = names[i++]; return { getName: () => n, getBlob: () => ({ getDataAsString: () => fs.readFileSync(path.join(dir, n), 'utf8') }) }; } }; };
+      return { getFilesByName: (n) => mk(files.filter((f) => f === n)), getFiles: () => mk(files) };
+    } },
     ContentService: { MimeType: { JSON: 'json' }, createTextOutput: (s) => ({ s, setMimeType() { return this; } }) },
     Logger: { log: (m) => console.log('[gs]', m) },
     console, Date, JSON, Math, Object, Array, String, Number, RegExp, Error, isNaN, isFinite,
   };
   vm.createContext(env);
-  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'server', 'apps-script', 'Code.gs'), 'utf8'), env);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'server', 'apps-script', 'Code.gs'), 'utf8').replace(/const EXAM_FOLDER_ID = '[^']*'/, "const EXAM_FOLDER_ID = 'SIMFOLDER'"), env);
   env.nangCap();
   book.getSheetByName('GiaoVien').d.push(['1', 'Cô Giáo Một', 'gv1', '222222', '10A1', 'Hoạt động'], ['2', 'Thầy Giáo Hai', 'gv2', '333333', '11B1', 'Hoạt động'], ['3', 'Quản Trị', 'admin', '444444', 'Tất cả', 'Hoạt động']);
   return { env, book, call: (req) => JSON.parse(env.doPost({ postData: { contents: JSON.stringify(req) } }).s) };

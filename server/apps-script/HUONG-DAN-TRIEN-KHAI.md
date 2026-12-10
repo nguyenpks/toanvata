@@ -46,3 +46,11 @@ Nhập giáo viên vào trang **GiaoVien** của bảng tính, mỗi giáo viên
 ## Kiểm thử không cần Google
 
 Lệnh `node tests/apps-script-sim.js 8799` chạy chính tệp `Code.gs` với bảng tính giả (dữ liệu giả).
+
+## Đề kiểm tra theo bài (bản 10/12/2026 tối)
+
+- Ngân hàng đề **có đáp án** nằm trong thư mục Drive **"Ngân hàng đề kiểm tra – Toán và Tiếng Anh (KHÔNG CHIA SẺ)"**, mỗi bài một tệp `<mã bài>.json`. Các tệp này sinh bằng `python tools/exam/build.py` và **không đưa lên GitHub** (thư mục `exam-bank/` đã có trong `.gitignore`).
+- Website chỉ nhận đề **không kèm đáp án**. Máy chủ chấm bài, ghi kết quả vào trang **BaiThi**, mỗi học sinh làm đúng một lần.
+- Sau khi dán mã mới, cần chạy hàm **kiemTraNganHang** một lần để cấp quyền đọc Drive (bấm Cho phép), rồi triển khai **phiên bản mới**.
+- Cấu trúc đề: Phần I gồm 12 câu (3 điểm), Phần II gồm 4 câu đúng/sai (4 điểm), Phần III gồm 6 câu trả lời ngắn (3 điểm). Tỉ lệ mức độ: Nhận biết 40%, Thông hiểu 40%, Vận dụng 20%. Đạt từ 7 điểm.
+- Đáp án và lời giải chỉ hiện cho học sinh sau hạn nộp. Giáo viên xem được ngay qua nút "Xem bài" và "xem đề mẫu".

@@ -17,13 +17,19 @@
  * Bảo mật: giáo viên chỉ đọc/giao bài cho các lớp ghi ở cột "Các lớp" của mình; máy chủ kiểm tra ở MỌI yêu cầu.
  * Mật khẩu đổi qua website được lưu dạng băm (sha256$muối$mã); mật khẩu nhập tay trên Sheets vẫn dùng được.
  */
-const SHEETS = { HS: 'HocSinh', HD: 'HoatDong', TK: 'ThongKe', TB: 'ThongKeBai', GV: 'GiaoVien', GB: 'GiaoBai' };
+const SHEETS = { HS: 'HocSinh', HD: 'HoatDong', TK: 'ThongKe', TB: 'ThongKeBai', GV: 'GiaoVien', GB: 'GiaoBai', BT: 'BaiThi' };
 const HD_HEAD = ['Thời điểm', 'Thời điểm trên máy HS', 'Tên đăng nhập', 'Họ và tên', 'Lớp', 'Loại', 'Mã bài', 'Tên bài', 'Mức', 'Số câu đúng', 'Tổng số câu', 'Số câu đã làm', 'Tỉ lệ đúng (%)', 'Mã sự kiện'];
 const GV_HEAD = ['STT', 'Họ và tên', 'Tên đăng nhập', 'Mật khẩu', 'Các lớp', 'Trạng thái'];
-const GB_HEAD = ['Mã giao bài', 'Giao lúc', 'Giáo viên', 'Lớp', 'Loại', 'Mã bài', 'Tên bài', 'Hạn nộp', 'Ghi chú', 'Trạng thái'];
+const GB_HEAD = ['Mã giao bài', 'Giao lúc', 'Giáo viên', 'Lớp', 'Loại', 'Mã bài', 'Tên bài', 'Hạn nộp', 'Ghi chú', 'Trạng thái', 'Thời gian làm (phút)'];
+const BT_HEAD = ['Mã giao bài', 'Tên đăng nhập', 'Họ và tên', 'Lớp', 'Mã bài', 'Bắt đầu', 'Hết giờ', 'Nộp lúc', 'Phần I', 'Phần II', 'Phần III', 'Điểm (thang 10)', 'Trạng thái', 'Đề (mã câu)', 'Bài làm'];
+/* Ngân hàng đề kiểm tra theo bài (CÓ ĐÁP ÁN): thư mục Drive riêng của giáo viên, mỗi bài một tệp <mã bài>.json
+   (sinh bằng tools/exam/build.py). Website không bao giờ nhận đáp án trước khi học sinh nộp bài. */
+const EXAM_FOLDER_ID = '1VOE3wFJIrCqkMdbCuouC0IW1SB2noQsH';
+const EXAM_PASS = 7;           // điểm (thang 10) để đạt
+const GRACE_MS = 90 * 1000;    // cho phép nộp trễ 90 giây so với giờ kết thúc (mạng chậm)
 const TYPE_VI = { view: 'Mở bài', complete: 'Hoàn thành bài', quiz: 'Luyện tập' };
-const KIND_VI = { test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
-const PASS_TEST = 90;          // % để đạt Kiểm tra qua bài
+const KIND_VI = { exam: 'Đề kiểm tra', test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
+const PASS_TEST = 70;          // % để đạt Kiểm tra qua bài (và Đề kiểm tra: 7/10)
 const TOKEN_DAYS = 60;
 
 /* ============================== CÀI ĐẶT ============================== */
@@ -65,7 +71,15 @@ function nangCap() {
     gb.getRange('H:H').setNumberFormat('dd/MM/yyyy HH:mm');
     styleHead(gb, GB_HEAD.length, [14, 16, 16, 8, 16, 30, 40, 16, 30, 10]);
   }
-  Logger.log('Đã nâng cấp: có trang ' + SHEETS.GV + ' và ' + SHEETS.GB + '. Hãy nhập giáo viên vào trang ' + SHEETS.GV + '.');
+  if (!ss.getSheetByName(SHEETS.BT)) {
+    const bt = ss.insertSheet(SHEETS.BT);
+    bt.getRange(1, 1, 1, BT_HEAD.length).setValues([BT_HEAD]);
+    bt.getRange('F:H').setNumberFormat('dd/MM/yyyy HH:mm:ss');
+    styleHead(bt, BT_HEAD.length, [16, 16, 24, 8, 16, 18, 18, 18, 8, 8, 8, 10, 12, 40, 40]);
+  }
+  const gbs = ss.getSheetByName(SHEETS.GB);
+  if (gbs.getRange(1, 11).getValue() === '') gbs.getRange(1, 11).setValue(GB_HEAD[10]).setFontWeight('bold').setBackground('#e2efda');
+  Logger.log('Đã nâng cấp: có trang ' + SHEETS.GV + ', ' + SHEETS.BT + ' và ' + SHEETS.GB + '. Hãy nhập giáo viên vào trang ' + SHEETS.GV + '.');
 }
 
 /* Gắn công thức thống kê cho mỗi dòng học sinh. Chạy lại sau khi thêm học sinh mới. */
@@ -115,6 +129,12 @@ function route(req) {
     case 't_report': return tReport(teacher(req), req);
     case 't_remove': return tRemove(teacher(req), req);
     case 't_resetPass': return tResetPass(teacher(req), req);
+    case 't_paper': return tPaper(teacher(req), req);
+    case 't_preview': return tPreview(teacher(req), req);
+    case 'exam_open': return examOpen(verify(req.token), req);
+    case 'exam_start': return examStart(verify(req.token), req);
+    case 'exam_save': return examSave(verify(req.token), req);
+    case 'exam_submit': return examSubmit(verify(req.token), req);
   }
   return { ok: false, error: 'Không rõ yêu cầu.' };
 }
@@ -295,7 +315,7 @@ function readAssignments() {
     const r = v[i]; if (!norm(r[0])) continue;
     res.push({ id: norm(r[0]), row: i + 1, created: asDate(r[1]), by: norm(r[2]), lop: norm(r[3]), kindVi: norm(r[4]),
       kind: kindOf(r[4]), lessons: norm(r[5]).split(',').map(norm).filter(String), titles: norm(r[6]).split(' | '),
-      due: asDate(r[7]), note: norm(r[8]), removed: /xoá|xóa/i.test(norm(r[9])) });
+      due: asDate(r[7]), note: norm(r[8]), removed: /xoá|xóa/i.test(norm(r[9])), limit: +r[10] || 0 });
   }
   return res;
 }
@@ -306,7 +326,7 @@ function parseVN(s) {
   return m ? new Date(+m[3], +m[2] - 1, +m[1], +(m[4] || 23), +(m[5] || (m[4] ? 0 : 59))) : null;
 }
 function pub(a) {
-  return { id: a.id, lop: a.lop, kind: a.kind, kindVi: a.kindVi, lessons: a.lessons, titles: a.titles, by: a.by,
+  return { id: a.id, lop: a.lop, kind: a.kind, kindVi: a.kindVi, lessons: a.lessons, titles: a.titles, by: a.by, limit: a.limit || 0,
     created: a.created && a.created.toISOString(), due: a.due && a.due.toISOString(), note: a.note };
 }
 /* Kết quả của một học sinh cho một lần giao: điểm tốt nhất mỗi bài (trong hạn, nếu không có thì sau hạn) */
@@ -340,7 +360,11 @@ function resultOf(a, acts) {
 function assignmentsFor(s, acts) {
   return readAssignments().filter(function (a) { return !a.removed && lopKey(a.lop) === lopKey(s.lop); })
     .sort(function (a, b) { return (b.created || 0) - (a.created || 0); }).slice(0, 30)
-    .map(function (a) { const r = resultOf(a, acts), o = pub(a); o.mine = { score: r.score, status: r.status, passed: r.passed, per: r.per }; return o; });
+    .map(function (a) {
+      const o = pub(a);
+      if (a.kind === 'exam') { const e = examRows(a.id)[s.tk.toLowerCase()]; o.mine = examMine(a, e); return o; }
+      const r = resultOf(a, acts); o.mine = { score: r.score, status: r.status, passed: r.passed, per: r.per }; return o;
+    });
 }
 
 /* ---------- Chức năng giáo viên ---------- */
@@ -368,7 +392,11 @@ function tOverview(t) {
   const acts = list.length ? activities(tks) : [], actsBy = groupBy(acts);
   const assignments = list.sort(function (a, b) { return (b.created || 0) - (a.created || 0); }).slice(0, 100).map(function (a) {
     const st = byLop[lopKey(a.lop)].filter(function (s) { return s.active; }); let done = 0, sum = 0, cntS = 0;
-    st.forEach(function (s) { const r = resultOf(a, actsBy[s.tk.toLowerCase()] || []); if (r.status === 'xong' || r.status === 'muon') done++; if (r.score != null) { sum += r.score; cntS++; } });
+    const ex = a.kind === 'exam' ? examRows(a.id) : null;
+    st.forEach(function (s) {
+      const r = ex ? examMine(a, ex[s.tk.toLowerCase()]) : resultOf(a, actsBy[s.tk.toLowerCase()] || []);
+      if (r.status === 'xong' || r.status === 'muon') done++; if (r.score != null) { sum += r.score; cntS++; }
+    });
     const o = pub(a); o.total = st.length; o.done = done; o.avg = cntS ? Math.round(10 * sum / cntS) / 10 : null; o.mineCreated = a.by.toLowerCase() === t.tk.toLowerCase();
     return o;
   });
@@ -402,6 +430,11 @@ function tAssign(t, req) {
     .map(function (x) { return { id: norm(x.id).slice(0, 80), title: norm(x.title).slice(0, 120) }; })
     .filter(function (x) { return /^[\w-]+$/.test(x.id); });
   if (!lessons.length) return { ok: false, error: 'Hãy chọn ít nhất một bài học.' };
+  if (kind === 'exam') {
+    if (lessons.length !== 1) return { ok: false, error: 'Mỗi đề kiểm tra chỉ chọn một bài học.' };
+    if (!bankFile(lessons[0].id)) return { ok: false, error: 'Bài này chưa có ngân hàng đề kiểm tra.' };
+  }
+  const limit = Math.max(0, Math.min(180, Math.round(+req.limit || 0)));
   const due = req.due ? new Date(req.due) : null;
   if (due && isNaN(due)) return { ok: false, error: 'Hạn nộp không hợp lệ.' };
   if (due && due < new Date()) return { ok: false, error: 'Hạn nộp phải sau thời điểm hiện tại.' };
@@ -410,7 +443,7 @@ function tAssign(t, req) {
     const id = 'GB' + Utilities.formatDate(now, 'Asia/Ho_Chi_Minh', 'yyMMddHHmmss') + '-' + l;
     ids.push(id);
     return [id, now, t.tk, l, KIND_VI[kind], lessons.map(function (x) { return x.id; }).join(', '),
-      lessons.map(function (x) { return x.title; }).join(' | '), due || '', norm(req.note).slice(0, 300), 'Đang giao'];
+      lessons.map(function (x) { return x.title; }).join(' | '), due || '', norm(req.note).slice(0, 300), 'Đang giao', kind === 'exam' ? limit : ''];
   });
   withLock(function () {
     const sh = getSS().getSheetByName(SHEETS.GB);
@@ -427,6 +460,15 @@ function getAssignment(t, id) {
 }
 function tReport(t, req) {
   const a = getAssignment(t, req.id), st = studentsOf(a.lop);
+  if (a.kind === 'exam') {
+    const ex = examRows(a.id);
+    const list = st.map(function (s) {
+      const e = ex[s.tk.toLowerCase()], r = examMine(a, e);
+      return { stt: s.stt, ten: s.ten, tk: s.tk, active: s.active, score: r.score10 != null ? r.score10 * 10 : null, score10: r.score10, status: r.status, passed: r.passed,
+        parts: r.parts, attempts: e ? 1 : 0, last: e && (e.submitted || e.start) ? (e.submitted || e.start).toISOString() : null, started: e && e.start ? e.start.toISOString() : null, per: [] };
+    });
+    return { ok: true, assignment: pub(a), rows: list, passMark: PASS_TEST, exam: true };
+  }
   const acts = groupBy(activities(mapOf(st.map(function (s) { return s.tk.toLowerCase(); }))));
   const list = st.map(function (s) {
     const r = resultOf(a, acts[s.tk.toLowerCase()] || []);
@@ -448,4 +490,175 @@ function tResetPass(t, req) {
   const p = String(Math.floor(100000 + Math.random() * 900000));
   withLock(function () { getSS().getSheetByName(SHEETS.HS).getRange(s.row, 6).setNumberFormat('@').setValue(p); });
   return { ok: true, tk: s.tk, pass: p };
+}
+
+/* ============================== ĐỀ KIỂM TRA THEO BÀI ============================== */
+function bankFile(lid) {
+  if (!/^[\w-]+$/.test(lid) || EXAM_FOLDER_ID.indexOf('__') === 0) return null;
+  const it = DriveApp.getFolderById(EXAM_FOLDER_ID).getFilesByName(lid + '.json');
+  return it.hasNext() ? it.next() : null;
+}
+function loadBank(lid) {
+  const f = bankFile(lid); if (!f) fail('Bài này chưa có ngân hàng đề kiểm tra.');
+  return JSON.parse(f.getBlob().getDataAsString('UTF-8'));
+}
+/* Kiểm tra quyền học sinh với một lần giao "Đề kiểm tra" */
+function examAssign(s, aid) {
+  if (s.role !== 'hs') fail('Chỉ học sinh mới làm bài kiểm tra. Giáo viên xem đề mẫu ở trang Giáo viên.');
+  const a = readAssignments().filter(function (x) { return x.id === norm(aid); })[0];
+  if (!a || a.removed || a.kind !== 'exam' || lopKey(a.lop) !== lopKey(s.lop)) fail('Không tìm thấy bài kiểm tra này.');
+  return a;
+}
+function examRows(aid) {
+  const sh = getSS().getSheetByName(SHEETS.BT), res = {};
+  if (!sh || sh.getLastRow() < 2) return res;
+  const v = sh.getRange(2, 1, sh.getLastRow() - 1, BT_HEAD.length).getValues();
+  for (let i = 0; i < v.length; i++) {
+    const r = v[i]; if (norm(r[0]) !== norm(aid)) continue;
+    res[String(r[1]).toLowerCase()] = { row: i + 2, tk: norm(r[1]), lesson: norm(r[4]), start: r[5] instanceof Date ? r[5] : null, end: r[6] instanceof Date ? r[6] : null,
+      submitted: r[7] instanceof Date ? r[7] : null, p1: r[8], p2: r[9], p3: r[10], score: r[11] === '' ? null : +r[11], status: norm(r[12]),
+      ids: norm(r[13]) ? norm(r[13]).split(',') : [], answers: safeJSON(r[14]) || {} };
+  }
+  return res;
+}
+function safeJSON(x) { try { return JSON.parse(String(x || '')); } catch (e) { return null; } }
+function examMine(a, e) {
+  if (!e) return { status: 'chua', score: null, score10: null, passed: null, parts: null };
+  if (!e.submitted && e.end && Date.now() > e.end.getTime() + GRACE_MS) e = autoSubmit(a, e);   // hết giờ chưa nộp: chấm bài đã lưu
+  if (!e.submitted) return { status: 'dang', score: null, score10: null, passed: null, parts: null };
+  const late = a.due && e.submitted > new Date(a.due.getTime() + GRACE_MS);
+  return { status: late ? 'muon' : 'xong', score: e.score * 10, score10: e.score, passed: e.score >= EXAM_PASS, parts: [e.p1, e.p2, e.p3] };
+}
+/* Bỏ đáp án trước khi gửi đề cho học sinh */
+function publicItem(it) {
+  if (it.part === 1) return { id: it.id, part: 1, q: it.q, opts: it.opts };
+  if (it.part === 2) return { id: it.id, part: 2, q: it.q, items: it.items.map(function (x) { return { s: x.s }; }) };
+  return { id: it.id, part: 3, q: it.q };
+}
+function itemsById(bank, ids) {
+  const m = {}; bank.slots.forEach(function (sl) { sl.variants.forEach(function (v) { m[v.id] = v; }); });
+  return ids.map(function (id) { return m[id]; }).filter(Boolean);
+}
+function examOpen(s, req) {
+  const a = examAssign(s, req.aid), e = examRows(a.id)[s.tk.toLowerCase()];
+  const info = { ok: true, assignment: pub(a), questions: 22, parts: '12 câu trắc nghiệm · 4 câu đúng/sai · 6 câu trả lời ngắn' };
+  if (!e) {
+    if (a.due && Date.now() > a.due.getTime()) { info.state = 'closed'; return info; }
+    info.state = 'ready'; return info;
+  }
+  const mine = examMine(a, e);
+  if (mine.status === 'xong' || mine.status === 'muon') { info.state = 'done'; info.result = examResult(a, examRows(a.id)[s.tk.toLowerCase()]); return info; }
+  info.state = 'doing'; Object.assign(info, examPaper(a, e)); return info;
+}
+function examPaper(a, e) {
+  const bank = loadBank(e.lesson);
+  return { items: itemsById(bank, e.ids).map(publicItem), answers: e.answers, endsAt: e.end ? e.end.toISOString() : null, now: new Date().toISOString() };
+}
+function examStart(s, req) {
+  const a = examAssign(s, req.aid);
+  if (examRows(a.id)[s.tk.toLowerCase()]) return examOpen(s, req);     // đã bắt đầu (bấm hai lần, máy khác…): trả lại đề cũ
+  const res = withLock(function () {
+    if (examRows(a.id)[s.tk.toLowerCase()]) return null;
+    if (a.due && Date.now() > a.due.getTime()) return { ok: false, error: 'Đã hết hạn làm bài.' };
+    const bank = loadBank(a.lessons[0]), ids = [];
+    bank.slots.forEach(function (sl) { const v = sl.variants[Math.floor(Math.random() * sl.variants.length)]; ids.push(v.id); });
+    const now = new Date();
+    let end = a.limit ? new Date(now.getTime() + a.limit * 60000) : null;
+    if (a.due && (!end || end > a.due)) end = a.limit ? (end > a.due ? a.due : end) : null;    // không vượt hạn nộp
+    const sh = getSS().getSheetByName(SHEETS.BT);
+    sh.getRange(sh.getLastRow() + 1, 1, 1, BT_HEAD.length).setValues([[a.id, s.tk, s.ten, s.lop, a.lessons[0], now, end || '', '', '', '', '', '', 'Đang làm', ids.join(','), '{}']]);
+    const e = examRows(a.id)[s.tk.toLowerCase()];
+    const out = { ok: true, assignment: pub(a), state: 'doing' }; Object.assign(out, examPaper(a, e));
+    return out;
+  });
+  return res || examOpen(s, req);
+}
+function cleanAnswers(x) {
+  const out = {}; if (!x || typeof x !== 'object') return out;
+  Object.keys(x).slice(0, 40).forEach(function (k) { if (/^[\w]{6,16}$/.test(k)) out[k] = String(x[k]).slice(0, 20); });
+  return out;
+}
+function examSave(s, req) {
+  const a = examAssign(s, req.aid);
+  return withLock(function () {
+    const e = examRows(a.id)[s.tk.toLowerCase()];
+    if (!e || e.submitted) return { ok: false, error: 'Bài đã nộp hoặc chưa bắt đầu.' };
+    if (e.end && Date.now() > e.end.getTime() + GRACE_MS) return { ok: false, error: 'Đã hết giờ.' };
+    getSS().getSheetByName(SHEETS.BT).getRange(e.row, 15).setValue(JSON.stringify(cleanAnswers(req.answers)));
+    return { ok: true, savedAt: new Date().toISOString() };
+  });
+}
+function examSubmit(s, req) {
+  const a = examAssign(s, req.aid);
+  return withLock(function () {
+    let e = examRows(a.id)[s.tk.toLowerCase()];
+    if (!e) return { ok: false, error: 'Chưa bắt đầu làm bài.' };
+    if (!e.submitted) {
+      const late = e.end && Date.now() > e.end.getTime() + GRACE_MS;
+      e.answers = late ? e.answers : cleanAnswers(req.answers);       // quá giờ: chỉ chấm phần đã lưu trước khi hết giờ
+      e = gradeAndStore(a, e, late ? 'Hết giờ (tự nộp)' : 'Đã nộp');
+    }
+    return { ok: true, state: 'done', result: examResult(a, e) };
+  });
+}
+function autoSubmit(a, e) { return withLock(function () { return gradeAndStore(a, e, 'Hết giờ (tự nộp)'); }); }
+/* Chấm: Phần I 0,25/câu; Phần II theo số ý đúng 0,1 – 0,25 – 0,5 – 1; Phần III 0,5/câu */
+function grade(items, ans) {
+  const P2 = [0, 0.1, 0.25, 0.5, 1];
+  let p1 = 0, p2 = 0, p3 = 0; const detail = {};
+  items.forEach(function (it) {
+    const a = ans[it.id];
+    if (it.part === 1) { const ok = a !== undefined && +a === it.ans; if (ok) p1 += 0.25; detail[it.id] = ok; }
+    else if (it.part === 2) {
+      const s = String(a || ''); let k = 0; const each = [];
+      it.items.forEach(function (x, i) { const c = s.charAt(i), ok = (c === 'D' && x.ans) || (c === 'S' && !x.ans); if (ok) k++; each.push(ok); });
+      p2 += P2[k]; detail[it.id] = each;
+    } else { const ok = sameNum(a, it.ans); if (ok) p3 += 0.5; detail[it.id] = ok; }
+  });
+  const r2 = function (x) { return Math.round(x * 100) / 100; };
+  return { p1: r2(p1), p2: r2(p2), p3: r2(p3), total: r2(p1 + p2 + p3), detail: detail };
+}
+function sameNum(a, b) {
+  const n = function (x) { return String(x == null ? '' : x).trim().replace(/\s+/g, '').replace(',', '.').replace(/^\+/, ''); };
+  const x = n(a), y = n(b); if (!x) return false;
+  const fx = Number(x), fy = Number(y);
+  return isFinite(fx) && isFinite(fy) ? Math.abs(fx - fy) < 1e-9 : x.toLowerCase() === y.toLowerCase();
+}
+function gradeAndStore(a, e, status) {
+  const items = itemsById(loadBank(e.lesson), e.ids), g = grade(items, e.answers), now = new Date();
+  getSS().getSheetByName(SHEETS.BT).getRange(e.row, 8, 1, 8).setValues([[now, g.p1, g.p2, g.p3, g.total, status, e.ids.join(','), JSON.stringify(e.answers)]]);
+  e.submitted = now; e.p1 = g.p1; e.p2 = g.p2; e.p3 = g.p3; e.score = g.total; e.status = status;
+  return e;
+}
+/* Kết quả cho học sinh: điểm từng phần, câu đúng/sai; đáp án và lời giải chỉ hiện khi đã qua hạn nộp (hoặc không có hạn). */
+function examResult(a, e) {
+  const items = itemsById(loadBank(e.lesson), e.ids), g = grade(items, e.answers);
+  const reveal = !a.due || Date.now() > a.due.getTime();
+  return { p1: g.p1, p2: g.p2, p3: g.p3, total: g.total, passed: g.total >= EXAM_PASS, status: e.status, submitted: e.submitted && e.submitted.toISOString(),
+    reveal: reveal, due: a.due && a.due.toISOString(),
+    items: items.map(function (it) {
+      const o = publicItem(it); o.mine = e.answers[it.id]; o.ok = g.detail[it.id];
+      if (reveal) { o.key = it.part === 2 ? it.items.map(function (x) { return x.ans ? 'D' : 'S'; }).join('') : it.ans; o.sol = it.sol; }
+      return o;
+    }) };
+}
+/* Giáo viên xem bài làm của một học sinh (lớp mình) – luôn kèm đáp án */
+function tPaper(t, req) {
+  const a = getAssignment(t, req.id); if (a.kind !== 'exam') fail('Lần giao này không phải đề kiểm tra.');
+  const e = examRows(a.id)[norm(req.tk).toLowerCase()]; if (!e) fail('Học sinh chưa làm bài.');
+  const items = itemsById(loadBank(e.lesson), e.ids), g = grade(items, e.answers);
+  return { ok: true, tk: e.tk, status: e.status, p1: g.p1, p2: g.p2, p3: g.p3, total: g.total,
+    items: items.map(function (it) { const o = publicItem(it); o.mine = e.answers[it.id]; o.ok = g.detail[it.id]; o.key = it.part === 2 ? it.items.map(function (x) { return x.ans ? 'D' : 'S'; }).join('') : it.ans; o.sol = it.sol; o.lv = it.part === 2 ? it.items.map(function (x) { return x.lv; }).join(',') : it.lv; return o; }) };
+}
+/* Giáo viên xem thử một đề ngẫu nhiên của bài (kèm đáp án) */
+function tPreview(t, req) {
+  const bank = loadBank(norm(req.lesson));
+  const items = bank.slots.map(function (sl) { return sl.variants[Math.floor(Math.random() * sl.variants.length)]; });
+  return { ok: true, title: bank.title, items: items.map(function (it) { const o = publicItem(it); o.key = it.part === 2 ? it.items.map(function (x) { return x.ans ? 'D' : 'S'; }).join('') : it.ans; o.sol = it.sol; o.lv = it.part === 2 ? it.items.map(function (x) { return x.lv; }).join(',') : it.lv; return o; }) };
+}
+/* Chạy một lần trong trình soạn Apps Script để cấp quyền đọc Drive và kiểm tra ngân hàng đề */
+function kiemTraNganHang() {
+  const it = DriveApp.getFolderById(EXAM_FOLDER_ID).getFiles(); let n = 0;
+  while (it.hasNext()) { const f = it.next(); if (/\.json$/.test(f.getName())) { n++; Logger.log(f.getName()); } }
+  Logger.log('Có ' + n + ' tệp ngân hàng đề.');
 }

@@ -105,8 +105,8 @@
     <h2>Phương pháp học</h2><div class="grid">
       <div class="card blue"><h3>Học thuật ngữ trước</h3><p>Làm quen từ khóa tiếng Anh cùng nghĩa tiếng Việt trước khi vào bài.</p></div>
       <div class="card mint"><h3>Lời giải hai thứ tiếng</h3><p>Mỗi câu luyện tập có đáp án và lời giải bằng tiếng Việt và tiếng Anh.</p></div>
-      <div class="card lavender"><h3>Kiểm tra qua bài</h3><p>Đề 20 câu (Nhận biết – Thông hiểu – Vận dụng), đạt từ 90% mới qua bài; chưa đạt thì làm đề mới tương đương.</p></div></div>
-    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: mỗi câu xem ngay đáp án và lời giải.</li><li>Làm bài Kiểm tra qua bài: đạt từ 90% là hoàn thành bài học.</li></ol>
+      <div class="card lavender"><h3>Kiểm tra qua bài</h3><p>Đề 20 câu (Nhận biết – Thông hiểu – Vận dụng), đạt từ 70% mới qua bài; chưa đạt thì làm đề mới tương đương.</p></div></div>
+    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: mỗi câu xem ngay đáp án và lời giải.</li><li>Làm bài Kiểm tra qua bài: đạt từ 70% là hoàn thành bài học.</li></ol>
     <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div></div>`;
   }
 
@@ -175,8 +175,8 @@
   function completeUI() {
     const b = $('#completeBox'); if (!b || !currentId) return;
     b.innerHTML = P.isComplete(currentId)
-      ? '<span class="chip ok big">✓ Em đã qua bài này (Kiểm tra qua bài đạt từ 90%)</span>'
-      : `<span class="chip">Chưa hoàn thành</span><small class="muted">Bài được ghi hoàn thành khi em đạt từ 90% bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài học.</small>`;
+      ? '<span class="chip ok big">✓ Em đã qua bài này (Kiểm tra qua bài đạt từ 70%)</span>'
+      : `<span class="chip">Chưa hoàn thành</span><small class="muted">Bài được ghi hoàn thành khi em đạt từ 70% bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài học.</small>`;
   }
   function afterLesson(l) {
     completeUI();
@@ -341,8 +341,8 @@
 
   /* ===== GIÁO VIÊN: lớp của tôi, giao bài, bảng điểm (10/12/2026) =====
      Dữ liệu lấy từ máy chủ (Apps Script) qua A.api(); máy chủ chỉ trả về các lớp giáo viên được giao. */
-  const KIND = { test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
-  const KIND_HINT = { test: 'Điểm = điểm cao nhất bài Kiểm tra qua bài (20 câu); đạt từ 90%.', practice: 'Điểm = điểm cao nhất phần Luyện tập trong bài.', learn: 'Tính là xong khi học sinh hoàn thành bài (đạt Kiểm tra qua bài).' };
+  const KIND = { exam: 'Đề kiểm tra', test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
+  const KIND_HINT = { exam: 'Đề 22 câu theo Công văn 7991 (12 trắc nghiệm – 4 đúng/sai – 6 trả lời ngắn), thang 10; mỗi học sinh một đề khác số liệu, chỉ làm 1 lần; đạt từ 7 điểm. Chọn đúng 1 bài.', test: 'Điểm = điểm cao nhất bài Kiểm tra qua bài (20 câu); đạt từ 70%.', practice: 'Điểm = điểm cao nhất phần Luyện tập trong bài.', learn: 'Tính là xong khi học sinh hoàn thành bài (đạt Kiểm tra qua bài).' };
   const ST = { chua: ['Chưa làm', 'st-no'], dang: ['Đang làm', 'st-mid'], xong: ['Đã xong', 'st-ok'], muon: ['Nộp muộn', 'st-late'] };
   const dt = (iso) => { if (!iso) return ''; const d = new Date(iso); if (isNaN(d)) return ''; const p2 = (n) => String(n).padStart(2, '0');
     return p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()); };
@@ -359,7 +359,7 @@
       .catch((e) => { if (my === tReq) { view.innerHTML = `<h1>Giáo viên</h1>${box(esc(e.message) + ' <a href="#/teacher">Thử lại</a>')}`; } });
     return `<h1>Giáo viên</h1><p class="muted tload">Đang tải dữ liệu từ máy chủ…</p>`;
   }
-  function afterT() { const w = $('#view'); if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([w]).catch(() => {}); }
+  function afterT() { if ($('#assignForm')) syncAssignForm(); const w = $('#view'); if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([w]).catch(() => {}); }
   function teacherGuard() {
     if (!A.user()) return `<h1>Giáo viên</h1>${box('Thầy/cô hãy <a href="#/login">đăng nhập</a> bằng tài khoản giáo viên.')}`;
     if (!A.isTeacher()) return `<h1>Giáo viên</h1>${box('Trang này dành cho tài khoản giáo viên.')}`;
@@ -371,6 +371,8 @@
     if (sub === 'new') return tAsync('t_overview', {}, (r) => assignForm(r, p));
     if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
     if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
+    if (sub === 'paper') return tAsync('t_paper', { id: decodeURIComponent(parts[2] || ''), tk: decodeURIComponent(parts[3] || '') }, (x) => paperTeacher(x, decodeURIComponent(parts[2] || '')));
+    if (sub === 'preview') return tAsync('t_preview', { lesson: decodeURIComponent(parts[2] || '') }, (x) => `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Đề mẫu: ${esc(x.title)}</h1><p class="muted">Một đề rút ngẫu nhiên từ ngân hàng (mỗi học sinh nhận một đề khác số liệu, cùng dạng, cùng mức độ). Tải lại trang để xem đề khác.</p>${paperHTML(x.items, 'key')}`);
     return tAsync('t_overview', {}, overview);
   }
   function overview(r) {
@@ -398,10 +400,12 @@
     <form id="assignForm" class="tform">
       <fieldset><legend>1. Lớp</legend><div class="tchecks">${cls.map((c) => `<label class="tcheck"><input type="checkbox" name="lop" value="${esc(c.lop)}"${c.lop === pre || cls.length === 1 ? ' checked' : ''}> ${esc(c.lop)} <small>(${c.n})</small></label>`).join('')}</div></fieldset>
       <fieldset><legend>2. Loại bài</legend><div class="tchecks">${Object.keys(KIND).map((k, i) => `<label class="tcheck"><input type="radio" name="kind" value="${k}"${i === 0 ? ' checked' : ''}> ${KIND[k]}</label>`).join('')}</div>
-        <p class="muted tkhint" id="kindHint">${KIND_HINT.test}</p></fieldset>
-      <fieldset><legend>3. Bài học <small class="muted">(tối đa 10 bài)</small></legend>
+        <p class="muted tkhint" id="kindHint">${KIND_HINT.exam}</p>
+        <label class="field" id="limitBox">Thời gian làm bài (phút, để trống nếu không giới hạn)<input type="number" name="limit" min="5" max="180" step="5" value="45" inputmode="numeric"></label></fieldset>
+      <fieldset><legend>3. Bài học <small class="muted" id="lessonHint">(đề kiểm tra: chọn 1 bài có ngân hàng đề)</small></legend>
         <label class="field">Khối<select id="tGrade">${gs.map((x) => `<option value="${x}"${x === g0 ? ' selected' : ''}>Lớp ${x}</option>`).join('')}</select></label>
-        <div id="tLessons" class="tlessons">${lessonChecks(g0)}</div></fieldset>
+        <div id="tLessons" class="tlessons">${lessonChecks(g0)}</div>
+        <p class="muted small" id="previewLink"></p></fieldset>
       <fieldset><legend>4. Hạn nộp và lời dặn</legend>
         <label class="field">Hạn nộp<input type="datetime-local" name="due" value="${local}"></label>
         <label class="field">Lời dặn (không bắt buộc)<input name="note" maxlength="300" placeholder="Ví dụ: làm ở Mức 2 – Song ngữ"></label></fieldset>
@@ -410,10 +414,24 @@
     </form>`;
   }
   const picked = new Set();
+  let examIdx = {};       // data/exam/index.json: các bài đã có ngân hàng đề kiểm tra (không chứa đáp án)
+  const curKind = () => { const k = document.querySelector('#assignForm input[name=kind]:checked'); return k ? k.value : 'exam'; };
   function lessonChecks(g) {
-    return byGrade(+g).map((l) => `<label class="tcheck tl"><input type="checkbox" name="lesson" value="${esc(l.id)}"${picked.has(l.id) ? ' checked' : ''}> <span>${esc(ttl(l))}<small>${esc(l.category)}</small></span></label>`).join('') || box('Khối này chưa có bài.');
+    const ex = curKind() === 'exam';
+    return byGrade(+g).map((l) => { const has = !!examIdx[l.id], dis = ex && !has;
+      return `<label class="tcheck tl${dis ? ' dis' : ''}"><input type="checkbox" name="lesson" value="${esc(l.id)}"${picked.has(l.id) && !dis ? ' checked' : ''}${dis ? ' disabled' : ''}> <span>${esc(ttl(l))}<small>${esc(l.category)}${ex ? (has ? ' · <b class="okc">có đề</b>' : ' · chưa có đề') : ''}</small></span></label>`; }).join('') || box('Khối này chưa có bài.');
+  }
+  function syncAssignForm() {
+    const ex = curKind() === 'exam';
+    if (ex) { const keep = [...picked].filter((id) => examIdx[id]).slice(-1); picked.clear(); keep.forEach((id) => picked.add(id)); }
+    const lb = $('#limitBox'); if (lb) lb.hidden = !ex;
+    const lh = $('#lessonHint'); if (lh) lh.textContent = ex ? '(đề kiểm tra: chọn 1 bài có ngân hàng đề)' : '(tối đa 10 bài)';
+    const g = $('#tGrade'); if (g) $('#tLessons').innerHTML = lessonChecks(g.value);
+    const pv = $('#previewLink'), one = [...picked][0];
+    if (pv) pv.innerHTML = ex && one ? `<a href="#/teacher/preview/${encodeURIComponent(one)}" target="_blank" rel="noopener">Xem thử một đề của bài này (kèm đáp án)</a>` : '';
   }
   function reportView(r) {
+    if (r.exam) return examReport(r);
     const a = r.assignment, rows = r.rows || [], act = rows.filter((x) => x.active), done = act.filter((x) => x.status === 'xong' || x.status === 'muon');
     const sc = act.filter((x) => x.score != null).map((x) => x.score), avg = sc.length ? sc.reduce((s, x) => s + x, 0) / sc.length : null;
     const passN = a.kind === 'test' ? act.filter((x) => x.passed).length : null;
@@ -461,6 +479,142 @@
     document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
 
+  /* ===== ĐỀ KIỂM TRA THEO BÀI (10/12/2026) – đề do máy chủ phát, đáp án chỉ có trên máy chủ ===== */
+  const LV = { NB: 'Nhận biết', TH: 'Thông hiểu', VD: 'Vận dụng' };
+  const P2PTS = [0, 0.1, 0.25, 0.5, 1];
+  const num10 = (x) => (x == null ? '–' : (Math.round(x * 100) / 100).toLocaleString('vi-VN'));
+  /* Vẽ đề: mode 'do' (học sinh làm), 'result' (kết quả của em), 'key' (giáo viên: kèm đáp án, mức độ) */
+  function paperHTML(items, mode, ans) {
+    ans = ans || {};
+    const parts = [[1, 'PHẦN I. Trắc nghiệm nhiều phương án lựa chọn', 'Mỗi câu chọn một phương án (0,25 điểm/câu).'],
+      [2, 'PHẦN II. Trắc nghiệm đúng sai', 'Mỗi ý a), b), c), d) chọn Đúng hoặc Sai (tối đa 1 điểm/câu).'],
+      [3, 'PHẦN III. Trắc nghiệm trả lời ngắn', 'Ghi kết quả là một số (0,5 điểm/câu). Số thập phân dùng dấu phẩy.']];
+    let n = 0;
+    return parts.map(([pn, title, note]) => {
+      const list = items.filter((it) => it.part === pn); if (!list.length) return '';
+      return `<section class="epart"><h2>${title}</h2><p class="muted small">${note}</p>${list.map((it, k) => {
+        n++; const id = it.id, mine = mode === 'do' ? ans[id] : it.mine, key = it.key, okv = it.ok;
+        const lv = mode === 'key' && it.lv ? `<span class="chip lvchip">${esc(String(it.lv).split(',').map((x) => LV[x] || x).join(' · '))}</span>` : '';
+        const head = `<div class="eqhead"><b>Câu ${k + 1}.</b>${lv}${mode === 'result' && pn !== 2 ? (okv ? ' <span class="chip st-ok">Đúng</span>' : ' <span class="chip st-late">Sai</span>') : ''}</div>`;
+        let body = '';
+        if (pn === 1) body = `<div class="eopts">${it.opts.map((o, i) => {
+          const chosen = mine != null && String(mine) === String(i), isKey = key != null && +key === i;
+          return `<label class="eopt${chosen ? ' picked' : ''}${isKey ? ' key' : ''}${chosen && key != null && !isKey ? ' wrong' : ''}"><input type="radio" name="q_${id}" value="${i}"${chosen ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}><b>${'ABCD'[i]}.</b> <span>${o}</span></label>`; }).join('')}</div>`;
+        else if (pn === 2) { const cur = String(mine || '----');
+          body = `<div class="etf">${it.items.map((x, i) => { const c = cur.charAt(i), kc = key ? key.charAt(i) : '';
+            const mark = mode === 'result' && Array.isArray(okv) ? (okv[i] ? ' <span class="okc">✓</span>' : ' <span class="badc">✗</span>') : '';
+            return `<div class="etfrow"><span class="etfs"><b>${'abcd'[i]})</b> ${x.s}${mark}${kc ? ` <span class="chip ${kc === 'D' ? 'st-ok' : 'st-no'}">${kc === 'D' ? 'Đúng' : 'Sai'}</span>` : ''}</span>
+              <span class="etfbtn"><label class="${c === 'D' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="D"${c === 'D' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Đúng</label><label class="${c === 'S' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="S"${c === 'S' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Sai</label></span></div>`; }).join('')}</div>`
+            + (mode === 'result' && Array.isArray(okv) ? `<p class="small muted">Đúng ${okv.filter(Boolean).length}/4 ý → ${num10(P2PTS[okv.filter(Boolean).length])} điểm</p>` : ''); }
+        else body = `<div class="eshort"><input type="text" name="s_${id}" value="${esc(mine == null ? '' : mine)}" inputmode="decimal" maxlength="8" autocomplete="off" placeholder="Kết quả"${mode === 'do' ? '' : ' disabled'} aria-label="Đáp số câu ${k + 1}">${key != null ? ` <span class="chip st-ok">Đáp án: ${esc(key)}</span>` : ''}</div>`;
+        return `<div class="eq" data-id="${esc(id)}" data-part="${pn}">${head}<div class="eqq">${it.q}</div>${body}${it.sol ? `<details class="esol"${mode === 'key' ? '' : ''}><summary>Lời giải</summary><div>${it.sol}</div></details>` : ''}</div>`;
+      }).join('')}</section>`;
+    }).join('');
+  }
+  function collectAnswers() {
+    const out = {};
+    document.querySelectorAll('#examForm .eq').forEach((q) => {
+      const id = q.dataset.id, pn = +q.dataset.part;
+      if (pn === 1) { const c = q.querySelector('input[type=radio]:checked'); if (c) out[id] = c.value; }
+      else if (pn === 2) { let s = ''; for (let i = 0; i < 4; i++) { const c = q.querySelector(`input[name="tf_${id}_${i}"]:checked`); s += c ? c.value : '-'; } if (s !== '----') out[id] = s; }
+      else { const v = (q.querySelector('input[type=text]') || {}).value; if (v && v.trim()) out[id] = v.trim(); }
+    });
+    return out;
+  }
+  let EX = null;   // bài đang làm: { aid, endsAt (ms, giờ máy này), timer, saveT, dirty }
+  const exKey = (aid) => 'tvta_exam:' + ((A.user() || {}).tk || '') + ':' + aid;
+  function examStop() { if (EX) { clearInterval(EX.timer); clearTimeout(EX.saveT); } EX = null; }
+  function examView(parts) {
+    examStop();
+    if (!A.user()) return `<h1>Đề kiểm tra</h1>${box('Em hãy <a href="#/login">đăng nhập</a> để làm bài kiểm tra.')}`;
+    const aid = decodeURIComponent(parts[1] || '');
+    return tAsync('exam_open', { aid }, (r) => examScreen(r, aid));
+  }
+  function examHead(a) {
+    return `<p class="back"><a href="#/dashboard">← Tổng quan học tập</a></p><h1>Đề kiểm tra: ${a.lessons.map((id, i) => esc(lessonName(id, a.titles[i]))).join(', ')}</h1>`;
+  }
+  function examScreen(r, aid) {
+    const a = r.assignment;
+    if (r.state === 'closed') return examHead(a) + box('Đã hết hạn làm bài (' + esc(dt(a.due)) + '). Em chưa làm bài này.');
+    if (r.state === 'ready') return examHead(a) + `<div class="card mint eintro">
+      <p><b>${esc(r.parts)}</b> – thang điểm 10, đạt từ 7 điểm.</p>
+      <p>Thời gian: <b>${a.limit ? a.limit + ' phút' : 'không giới hạn'}</b>${a.due ? ' · Hạn nộp: <b>' + esc(dt(a.due)) + '</b>' : ''}.</p>
+      <p>⚠️ Em chỉ được làm <b>một lần</b>. Bấm "Bắt đầu" là bắt đầu tính giờ; bài làm được lưu tự động, tải lại trang vẫn làm tiếp được.${a.limit ? ' Hết giờ, bài được nộp tự động.' : ''}</p>
+      ${a.note ? `<p>Lời dặn của giáo viên: ${esc(a.note)}</p>` : ''}
+      <button class="btn" type="button" data-action="exstart" data-aid="${esc(aid)}">Bắt đầu làm bài</button></div>`;
+    if (r.state === 'done') return examHead(a) + resultHTML(r.result);
+    setTimeout(() => examRun(r, aid), 0);
+    let local = {}; try { local = JSON.parse(localStorage.getItem(exKey(aid)) || '{}') || {}; } catch (e) { /* bỏ qua */ }
+    const ans = Object.assign({}, r.answers || {}, local);
+    return examHead(a) + `<div class="etimer" id="eTimer" aria-live="polite"></div>
+      <form id="examForm" data-aid="${esc(aid)}">${paperHTML(r.items, 'do', ans)}
+      <div class="esubmit"><p class="muted small" id="eSaved"></p><button class="btn" type="submit">Nộp bài</button></div></form>`;
+  }
+  function examRun(r, aid) {
+    const skew = Date.now() - new Date(r.now).getTime();          // chênh giờ máy em và máy chủ
+    EX = { aid, a: r.assignment, endsAt: r.endsAt ? new Date(r.endsAt).getTime() + skew : null, dirty: false };
+    const tick = () => {
+      const el = $('#eTimer'); if (!el || !EX) return examStop();
+      const n = Object.keys(collectAnswers()).length;
+      if (!EX.endsAt) { el.innerHTML = `Đã làm <b>${n}/22</b> câu · không giới hạn thời gian`; return; }
+      const left = Math.max(0, EX.endsAt - Date.now()), mm = Math.floor(left / 6e4), ss = Math.floor(left / 1e3) % 60;
+      el.innerHTML = `⏱ Còn <b>${mm}:${String(ss).padStart(2, '0')}</b> · đã làm <b>${n}/22</b> câu`; el.classList.toggle('warn', left < 5 * 6e4);
+      if (left <= 0) { examSubmit(true); }
+    };
+    tick(); EX.timer = setInterval(tick, 1000);
+    if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([$('#view')]).catch(() => {});
+  }
+  function examChanged() {
+    if (!EX) return; const ans = collectAnswers();
+    try { localStorage.setItem(exKey(EX.aid), JSON.stringify(ans)); } catch (e) { /* bỏ qua */ }
+    clearTimeout(EX.saveT);
+    EX.saveT = setTimeout(() => { if (!EX) return; A.api('exam_save', { aid: EX.aid, answers: collectAnswers() }).then(() => { const s = $('#eSaved'); if (s) s.textContent = 'Đã lưu bài làm lúc ' + new Date().toLocaleTimeString('vi-VN'); }).catch(() => { const s = $('#eSaved'); if (s) s.textContent = 'Chưa lưu được lên máy chủ (mất mạng?) – bài làm vẫn giữ trên máy này.'; }); }, 2500);
+  }
+  function examSubmit(auto) {
+    if (!EX || EX.sending) return;
+    const ans = collectAnswers(), n = Object.keys(ans).length;
+    if (!auto && !confirm(n < 22 ? `Em mới làm ${n}/22 câu. Nộp bài ngay? Nộp rồi không làm lại được.` : 'Nộp bài? Nộp rồi không làm lại được.')) return;
+    EX.sending = true; const aid = EX.aid, asg = EX.a; clearInterval(EX.timer);
+    const btn = document.querySelector('#examForm button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Đang nộp…'; }
+    A.api('exam_submit', { aid, answers: ans }).then((r) => {
+      examStop(); try { localStorage.removeItem(exKey(aid)); } catch (e) { /* bỏ qua */ }
+      A.refresh(); $('#view').innerHTML = examHead(asg) + resultHTML(r.result); window.scrollTo(0, 0); afterT();
+    }).catch((e) => { EX.sending = false; if (btn) { btn.disabled = false; btn.textContent = 'Nộp bài'; } alert(e.message + ' Bài làm vẫn giữ trên máy, em bấm Nộp bài lại.'); });
+  }
+  function resultHTML(x) {
+    return `<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
+      <div><p><b>${x.passed ? '🎉 Đạt' : 'Chưa đạt'}</b> (đạt từ 7 điểm)${/Hết giờ/.test(x.status || '') ? ' · hết giờ, bài được nộp tự động' : ''}</p>
+      <p class="small">Phần I: ${num10(x.p1)}/3 · Phần II: ${num10(x.p2)}/4 · Phần III: ${num10(x.p3)}/3</p></div></div>
+      ${x.reveal ? '' : `<p class="anote">Đáp án và lời giải sẽ hiện sau hạn nộp (${esc(dt(x.due))}) để các bạn chưa làm không biết trước.</p>`}
+      ${paperHTML(x.items, 'result')}`;
+  }
+  function examReport(r) {
+    const a = r.assignment, rows = r.rows || [], act = rows.filter((x) => x.active), done = act.filter((x) => x.status === 'xong' || x.status === 'muon');
+    const sc = done.map((x) => x.score10), avg = sc.length ? sc.reduce((s2, x) => s2 + x, 0) / sc.length : null, passN = done.filter((x) => x.passed).length;
+    const bands = [[9, 11, 'Từ 9 trở lên'], [7, 9, '7 – dưới 9'], [5, 7, '5 – dưới 7'], [0, 5, 'Dưới 5']].map((b) => [b[2], sc.filter((x) => x >= b[0] && x < b[1]).length]);
+    const mx = Math.max(1, ...bands.map((b) => b[1]));
+    return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Bảng điểm lớp ${esc(a.lop)}</h1>
+    <p><span class="chip kind-exam">Đề kiểm tra</span> ${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join(', ')} · <a href="#/teacher/preview/${encodeURIComponent(a.lessons[0])}">xem đề mẫu</a></p>
+    <p class="muted">Giao lúc ${esc(dt(a.created))} · ${esc(dueText(a.due))} · ${a.limit ? a.limit + ' phút' : 'không giới hạn thời gian'}${a.note ? ' · ' + esc(a.note) : ''}</p>
+    <div class="grid tstats"><div class="card blue"><small>Đã nộp</small><div class="stat">${done.length}/${act.length}</div></div>
+      <div class="card mint"><small>Điểm trung bình</small><div class="stat">${num10(avg)}</div></div>
+      <div class="card lavender"><small>Đạt từ 7 điểm</small><div class="stat">${passN}/${act.length}</div></div></div>
+    ${sc.length ? `<div class="tbands">${bands.map((b) => `<div><span>${b[0]}</span><i style="width:${Math.round(100 * b[1] / mx)}%"></i><b>${b[1]}</b></div>`).join('')}</div>` : ''}
+    <div class="row tactions"><button class="btn ghost" type="button" data-action="trefresh">↻ Làm mới</button><button class="btn ghost" type="button" data-action="tcsv">Tải bảng điểm (Excel)</button><button class="btn ghost" type="button" data-action="tsort">Sắp theo điểm</button>
+      ${a.by && A.user() && a.by.toLowerCase() === A.user().tk.toLowerCase() ? `<button class="btn ghost danger" type="button" data-action="tremove" data-id="${esc(a.id)}">Xoá lần giao này</button>` : ''}</div>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Phần I<br><small>/3</small></th><th>Phần II<br><small>/4</small></th><th>Phần III<br><small>/3</small></th><th>Điểm<br><small>/10</small></th><th>Trạng thái</th><th>Nộp lúc</th><th></th></tr></thead>
+    <tbody>${rows.map((x) => `<tr class="${x.active ? '' : 'off'}" data-score="${x.score10 == null ? -1 : x.score10}" data-stt="${esc(x.stt)}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td>
+      ${x.parts ? x.parts.map((p2) => `<td>${num10(p2)}</td>`).join('') : '<td>–</td><td>–</td><td>–</td>'}<td><b>${num10(x.score10)}</b></td>
+      <td><span class="chip ${ST[x.status][1]}">${x.status === 'xong' ? 'Đã nộp' : x.status === 'dang' ? 'Đang làm' : ST[x.status][0]}</span>${x.passed ? ' <span class="chip st-ok">Đạt</span>' : ''}</td><td>${x.status === 'xong' || x.status === 'muon' ? esc(dt(x.last)) : ''}</td>
+      <td>${x.status === 'xong' || x.status === 'muon' ? `<a class="btn small ghost" href="#/teacher/paper/${encodeURIComponent(a.id)}/${encodeURIComponent(x.tk)}">Xem bài</a>` : ''}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted small">Chấm theo Công văn 7991: Phần I 0,25 điểm/câu; Phần II mỗi câu 1 điểm (đúng 1 ý 0,1 – 2 ý 0,25 – 3 ý 0,5 – 4 ý 1); Phần III 0,5 điểm/câu. Học sinh hết giờ mà chưa nộp: máy chấm phần đã lưu.</p>`;
+  }
+  function paperTeacher(x, aid) {
+    return `<p class="back"><a href="#/teacher/a/${encodeURIComponent(aid)}">← Bảng điểm</a></p><h1>Bài làm: ${esc(x.tk)}</h1>
+      <div class="card mint eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div><div><p class="small">Phần I: ${num10(x.p1)}/3 · Phần II: ${num10(x.p2)}/4 · Phần III: ${num10(x.p3)}/3 · ${esc(x.status)}</p></div></div>
+      ${paperHTML(x.items, 'result')}`;
+  }
+
   /* ===== HỌC SINH: bài được giao ===== */
   function assignBox(compact) {
     if (!A.user() || A.isTeacher()) return '';
@@ -473,7 +627,8 @@
       return `<div class="aitem${over && m.status !== 'xong' ? ' over' : ''}">
         <span class="chips"><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span><span class="chip ${s[1]}">${s[0]}${m.score != null ? ' · ' + pct(m.score) : ''}</span>${m.passed ? '<span class="chip st-ok">Đạt</span>' : ''}</span>
         <div class="alessons">${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join('<br>')}</div>
-        <small>${esc(dueText(a.due))}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small></div>`; }).join('')}</div>`;
+        <small>${esc(dueText(a.due))}${a.kind === 'exam' ? ' · ' + (a.limit ? a.limit + ' phút' : 'không giới hạn thời gian') + ' · làm 1 lần' : ''}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small>
+        ${a.kind === 'exam' ? `<a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>` : ''}</div>`; }).join('')}</div>`;
   }
   function assignNoteFor(id) {
     if (!A.user() || A.isTeacher()) return '';
@@ -484,7 +639,7 @@
   function render() {
     const [path, qs] = (location.hash.slice(1) || '/').split('?');
     const params = new URLSearchParams(qs || ''), parts = path.split('/').filter(Boolean), route = parts[0] || 'home';
-    const view = $('#view'); currentId = null;
+    const view = $('#view'); currentId = null; if (route !== 'exam') examStop();
     document.body.classList.toggle('gated', !error && needGate());
     if (error) view.innerHTML = `<h1>Không tải được dữ liệu</h1>${box(esc(error))}`;
     else if (needGate()) { view.innerHTML = gateView(); closeMenu(); window.scrollTo(0, 0); return; }
@@ -495,6 +650,7 @@
     else if (route === 'progress') view.innerHTML = progressView();
     else if (route === 'login') view.innerHTML = loginView();
     else if (route === 'teacher') view.innerHTML = teacherView(parts, params);
+    else if (route === 'exam') view.innerHTML = examView(parts);
     else if (route === 'lesson') {
       const id = decodeURIComponent(parts[1] || ''), l = byId(id);
       view.innerHTML = lessonView(id);
@@ -502,7 +658,7 @@
     } else view.innerHTML = `<h1>Không tìm thấy trang</h1>${box('<a href="#/">Về trang chủ</a>')}`;
     document.querySelectorAll('#side [data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === (route === 'lesson' ? 'courses' : route) && !(route === 'courses' && (params.get('stage') || params.get('grade')))));
     if (!error) quickMenu(route, params);
-    const TT = { teacher: 'Giáo viên', home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
+    const TT = { exam: 'Đề kiểm tra', teacher: 'Giáo viên', home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
     const lt = route === 'lesson' && currentId && byId(currentId) ? ttl(byId(currentId)) : '';
     document.title = (lt || TT[route] || 'Trang chủ') + ' – Toán và Tiếng Anh';
     closeMenu(); if (keepScroll != null) { window.scrollTo(0, keepScroll); keepScroll = null; } else window.scrollTo(0, 0);
@@ -520,6 +676,7 @@
         .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Đăng nhập'; });
       return;
     }
+    if (f.id === 'examForm') { e.preventDefault(); examSubmit(false); return; }
     if (f.id === 'assignForm') {
       e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]'), msg = $('#assignMsg');
       const lops = d.getAll('lop'), ids = [...picked].filter((id) => byId(id));
@@ -528,7 +685,8 @@
       const dueV = String(d.get('due') || ''), due = dueV ? new Date(dueV) : null;
       if (due && due < new Date()) { msg.textContent = 'Hạn nộp phải sau thời điểm hiện tại.'; return; }
       btn.disabled = true; btn.textContent = 'Đang giao…'; msg.textContent = '';
-      A.api('t_assign', { lops, kind: d.get('kind'), lessons: ids.map((id) => ({ id, title: lessonName(id) })), due: due ? due.toISOString() : '', note: String(d.get('note') || '').trim() })
+      if (d.get('kind') === 'exam' && ids.length !== 1) { msg.textContent = 'Đề kiểm tra: chọn đúng một bài.'; btn.disabled = false; btn.textContent = 'Giao bài'; return; }
+      A.api('t_assign', { lops, kind: d.get('kind'), limit: d.get('kind') === 'exam' ? +(d.get('limit') || 0) : 0, lessons: ids.map((id) => ({ id, title: lessonName(id) })), due: due ? due.toISOString() : '', note: String(d.get('note') || '').trim() })
         .then(() => { picked.clear(); go('/teacher'); })
         .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Giao bài'; });
       return;
@@ -551,13 +709,18 @@
     else if (f.id === 'filterForm') { e.preventDefault(); const d = new FormData(f); go('/courses', { q: d.get('q').trim(), stage: d.get('grade') ? '' : d.get('stage'), grade: d.get('grade'), category: d.get('category') }); }
     else if (f.id === 'vocabForm') { e.preventDefault(); const d = new FormData(f); go('/vocab', { g: d.get('g'), lid: d.get('lid') || '', q: d.get('q').trim() }); }
   });
+  document.addEventListener('input', (e) => { if (e.target.closest && e.target.closest('#examForm') && e.target.type === 'text') examChanged(); });
   document.addEventListener('change', (e) => {
     if (e.target.id === 'gradeSel') { P.setGrade(+e.target.value); render(); }
     else if (e.target.id === 'tGrade') { $('#tLessons').innerHTML = lessonChecks(e.target.value); }
     else if (e.target.name === 'lesson' && e.target.closest('#assignForm')) {
-      if (e.target.checked) { if (picked.size >= 10) { e.target.checked = false; alert('Mỗi lần giao tối đa 10 bài.'); } else picked.add(e.target.value); } else picked.delete(e.target.value);
+      if (e.target.checked) {
+        if (curKind() === 'exam') { picked.clear(); picked.add(e.target.value); syncAssignForm(); }
+        else if (picked.size >= 10) { e.target.checked = false; alert('Mỗi lần giao tối đa 10 bài.'); } else picked.add(e.target.value);
+      } else { picked.delete(e.target.value); if (curKind() === 'exam') syncAssignForm(); }
     }
-    else if (e.target.name === 'kind' && e.target.closest('#assignForm')) { $('#kindHint').textContent = KIND_HINT[e.target.value] || ''; }
+    else if (e.target.name === 'kind' && e.target.closest('#assignForm')) { $('#kindHint').textContent = KIND_HINT[e.target.value] || ''; syncAssignForm(); }
+    else if (e.target.closest && e.target.closest('#examForm')) examChanged();
     else if (e.target.form && e.target.form.id === 'vocabForm' && e.target.tagName === 'SELECT') {   // đổi lớp/bài là lọc ngay
       const d = new FormData(e.target.form); go('/vocab', { g: d.get('g'), lid: e.target.name === 'g' ? '' : (d.get('lid') || ''), q: d.get('q').trim() });
     }
@@ -566,6 +729,13 @@
     const b = e.target.closest('[data-action]'); if (!b) return;
     if (b.dataset.action === 'say') { say(b.dataset.say || ''); return; }
     if (b.dataset.action === 'tcsv') { tableCsv(); return; }
+    if (b.dataset.action === 'exstart') {
+      if (!confirm('Bắt đầu làm bài? Em chỉ được làm một lần' + '.')) return;
+      b.disabled = true; b.textContent = 'Đang phát đề…';
+      A.api('exam_start', { aid: b.dataset.aid }).then((r) => { $('#view').innerHTML = examScreen(r, b.dataset.aid); window.scrollTo(0, 0); })
+        .catch((err) => { alert(err.message); b.disabled = false; b.textContent = 'Bắt đầu làm bài'; });
+      return;
+    }
     if (b.dataset.action === 'trefresh') { keepScroll = window.pageYOffset; render(); return; }
     if (b.dataset.action === 'tsort') {   // sắp theo điểm ↔ theo STT
       const tb = $('#tReport tbody'); if (!tb) return; const byScore = b.dataset.on !== '1'; b.dataset.on = byScore ? '1' : '';
@@ -627,6 +797,7 @@
       lessons = await a.json();
       vocab = b.ok ? await b.json() : [];
       try { const r = await fetch('data/vocab-index.json', NC); if (r.ok) vidx = await r.json(); } catch (e) { /* không có chỉ mục: lọc "Tất cả" vẫn dùng được */ }
+      try { const r = await fetch('data/exam/index.json', NC); if (r.ok) examIdx = await r.json(); } catch (e) { /* chưa có ngân hàng đề */ }
       if (!Array.isArray(lessons)) throw new Error('lessons.json phải là một mảng');
       const tmap = {}; lessons.forEach((l) => { tmap[l.id] = 'Lớp ' + l.grade + ' – ' + ttl(l); }); P.setTitles(tmap);
     } catch (e) {

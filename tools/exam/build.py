@@ -1,0 +1,77 @@
+# -*- coding: utf-8 -*-
+"""Sinh ngân hàng đề kiểm tra theo bài (CÓ ĐÁP ÁN) – không đưa lên GitHub.
+  python tools/exam/build.py [số biến thể mỗi ô = 30] [mã bài ...]
+Ra: exam-bank/<mã bài>.json (thư mục ngoài website, đã có trong .gitignore) và data/exam/index.json (công khai, không đáp án).
+Tải các tệp exam-bank/*.json lên thư mục Drive "Ngân hàng đề kiểm tra" để máy chủ Apps Script dùng."""
+import sys, os, json, random, hashlib, traceback, re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import core, g12
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SETS = {}
+SETS.update(g12.LESSONS)
+
+
+MATH = re.compile(r'\\\((.*?)\\\)', re.S)
+def clean(x):
+    """Trong công thức \\( \\): đổi < > thành \\lt \\gt để không bị trình duyệt hiểu nhầm là thẻ HTML."""
+    if isinstance(x, str):
+        x = re.sub(r'\(([xt])[+-]0\)', r'\1', x)          # (x+0) → x
+        return MATH.sub(lambda mm: '\\(' + mm.group(1).replace('<', '\\lt ').replace('>', '\\gt ') + '\\)', x)
+    if isinstance(x, list):
+        return [clean(y) for y in x]
+    if isinstance(x, dict):
+        return {k: clean(v) for k, v in x.items()}
+    return x
+
+
+def build(lid, gens, K):
+    assert len(gens) == len(core.PLAN), (lid, len(gens))
+    slots, problems = [], []
+    for si, (g, (part, lv)) in enumerate(zip(gens, core.PLAN)):
+        seen, vs, tries = set(), [], 0
+        while len(vs) < K and tries < K * 8:
+            tries += 1
+            r = random.Random('%s|%d|%d' % (lid, si, tries))
+            try:
+                it = g(r)
+            except (ValueError, AssertionError, IndexError, ZeroDivisionError, RecursionError):
+                continue
+            it = clean(it)
+            exp = {'I': 1, 'II': 2, 'III': 3}[part]
+            if it['part'] != exp:
+                problems.append('%s ô %d: sai phần' % (lid, si + 1)); break
+            key = json.dumps(it, ensure_ascii=False, sort_keys=True)
+            if key in seen:
+                continue
+            seen.add(key)
+            it['id'] = hashlib.md5(key.encode()).hexdigest()[:10]
+            vs.append(it)
+        if len(vs) < max(3, K // 3):
+            problems.append('%s ô %d (%s %s): chỉ có %d biến thể' % (lid, si + 1, part, lv, len(vs)))
+        slots.append({'slot': si + 1, 'part': part, 'lv': lv, 'variants': vs})
+    return slots, problems
+
+
+def main():
+    a = sys.argv[1:]
+    K = int(a[0]) if a and a[0].isdigit() else 30
+    ids = [x for x in a if not x.isdigit()] or list(SETS)
+    L = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'lessons.json'), encoding='utf-8'))}
+    no = json.load(open(os.path.join(ROOT, 'config', 'model.json'), encoding='utf-8')).get('lessonNo', {})
+    outd = os.path.join(ROOT, 'exam-bank'); os.makedirs(outd, exist_ok=True)
+    idxp = os.path.join(ROOT, 'data', 'exam', 'index.json'); os.makedirs(os.path.dirname(idxp), exist_ok=True)
+    idx = json.load(open(idxp, encoding='utf-8')) if os.path.exists(idxp) else {}
+    allp = []
+    for lid in ids:
+        slots, probs = build(lid, SETS[lid], K)
+        allp += probs
+        bank = {'id': lid, 'grade': L[lid]['grade'], 'no': no.get(lid), 'title': L[lid]['title'], 'plan': 'I:12(8NB+4TH) II:4x4 III:6(4TH+2VD)', 'slots': slots}
+        json.dump(bank, open(os.path.join(outd, lid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        idx[lid] = {'grade': L[lid]['grade'], 'no': no.get(lid), 'title': L[lid]['title'], 'variants': sum(len(s['variants']) for s in slots)}
+        print('%-18s %5d biến thể' % (lid, idx[lid]['variants']))
+    json.dump(idx, open(idxp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for p in allp: print('  !', p)
+
+
+if __name__ == '__main__':
+    main()

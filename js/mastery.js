@@ -1,14 +1,14 @@
 /* Toán và Tiếng Anh – BÀI KIỂM TRA QUA BÀI (10/12/2026). Nạp tự động bởi js/lesson-kit-v2.js.
    - Đề 20 câu: 8 Nhận biết + 8 Thông hiểu + 4 Vận dụng, rút từ ngân hàng data/mastery/<mã bài>.json
      (mỗi "dạng" có nhiều biến thể cùng mức độ, khác số liệu – sinh bởi tools/mastery_pool.py).
-   - Đạt từ 90% (18/20) → ghi hoàn thành bài. Chưa đạt → làm đề mới tương đương, tối đa 5 lượt mỗi ngày.
+   - Đạt từ 70% (14/20) → ghi hoàn thành bài. Chưa đạt → làm đề mới tương đương, tối đa 5 lượt mỗi ngày.
    - Mỗi lần làm ưu tiên câu chưa gặp; đề đang làm dở được giữ khi tải lại trang (lượt đã tính khi bắt đầu).
    - Ngôn ngữ của đề theo Mức 1/2/3 đang chọn (cùng cơ chế .en/.vi của bài học). */
 (function () {
   'use strict';
   var body = document.body, LID = body.getAttribute('data-lesson-id');
   if (!LID || document.querySelector('.mbl-test')) return;
-  var PLAN = [['NB', 8], ['TH', 8], ['VD', 4]], PASS = 0.9, PER_DAY = 5;
+  var PLAN = [['NB', 8], ['TH', 8], ['VD', 4]], PASS = 0.7, PER_DAY = 5;
   var DIFF = { NB: ['Recognition', 'Nhận biết'], TH: ['Understanding', 'Thông hiểu'], VD: ['Application', 'Vận dụng'] };
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -102,8 +102,8 @@
       ? '<p class="mbl-test-ok">✅ ' + txi('Passed. Best score: ' + st.best + '%.', 'Đã qua bài. Điểm cao nhất: ' + st.best + '%.') + '</p>'
       : (last ? '<p>' + txi('Last attempt: ' + last.r + ' / ' + last.t + ' (' + last.p + '%). Best: ' + st.best + '%.', 'Lần gần nhất: ' + last.r + ' / ' + last.t + ' (' + last.p + '%). Cao nhất: ' + st.best + '%.') + '</p>' : '');
     box.innerHTML = (msg || '') +
-      txb('20 questions: 8 recognition, 8 understanding, 4 application. Score at least 90% (18/20) to pass the lesson. If you do not pass, take a new test of the same difficulty with different numbers – at most ' + PER_DAY + ' attempts per day.',
-          '20 câu: 8 câu Nhận biết, 8 câu Thông hiểu, 4 câu Vận dụng. Đạt từ 90% (18/20) là qua bài. Chưa đạt thì làm đề mới cùng mức độ, khác số liệu – tối đa ' + PER_DAY + ' lượt mỗi ngày.') +
+      txb('20 questions: 8 recognition, 8 understanding, 4 application. Score at least 70% (14/20) to pass the lesson. If you do not pass, take a new test of the same difficulty with different numbers – at most ' + PER_DAY + ' attempts per day.',
+          '20 câu: 8 câu Nhận biết, 8 câu Thông hiểu, 4 câu Vận dụng. Đạt từ 70% (14/20) là qua bài. Chưa đạt thì làm đề mới cùng mức độ, khác số liệu – tối đa ' + PER_DAY + ' lượt mỗi ngày.') +
       status +
       '<p class="mbl-test-left">' + txi('Attempts left today: ' + Math.max(0, left) + ' / ' + PER_DAY, 'Lượt còn lại hôm nay: ' + Math.max(0, left) + ' / ' + PER_DAY) + '</p>' +
       (st.cur ? '<button type="button" class="mbl-btn" data-kt="resume">' + txi('Continue the test', 'Làm tiếp đề đang làm') + '</button>'
