@@ -203,6 +203,10 @@
     if (window.MathBridgeProgress && window.MathBridgeProgress.recordQuiz)
       try { window.MathBridgeProgress.recordQuiz(LID, { level: 'KT', right: right, total: total, done: c.n, title: 'Kiểm tra qua bài' }); } catch (e) { /* bỏ qua */ }
     if (passed) complete();
+    else {   /* chưa qua: phần Luyện tập đổi sang bộ câu mới (xem lesson-kit-v2.js, relearn) */
+      try { localStorage.setItem('tvta_relearn:' + LID, String(Date.now())); } catch (e) { /* bỏ qua */ }
+      if (window.mbRelearn) window.mbRelearn(true);
+    }
     var left = PER_DAY - st.n, res = $('.mbl-test-res', box);
     $('[data-kt="submit"]', box).hidden = true;
     res.hidden = false;
@@ -210,7 +214,9 @@
     res.innerHTML = '<p class="big">' + right + ' / ' + total + ' (' + pct + '%)</p>' + (passed
       ? '<p>🎉 ' + txi('You passed! This lesson is now complete.', 'Chúc mừng! Em đã qua bài, bài học được ghi hoàn thành.') + '</p>'
       : txb('You need at least ' + Math.ceil(PASS * total) + ' / ' + total + '. Read the explanations below, review the lesson, then try a new test.',
-            'Cần đạt ít nhất ' + Math.ceil(PASS * total) + ' / ' + total + ' câu. Em đọc lời giải bên dưới, xem lại bài rồi làm đề mới.')) +
+            'Cần đạt ít nhất ' + Math.ceil(PASS * total) + ' / ' + total + ' câu. Em đọc lời giải bên dưới, xem lại bài rồi làm đề mới.') +
+         txb('The Practice section now has a new set of questions of the same types – practise again before the next test.',
+             'Phần Luyện tập đã được đổi sang bộ câu mới cùng dạng, cùng mức độ – em luyện lại trước khi làm đề mới.')) +
       '<p>' + txi('Attempts left today: ' + Math.max(0, left), 'Lượt còn lại hôm nay: ' + Math.max(0, left)) + '</p>' +
       (left > 0 ? '<button type="button" class="mbl-btn' + (passed ? ' ghost' : '') + '" data-kt="start">' + txi('New test', 'Làm đề mới') + '</button>' : '');
     box.insertBefore(res, box.firstChild.nextSibling);

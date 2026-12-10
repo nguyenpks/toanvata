@@ -263,6 +263,102 @@
     fit();
   }
 
+  /* ---------- (11/12/2026) Học lại sau khi chưa qua "Kiểm tra qua bài" ----------
+     mastery.js ghi dấu tvta_relearn:<mã bài> khi học sinh làm đề dưới 70%. Khi đó phần Luyện tập được thay bằng
+     bộ câu MỚI: mỗi câu đổi sang một biến thể khác của CÙNG dạng, CÙNG vị trí, CÙNG mức (Mức 1/2/3) và độ khó,
+     lấy từ kho luyện tập data/mastery/<mã bài>.json (kho riêng, không dùng câu của "Đề kiểm tra" giáo viên giao).
+     Bộ câu đã đổi được giữ nguyên khi tải lại trang, đến khi học sinh trượt lần kiểm tra tiếp theo. */
+  var LIDK = document.body.getAttribute('data-lesson-id') || '';
+  var RKEY = 'tvta_relearn:' + LIDK, VKEY = 'tvta_pvar:' + LIDK;
+  var ROOTP = (function () { var sc = $('script[src*="lesson-kit-v2.js"]'); return sc ? sc.getAttribute('src').replace(/js\/lesson-kit-v2\.js.*$/, '') : '../../../'; })();
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { /* bỏ qua */ } }
+  function slotKeys(list) {
+    var cnt = {};
+    return list.map(function (it) {
+      var set = '';
+      for (var n = it; n && n !== document.body; n = n.parentElement) {
+        var m = /(?:^|\s)lv-only-(\d+)(?:\s|$)/.exec(typeof n.className === 'string' ? n.className : '');
+        if (m) { set = m[1]; break; }
+      }
+      set = set || '123';
+      var i = cnt[set] || 0; cnt[set] = i + 1;
+      return set + '-' + i;
+    });
+  }
+  var ACTS = '<div class="mbl-actions"><button type="button" class="mbl-btn" data-act="check">' + txi('Check Answer', 'Kiểm tra đáp án') +
+    '</button><button type="button" class="mbl-btn ghost" data-act="retry" hidden>' + txi('Try Again', 'Làm lại') + '</button></div>';
+  function swapItem(it, v, idx) {
+    var num = $('.mbl-qtext', it), radio = $('input[type="radio"]', it), name = radio ? radio.name : 'rq' + idx;
+    var h = (num ? num.outerHTML : '') + v.q;
+    if (v.type === 'mcq') h += '<div class="mbl-opts">' + v.options.map(function (o, k) { return '<label><input type="radio" name="' + name + '" value="' + 'abcd'[k] + '"><span>' + o + '</span></label>'; }).join('') + '</div>';
+    else if (v.type === 'tf') h += '<div class="mbl-opts tf"><label><input type="radio" name="' + name + '" value="true"><span>' + txi('True', 'Đúng') + '</span></label><label><input type="radio" name="' + name + '" value="false"><span>' + txi('False', 'Sai') + '</span></label></div>';
+    else h += (v.hint || '') + '<p><input class="mbl-input" type="text" inputmode="text" autocomplete="off" aria-label="Answer"></p>';
+    it.innerHTML = h + ACTS + '<div class="mbl-fb" role="status" aria-live="polite" hidden></div><div class="mbl-explain" hidden>' + v.explain + '</div>';
+    it.setAttribute('data-answer', v.answer);
+    if (v.kind) it.setAttribute('data-kind', v.kind); else it.removeAttribute('data-kind');
+    it.setAttribute('data-vid', v.id);
+    it.removeAttribute('data-state');
+  }
+  function relearn(fresh) {
+    var stamp = lsGet(RKEY);
+    if (!stamp || !LIDK || !window.fetch) return Promise.resolve(false);
+    var st; try { st = JSON.parse(lsGet(VKEY) || '{}') || {}; } catch (e) { st = {}; }
+    st.map = st.map || {}; st.used = st.used || {};
+    var isNew = fresh || st.stamp !== stamp;
+    return fetch(ROOTP + 'data/mastery/' + LIDK + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+      var bySlot = {}, byId = {}, orig = {};
+      d.slots.forEach(function (sl) { bySlot[sl.id] = sl; orig[sl.variants[0].id] = 1; sl.variants.forEach(function (x) { byId[x.id] = x; }); });
+      var list = pItems(), keys = slotKeys(list), changed = 0, taken = {};
+      /* Câu thay thế: ưu tiên biến thể khác của chính vị trí đó; vị trí soạn tay (chỉ có 1 câu) thì lấy một câu
+         sinh mới của vị trí khác CÙNG mức ngôn ngữ, CÙNG kiểu câu, cùng độ khó (NB/TH/VD) – không có thì độ khó liền kề. */
+      function pickFor(sl, key) {
+        var used = st.used[key] || [sl.variants[0].id];
+        var own = sl.variants.filter(function (x) { return used.indexOf(x.id) < 0 && !taken[x.id]; });
+        if (!own.length && sl.variants.length > 1) { used = []; own = sl.variants.filter(function (x) { return x.id !== st.map[key] && !taken[x.id] && x.id !== sl.variants[0].id; }); }
+        var cand = own;
+        var near = { NB: ['NB', 'TH'], TH: ['TH', 'NB', 'VD'], VD: ['VD', 'TH'] }[sl.diff] || [sl.diff];
+        for (var t = 0; !cand.length && t < near.length; t++) {      /* cùng độ khó trước, không có thì độ khó liền kề */
+          d.slots.forEach(function (o) {
+            if (o.set !== sl.set || o.diff !== near[t] || o.type !== sl.type || o.id === sl.id) return;
+            o.variants.forEach(function (x) { if (!orig[x.id] && !taken[x.id] && used.indexOf(x.id) < 0) cand.push(x); });
+          });
+        }
+        if (!cand.length) return null;
+        var v = cand[Math.floor(Math.random() * cand.length)];
+        used.push(v.id); st.used[key] = used.slice(-30); st.map[key] = v.id;
+        return v;
+      }
+      if (!isNew) Object.keys(st.map).forEach(function (k) { taken[st.map[k]] = 1; });
+      list.forEach(function (it, i) {
+        var sl = bySlot[keys[i]]; if (!sl || !sl.variants || !sl.variants.length || sl.type !== it.getAttribute('data-type')) return;
+        var cur = st.map[keys[i]], v = (!isNew && cur && byId[cur] && byId[cur].type === sl.type) ? byId[cur] : null;
+        if (!v) v = pickFor(sl, keys[i]);
+        if (!v) return;
+        taken[v.id] = 1;
+        swapItem(it, v, i); changed++;
+      });
+      if (!changed) return false;
+      if (isNew) { st.stamp = stamp; lsSet(PKEY, null); }
+      lsSet(VKEY, JSON.stringify(st));
+      $$('.mbl-quiz').forEach(function (qz) {
+        qz.removeAttribute('data-sent');
+        var res = $('.mbl-result', qz); if (res) res.hidden = true;
+        if (!$('.mbl-relearn', qz)) {
+          var note = document.createElement('div'); note.className = 'mbl-relearn';
+          note.innerHTML = '🔄 ' + txb('New practice set: you have not passed the Mastery Test yet, so these questions are new versions of the same types and difficulty. Practise them, then take the test again.',
+                                     'Bộ câu luyện tập mới: em chưa qua bài Kiểm tra qua bài nên các câu đã được đổi sang câu mới cùng dạng, cùng mức độ. Em luyện lại rồi làm bài kiểm tra.');
+          qz.insertBefore(note, qz.firstChild);
+        }
+      });
+      restorePractice();
+      $$('.mbl-quiz').forEach(updateScore);
+      $$('.mbl-quiz').forEach(function (qz) { typeset(qz); });
+      return true;
+    }).catch(function (e) { if (window.console) console.warn('[relearn]', e && e.message ? e.message : e); return false; });
+  }
+  window.mbRelearn = relearn;   /* mastery.js gọi ngay khi học sinh chưa qua bài */
+
   /* ---------- Điểm ---------- */
   function activeInLevel(item) {
     var lv = parseInt(document.body.getAttribute('data-level'), 10) || 1;
@@ -591,6 +687,7 @@
   paintLevels();
   splitLabels();
   restorePractice();
+  relearn(false);
   $$('.mbl-quiz').forEach(updateScore);
   stickBar();
   renumber();
@@ -601,7 +698,7 @@
   /* Bài Kiểm tra qua bài (js/mastery.js): nạp cùng thư mục với tệp này */
   (function () {
     var me = document.querySelector('script[src*="lesson-kit-v2.js"]'); if (!me || !document.body.getAttribute('data-lesson-id')) return;
-    var sc = document.createElement('script'); sc.src = me.getAttribute('src').replace(/lesson-kit-v2\.js.*$/, 'mastery.js?v=20261210'); sc.defer = true;
+    var sc = document.createElement('script'); sc.src = me.getAttribute('src').replace(/lesson-kit-v2\.js.*$/, 'mastery.js?v=20261211'); sc.defer = true;
     document.body.appendChild(sc);
   })();
   window.addEventListener('DOMContentLoaded', relabelBridge);
