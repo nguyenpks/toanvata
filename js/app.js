@@ -20,7 +20,7 @@
   const gradeOptions = (cur, all) => (all ? '<option value="">Tất cả</option>' : '') + STAGES.map((st) =>
     `<optgroup label="${st.name}">${st.grades.map((x) => `<option value="${x}"${x === cur ? ' selected' : ''}>Lớp ${x}</option>`).join('')}</optgroup>`).join('');
   const LEVEL = { Beginner: 'Cơ bản', Intermediate: 'Trung bình', Advanced: 'Nâng cao' };
-  let lessons = [], vocab = [], error = null, currentId = null;
+  let lessons = [], vocab = [], vidx = {}, error = null, currentId = null;
 
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -58,10 +58,19 @@
       <h3>${esc(ttl(l))}</h3><p>${esc(desc(l))}</p>
       <small>${esc(l.category)} – ${esc(l.estimatedMinutes)} phút</small></a>`;
   }
+  /* Câu ví dụ trong từ điển có công thức TeX: đổi sang chữ thường đọc được (trang Từ vựng không chạy MathJax) */
+  const TEXS = { pm: '±', circ: '°', pi: 'π', cdot: '·', times: '×', le: '≤', leq: '≤', ge: '≥', geq: '≥', ne: '≠', neq: '≠', infty: '∞', in: '∈', notin: '∉',
+    cup: '∪', cap: '∩', subset: '⊂', emptyset: '∅', varnothing: '∅', alpha: 'α', beta: 'β', Delta: 'Δ', perp: '⊥', parallel: '∥', Rightarrow: '⇒', Leftrightarrow: '⇔',
+    forall: '∀', exists: '∃', approx: '≈', sim: '~', angle: '∠', mathbb: '', mathrm: '', text: '', left: '', right: '', quad: ' ', ',': ' ', ';': ' ' };
+  function texPlain(t) {
+    return String(t).replace(/\\\(|\\\)|\\\[|\\\]|\$/g, '')
+      .replace(/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)').replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+      .replace(/\\overrightarrow\{([^{}]*)\}/g, '$1→').replace(/\\(?:over)?line\{([^{}]*)\}/g, '$1')
+      .replace(/\\([A-Za-z]+|[,;])/g, (m, k) => (k in TEXS ? TEXS[k] : k)).replace(/\^\{?°\}?/g, '°').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
+  }
   function vocabCard(v) {
-    return `<div class="card yellow"><h3>${esc(v.term)}</h3><p><b>${esc(v.vi)}</b></p>
-      ${v.example ? `<p class="muted"><i>${esc(v.example)}</i></p>` : ''}
-      ${v.symbol ? `<p>${esc(v.symbol)}</p>` : ''}<small>${esc(v.category)}</small></div>`;
+    return `<div class="vcard"><div class="vhead"><b class="vterm">${esc(v.term)}</b><button class="vsay" type="button" data-action="say" data-say="${esc(v.term)}" aria-label="Nghe phát âm ${esc(v.term)}" title="Nghe phát âm">🔊</button></div>
+      <div class="vvi">${esc(v.vi)}</div>${v.example ? `<div class="vex">${esc(texPlain(v.example))}</div>` : ''}</div>`;
   }
   function nextFor(g) {
     const todo = byGrade(g).filter((l) => !P.isComplete(l.id));
@@ -197,16 +206,43 @@
     } catch (e) { /* bỏ qua */ }
   }
 
+  /* ===== TỪ VỰNG (10/12/2026) =====
+     Lọc theo lớp và theo bài (data/vocab-index.json do tools/vocab_index.py sinh), tìm kiếm, lọc theo chữ cái đầu,
+     mỗi lần hiện 30 thẻ ("Xem thêm"), nút 🔊 đọc thuật ngữ bằng giọng tiếng Anh của trình duyệt. */
+  const VPAGE = 30;
   function vocabView(p) {
-    const q = (p.get('q') || '').trim(), cat = p.get('category') || '', ql = q.toLowerCase();
-    const cats = [...new Set(vocab.map((v) => v.category))].sort();
-    const list = vocab.filter((v) => (!cat || v.category === cat) && (!ql || [v.term, v.vi, v.example].join(' ').toLowerCase().includes(ql)));
+    const q = (p.get('q') || '').trim(), ql = q.toLowerCase(), lid = p.get('lid') || '', letter = p.get('ch') || '';
+    const gs = GRADES.filter((g) => byGrade(g).length);
+    let g = p.get('g') || '';
+    if (!g) { const pg = P.get().grade; g = String(gs.indexOf(pg) >= 0 ? pg : (gs[0] || '')); }
+    const inGrade = (v) => g === 'all' || (vidx[v.id] || []).some((id) => { const l = byId(id); return l && String(l.grade) === g && !l.locked; });
+    const inLesson = (v) => !lid || (vidx[v.id] || []).indexOf(lid) >= 0;
+    const match = (v) => !ql || [v.term, v.vi, v.example].join(' ').toLowerCase().includes(ql);
+    const base = vocab.filter((v) => inGrade(v) && inLesson(v) && match(v)).sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
+    const first = (v) => (v.term.replace(/^(the|a|an)\s+/i, '').match(/[a-z]/i) || ['#'])[0].toUpperCase();
+    const letters = [...new Set(base.map(first))].sort();
+    const list = letter ? base.filter((v) => first(v) === letter) : base;
+    const n = Math.max(1, +p.get('n') || 1), shown = list.slice(0, n * VPAGE);
+    const ls = g === 'all' ? [] : byGrade(+g);
+    const keep = (extra) => Object.assign({ g, lid, q, ch: letter }, extra);
+    const url = (extra) => { const o = keep(extra), u = new URLSearchParams(); Object.keys(o).forEach((k) => { if (o[k]) u.set(k, o[k]); }); return '#/vocab?' + u.toString(); };
     return `<h1>Từ vựng Toán học</h1>
-    <form id="vocabForm" class="filters">
-      <label class="field">Tìm thuật ngữ<input type="search" name="q" value="${esc(q)}" placeholder="Tiếng Anh hoặc tiếng Việt"></label>
-      <label class="field">Chủ đề<select name="category"><option value="">Tất cả</option>${cats.map((c) => `<option${c === cat ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
-      <button class="btn" type="submit">Tìm</button></form>
-    ${!vocab.length ? box('Chưa có dữ liệu trong data/vocab.json.') : list.length ? `<div class="grid">${list.map(vocabCard).join('')}</div>` : box('Không tìm thấy thuật ngữ phù hợp.')}`;
+    <form id="vocabForm" class="filters vfilters">
+      <label class="field"><span class="flab">Lớp</span><select name="g" aria-label="Lớp">${gs.map((x) => `<option value="${x}"${String(x) === g ? ' selected' : ''}>Lớp ${x}</option>`).join('')}<option value="all"${g === 'all' ? ' selected' : ''}>Tất cả</option></select></label>
+      ${ls.length ? `<label class="field"><span class="flab">Bài</span><select name="lid" aria-label="Bài"><option value="">Cả lớp ${esc(g)}</option>${ls.map((l) => `<option value="${esc(l.id)}"${l.id === lid ? ' selected' : ''}>${esc(ttl(l))}</option>`).join('')}</select></label>` : ''}
+      <div class="vsearch"><input type="search" name="q" value="${esc(q)}" placeholder="Tìm tiếng Anh hoặc tiếng Việt" aria-label="Tìm thuật ngữ"><button class="btn" type="submit">Tìm</button></div></form>
+    ${letters.length > 1 ? `<nav class="az" aria-label="Lọc theo chữ cái đầu"><a href="${url({ ch: '' })}"${!letter ? ' aria-current="true"' : ''}>Tất cả</a>${letters.map((c) => `<a href="${url({ ch: c })}"${c === letter ? ' aria-current="true"' : ''}>${c}</a>`).join('')}</nav>` : ''}
+    <p class="muted vcount">${list.length} thuật ngữ${shown.length < list.length ? ` · đang hiện ${shown.length}` : ''}</p>
+    ${!vocab.length ? box('Chưa có dữ liệu trong data/vocab.json.') : list.length ? `<div class="vgrid">${shown.map(vocabCard).join('')}</div>` : box('Không tìm thấy thuật ngữ phù hợp.')}
+    ${shown.length < list.length ? `<p class="vmore"><a class="btn ghost" href="${url({ n: n + 1 })}" data-keep-scroll>Xem thêm ${Math.min(VPAGE, list.length - shown.length)} thẻ</a></p>` : ''}`;
+  }
+  function say(t) {
+    try {
+      const sp = window.speechSynthesis; if (!sp) return;
+      sp.cancel(); const u = new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g, '').replace(/\//g, ', ')); u.lang = 'en-US'; u.rate = 0.9;
+      const en = sp.getVoices().find((v) => /^en(-|_)US/i.test(v.lang)) || sp.getVoices().find((v) => /^en/i.test(v.lang)); if (en) u.voice = en;
+      sp.speak(u);
+    } catch (e) { /* trình duyệt không hỗ trợ đọc */ }
   }
 
   function progressView() {
@@ -249,7 +285,7 @@
       </form>`;
     return `<h1>Đăng nhập</h1>
     <form id="loginForm" class="card login-card" autocomplete="on">
-      <label class="field">Tên đăng nhập<input name="user" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Ví dụ: MNNAnh10a1"></label>
+      <label class="field">Tên đăng nhập<input name="user" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Tên đăng nhập do giáo viên cấp"></label>
       <label class="field">Mật khẩu<input name="pass" type="password" required autocomplete="current-password" placeholder="Mật khẩu do giáo viên cấp"></label>
       <p id="loginMsg" class="err" role="alert"></p>
       <button class="btn" type="submit">Đăng nhập</button>
@@ -262,27 +298,20 @@
   const GUEST = 'mathbridge_guest';
   function isGuest() { try { return sessionStorage.getItem(GUEST) === '1'; } catch (e) { return true; } }
   function setGuest(on) { try { if (on) sessionStorage.setItem(GUEST, '1'); else sessionStorage.removeItem(GUEST); } catch (e) { /* bị chặn: bỏ qua */ } }
-  function needGate() { return false; }   // 10/12/2026: vào thẳng trang chủ ở chế độ khách; đăng nhập bằng nút góc trên hoặc menu Tài khoản
+  function needGate() { return A.enabled && !A.user() && !isGuest(); }   // 10/12/2026: giữ màn hình chọn, làm gọn còn một khung
   function gateView() {
     return `<section class="gate" aria-labelledby="gateTitle">
-      <div class="gate-brand">TOÁN VÀ TIẾNG ANH<small>Toán thật dễ, Tiếng Anh thật hay</small></div>
-      <h1 id="gateTitle">Chào mừng em đến với lớp học!</h1>
-      <p class="muted">Chọn cách vào học:</p>
-      <div class="gate-grid">
-        <form id="loginForm" class="card login-card" autocomplete="on">
-          <h2>Đăng nhập tài khoản</h2>
-          <label class="field">Tên đăng nhập<input name="user" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Ví dụ: MNNAnh10a1"></label>
-          <label class="field">Mật khẩu<input name="pass" type="password" required autocomplete="current-password" placeholder="Mật khẩu do giáo viên cấp"></label>
+      <div class="gate-box">
+        <div class="gate-brand" id="gateTitle">TOÁN VÀ TIẾNG ANH<small>Toán thật dễ, Tiếng Anh thật hay</small></div>
+        <button class="btn gate-guest" type="button" data-action="guest">Vào học ngay&nbsp;<span>(khách)</span></button>
+        <div class="gate-or"><span>hoặc đăng nhập</span></div>
+        <form id="loginForm" class="gate-login" autocomplete="on">
+          <input name="user" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Tên đăng nhập" aria-label="Tên đăng nhập">
+          <input name="pass" type="password" required autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
           <p id="loginMsg" class="err" role="alert"></p>
-          <button class="btn" type="submit">Đăng nhập</button>
-          <p class="muted"><small>Tiến độ lưu theo tài khoản, học tiếp được trên máy khác. Tài khoản do giáo viên cấp.</small></p>
+          <button class="btn ghost" type="submit">Đăng nhập</button>
         </form>
-        <div class="card guest-card">
-          <h2>Tài khoản khách</h2>
-          <p>Vào học ngay, không cần tài khoản.</p>
-          <p class="muted"><small>Tiến độ chỉ lưu trên trình duyệt của máy này và không gửi về giáo viên. Có thể đăng nhập sau bằng nút Đăng nhập ở góc trên.</small></p>
-          <button class="btn ghost" type="button" data-action="guest">Vào học với tài khoản khách</button>
-        </div>
+        <p class="gate-note">Khách: tiến độ chỉ lưu trên máy này. Tài khoản do giáo viên cấp: lưu tiến độ, học tiếp trên máy khác.</p>
       </div>
     </section>`;
   }
@@ -332,7 +361,7 @@
     const TT = { home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
     const lt = route === 'lesson' && currentId && byId(currentId) ? ttl(byId(currentId)) : '';
     document.title = (lt || TT[route] || 'Trang chủ') + ' – Toán và Tiếng Anh';
-    closeMenu(); window.scrollTo(0, 0);
+    closeMenu(); if (keepScroll != null) { window.scrollTo(0, keepScroll); keepScroll = null; } else window.scrollTo(0, 0);
     if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([view]).catch(() => {});
   }
   function closeMenu() { document.body.classList.remove('menu-open'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
@@ -363,13 +392,17 @@
     }
     if (f.id === 'searchForm') { e.preventDefault(); go('/courses', { q: $('#q').value.trim() }); }
     else if (f.id === 'filterForm') { e.preventDefault(); const d = new FormData(f); go('/courses', { q: d.get('q').trim(), stage: d.get('grade') ? '' : d.get('stage'), grade: d.get('grade'), category: d.get('category') }); }
-    else if (f.id === 'vocabForm') { e.preventDefault(); const d = new FormData(f); go('/vocab', { q: d.get('q').trim(), category: d.get('category') }); }
+    else if (f.id === 'vocabForm') { e.preventDefault(); const d = new FormData(f); go('/vocab', { g: d.get('g'), lid: d.get('lid') || '', q: d.get('q').trim() }); }
   });
   document.addEventListener('change', (e) => {
     if (e.target.id === 'gradeSel') { P.setGrade(+e.target.value); render(); }
+    else if (e.target.form && e.target.form.id === 'vocabForm' && e.target.tagName === 'SELECT') {   // đổi lớp/bài là lọc ngay
+      const d = new FormData(e.target.form); go('/vocab', { g: d.get('g'), lid: e.target.name === 'g' ? '' : (d.get('lid') || ''), q: d.get('q').trim() });
+    }
   });
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-action]'); if (!b) return;
+    if (b.dataset.action === 'say') { say(b.dataset.say || ''); return; }
     if (b.dataset.action === 'menu') {
       const open = document.body.classList.toggle('menu-open'); b.setAttribute('aria-expanded', String(open));
     } else if (b.dataset.action === 'closemenu') {
@@ -397,6 +430,8 @@
     if (!d || d.type !== 'mathbridge:lesson-complete' || d.lessonId !== currentId) return;
     P.markComplete(d.lessonId); completeUI();
   });
+  let keepScroll = null;   // "Xem thêm" ở trang Từ vựng: giữ nguyên vị trí cuộn
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[data-keep-scroll]'); if (a) keepScroll = window.pageYOffset; }, true);
   window.addEventListener('hashchange', render);
   window.addEventListener('storage', (e) => { if (e.key === P.KEY && !currentId) render(); });
   A.onChange(() => { acctUI(); const r = (location.hash.slice(1) || '/').split('?')[0].split('/')[1] || 'home';
@@ -410,6 +445,7 @@
       if (!a.ok) throw new Error('lessons.json (mã ' + a.status + ')');
       lessons = await a.json();
       vocab = b.ok ? await b.json() : [];
+      try { const r = await fetch('data/vocab-index.json', NC); if (r.ok) vidx = await r.json(); } catch (e) { /* không có chỉ mục: lọc "Tất cả" vẫn dùng được */ }
       if (!Array.isArray(lessons)) throw new Error('lessons.json phải là một mảng');
       const tmap = {}; lessons.forEach((l) => { tmap[l.id] = 'Lớp ' + l.grade + ' – ' + ttl(l); }); P.setTitles(tmap);
     } catch (e) {

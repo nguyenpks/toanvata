@@ -3,7 +3,7 @@
 Mỗi đoạn nội dung viết MỘT lần với cặp (en, vi) -> cùng kiến thức, công thức, ví dụ, câu hỏi, đáp án ở cả ba mức.
 Thuật ngữ trong chuỗi tiếng Việt đánh dấu [[thuật ngữ]] hoặc [[hiển thị|khóa]]; thư viện tra data/vocab.json để gắn từ tiếng Anh
 cho tooltip (bảo đảm một thuật ngữ luôn ứng với đúng một từ tiếng Anh trong toàn bộ bài)."""
-import json, os, re, math
+import hashlib, json, os, re, math
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _vocab = {}
@@ -350,14 +350,29 @@ def level_class(levels):
     if lv == [2, 3]: return 'l23only'
     return 'lv-only-' + ''.join(str(x) for x in lv)
 
+_VER = {}
+def _ver(rel):
+    """Gắn ?v=<mã băm nội dung> vào tệp CSS/JS cục bộ để trình duyệt tải bản mới ngay khi tệp đổi."""
+    if rel.startswith('http'): return rel
+    if rel not in _VER:
+        try: _VER[rel] = hashlib.md5(open(os.path.join(ROOT, rel), 'rb').read()).hexdigest()[:8]
+        except OSError: _VER[rel] = ''
+    return rel + ('?v=' + _VER[rel] if _VER[rel] else '')
+def _attr(t): return t.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
+
 def PAGE(lesson_id, title, depth, sub, meta_html, body_html, toc):
     """Khung trang bài học: đọc config/page-template.html và config/model.json (mô hình chung cho mọi lớp).
     toc: danh sách (số, en, vi, levels)."""
     m = model(); pg = m['page']; up = '../' * depth
     tpl = open(os.path.join(ROOT, pg['template']), encoding='utf-8').read()
-    head = [('<link rel="stylesheet" href="%s%s">' % (up, c)) for c in pg['css']]
-    head_js = [('<script src="%s%s"></script>' % (up, j)) for j in pg['scriptsBeforeBody']]
-    foot = [('<script src="%s%s"></script>' % (up, j)) for j in pg['scriptsAfterBody']]
+    head = [('<link rel="stylesheet" href="%s%s">' % (up, _ver(c))) for c in pg['css']]
+    head_js = [('<script src="%s%s"></script>' % (up, _ver(j))) for j in pg['scriptsBeforeBody']]
+    foot = [('<script src="%s%s"></script>' % (up, _ver(j))) for j in pg['scriptsAfterBody']]
+    # 10/12/2026: tiêu đề tab tiếng Việt có số bài SGK, mô tả trang và biểu tượng tab
+    en_t, vi_t = _titles.get(lesson_id, (title, title)); no = (m.get('lessonNo') or {}).get(lesson_id)
+    tab = '%s%s – Toán và Tiếng Anh' % ('Bài %s. ' % no if no else '', vi_t)
+    head = ['<meta name="description" content="%s">' % _attr('%s (%s). Bài học Toán song ngữ Việt – Anh, ba mức ngôn ngữ.' % (vi_t, en_t)),
+            '<link rel="icon" href="%simg/favicon.svg" type="image/svg+xml">' % up] + head
     _u = lambda r: r if r.startswith('http') else up + r
     extra_foot = []
     for opt in pg.get('optional', []):                 # tài nguyên chỉ nạp khi nội dung cần (ví dụ thư viện đồ thị)
@@ -375,7 +390,7 @@ def PAGE(lesson_id, title, depth, sub, meta_html, body_html, toc):
     for (n, en, vi, lv) in toc:
         c = level_class(lv) if not isinstance(lv, bool) else ('l23only' if lv else '')
         toc_html += '<li%s><a href="#s%d">%d. %s</a></li>' % (' class="%s"' % c if c else '', n, n, TI(en, vi))
-    vals = {'title': title, 'head_links': '\n'.join(head), 'id': lesson_id, 'default_level': m['defaultLevel'],
+    vals = {'title': _attr(tab), 'head_links': '\n'.join(head), 'id': lesson_id, 'default_level': m['defaultLevel'],
             'h1': HT(*title_pair(lesson_id, title, sub)), 'sub': sub, 'level_bar': bar, 'toc': toc_html,
             'body': body_html, 'foot_scripts': '\n'.join(foot)}
     return re.sub(r'\{\{(\w+)\}\}', lambda mo: str(vals[mo.group(1)]), tpl)

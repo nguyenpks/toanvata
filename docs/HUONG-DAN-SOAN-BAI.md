@@ -79,3 +79,6 @@ Mở `config/model.json`, sửa rồi chạy `python tools/build_all.py --check`
 
 ## Chuẩn hoá thuật ngữ theo tài liệu của Bộ (10/12/2026)
 Tên tiếng Anh và từ vựng các bài lớp 10–12 theo *Tài liệu hướng dẫn dạy học môn Toán bằng tiếng Anh* (Bộ GD&ĐT). Danh sách từ khoá của tài liệu cho từng bài nằm ở `data/guide-vocab.json`; bộ dựng tự đổi từ Anh (`rename`) và thêm từ còn thiếu (`add`) vào mục Từ vựng. Xem bảng đối chiếu: `docs/CHUAN-HOA-THUAT-NGU.md`.
+
+## Trang Từ vựng (10/12/2026)
+Trang Từ vựng lọc theo lớp và theo bài nhờ `data/vocab-index.json`. Sau khi dựng bài hoặc thêm thuật ngữ, chạy `python tools/vocab_index.py` để cập nhật chỉ mục này.
