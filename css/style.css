@@ -267,7 +267,7 @@ p.small{font-size:13.5px}
 .eq{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:12px 14px;margin:10px 0}
 .eqhead{display:flex;gap:8px;align-items:center;margin-bottom:4px}.lvchip{font-size:12px;background:#f3eefe;color:#4a2d8a}
 .eqq{line-height:1.55;overflow-x:auto}
-.eqq table.bbt,.eqq .bbt{border-collapse:collapse;margin:8px 0;font-size:15px}
+.eqq table.bbt,.eqq .bbt{border-collapse:collapse;margin:8px 0;font-size:15px;display:block;max-width:100%;overflow-x:auto;width:max-content}
 .bbt td,.bbt th{border:1px solid var(--line);padding:3px 8px;text-align:center;min-width:22px}
 .bbt th{background:var(--mint)}.bbt td.arr{color:var(--accent-deep)}
 .eopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}

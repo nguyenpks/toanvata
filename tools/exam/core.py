@@ -36,6 +36,9 @@ def ans_text(x, nd=2):
         x = x.numerator
     if isinstance(x, int):
         return str(x)
+    t = float(x) * 10 ** nd
+    if abs(abs(t - math.floor(t)) - .5) < 1e-7:
+        raise ValueError('làm tròn rơi đúng nửa đơn vị – dễ gây tranh cãi, sinh lại')
     v = round(float(x), nd)
     if abs(v - round(v)) < 1e-9:
         return str(int(round(v)))
@@ -155,7 +158,7 @@ def tf(stem, items, sol):
 
 def short(q, ans, sol, lv):
     a = ans_text(ans) if not isinstance(ans, str) else ans
-    assert len(a.replace('-', '').replace(',', '')) <= 4, a
+    assert len(a) <= 4, a          # phiếu trả lời ngắn: 4 ô, dấu "-" và "," mỗi dấu chiếm một ô
     return {'part': 3, 'lv': lv, 'q': q, 'ans': a, 'sol': sol}
 
 
@@ -168,3 +171,15 @@ def nz(rng, lo, hi):
         v = rng.randint(lo, hi)
         if v:
             return v
+
+
+def fit4(x):
+    """Làm tròn để đáp án vừa 4 ô: trả về (chuỗi đáp án, cụm 'làm tròn đến …' hoặc '')."""
+    x = float(x)
+    if abs(x - round(x)) < 1e-9 and len(str(int(round(x)))) <= 4:
+        return str(int(round(x))), ''
+    for nd, word in ((2, 'hàng phần trăm'), (1, 'hàng phần chục'), (0, 'hàng đơn vị')):
+        a = ans_text(x, nd)
+        if len(a) <= 4:
+            return a, word
+    raise ValueError('không vừa 4 ô')
