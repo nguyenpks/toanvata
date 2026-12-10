@@ -130,7 +130,7 @@ summary = [
  (r'Increasing if \(a\gt 1\); decreasing if \(0\lt a\lt 1\).', r'Đồng biến nếu \(a\gt 1\); nghịch biến nếu \(0\lt a\lt 1\).'),
  (r'\(a^{f(x)}=a^{g(x)}\Leftrightarrow f(x)=g(x)\).', r'\(a^{f(x)}=a^{g(x)}\Leftrightarrow f(x)=g(x)\).'),
  (r'For \(4^x-3\cdot 2^x-4=0\) substitute \(t=2^x\gt 0\).', r'Với \(4^x-3\cdot 2^x-4=0\) đặt \(t=2^x\gt 0\).'),
- ('Key English phrases: solve the equation; same base; increasing or decreasing; use the substitution.', 'Cụm tiếng Anh cần nhớ: solve the equation (giải phương trình); same base (cùng cơ số); increasing or decreasing (đồng biến hay nghịch biến); use the substitution (đặt ẩn phụ).'),
+ ('Key English phrases: solve the equation; same base; increasing or decreasing; use the substitution.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="solve the equation">giải phương trình</b>; <b class="mbl-term" tabindex="0" data-en="same base">cùng cơ số</b>; <b class="mbl-term" tabindex="0" data-en="increasing or decreasing">đồng biến hay nghịch biến</b>; <b class="mbl-term" tabindex="0" data-en="use the substitution">đặt ẩn phụ</b>.'),
 ]
 checks = [
  ('I can state the properties of an exponential function.', 'Tôi nêu được tính chất của hàm số mũ.'),

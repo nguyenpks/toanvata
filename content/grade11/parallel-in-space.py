@@ -156,7 +156,7 @@ summary = [
  (r'\(a\not\subset(P)\), \(a\parallel b\), \(b\subset(P)\) \(\Rightarrow\) \(a\parallel(P)\).', r'\(a\not\subset(P)\), \(a\parallel b\), \(b\subset(P)\) \(\Rightarrow\) \(a\parallel(P)\).'),
  (r'\((P)\) has two intersecting lines parallel to \((Q)\) \(\Rightarrow\) \((P)\parallel(Q)\).', r'\((P)\) có hai đường thẳng cắt nhau cùng song song với \((Q)\) \(\Rightarrow\) \((P)\parallel(Q)\).'),
  ('A midline of a triangle is parallel to the third side: it often gives the parallel line.', 'Đường trung bình của tam giác song song với cạnh thứ ba: thường dùng để tìm đường song song.'),
- ('Key English phrases: parallel, intersecting, skew; prove that the line is parallel to the plane.', 'Cụm tiếng Anh cần nhớ: parallel (song song), intersecting (cắt nhau), skew (chéo nhau); prove that the line is parallel to the plane (chứng minh đường thẳng song song với mặt phẳng).'),
+ ('Key English phrases: parallel, intersecting, skew; prove that the line is parallel to the plane.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="parallel">song song</b>; <b class="mbl-term" tabindex="0" data-en="intersecting">cắt nhau</b>; <b class="mbl-term" tabindex="0" data-en="skew">chéo nhau</b>; <b class="mbl-term" tabindex="0" data-en="prove that the line is parallel to the plane">chứng minh đường thẳng song song với mặt phẳng</b>.'),
 ]
 checks = [
  ('I can tell if two lines in space are parallel, intersecting or skew.', 'Tôi nhận biết được hai đường thẳng trong không gian song song, cắt nhau hay chéo nhau.'),

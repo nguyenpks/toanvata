@@ -67,7 +67,7 @@ def d_inv(r, lv):
 def d_cost(r, lv):
     a = r.choice([F(1, 10), F(1, 5), F(1, 2)]); b = r.choice([20, 30, 50]); x0 = r.choice([10, 20, 50])
     v = 2 * a * x0 + b
-    return dict(en='The cost of producing \\(x\\) items is \\(C(x)=%s\\,x^2+%dx+500\\) (thousand đồng). The marginal cost \\(C\'(%d)\\) is…' % (fr(a), b, x0), vi='Chi phí sản xuất \\(x\\) sản phẩm là \\(C(x)=%s\\,x^2+%dx+500\\) (nghìn đồng). Chi phí biên \\(C\'(%d)\\) bằng…' % (fr(a), b, x0),
+    return dict(en='The cost of producing \\(x\\) items is \\(C(x)=%s\\,x^2+%dx+500\\) (thousand VND). The marginal cost \\(C\'(%d)\\) is…' % (fr(a), b, x0), vi='Chi phí sản xuất \\(x\\) sản phẩm là \\(C(x)=%s\\,x^2+%dx+500\\) (nghìn đồng). Chi phí biên \\(C\'(%d)\\) bằng…' % (fr(a), b, x0),
       opts=pick_opts(r, fr(v), [fr(a * x0 * x0 + b * x0 + 500), fr(a * x0 + b), fr(2 * a * x0), fr(v + 500)]), ans=0,
       ee='\\(C\'(x)=%s x+%d\\); the marginal cost approximates the cost of making one more product.' % (fr(2 * a), b), ev='\\(C\'(x)=%s x+%d\\); chi phí biên xấp xỉ chi phí làm thêm sản phẩm tiếp theo.' % (fr(2 * a), b))
 

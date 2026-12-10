@@ -141,7 +141,7 @@ summary = [
  (r"\(f'(x_0)\) is the slope of the tangent line at \((x_0;f(x_0))\).", r"\(f'(x_0)\) là hệ số góc của tiếp tuyến tại \((x_0;f(x_0))\)."),
  (r"Tangent line: \(y=f'(x_0)(x-x_0)+f(x_0)\). Horizontal tangent: \(f'(x_0)=0\).", r"Tiếp tuyến: \(y=f'(x_0)(x-x_0)+f(x_0)\). Tiếp tuyến nằm ngang: \(f'(x_0)=0\)."),
  (r"\((x^n)'=nx^{n-1}\), \((c)'=0\), \((u+v)'=u'+v'\).", r"\((x^n)'=nx^{n-1}\), \((c)'=0\), \((u+v)'=u'+v'\)."),
- ('Key English phrases: use the definition; slope of the tangent line; equation of the tangent line; differentiable.', 'Cụm tiếng Anh cần nhớ: use the definition (dùng định nghĩa); slope of the tangent line (hệ số góc của tiếp tuyến); equation of the tangent line (phương trình tiếp tuyến); differentiable (có đạo hàm).'),
+ ('Key English phrases: use the definition; slope of the tangent line; equation of the tangent line; differentiable.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="use the definition">dùng định nghĩa</b>; <b class="mbl-term" tabindex="0" data-en="slope of the tangent line">hệ số góc của tiếp tuyến</b>; <b class="mbl-term" tabindex="0" data-en="equation of the tangent line">phương trình tiếp tuyến</b>; <b class="mbl-term" tabindex="0" data-en="differentiable">có đạo hàm</b>.'),
 ]
 checks = [
  ('I can compute a derivative from the definition.', 'Tôi tính được đạo hàm theo định nghĩa.'),

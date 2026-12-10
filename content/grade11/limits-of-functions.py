@@ -152,7 +152,7 @@ summary = [
  ('The limit exists when the left-hand and the right-hand limits are equal.', 'Giới hạn tồn tại khi giới hạn bên trái và bên phải bằng nhau.'),
  (r'For \(\dfrac00\): factor, cancel the common factor, substitute again.', r'Với dạng \(\dfrac00\): phân tích, rút gọn thừa số chung, rồi thay lại.'),
  (r'At infinity divide by the highest power of \(x\); equal degrees give the ratio of the leading coefficients.', r'Tại vô cực chia cho lũy thừa cao nhất của \(x\); bậc bằng nhau thì giới hạn là tỉ số hai hệ số cao nhất.'),
- ('Key English phrases: find the limit; left-hand and right-hand limits; the limit does not exist; asymptote.', 'Cụm tiếng Anh cần nhớ: find the limit (tìm giới hạn); left-hand and right-hand limits (giới hạn bên trái và bên phải); the limit does not exist (giới hạn không tồn tại); asymptote (tiệm cận).'),
+ ('Key English phrases: find the limit; left-hand and right-hand limits; the limit does not exist; asymptote.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="find the limit">tìm giới hạn</b>; <b class="mbl-term" tabindex="0" data-en="left-hand and right-hand limits">giới hạn bên trái và bên phải</b>; <b class="mbl-term" tabindex="0" data-en="the limit does not exist">giới hạn không tồn tại</b>; <b class="mbl-term" tabindex="0" data-en="asymptote">tiệm cận</b>.'),
 ]
 checks = [
  ('I can read a limit and one-sided limits from a graph.', 'Tôi đọc được giới hạn và giới hạn một bên từ đồ thị.'),

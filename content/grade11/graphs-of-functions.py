@@ -186,7 +186,7 @@ summary = [
  ('Domain: no zero denominators, no negative numbers under a square root, positive numbers inside a logarithm.', 'Tập xác định: mẫu khác 0, biểu thức dưới căn bậc hai không âm, biểu thức trong logarit dương.'),
  (r'Zeros: \(f(x)=0\). y-intercept: \(f(0)\). Increasing: the graph rises; decreasing: the graph falls.', r'Nghiệm: \(f(x)=0\). Giao điểm với \(Oy\): \(f(0)\). Đồng biến: đồ thị đi lên; nghịch biến: đồ thị đi xuống.'),
  ('A graph never crosses a vertical asymptote and is broken where a piecewise function jumps.', 'Đồ thị không bao giờ cắt tiệm cận đứng và bị đứt tại chỗ hàm từng đoạn nhảy.'),
- ('Key English phrases: state the domain; find the zeros; on which intervals is f increasing; find the range.', 'Cụm tiếng Anh cần nhớ: state the domain (nêu tập xác định); find the zeros (tìm nghiệm); on which intervals is f increasing (đồng biến trên những khoảng nào); find the range (tìm tập giá trị).'),
+ ('Key English phrases: state the domain; find the zeros; on which intervals is f increasing; find the range.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="state the domain">nêu tập xác định</b>; <b class="mbl-term" tabindex="0" data-en="find the zeros">tìm nghiệm</b>; <b class="mbl-term" tabindex="0" data-en="on which intervals is f increasing">đồng biến trên những khoảng nào</b>; <b class="mbl-term" tabindex="0" data-en="find the range">tìm tập giá trị</b>.'),
 ]
 checks = [
  ('I can find the domain of a function with a fraction or a square root.', 'Tôi tìm được tập xác định của hàm có phân thức hoặc căn bậc hai.'),

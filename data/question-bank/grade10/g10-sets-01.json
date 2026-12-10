@@ -708,8 +708,8 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "Which instruction means “Tìm hợp của \\(A\\) và \\(B\\)”?",
-   "en": "Which instruction means “Tìm hợp của \\(A\\) và \\(B\\)”?",
+   "form": "Which instruction asks for all elements that are in \\(A\\), in \\(B\\), or in both?",
+   "en": "Which instruction asks for all elements that are in \\(A\\), in \\(B\\), or in both?",
    "vi": "Câu lệnh nào có nghĩa “Tìm hợp của \\(A\\) và \\(B\\)”?",
    "options": [
     "\\(\\text{Find the intersection of }A\\text{ and }B.\\)",
@@ -721,7 +721,7 @@
    "explain_en": "Answer: d. Union = hợp; intersection = giao; difference = hiệu; complement = phần bù.",
    "explain_vi": "Đáp án d. union = hợp; intersection = giao; difference = hiệu; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
    "images": [],
-   "id": "b8fead8466c7",
+   "id": "05e78b655ebd",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1161,8 +1161,8 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "Which instruction means “Tìm hiệu \\(A\\setminus B\\)”?",
-   "en": "Which instruction means “Tìm hiệu \\(A\\setminus B\\)”?",
+   "form": "Which instruction asks for the elements of \\(A\\) that are not in \\(B\\)?",
+   "en": "Which instruction asks for the elements of \\(A\\) that are not in \\(B\\)?",
    "vi": "Câu lệnh nào có nghĩa “Tìm hiệu \\(A\\setminus B\\)”?",
    "options": [
     "\\(\\text{Find the union of }A\\text{ and }B.\\)",
@@ -1174,7 +1174,7 @@
    "explain_en": "Answer: c. Difference = hiệu; union = hợp; intersection = giao; complement = phần bù.",
    "explain_vi": "Đáp án c. difference = hiệu; union = hợp; intersection = giao; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
    "images": [],
-   "id": "e1ff0c158029",
+   "id": "96bfd76c5852",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1449,6 +1449,29 @@
    ]
   },
   {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which instruction means “Tìm hợp của \\(A\\) và \\(B\\)”?",
+   "en": "Which instruction means “Tìm hợp của \\(A\\) và \\(B\\)”?",
+   "vi": "Câu lệnh nào có nghĩa “Tìm hợp của \\(A\\) và \\(B\\)”?",
+   "options": [
+    "\\(\\text{Find the intersection of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the difference of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the complement of }A.\\)",
+    "\\(\\text{Find the union of }A\\text{ and }B.\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Union = hợp; intersection = giao; difference = hiệu; complement = phần bù.",
+   "explain_vi": "Đáp án d. union = hợp; intersection = giao; difference = hiệu; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
+   "images": [],
+   "id": "b8fead8466c7",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 3,
    "section": "C",
    "type": "short",
@@ -1465,6 +1488,29 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which instruction means “Tìm hiệu \\(A\\setminus B\\)”?",
+   "en": "Which instruction means “Tìm hiệu \\(A\\setminus B\\)”?",
+   "vi": "Câu lệnh nào có nghĩa “Tìm hiệu \\(A\\setminus B\\)”?",
+   "options": [
+    "\\(\\text{Find the union of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the intersection of }A\\text{ and }B.\\)",
+    "\\(\\text{Find the difference }A\\setminus B.\\)",
+    "\\(\\text{Find the complement of }A.\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Difference = hiệu; union = hợp; intersection = giao; complement = phần bù.",
+   "explain_vi": "Đáp án c. difference = hiệu; union = hợp; intersection = giao; complement = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complement\">phần bù</b>.",
+   "images": [],
+   "id": "e1ff0c158029",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   }
  ]
