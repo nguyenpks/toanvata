@@ -51,7 +51,7 @@ def b_omega(r, lv):
     data = [('A coin is tossed and a die is rolled', 'Gieo một đồng xu và một con xúc xắc', 12), ('Two dice are rolled', 'Gieo hai con xúc xắc', 36), ('Three coins are tossed', 'Gieo ba đồng xu', 8),
             ('A coin is tossed twice and a die is rolled once', 'Gieo một đồng xu hai lần và một con xúc xắc một lần', 24)][kind]
     return dict(en='%s. The number of elements of the sample space is…' % data[0], vi='%s. Số phần tử của không gian mẫu là…' % data[1],
-      opts=pick_opts(r, str(data[2]), [str(x) for x in (8, 12, 24, 36, 6, 18) if x != data[2]]), ans=0, ee='Rule of product: \\(n(\\Omega)=%d\\).' % data[2], ev='Quy tắc nhân: \\(n(\\Omega)=%d\\).' % data[2])
+      opts=pick_opts(r, str(data[2]), [str(x) for x in (8, 12, 24, 36, 6, 18) if x != data[2]]), ans=0, ee='Multiplication principle: \\(n(\\Omega)=%d\\).' % data[2], ev='Quy tắc nhân: \\(n(\\Omega)=%d\\).' % data[2])
 
 
 def b_div(r, lv):

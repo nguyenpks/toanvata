@@ -155,7 +155,7 @@ _sf = R4.dset(pr, R4.D4, (12041, 12042, 12043))
 pr = pr + [(('%s. Self-practice: Multiple Choice' % chr(ord('A') + len({t[0][0][0] for t in pr})), '%s. Tự luyện: trắc nghiệm' % chr(ord('A') + len({t[0][0][0] for t in pr}))), _sf[lv], [lv]) for lv in (1, 2, 3)]
 pr.sort(key=lambda t: t[2][0])
 
-build('g12-deriv-app-02', 'Sketching Graphs of Functions', 'Khảo sát và vẽ đồ thị hàm số', CAT1,
+build('g12-deriv-app-02', 'Analyzing and Graphing Functions', 'Khảo sát và vẽ đồ thị hàm số', CAT1,
   {'level': ('Intermediate', 'Trung bình'), 'time': ('about 60 minutes', 'khoảng 60 phút'), 'before': ('asymptotes, monotonicity, extrema', 'tiệm cận, tính đơn điệu, cực trị')},
   [('follow the standard steps to study and sketch a graph;', 'thực hiện đúng các bước khảo sát và vẽ đồ thị;'), ('use symmetry, asymptotes and the variation table;', 'dùng tính đối xứng, tiệm cận và [[bảng biến thiên]];'), ('sketch cubic, quartic and rational graphs;', 'vẽ đồ thị hàm bậc ba, trùng phương và phân thức;'), ('describe a graph in English.', 'mô tả đồ thị bằng tiếng Anh.')],
   [('<b>sketching a graph</b> – studying a function and drawing its graph.', '[[Khảo sát và vẽ đồ thị]] – nghiên cứu hàm số rồi vẽ đồ thị.'), ('<b>even function</b> – \\(f(-x)=f(x)\\).', '[[Hàm số chẵn]] – \\(f(-x)=f(x)\\).'), ('<b>odd function</b> – \\(f(-x)=-f(x)\\).', '[[Hàm số lẻ]] – \\(f(-x)=-f(x)\\).'),
@@ -166,7 +166,7 @@ build('g12-deriv-app-02', 'Sketching Graphs of Functions', 'Khảo sát và vẽ
   [('Follow the six steps: domain, derivative, limits, variation table, intercepts, drawing.', 'Sáu bước: tập xác định, đạo hàm, giới hạn, bảng biến thiên, giao điểm, vẽ.'), ('Even functions are symmetric about the y-axis; odd ones about the origin.', 'Hàm chẵn đối xứng qua trục tung; hàm lẻ đối xứng qua gốc tọa độ.'), ('For \\(\\dfrac{ax+b}{cx+d}\\), the asymptotes cross at the center of symmetry.', 'Với \\(\\dfrac{ax+b}{cx+d}\\), hai tiệm cận cắt nhau tại tâm đối xứng.')],
   [('I can follow the steps to sketch a graph.', 'Em thực hiện được các bước khảo sát và vẽ đồ thị.'), ('I can use symmetry and asymptotes.', 'Em dùng được tính đối xứng và tiệm cận.'), ('I can read a graph and describe it.', 'Em đọc và mô tả được đồ thị.'), STD_SUMMARY_CHECK_EN()],
   'lessons/grade12/derivative-applications/sketching-graphs.html',
-  ENTRY('g12-deriv-app-02', 'Sketching Graphs of Functions', 'Study a function and sketch its graph step by step.', 'Intermediate', 60, ['g12-deriv-app-01'], 'lessons/grade12/derivative-applications/sketching-graphs.html', ['graph', 'sketching', 'symmetry', 'asymptote'], order=20))
+  ENTRY('g12-deriv-app-02', 'Analyzing and Graphing Functions', 'Study a function and sketch its graph step by step.', 'Intermediate', 60, ['g12-deriv-app-01'], 'lessons/grade12/derivative-applications/sketching-graphs.html', ['graph', 'sketching', 'symmetry', 'asymptote'], order=20))
 
 # ========================= g12-antider-01 =========================
 review = T('Differentiating and finding an <b>antiderivative</b> are reverse operations. Recall: \\((x^n)\'=nx^{n-1}\\), \\((e^x)\'=e^x\\), \\((\\sin x)\'=\\cos x\\), \\((\\cos x)\'=-\\sin x\\), \\((\\ln|x|)\'=\\dfrac1x\\).', 'Lấy [[đạo hàm]] và tìm [[nguyên hàm]] là hai phép toán ngược nhau. Nhắc lại: \\((x^n)\'=nx^{n-1}\\), \\((e^x)\'=e^x\\), \\((\\sin x)\'=\\cos x\\), \\((\\cos x)\'=-\\sin x\\), \\((\\ln|x|)\'=\\dfrac1x\\).')

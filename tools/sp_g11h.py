@@ -205,7 +205,7 @@ RIGHT = [('ABCD là hình chữ nhật', 'ABCD is a rectangle', '\\widehat{SBC}'
 def a_three(r, lv):
     h = r.randint(2, 9); vi, en, ok, bad = r.choice(RIGHT)
     return dict(en='\\(S.ABCD\\): %s, \\(SA\\perp(ABCD)\\), \\(SA=%d\\). Which angle is a right angle?' % (en, h), vi='Hình chóp \\(S.ABCD\\) có %s, \\(SA\\perp(ABCD)\\), \\(SA=%d\\). Góc nào là góc vuông?' % (vi, h),
-      opts=pick_opts(r, ok, bad), ans=0, ee='Three perpendiculars theorem: if the projection of the slant line is perpendicular to the base edge, then the slant line is also perpendicular to that edge.', ev='Định lí ba đường vuông góc: hình chiếu của đường xiên vuông góc với cạnh đáy thì đường xiên cũng vuông góc với cạnh đó.')
+      opts=pick_opts(r, ok, bad), ans=0, ee='Theorem of the three perpendiculars: if the projection of the slant line is perpendicular to the base edge, then the slant line is also perpendicular to that edge.', ev='Định lí ba đường vuông góc: hình chiếu của đường xiên vuông góc với cạnh đáy thì đường xiên cũng vuông góc với cạnh đó.')
 
 
 M24S11 = [a_sb, a_sc, a_tan, a_proj, a_cube, a_reg, a_ladder, a_three]

@@ -252,7 +252,7 @@ checks = [
 import sp_g12r2 as R4
 _SP = R4.dset(practice, R4.D3, (12031, 12032, 12033))
 _L = chr(ord(practice[-1][0][0][0]) + 1)
-lesson(id=LID, title_en='Asymptotes of Graphs', title_vi='Đường tiệm cận của đồ thị hàm số', topic=(CAT, 'Ứng dụng đạo hàm'),
+lesson(id=LID, title_en='Asymptotes of Function Graphs', title_vi='Đường tiệm cận của đồ thị hàm số', topic=(CAT, 'Ứng dụng đạo hàm'),
        catalog_title_vi='Đường tiệm cận của đồ thị hàm số', description_vi='Bài 3 – Tìm tiệm cận đứng, tiệm cận ngang và tiệm cận xiên bằng giới hạn; phân biệt tiệm cận với điểm hổng.',
        tags_vi=['tiệm cận đứng', 'tiệm cận ngang', 'tiệm cận xiên', 'giới hạn', 'hàm phân thức'],
        folder='derivative-applications', file='asymptotes-of-graphs',

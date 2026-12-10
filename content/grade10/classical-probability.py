@@ -96,10 +96,10 @@ XP = [dict(xd=('Use the 36-cell table: 6 outcomes have equal numbers, so \\(P=\\
            xo=('Choose 2 of 10 without order: \\(n(\\Omega)=C_{10}^2=45\\).', 'Chọn 2 trong 10 không kể thứ tự: \\(n(\\Omega)=C_{10}^2=45\\).'),
            xl=('Choose 4 of the 5 winning numbers and 1 of the other 30: \\(C_5^4\\cdot C_{30}^1=5\\cdot30=150\\).', 'Chọn 4 trong 5 số trúng và 1 trong 30 số còn lại: \\(C_5^4\\cdot C_{30}^1=5\\cdot30=150\\).')),
       dict(xd=('Use the 36-cell table: 18 outcomes have an odd sum, so \\(P=\\dfrac{18}{36}=\\dfrac12\\ne\\dfrac13\\).', 'Dùng bảng 36 ô: có 18 kết quả tổng lẻ nên \\(P=\\dfrac{18}{36}=\\dfrac12\\ne\\dfrac13\\).'),
-           xo=('Rule of product: \\(n(\\Omega)=2^3\\cdot6=48\\).', 'Quy tắc nhân: \\(n(\\Omega)=2^3\\cdot6=48\\).'),
+           xo=('Multiplication principle: \\(n(\\Omega)=2^3\\cdot6=48\\).', 'Quy tắc nhân: \\(n(\\Omega)=2^3\\cdot6=48\\).'),
            xl=('Choose 5 of the 6 winning numbers and 1 of the other 39: \\(C_6^5\\cdot C_{39}^1=6\\cdot39=234\\).', 'Chọn 5 trong 6 số trúng và 1 trong 39 số còn lại: \\(C_6^5\\cdot C_{39}^1=6\\cdot39=234\\).')),
       dict(xd=('Complement "no six": \\(P=1-\\left(\\dfrac56\\right)^2=\\dfrac{11}{36}\\).', 'Biến cố đối "không có mặt 6": \\(P=1-\\left(\\dfrac56\\right)^2=\\dfrac{11}{36}\\).'),
-           xo=('Rule of product: \\(n(\\Omega)=6^3=216\\).', 'Quy tắc nhân: \\(n(\\Omega)=6^3=216\\).'),
+           xo=('Multiplication principle: \\(n(\\Omega)=6^3=216\\).', 'Quy tắc nhân: \\(n(\\Omega)=6^3=216\\).'),
            xl=('Choose 3 of the 5 winning numbers and 2 of the other 30: \\(C_5^3\\cdot C_{30}^2=10\\cdot435=4350\\).', 'Chọn 3 trong 5 số trúng và 2 trong 30 số còn lại: \\(C_5^3\\cdot C_{30}^2=10\\cdot435=4350\\).'))]
 for _p, _x in zip(PP, XP): _p.update(_x)
 practice = three(lvl, PP)
@@ -111,7 +111,7 @@ mistakes = [('<b>Using outcomes that are not equally likely.</b> Sums of two dic
 summary = [('\\(\\Omega\\): all outcomes; event \\(A\\subset\\Omega\\); \\(\\overline A=\\Omega\\setminus A\\).', '\\(\\Omega\\): mọi kết quả; biến cố \\(A\\subset\\Omega\\); \\(\\overline A=\\Omega\\setminus A\\).'), ('\\(P(A)=\\dfrac{n(A)}{n(\\Omega)}\\) (equally likely outcomes).', '\\(P(A)=\\dfrac{n(A)}{n(\\Omega)}\\) (các kết quả đồng khả năng).'),
            ('\\(0\\le P(A)\\le1\\); \\(P(\\overline A)=1-P(A)\\).', '\\(0\\le P(A)\\le1\\); \\(P(\\overline A)=1-P(A)\\).'), ('Key words: experiment, sample space, event, complement, probability.', 'Từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="experiment">phép thử</b>; <b class="mbl-term" tabindex="0" data-en="sample space">không gian mẫu</b>; <b class="mbl-term" tabindex="0" data-en="event">biến cố</b>; <b class="mbl-term" tabindex="0" data-en="complement">phần bù</b>; <b class="mbl-term" tabindex="0" data-en="probability">xác suất</b>.')]
 checks = [('I can describe a sample space.', 'Em mô tả được không gian mẫu.'), ('I can compute classical probabilities.', 'Em tính được xác suất theo định nghĩa cổ điển.'), ('I can use the complement.', 'Em dùng được biến cố đối.'), ('I can explain lottery chances.', 'Em giải thích được cơ hội trúng xổ số.')]
-LL('g10-prob-01', 'Events and Classical Probability', CV, ('Classical Probability', 'Xác suất theo định nghĩa cổ điển'), 'probability', 'classical-probability', 260, 'Intermediate', 70, ('counting, combinations', 'quy tắc đếm, tổ hợp'),
+LL('g10-prob-01', 'Events and the Classical Definition of Probability', CV, ('Classical Probability', 'Xác suất theo định nghĩa cổ điển'), 'probability', 'classical-probability', 260, 'Intermediate', 70, ('counting, combinations', 'quy tắc đếm, tổ hợp'),
    'Random experiments, sample spaces, events, complements; classical definition of probability; dice, cards, lotteries.', 'Bài 26 – Phép thử, không gian mẫu, biến cố, biến cố đối; định nghĩa cổ điển của xác suất; xúc xắc, thẻ, xổ số.',
    ['sample space', 'event', 'probability'], ['không gian mẫu', 'biến cố', 'xác suất'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g10-comb-02'])

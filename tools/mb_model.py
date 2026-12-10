@@ -57,8 +57,27 @@ def _r_intro(sec, c, grade, n):
     return s
 
 
+_GUIDE = {}
+def guide_vocab(lid):
+    """Chuẩn hoá thuật ngữ theo Tài liệu hướng dẫn dạy học môn Toán bằng tiếng Anh (Bộ GD&ĐT, lớp 10–12), 10/12/2026.
+    data/guide-vocab.json: rename = {thuật ngữ Việt (chữ thường): từ Anh theo tài liệu}; add = [[Anh, Việt], ...] các từ khoá
+    của tài liệu mà bài chưa có. Muốn bỏ/sửa một từ: sửa tệp json đó rồi dựng lại bài."""
+    if not _GUIDE:
+        p = os.path.join(ROOT, 'data', 'guide-vocab.json')
+        _GUIDE['d'] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    return _GUIDE['d'].get(lid) or {}
+
+
 def _r_vocab(sec, c, grade, n):
-    return UL([VOC(*v) for v in c['vocab']])
+    g = guide_vocab(c.get('id'))
+    ren, rows = g.get('rename') or {}, []
+    for en, vi in c['vocab']:
+        m = re.search(r'\[\[([^\]|]+)(?:\|[^\]]*)?\]\]', vi)
+        if m and m.group(1).lower() in ren:
+            en = re.sub(r'<b>.*?</b>', lambda _: '<b>%s</b>' % ren[m.group(1).lower()], en, count=1)
+        rows.append(VOC(en, vi))
+    rows += [VOC('<b>%s</b>' % en, '[[%s]]' % (vi[:1].upper() + vi[1:])) for en, vi in g.get('add') or []]
+    return UL(rows)
 
 
 def _r_phrases(sec, c, grade, n):

@@ -1,0 +1,594 @@
+{
+ "lesson": "g12-mono-02",
+ "grade": 12,
+ "no": null,
+ "title": "Cực trị của hàm số",
+ "path": "lessons/grade12/monotonicity-extrema/local-extrema.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=-x^#+#x\\) have a local maximum?",
+   "en": "At which \\(x\\) does \\(f(x)=-x^3+3x\\) have a local maximum?",
+   "vi": "Hàm số \\(f(x)=-x^3+3x\\) đạt cực đại tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=-1\\)",
+    "\\(x=0\\)",
+    "\\(x=1\\)",
+    "\\(x=3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(f'(x)=-3x^2+3=0\\) at \\(x=\\pm1\\), and \\(f''(1)=-6<0\\).",
+   "explain_vi": "Đáp án c. \\(f'(x)=-3x^2+3=0\\) tại \\(x=\\pm1\\), và \\(f''(1)=-6<0\\).",
+   "images": [],
+   "id": "0af2ee73e5fc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=x^#-#x+#\\) have a local minimum?",
+   "en": "At which \\(x\\) does \\(f(x)=x^2-4x+1\\) have a local minimum?",
+   "vi": "Hàm số \\(f(x)=x^2-4x+1\\) đạt cực tiểu tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=-2\\)",
+    "\\(x=2\\)",
+    "\\(x=4\\)",
+    "\\(x=1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(f'(x)=2x-4=0\\) at \\(x=2\\) and \\(f''=2>0\\).",
+   "explain_vi": "Đáp án b. \\(f'(x)=2x-4=0\\) tại \\(x=2\\) và \\(f''=2>0\\).",
+   "images": [],
+   "id": "57ac7c569659",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Let \\(f'(x)=x(x-#)^#(x+#)\\). How many extreme points does \\(f\\) have?",
+   "en": "Let \\(f'(x)=x(x-1)^2(x+2)\\). How many extreme points does \\(f\\) have?",
+   "vi": "Cho \\(f'(x)=x(x-1)^2(x+2)\\). Hàm số \\(f\\) có bao nhiêu điểm cực trị?",
+   "options": [
+    "\\(1\\)",
+    "\\(2\\)",
+    "\\(3\\)",
+    "\\(4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(f'\\) changes sign at \\(x=0\\) and \\(x=-2\\), but not at \\(x=1\\) because \\((x-1)^2\\ge0\\).",
+   "explain_vi": "Đáp án b. \\(f'\\) đổi dấu tại \\(x=0\\) và \\(x=-2\\), nhưng không đổi dấu tại \\(x=1\\) vì \\((x-1)^2\\ge0\\).",
+   "images": [],
+   "id": "464a6a276eec",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=x^#\\) has a local minimum at \\(x=#\\) even though \\(f''(#)=#\\).",
+   "en": "True or false: \\(f(x)=x^4\\) has a local minimum at \\(x=0\\) even though \\(f''(0)=0\\).",
+   "vi": "Đúng hay sai: \\(f(x)=x^4\\) đạt cực tiểu tại \\(x=0\\) dù \\(f''(0)=0\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f'(x)=4x^3\\) changes from negative to positive at 0. The second derivative test simply fails here.",
+   "explain_vi": "Đúng. \\(f'(x)=4x^3\\) đổi dấu từ âm sang dương tại 0. Điều kiện đủ thứ hai không kết luận được ở đây.",
+   "images": [],
+   "id": "d8c8832aaa2a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=|x|\\) has a local minimum at \\(x=#\\), although \\(f'(#)\\) does not exist.",
+   "en": "True or false: \\(f(x)=|x|\\) has a local minimum at \\(x=0\\), although \\(f'(0)\\) does not exist.",
+   "vi": "Đúng hay sai: \\(f(x)=|x|\\) đạt cực tiểu tại \\(x=0\\) dù không tồn tại \\(f'(0)\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f(x)\\ge0=f(0)\\) near 0, and \\(f'\\) changes from \\(-1\\) to \\(1\\).",
+   "explain_vi": "Đúng. \\(f(x)\\ge0=f(0)\\) gần 0, và \\(f'\\) đổi từ \\(-1\\) sang \\(1\\).",
+   "images": [],
+   "id": "1ff5760857d5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: if \\(f'(x_#)=#\\), then \\(x_#\\) is an extreme point.",
+   "en": "True or false: if \\(f'(x_0)=0\\), then \\(x_0\\) is an extreme point.",
+   "vi": "Đúng hay sai: nếu \\(f'(x_0)=0\\) thì \\(x_0\\) là điểm cực trị.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. For \\(f(x)=x^3\\), \\(f'(0)=0\\) but there is no extremum.",
+   "explain_vi": "Sai. Với \\(f(x)=x^3\\), \\(f'(0)=0\\) nhưng không có cực trị.",
+   "images": [],
+   "id": "e3c2810314d0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the largest integer \\(m\\) such that \\(f(x)=x^#-#x^#+mx\\) has two extreme points.",
+   "en": "Find the largest integer \\(m\\) such that \\(f(x)=x^3-3x^2+mx\\) has two extreme points.",
+   "vi": "Tìm số nguyên \\(m\\) lớn nhất để \\(f(x)=x^3-3x^2+mx\\) có hai điểm cực trị.",
+   "options": [],
+   "answer": "2",
+   "explain_en": "Answer: 2. We need \\(m<3\\).",
+   "explain_vi": "Đáp án: 2. Cần \\(m<3\\).",
+   "images": [],
+   "id": "18c32a9b6fbe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=x+\\dfrac#x\\) for \\(x>#\\).",
+   "en": "Find the local minimum value of \\(f(x)=x+\\dfrac4x\\) for \\(x>0\\).",
+   "vi": "Tìm giá trị cực tiểu của \\(f(x)=x+\\dfrac4x\\) với \\(x>0\\).",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. \\(f'(x)=1-\\dfrac4{x^2}=0\\) at \\(x=2\\), \\(f''(2)=1>0\\), and \\(f(2)=2+2=4\\).",
+   "explain_vi": "Đáp án: 4. \\(f'(x)=1-\\dfrac4{x^2}=0\\) tại \\(x=2\\), \\(f''(2)=1>0\\) và \\(f(2)=2+2=4\\).",
+   "images": [],
+   "id": "0260f714438a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=x^#-#x\\).",
+   "en": "Find the local minimum value of \\(f(x)=x^3-3x\\).",
+   "vi": "Tìm giá trị cực tiểu của hàm số \\(f(x)=x^3-3x\\).",
+   "options": [],
+   "answer": "-2",
+   "explain_en": "Answer: \\(-2\\). The local minimum is at \\(x=1\\): \\(f(1)=1-3=-2\\).",
+   "explain_vi": "Đáp án: \\(-2\\). Cực tiểu tại \\(x=1\\): \\(f(1)=1-3=-2\\).",
+   "images": [],
+   "id": "4b6fc638beba",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "How many extreme points does \\(f(x)=x^#-#x^#\\) have?",
+   "en": "How many extreme points does \\(f(x)=x^4-2x^2\\) have?",
+   "vi": "Hàm số \\(f(x)=x^4-2x^2\\) có bao nhiêu điểm cực trị?",
+   "options": [],
+   "answer": "3",
+   "explain_en": "Answer: 3 (two minima and one maximum).",
+   "explain_vi": "Đáp án: 3 (hai cực tiểu và một cực đại).",
+   "images": [],
+   "id": "310e0f2cbff9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=-x^#+#x\\) have a local maximum?",
+   "en": "At which \\(x\\) does \\(f(x)=-x^3+12x\\) have a local maximum?",
+   "vi": "Hàm số \\(f(x)=-x^3+12x\\) đạt cực đại tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=2\\)",
+    "\\(x=-2\\)",
+    "\\(x=0\\)",
+    "\\(x=12\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(f′(x)=-3x^2+12=0\\) at \\(x=\\pm2\\), and \\(f″(2)=-12<0\\).",
+   "explain_vi": "Đáp án a. \\(f′(x)=-3x^2+12=0\\) tại \\(x=\\pm2\\), và \\(f″(2)=-12<0\\).",
+   "images": [],
+   "id": "70436a2d8b53",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=x^#-#x+#\\) have a local minimum?",
+   "en": "At which \\(x\\) does \\(f(x)=x^2-6x+2\\) have a local minimum?",
+   "vi": "Hàm số \\(f(x)=x^2-6x+2\\) đạt cực tiểu tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=6\\)",
+    "\\(x=-3\\)",
+    "\\(x=2\\)",
+    "\\(x=3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(f′(x)=2x-6=0\\) at \\(x=3\\) and \\(f″=2>0\\).",
+   "explain_vi": "Đáp án d. \\(f′(x)=2x-6=0\\) tại \\(x=3\\) và \\(f″=2>0\\).",
+   "images": [],
+   "id": "47a10e0a09c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Let \\(f′(x)=x^#(x-#)(x+#)(x-#)\\). How many extreme points does \\(f\\) have?",
+   "en": "Let \\(f′(x)=x^2(x-1)(x+2)(x-3)\\). How many extreme points does \\(f\\) have?",
+   "vi": "Cho \\(f′(x)=x^2(x-1)(x+2)(x-3)\\). Hàm số \\(f\\) có bao nhiêu điểm cực trị?",
+   "options": [
+    "\\(1\\)",
+    "\\(2\\)",
+    "\\(3\\)",
+    "\\(4\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(f′\\) changes sign at \\(x=1\\), \\(x=-2\\) and \\(x=3\\), but not at \\(x=0\\) because \\(x^2\\ge0\\).",
+   "explain_vi": "Đáp án c. \\(f′\\) đổi dấu tại \\(x=1\\), \\(x=-2\\) và \\(x=3\\), nhưng không đổi dấu tại \\(x=0\\) vì \\(x^2\\ge0\\).",
+   "images": [],
+   "id": "fdbebabdf7bb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=-x^#\\) has a local maximum at \\(x=#\\) even though \\(f″(#)=#\\).",
+   "en": "True or false: \\(f(x)=-x^4\\) has a local maximum at \\(x=0\\) even though \\(f″(0)=0\\).",
+   "vi": "Đúng hay sai: \\(f(x)=-x^4\\) đạt cực đại tại \\(x=0\\) dù \\(f″(0)=0\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f′(x)=-4x^3\\) changes from positive to negative at 0. The second derivative test simply fails here.",
+   "explain_vi": "Đúng. \\(f′(x)=-4x^3\\) đổi dấu từ dương sang âm tại 0. Điều kiện đủ thứ hai không kết luận được ở đây.",
+   "images": [],
+   "id": "0dc01f398293",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=|x-#|\\) has a local minimum at \\(x=#\\), although \\(f′(#)\\) does not exist.",
+   "en": "True or false: \\(f(x)=|x-1|\\) has a local minimum at \\(x=1\\), although \\(f′(1)\\) does not exist.",
+   "vi": "Đúng hay sai: \\(f(x)=|x-1|\\) đạt cực tiểu tại \\(x=1\\) dù không tồn tại \\(f′(1)\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f(x)\\ge0=f(1)\\) near 1, and \\(f′\\) changes from \\(-1\\) to \\(1\\).",
+   "explain_vi": "Đúng. \\(f(x)\\ge0=f(1)\\) gần 1, và \\(f′\\) đổi từ \\(-1\\) sang \\(1\\).",
+   "images": [],
+   "id": "c6991fcad06f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: if \\(f′(x_#)=#\\) and \\(f″(x_#)=#\\), then \\(x_#\\) is never an extreme point.",
+   "en": "True or false: if \\(f′(x_0)=0\\) and \\(f″(x_0)=0\\), then \\(x_0\\) is never an extreme point.",
+   "vi": "Đúng hay sai: nếu \\(f′(x_0)=0\\) và \\(f″(x_0)=0\\) thì \\(x_0\\) không bao giờ là điểm cực trị.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. For \\(f(x)=x^4\\), \\(f′(0)=f″(0)=0\\) but \\(x=0\\) is a local minimum.",
+   "explain_vi": "Sai. Với \\(f(x)=x^4\\), \\(f′(0)=f″(0)=0\\) nhưng \\(x=0\\) là điểm cực tiểu.",
+   "images": [],
+   "id": "3c99d554b6e5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the largest integer \\(m\\) such that \\(f(x)=x^#-#x^#+mx\\) has two extreme points.",
+   "en": "Find the largest integer \\(m\\) such that \\(f(x)=x^3-6x^2+mx\\) has two extreme points.",
+   "vi": "Tìm số nguyên \\(m\\) lớn nhất để \\(f(x)=x^3-6x^2+mx\\) có hai điểm cực trị.",
+   "options": [],
+   "answer": "11",
+   "explain_en": "Answer: 11. \\(f′(x)=3x^2-12x+m\\). We need \\(\\Delta′=36-3m>0\\), so \\(m<12\\).",
+   "explain_vi": "Đáp án: 11. \\(f′(x)=3x^2-12x+m\\). Cần \\(\\Delta′=36-3m>0\\) nên \\(m<12\\).",
+   "images": [],
+   "id": "fded6d2eb17a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=#x+\\dfrac#x\\) for \\(x>#\\).",
+   "en": "Find the local minimum value of \\(f(x)=2x+\\dfrac8x\\) for \\(x>0\\).",
+   "vi": "Tìm giá trị cực tiểu của \\(f(x)=2x+\\dfrac8x\\) với \\(x>0\\).",
+   "options": [],
+   "answer": "8",
+   "explain_en": "Answer: 8. \\(f′(x)=2-\\dfrac8{x^2}=0\\) at \\(x=2\\), \\(f″(2)=2>0\\), and \\(f(2)=4+4=8\\).",
+   "explain_vi": "Đáp án: 8. \\(f′(x)=2-\\dfrac8{x^2}=0\\) tại \\(x=2\\), \\(f″(2)=2>0\\) và \\(f(2)=4+4=8\\).",
+   "images": [],
+   "id": "53885f07bd12",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=x^#-#x\\).",
+   "en": "Find the local minimum value of \\(f(x)=x^3-12x\\).",
+   "vi": "Tìm giá trị cực tiểu của hàm số \\(f(x)=x^3-12x\\).",
+   "options": [],
+   "answer": "-16",
+   "explain_en": "Answer: \\(-16\\). The local minimum is at \\(x=2\\): \\(f(2)=8-24=-16\\).",
+   "explain_vi": "Đáp án: \\(-16\\). Cực tiểu tại \\(x=2\\): \\(f(2)=8-24=-16\\).",
+   "images": [],
+   "id": "e5e03598ebb5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "How many extreme points does \\(f(x)=x^#+#x^#\\) have?",
+   "en": "How many extreme points does \\(f(x)=x^4+4x^2\\) have?",
+   "vi": "Hàm số \\(f(x)=x^4+4x^2\\) có bao nhiêu điểm cực trị?",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Answer: 1. \\(f′(x)=4x^3+8x=4x(x^2+2)\\) is zero only at \\(x=0\\), and \\(f′\\) changes from negative to positive there.",
+   "explain_vi": "Đáp án: 1. \\(f′(x)=4x^3+8x=4x(x^2+2)\\) chỉ bằng 0 tại \\(x=0\\), và \\(f′\\) đổi dấu từ âm sang dương tại đó.",
+   "images": [],
+   "id": "33e0c59a8a8c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=x^#+#x-#\\) have a local minimum?",
+   "en": "At which \\(x\\) does \\(f(x)=x^2+2x-5\\) have a local minimum?",
+   "vi": "Hàm số \\(f(x)=x^2+2x-5\\) đạt cực tiểu tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=1\\)",
+    "\\(x=-2\\)",
+    "\\(x=-1\\)",
+    "\\(x=2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(f′(x)=2x+2=0\\) at \\(x=-1\\) and \\(f″=2>0\\).",
+   "explain_vi": "Đáp án c. \\(f′(x)=2x+2=0\\) tại \\(x=-1\\) và \\(f″=2>0\\).",
+   "images": [],
+   "id": "f6d975b21462",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "At which \\(x\\) does \\(f(x)=x^#-#x\\) have a local maximum?",
+   "en": "At which \\(x\\) does \\(f(x)=x^3-12x\\) have a local maximum?",
+   "vi": "Hàm số \\(f(x)=x^3-12x\\) đạt cực đại tại \\(x\\) bằng bao nhiêu?",
+   "options": [
+    "\\(x=2\\)",
+    "\\(x=-2\\)",
+    "\\(x=0\\)",
+    "\\(x=4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(f′(x)=3x^2-12=0\\) at \\(x=\\pm2\\), and \\(f″(-2)=-12<0\\).",
+   "explain_vi": "Đáp án b. \\(f′(x)=3x^2-12=0\\) tại \\(x=\\pm2\\), và \\(f″(-2)=-12<0\\).",
+   "images": [],
+   "id": "c1492ccf4455",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Let \\(f′(x)=(x-#)(x+#)^#(x-#)^#\\). How many extreme points does \\(f\\) have?",
+   "en": "Let \\(f′(x)=(x-5)(x+1)^2(x-2)^2\\). How many extreme points does \\(f\\) have?",
+   "vi": "Cho \\(f′(x)=(x-5)(x+1)^2(x-2)^2\\). Hàm số \\(f\\) có bao nhiêu điểm cực trị?",
+   "options": [
+    "\\(1\\)",
+    "\\(2\\)",
+    "\\(3\\)",
+    "\\(4\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(f′\\) changes sign only at \\(x=5\\); at \\(x=-1\\) and \\(x=2\\) the squared factors do not change sign.",
+   "explain_vi": "Đáp án a. \\(f′\\) chỉ đổi dấu tại \\(x=5\\); tại \\(x=-1\\) và \\(x=2\\) các thừa số bình phương không đổi dấu.",
+   "images": [],
+   "id": "87bbe079a83d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=(x-#)^#\\) has a local minimum at \\(x=#\\) even though \\(f″(#)=#\\).",
+   "en": "True or false: \\(f(x)=(x-1)^4\\) has a local minimum at \\(x=1\\) even though \\(f″(1)=0\\).",
+   "vi": "Đúng hay sai: \\(f(x)=(x-1)^4\\) đạt cực tiểu tại \\(x=1\\) dù \\(f″(1)=0\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f′(x)=4(x-1)^3\\) changes from negative to positive at 1. The second derivative test fails here.",
+   "explain_vi": "Đúng. \\(f′(x)=4(x-1)^3\\) đổi dấu từ âm sang dương tại 1. Điều kiện đủ thứ hai không kết luận được ở đây.",
+   "images": [],
+   "id": "3862af64ee05",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=x^#+#\\) has a local minimum at \\(x=#\\) because \\(f′(#)=#\\).",
+   "en": "True or false: \\(f(x)=x^3+1\\) has a local minimum at \\(x=0\\) because \\(f′(0)=0\\).",
+   "vi": "Đúng hay sai: \\(f(x)=x^3+1\\) đạt cực tiểu tại \\(x=0\\) vì \\(f′(0)=0\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(f′(x)=3x^2\\ge0\\) does not change sign at 0, so there is no extremum.",
+   "explain_vi": "Sai. \\(f′(x)=3x^2\\ge0\\) không đổi dấu tại 0 nên không có cực trị.",
+   "images": [],
+   "id": "c27b1c6b95ad",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "True or false: \\(f(x)=|x|+#\\) has a local minimum at \\(x=#\\), although \\(f′(#)\\) does not exist.",
+   "en": "True or false: \\(f(x)=|x|+3\\) has a local minimum at \\(x=0\\), although \\(f′(0)\\) does not exist.",
+   "vi": "Đúng hay sai: \\(f(x)=|x|+3\\) đạt cực tiểu tại \\(x=0\\) dù không tồn tại \\(f′(0)\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f(x)\\ge3=f(0)\\) near 0, and \\(f′\\) changes from \\(-1\\) to \\(1\\).",
+   "explain_vi": "Đúng. \\(f(x)\\ge3=f(0)\\) gần 0, và \\(f′\\) đổi từ \\(-1\\) sang \\(1\\).",
+   "images": [],
+   "id": "9a48247f1804",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the largest integer \\(m\\) such that \\(f(x)=x^#+x^#+mx\\) has two extreme points.",
+   "en": "Find the largest integer \\(m\\) such that \\(f(x)=x^3+x^2+mx\\) has two extreme points.",
+   "vi": "Tìm số nguyên \\(m\\) lớn nhất để \\(f(x)=x^3+x^2+mx\\) có hai điểm cực trị.",
+   "options": [],
+   "answer": "0",
+   "explain_en": "Answer: 0. \\(f′(x)=3x^2+2x+m\\). We need \\(\\Delta′=1-3m>0\\), so \\(m<\\dfrac13\\) and the largest integer is 0.",
+   "explain_vi": "Đáp án: 0. \\(f′(x)=3x^2+2x+m\\). Cần \\(\\Delta′=1-3m>0\\) nên \\(m<\\dfrac13\\), số nguyên lớn nhất là 0.",
+   "images": [],
+   "id": "94b1b5517ac0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=x+\\dfrac{#}{x}\\) for \\(x>#\\).",
+   "en": "Find the local minimum value of \\(f(x)=x+\\dfrac{25}{x}\\) for \\(x>0\\).",
+   "vi": "Tìm giá trị cực tiểu của \\(f(x)=x+\\dfrac{25}{x}\\) với \\(x>0\\).",
+   "options": [],
+   "answer": "10",
+   "explain_en": "Answer: 10. \\(f′(x)=1-\\dfrac{25}{x^2}=0\\) at \\(x=5\\), \\(f″(5)>0\\), and \\(f(5)=5+5=10\\).",
+   "explain_vi": "Đáp án: 10. \\(f′(x)=1-\\dfrac{25}{x^2}=0\\) tại \\(x=5\\), \\(f″(5)>0\\) và \\(f(5)=5+5=10\\).",
+   "images": [],
+   "id": "5bd59d3077b2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the local minimum value of \\(f(x)=x^#-#x^#\\).",
+   "en": "Find the local minimum value of \\(f(x)=x^3-3x^2\\).",
+   "vi": "Tìm giá trị cực tiểu của hàm số \\(f(x)=x^3-3x^2\\).",
+   "options": [],
+   "answer": "-4",
+   "explain_en": "Answer: \\(-4\\). \\(f′(x)=3x(x-2)\\), \\(f″(2)=6>0\\), so the local minimum is \\(f(2)=8-12=-4\\).",
+   "explain_vi": "Đáp án: \\(-4\\). \\(f′(x)=3x(x-2)\\), \\(f″(2)=6>0\\) nên giá trị cực tiểu là \\(f(2)=8-12=-4\\).",
+   "images": [],
+   "id": "d4826ae8ad2f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "How many extreme points does \\(f(x)=x^#-#x\\) have?",
+   "en": "How many extreme points does \\(f(x)=x^3-3x\\) have?",
+   "vi": "Hàm số \\(f(x)=x^3-3x\\) có bao nhiêu điểm cực trị?",
+   "options": [],
+   "answer": "2",
+   "explain_en": "Answer: 2. \\(f′(x)=3x^2-3=3(x-1)(x+1)\\) changes sign at \\(x=1\\) and \\(x=-1\\).",
+   "explain_vi": "Đáp án: 2. \\(f′(x)=3x^2-3=3(x-1)(x+1)\\) đổi dấu tại \\(x=1\\) và \\(x=-1\\).",
+   "images": [],
+   "id": "f7efea9bbbed",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

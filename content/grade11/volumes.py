@@ -86,7 +86,7 @@ summary = [('Pyramid \\(V=\\frac13Bh\\); frustum \\(V=\\frac h3(S+S\'+\\sqrt{SS\
            ('Ratios: \\(\\dfrac{V_{S.MNP}}{V_{S.ABC}}=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SP}{SC}\\).', 'Tỉ số: \\(\\dfrac{V_{S.MNP}}{V_{S.ABC}}=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SP}{SC}\\).'), ('Key words: volume, base area, height, frustum, capacity.', 'Từ cần nhớ: volume, base area, height, frustum, capacity.')]
 checks = [('I can compute volumes of pyramids and prisms.', 'Em tính được thể tích khối chóp, khối lăng trụ.'), ('I can find the height from angles or distances.', 'Em tìm được chiều cao từ góc hoặc khoảng cách.'),
           ('I can use the frustum formula.', 'Em dùng được công thức khối chóp cụt.'), ('I can convert volumes to liters.', 'Em đổi được thể tích ra lít.')]
-LL('g11-perp-06', 'Volumes', CV, ('Perpendicularity in Space', 'Quan hệ vuông góc trong không gian'), 'perpendicularity-in-space', 'volumes', 280, 'Intermediate', 70, ('distances, regular pyramids', 'khoảng cách, hình chóp đều'),
+LL('g11-perp-06', 'Volumes of Solids', CV, ('Perpendicularity in Space', 'Quan hệ vuông góc trong không gian'), 'perpendicularity-in-space', 'volumes', 280, 'Intermediate', 70, ('distances, regular pyramids', 'khoảng cách, hình chóp đều'),
    'Volumes of pyramids, regular frustums, prisms, boxes and cubes; volume ratios; capacities.', 'Bài 27 – Thể tích khối chóp, khối chóp cụt đều, khối lăng trụ, khối hộp, khối lập phương; tỉ số thể tích; sức chứa.',
    ['volume', 'pyramid', 'prism', 'frustum'], ['thể tích', 'khối chóp', 'khối lăng trụ', 'chóp cụt'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g11-perp-05'])

@@ -10,7 +10,7 @@ CV = 'Phương trình quy về phương trình bậc hai'
 vocab = defs(CV, [
  ('rteq', 'equation with a square root', 'phương trình chứa căn thức', 'an equation in which the unknown appears under \\(\\sqrt{\\ }\\).', 'phương trình có ẩn nằm dưới dấu căn bậc hai.', 'Solve the equation with a square root.', ''),
  ('squaring', 'square both sides', 'bình phương hai vế', 'raise both sides to the power 2; it may create extra roots, so every root must be checked.', 'nâng hai vế lên lũy thừa 2; có thể sinh nghiệm thừa nên phải thử lại.', 'Square both sides of the equation.', ''),
- ('extrarts', 'extraneous root', 'nghiệm ngoại lai', 'a root of the squared equation that does not satisfy the original equation.', 'nghiệm của phương trình sau khi bình phương nhưng không thỏa mãn phương trình ban đầu.', 'x = −3 is an extraneous root.', ''),
+ ('extrarts', 'extraneous solution', 'nghiệm ngoại lai', 'a root of the squared equation that does not satisfy the original equation.', 'nghiệm của phương trình sau khi bình phương nhưng không thỏa mãn phương trình ban đầu.', 'x = −3 is an extraneous solution.', ''),
  ('biquad', 'biquadratic equation', 'phương trình trùng phương', '\\(ax^4+bx^2+c=0\\) (\\(a\\ne0\\)); put \\(t=x^2\\ge0\\).', '\\(ax^4+bx^2+c=0\\) (\\(a\\ne0\\)); đặt \\(t=x^2\\ge0\\).', 'A biquadratic equation can have four roots.', '')])
 goals = [('recognize equations that reduce to quadratic equations;', 'nhận biết các dạng phương trình quy về phương trình bậc hai;'),
          ('solve \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\) and \\(\\sqrt{f(x)}=g(x)\\) by squaring and checking;', 'giải [[phương trình chứa căn thức]] \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\), \\(\\sqrt{f(x)}=g(x)\\) bằng cách [[bình phương hai vế]] rồi thử lại;'),
@@ -65,7 +65,7 @@ def lvl(P):
     o3 = M4(3, 'How many real roots does \\(%s=0\\) have?' % poly([1, 0, -(u + v), 0, u * v]), 'Phương trình \\(%s=0\\) có bao nhiêu nghiệm thực?' % poly([1, 0, -(u + v), 0, u * v]), str(nb), [str(k) for k in range(5) if k != nb],
             '\\(t=x^2\\): \\(t=%d\\) or \\(t=%d\\).' % (u, v), '\\(t=x^2\\): \\(t=%d\\) hoặc \\(t=%d\\).' % (u, v))
     c4, s4, x4 = P['ext']; a4, b4 = s4[0] + s4[1] - 2 * c4, c4 * c4 - s4[0] * s4[1]; truth4 = x4 < c4
-    t4 = tf(4, '\\(x=%d\\) is an extraneous root of \\(%s=%s\\) (after squaring we get \\(x=%d\\), \\(x=%d\\)).' % (x4, S.lhs(a4, b4), S.rhs(c4), s4[0], s4[1]), '\\(x=%d\\) là nghiệm ngoại lai của phương trình \\(%s=%s\\) (sau khi bình phương được \\(x=%d\\), \\(x=%d\\)).' % (x4, S.lhs(a4, b4), S.rhs(c4), s4[0], s4[1]), truth4,
+    t4 = tf(4, '\\(x=%d\\) is an extraneous solution of \\(%s=%s\\) (after squaring we get \\(x=%d\\), \\(x=%d\\)).' % (x4, S.lhs(a4, b4), S.rhs(c4), s4[0], s4[1]), '\\(x=%d\\) là nghiệm ngoại lai của phương trình \\(%s=%s\\) (sau khi bình phương được \\(x=%d\\), \\(x=%d\\)).' % (x4, S.lhs(a4, b4), S.rhs(c4), s4[0], s4[1]), truth4,
             'At \\(x=%d\\) the right side is \\(%d\\).' % (x4, x4 - c4), 'Tại \\(x=%d\\) vế phải bằng \\(%d\\).' % (x4, x4 - c4))
     x5, k5, e5 = P['tf5']; val = k5 * x5 * x5 + e5; truth5 = val >= 0 and math.isqrt(val) ** 2 == val and math.isqrt(val) == x5 - 1
     t5 = tf(5, '\\(x=%d\\) satisfies \\(\\sqrt{%s}=x-1\\).' % (x5, poly([k5, 0, e5])), '\\(x=%d\\) là nghiệm của phương trình \\(\\sqrt{%s}=x-1\\).' % (x5, poly([k5, 0, e5])), truth5,
@@ -82,17 +82,17 @@ PP = [dict(t2=(1, 3, -2), t1=((1, 4), (1, -2)), bi=(1, 9), ext=(0, (2, -3), -3),
       dict(t2=(2, 6, -1), t1=((-2, 5), (-1, 3)), bi=(-4, 16), ext=(-1, (3, -4), -4), tf5=(5, 1, 7), sum=(1, 5, 2), rope=3)]
 practice = three(lvl, PP)
 practice = with_self(practice, S.M18S10, start=8)
-mistakes = [('<b>Not checking the roots after squaring.</b> Squaring can add extraneous roots.', '<b>Không thử lại sau khi bình phương.</b> Bình phương có thể sinh nghiệm ngoại lai.'),
+mistakes = [('<b>Not checking the roots after squaring.</b> Squaring can add extraneous solutions.', '<b>Không thử lại sau khi bình phương.</b> Bình phương có thể sinh nghiệm ngoại lai.'),
             ('<b>Squaring \\(x+1\\) wrongly.</b> \\((x+1)^2=x^2+2x+1\\), not \\(x^2+1\\).', '<b>Bình phương sai.</b> \\((x+1)^2=x^2+2x+1\\), không phải \\(x^2+1\\).'),
             ('<b>Keeping \\(t\\lt0\\) in a biquadratic equation.</b> \\(t=x^2\\) cannot be negative.', '<b>Giữ \\(t\\lt0\\) trong phương trình trùng phương.</b> \\(t=x^2\\) không thể âm.'),
             ('<b>Forgetting the real-life condition.</b> A length must be positive and satisfy the conditions of the problem.', '<b>Quên điều kiện thực tế.</b> Độ dài phải dương và thỏa điều kiện của bài toán.')]
 summary = [('\\(\\sqrt{f}=\\sqrt{g}\\): square, solve \\(f=g\\), keep roots with \\(f\\ge0\\) (or \\(g\\ge0\\)).', '\\(\\sqrt{f}=\\sqrt{g}\\): bình phương, giải \\(f=g\\), giữ nghiệm có \\(f\\ge0\\) (hoặc \\(g\\ge0\\)).'),
            ('\\(\\sqrt{f}=g\\iff g\\ge0\\) and \\(f=g^2\\).', '\\(\\sqrt{f}=g\\iff g\\ge0\\) và \\(f=g^2\\).'),
            ('\\(ax^4+bx^2+c=0\\): \\(t=x^2\\ge0\\).', '\\(ax^4+bx^2+c=0\\): đặt \\(t=x^2\\ge0\\).'),
-           ('Key words: square root, square both sides, extraneous root, biquadratic.', 'Từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="square root">căn bậc hai</b>; <b class="mbl-term" tabindex="0" data-en="square both sides">bình phương hai vế</b>; <b class="mbl-term" tabindex="0" data-en="extraneous root">nghiệm ngoại lai</b>; <b class="mbl-term" tabindex="0" data-en="biquadratic">trùng phương</b>.')]
-checks = [('I can solve \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\).', 'Em giải được phương trình \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\).'), ('I can solve \\(\\sqrt{f(x)}=g(x)\\) and reject extraneous roots.', 'Em giải được \\(\\sqrt{f(x)}=g(x)\\) và loại được nghiệm ngoại lai.'),
+           ('Key words: square root, square both sides, extraneous solution, biquadratic.', 'Từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="square root">căn bậc hai</b>; <b class="mbl-term" tabindex="0" data-en="square both sides">bình phương hai vế</b>; <b class="mbl-term" tabindex="0" data-en="extraneous solution">nghiệm ngoại lai</b>; <b class="mbl-term" tabindex="0" data-en="biquadratic">trùng phương</b>.')]
+checks = [('I can solve \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\).', 'Em giải được phương trình \\(\\sqrt{f(x)}=\\sqrt{g(x)}\\).'), ('I can solve \\(\\sqrt{f(x)}=g(x)\\) and reject extraneous solutions.', 'Em giải được \\(\\sqrt{f(x)}=g(x)\\) và loại được nghiệm ngoại lai.'),
           ('I can solve a biquadratic equation.', 'Em giải được phương trình trùng phương.'), ('I can set up an equation from a real problem.', 'Em lập được phương trình từ bài toán thực tế.')]
-LL('g10-func-04', 'Equations Reducible to Quadratics', CV, ('Functions and Graphs', 'Hàm số, đồ thị và ứng dụng'), 'functions', 'equations-to-quadratic', 180, 'Intermediate', 65, ('quadratic equations, square roots', 'phương trình bậc hai, căn bậc hai'),
+LL('g10-func-04', 'Equations Reducible to Quadratic Equations', CV, ('Functions and Graphs', 'Hàm số, đồ thị và ứng dụng'), 'functions', 'equations-to-quadratic', 180, 'Intermediate', 65, ('quadratic equations, square roots', 'phương trình bậc hai, căn bậc hai'),
    'Equations with square roots solved by squaring and checking; biquadratic equations; real problems.', 'Bài 18 – Phương trình chứa căn \\(\\sqrt{f}=\\sqrt{g}\\), \\(\\sqrt f=g\\), phương trình trùng phương và bài toán thực tế.',
-   ['square root equation', 'extraneous root', 'biquadratic', 'squaring'], ['phương trình chứa căn', 'nghiệm ngoại lai', 'trùng phương', 'bình phương hai vế'],
+   ['square root equation', 'extraneous solution', 'biquadratic', 'squaring'], ['phương trình chứa căn', 'nghiệm ngoại lai', 'trùng phương', 'bình phương hai vế'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g10-func-03'])

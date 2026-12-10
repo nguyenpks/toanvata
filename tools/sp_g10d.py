@@ -184,7 +184,7 @@ def e_round_d(r, lv):
         a = F(r.randint(1000000, 9999999)); d = r.choice([F(50), F(300), F(200), F(4000), F(30)])
     u, en, vi = target_unit(d); res = rnd(a, u)
     wrong = [rnd(a, x[0]) for x in UNIT if x[0] != u and x[0] < a]
-    return dict(en='The approximate number \\(a=%s\\) has accuracy \\(d=%s\\). Round \\(a\\) correctly.' % (D(a), D(d)), vi='Số gần đúng \\(a=%s\\) có độ chính xác \\(d=%s\\). Hãy quy tròn \\(a\\).' % (D(a), D(d)),
+    return dict(en='The approximate value \\(a=%s\\) has accuracy \\(d=%s\\). Round \\(a\\) correctly.' % (D(a), D(d)), vi='Số gần đúng \\(a=%s\\) có độ chính xác \\(d=%s\\). Hãy quy tròn \\(a\\).' % (D(a), D(d)),
       opts=pick_opts(r, D(res), [D(w) for w in sorted(wrong, key=lambda w: abs(w - res)) if w != res]), ans=0,
       ee='\\(d=%s\\lt1\\) unit of the %s, so round to the %s: \\(%s\\).' % (D(d), en, en, D(res)), ev='\\(d=%s\\) nhỏ hơn 1 đơn vị hàng %s nên quy tròn đến hàng %s: \\(%s\\).' % (D(d), vi, vi, D(res)))
 def e_round_err(r, lv):

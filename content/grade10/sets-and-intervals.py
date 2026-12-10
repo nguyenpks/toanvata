@@ -271,7 +271,7 @@ _vocab2 = [x for x in _b[5] if '<b>' not in x[0] or re.findall(r'<b>(.*?)</b>', 
 _SP = SELF(sp_g10.B2, start=14, avoid=[t[1] for t in pr])
 _prac = pr + [(('F. Self-practice: Multiple Choice', 'F. Tự luyện: trắc nghiệm'), _SP[lv], [lv]) for lv in (1, 2, 3)]
 
-lesson(id='g10-sets-01', title_en='Sets and Operations on Sets', title_vi='Tập hợp và các phép toán trên tập hợp', topic=('Propositions and Sets', 'Mệnh đề và tập hợp'),
+lesson(id='g10-sets-01', title_en='Sets and Set Operations', title_vi='Tập hợp và các phép toán trên tập hợp', topic=('Propositions and Sets', 'Mệnh đề và tập hợp'),
   catalog_title_vi='Tập hợp và các phép toán trên tập hợp',
   description_vi='Bài 2 – Tập hợp, tập con, hợp, giao, hiệu, phần bù; các tập hợp số (khoảng, đoạn, nửa khoảng) và bài toán đếm bằng biểu đồ Venn.',
   tags_vi=['tập hợp', 'tập con', 'hợp', 'giao', 'hiệu', 'phần bù', 'khoảng', 'biểu đồ Venn'],

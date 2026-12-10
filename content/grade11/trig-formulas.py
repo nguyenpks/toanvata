@@ -13,11 +13,11 @@ PI = math.pi
 S3 = math.sqrt(3); S2 = math.sqrt(2); S6 = math.sqrt(6)
 
 ensure_vocab([
- ('g11-addition-formula', 'addition formula', 'công thức cộng', CV, 'Use the addition formula for sine.', ''),
- ('g11-double-angle', 'double-angle formula', 'công thức nhân đôi', CV, 'Use the double-angle formula.', r'\(\sin 2\alpha\)'),
+ ('g11-addition-formula', 'angle sum identity', 'công thức cộng', CV, 'Use the angle sum identity for sine.', ''),
+ ('g11-double-angle', 'double-angle identity', 'công thức nhân đôi', CV, 'Use the double-angle identity.', r'\(\sin 2\alpha\)'),
  ('g11-power-reducing', 'power-reducing formula', 'công thức hạ bậc', CV, 'The power-reducing formula removes the square.', ''),
- ('g11-product-to-sum', 'product-to-sum formula', 'công thức biến đổi tích thành tổng', CV, 'Turn the product into a sum.', ''),
- ('g11-sum-to-product', 'sum-to-product formula', 'công thức biến đổi tổng thành tích', CV, 'Turn the sum into a product.', ''),
+ ('g11-product-to-sum', 'product-to-sum identity', 'công thức biến đổi tích thành tổng', CV, 'Turn the product into a sum.', ''),
+ ('g11-sum-to-product', 'sum-to-product identity', 'công thức biến đổi tổng thành tích', CV, 'Turn the sum into a product.', ''),
  ('g11-trig-identity', 'identity', 'đẳng thức', CV, 'Prove the identity.', ''),
  ('g11-simplify-expr', 'simplify', 'rút gọn', CV, 'Simplify the expression.', ''),
 ])
@@ -62,17 +62,17 @@ assert ok((1 - 0.2) / 2, 0.4) and ok((1 - 0.5) / 2, 0.25) and ok((1 + 0.2) / 2, 
 meta = dict(level=('Intermediate', 'Trung bình'), time=('about 60 minutes', 'khoảng 60 phút'),
             before=('trigonometric values of an angle and the basic identities (Lesson 1)', 'giá trị lượng giác của một góc và các hệ thức cơ bản (Bài 1)'))
 goals = [
- ('recall and use the addition formulas for sine, cosine and tangent;', 'nhớ và dùng các [[công thức cộng]] cho sin, cos và tan;'),
+ ('recall and use the angle sum identities for sine, cosine and tangent;', 'nhớ và dùng các [[công thức cộng]] cho sin, cos và tan;'),
  ('use the double-angle and power-reducing formulas;', 'dùng [[công thức nhân đôi]] và [[công thức hạ bậc]];'),
  ('turn a product into a sum and a sum into a product;', 'biến đổi tích thành tổng và tổng thành tích;'),
  ('simplify expressions and prove trigonometric identities.', '[[rút gọn]] biểu thức và chứng minh [[đẳng thức]] lượng giác.'),
 ]
 vocab = [
- (r'<b>addition formula</b> – a formula for the trigonometric values of \(a\pm b\).', r'[[Công thức cộng]] – công thức tính giá trị lượng giác của \(a\pm b\).'),
- (r'<b>double-angle formula</b> – a formula for \(\sin 2a\), \(\cos 2a\), \(\tan 2a\).', r'[[Công thức nhân đôi]] – công thức tính \(\sin 2a\), \(\cos 2a\), \(\tan 2a\).'),
+ (r'<b>angle sum identity</b> – a formula for the trigonometric values of \(a\pm b\).', r'[[Công thức cộng]] – công thức tính giá trị lượng giác của \(a\pm b\).'),
+ (r'<b>double-angle identity</b> – a formula for \(\sin 2a\), \(\cos 2a\), \(\tan 2a\).', r'[[Công thức nhân đôi]] – công thức tính \(\sin 2a\), \(\cos 2a\), \(\tan 2a\).'),
  (r'<b>power-reducing formula</b> – writes \(\sin^2 a\) or \(\cos^2 a\) with the angle \(2a\).', r'[[Công thức hạ bậc]] – viết \(\sin^2 a\), \(\cos^2 a\) theo góc \(2a\).'),
- ('<b>product-to-sum formula</b> – turns a product of two ratios into a sum.', '[[Công thức biến đổi tích thành tổng]] – đổi tích của hai giá trị lượng giác thành tổng.'),
- ('<b>sum-to-product formula</b> – turns a sum of two ratios into a product.', '[[Công thức biến đổi tổng thành tích]] – đổi tổng của hai giá trị lượng giác thành tích.'),
+ ('<b>product-to-sum identity</b> – turns a product of two ratios into a sum.', '[[Công thức biến đổi tích thành tổng]] – đổi tích của hai giá trị lượng giác thành tổng.'),
+ ('<b>sum-to-product identity</b> – turns a sum of two ratios into a product.', '[[Công thức biến đổi tổng thành tích]] – đổi tổng của hai giá trị lượng giác thành tích.'),
  ('<b>identity</b> – an equation that is true for every value where both sides are defined.', '[[Đẳng thức]] – đẳng thức đúng với mọi giá trị mà hai vế đều xác định.'),
  ('<b>simplify</b> – write an expression in a shorter form.', '[[Rút gọn]] – viết biểu thức dưới dạng gọn hơn.'),
 ]
@@ -81,7 +81,7 @@ phrases = [
  ('<b>Prove the identity.</b>', 'Chứng minh đẳng thức.'),
  (r'<b>Find the exact value of \(\sin 75^\circ\).</b>', r'Tìm giá trị chính xác của \(\sin 75^\circ\).'),
  (r'<b>Express the product as a sum.</b>', r'Biến đổi tích thành tổng.'),
- ('<b>Use the double-angle formula.</b>', 'Dùng công thức nhân đôi.'),
+ ('<b>Use the double-angle identity.</b>', 'Dùng công thức nhân đôi.'),
  ('<b>Write the answer as a fraction.</b>', 'Viết đáp số dưới dạng phân số.'),
 ]
 review = (
@@ -89,8 +89,8 @@ review = (
  T(r'<b>Special values.</b> \(\sin 30^\circ=\dfrac12\), \(\cos 30^\circ=\dfrac{\sqrt3}{2}\), \(\sin 45^\circ=\cos 45^\circ=\dfrac{\sqrt2}{2}\), \(\cos 60^\circ=\dfrac12\).', r'<b>Giá trị đặc biệt.</b> \(\sin 30^\circ=\dfrac12\), \(\cos 30^\circ=\dfrac{\sqrt3}{2}\), \(\sin 45^\circ=\cos 45^\circ=\dfrac{\sqrt2}{2}\), \(\cos 60^\circ=\dfrac12\).') +
  T(r'<b>Related angles.</b> \(\cos(-\alpha)=\cos\alpha\), \(\sin(-\alpha)=-\sin\alpha\).', r'<b>Góc liên quan.</b> \(\cos(-\alpha)=\cos\alpha\), \(\sin(-\alpha)=-\sin\alpha\).'))
 
-theory = '<h3>5.1 %s</h3>' % TI('Addition formulas', 'Công thức cộng')
-theory += BOX('blue', ('Addition formulas', 'Công thức cộng'),
+theory = '<h3>5.1 %s</h3>' % TI('Angle sum identities', 'Công thức cộng')
+theory += BOX('blue', ('Angle sum identities', 'Công thức cộng'),
   M(r'\cos(a-b)=\cos a\cos b+\sin a\sin b,\qquad \cos(a+b)=\cos a\cos b-\sin a\sin b'),
   M(r'\sin(a+b)=\sin a\cos b+\cos a\sin b,\qquad \sin(a-b)=\sin a\cos b-\cos a\sin b'),
   M(r'\tan(a+b)=\dfrac{\tan a+\tan b}{1-\tan a\tan b},\qquad \tan(a-b)=\dfrac{\tan a-\tan b}{1+\tan a\tan b}'),
@@ -104,20 +104,20 @@ theory += GEO({'view': [-1.6, 1.6, -1.4, 1.4], 'axes': True, 'equal': True, 'ste
     {'type': 'segment', 'through': ['A', 'B'], 'style': {'strokeColor': '#c2410c', 'strokeWidth': 3, 'dash': 0}},
     {'type': 'angle', 'points': ['B', 'O', 'A'], 'radius': 0.35}]},
   cap=('Idea of the proof: A(cos a; sin a) and B(cos b; sin b) lie on the circle. Computing AB² in two ways gives cos(a − b).', 'Ý tưởng chứng minh: A(cos a; sin a) và B(cos b; sin b) nằm trên đường tròn. Tính AB² bằng hai cách sẽ ra cos(a − b).'),
-  alt=('Two points A and B on the trigonometric circle with the chord AB', ''), height=360)
+  alt=('Two points A and B on the unit circle with the chord AB', ''), height=360)
 theory += T(r'<b>Why it works.</b> \(AB^2=(\cos a-\cos b)^2+(\sin a-\sin b)^2=2-2(\cos a\cos b+\sin a\sin b)\). Also \(AB^2=2-2\cos(a-b)\) from the angle \(AOB\). Comparing the two gives the formula for \(\cos(a-b)\); the others follow by replacing \(b\) with \(-b\) and using \(\sin x=\cos\left(\dfrac{\pi}{2}-x\right)\).',
             r'<b>Vì sao đúng.</b> \(AB^2=(\cos a-\cos b)^2+(\sin a-\sin b)^2=2-2(\cos a\cos b+\sin a\sin b)\). Mặt khác \(AB^2=2-2\cos(a-b)\) theo góc \(AOB\). So sánh hai kết quả được công thức của \(\cos(a-b)\); các công thức còn lại suy ra bằng cách thay \(b\) bởi \(-b\) và dùng \(\sin x=\cos\left(\dfrac{\pi}{2}-x\right)\).')
 
 theory += '<h3>5.2 %s</h3>' % TI('Double-angle and power-reducing formulas', 'Công thức nhân đôi và hạ bậc')
-theory += BOX('blue', ('Double-angle formulas', 'Công thức nhân đôi'),
-  T(r'Put \(b=a\) in the addition formulas:', r'Cho \(b=a\) trong các công thức cộng:'),
+theory += BOX('blue', ('Double-angle identities', 'Công thức nhân đôi'),
+  T(r'Put \(b=a\) in the angle sum identities:', r'Cho \(b=a\) trong các công thức cộng:'),
   M(r'\sin 2a=2\sin a\cos a,\qquad \tan 2a=\dfrac{2\tan a}{1-\tan^2 a}'),
   M(r'\cos 2a=\cos^2 a-\sin^2 a=2\cos^2 a-1=1-2\sin^2 a'))
 theory += BOX('mint', ('Power-reducing formulas', 'Công thức hạ bậc'),
   T(r'Solve the last two forms of \(\cos 2a\) for the squares:', r'Giải hai dạng cuối của \(\cos 2a\) để rút ra các bình phương:'),
   M(r'\sin^2 a=\dfrac{1-\cos 2a}{2},\qquad \cos^2 a=\dfrac{1+\cos 2a}{2}'))
 
-theory += '<h3>5.3 %s</h3>' % TI('Product-to-sum and sum-to-product formulas', 'Công thức biến đổi tích thành tổng và tổng thành tích')
+theory += '<h3>5.3 %s</h3>' % TI('Product-to-sum and sum-to-product identities', 'Công thức biến đổi tích thành tổng và tổng thành tích')
 theory += BOX('blue', ('Product to sum', 'Tích thành tổng'),
   M(r'\cos a\cos b=\dfrac12\left[\cos(a-b)+\cos(a+b)\right]'),
   M(r'\sin a\sin b=\dfrac12\left[\cos(a-b)-\cos(a+b)\right]'),
@@ -125,11 +125,11 @@ theory += BOX('blue', ('Product to sum', 'Tích thành tổng'),
 theory += BOX('blue', ('Sum to product', 'Tổng thành tích'),
   M(r'\cos u+\cos v=2\cos\dfrac{u+v}{2}\cos\dfrac{u-v}{2},\qquad \cos u-\cos v=-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}'),
   M(r'\sin u+\sin v=2\sin\dfrac{u+v}{2}\cos\dfrac{u-v}{2},\qquad \sin u-\sin v=2\cos\dfrac{u+v}{2}\sin\dfrac{u-v}{2}'),
-  T(r'The sum-to-product formulas come from the product-to-sum ones with \(u=a+b\), \(v=a-b\).', r'Công thức tổng thành tích suy ra từ công thức tích thành tổng với \(u=a+b\), \(v=a-b\).'))
+  T(r'The sum-to-product identities come from the product-to-sum ones with \(u=a+b\), \(v=a-b\).', r'Công thức tổng thành tích suy ra từ công thức tích thành tổng với \(u=a+b\), \(v=a-b\).'))
 theory += BOX('yellow', ('Watch out!', 'Lưu ý'),
   T(r'\(\sin(a+b)\ne\sin a+\sin b\) and \(\cos 2a\ne 2\cos a\). Signs matter: \(\cos(a+b)\) has a minus sign between the two products.', r'\(\sin(a+b)\ne\sin a+\sin b\) và \(\cos 2a\ne 2\cos a\). Chú ý dấu: \(\cos(a+b)\) có dấu trừ giữa hai tích.'))
 
-examples = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Exact value with the addition formula', 'Giá trị chính xác bằng công thức cộng'),
+examples = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Exact value with the angle sum identity', 'Giá trị chính xác bằng công thức cộng'),
   T(r'Find the exact value of \(\sin 75^\circ\).', r'Tính giá trị chính xác của \(\sin 75^\circ\).'),
   (r'Write \(75^\circ=45^\circ+30^\circ\) and use the formula for \(\sin(a+b)\).', r'Viết \(75^\circ=45^\circ+30^\circ\) và dùng công thức \(\sin(a+b)\).'),
   [T(r'\(\sin 75^\circ=\sin 45^\circ\cos 30^\circ+\cos 45^\circ\sin 30^\circ\).', r'\(\sin 75^\circ=\sin 45^\circ\cos 30^\circ+\cos 45^\circ\sin 30^\circ\).'),
@@ -137,7 +137,7 @@ examples = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Exact value with the addition fo
   r'\(\sin 75^\circ=\dfrac{\sqrt6+\sqrt2}{4}\).')
 examples += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('Double angle', 'Góc nhân đôi'),
   T(r'Given \(\sin\alpha=\dfrac35\) and \(\dfrac{\pi}{2}\lt\alpha\lt\pi\), find \(\sin 2\alpha\), \(\cos 2\alpha\) and \(\tan 2\alpha\).', r'Cho \(\sin\alpha=\dfrac35\) và \(\dfrac{\pi}{2}\lt\alpha\lt\pi\). Tính \(\sin 2\alpha\), \(\cos 2\alpha\) và \(\tan 2\alpha\).'),
-  (r'Find \(\cos\alpha\) first (decide its sign), then use the double-angle formulas.', r'Tìm \(\cos\alpha\) trước (xác định dấu), rồi dùng công thức nhân đôi.'),
+  (r'Find \(\cos\alpha\) first (decide its sign), then use the double-angle identities.', r'Tìm \(\cos\alpha\) trước (xác định dấu), rồi dùng công thức nhân đôi.'),
   [T(r'\(\cos^2\alpha=1-\dfrac{9}{25}=\dfrac{16}{25}\); \(\alpha\) is in quadrant II so \(\cos\alpha=-\dfrac45\).', r'\(\cos^2\alpha=1-\dfrac{9}{25}=\dfrac{16}{25}\); \(\alpha\) thuộc góc phần tư II nên \(\cos\alpha=-\dfrac45\).'),
    T(r'\(\sin 2\alpha=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}\).', r'\(\sin 2\alpha=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}\).'),
    T(r'\(\cos 2\alpha=1-2\sin^2\alpha=1-\dfrac{18}{25}=\dfrac{7}{25}\).', r'\(\cos 2\alpha=1-2\sin^2\alpha=1-\dfrac{18}{25}=\dfrac{7}{25}\).'),
@@ -151,7 +151,7 @@ examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Product to sum', 'Tíc
   r'\(\dfrac14\).')
 examples += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('Proving an identity', 'Chứng minh đẳng thức'),
   T(r'Prove that \(\dfrac{\sin 2x}{1+\cos 2x}=\tan x\) (when both sides are defined).', r'Chứng minh \(\dfrac{\sin 2x}{1+\cos 2x}=\tan x\) (khi hai vế xác định).'),
-  (r'Rewrite the numerator and the denominator with the double-angle formulas, then cancel.', r'Viết tử và mẫu bằng công thức nhân đôi, rồi rút gọn.'),
+  (r'Rewrite the numerator and the denominator with the double-angle identities, then cancel.', r'Viết tử và mẫu bằng công thức nhân đôi, rồi rút gọn.'),
   [T(r'\(\sin 2x=2\sin x\cos x\) and \(1+\cos 2x=2\cos^2 x\).', r'\(\sin 2x=2\sin x\cos x\) và \(1+\cos 2x=2\cos^2 x\).'),
    T(r'So the left side is \(\dfrac{2\sin x\cos x}{2\cos^2 x}=\dfrac{\sin x}{\cos x}=\tan x\), which is the right side.', r'Vậy vế trái bằng \(\dfrac{2\sin x\cos x}{2\cos^2 x}=\dfrac{\sin x}{\cos x}=\tan x\), chính là vế phải.')],
   r'The identity is proved.')
@@ -170,7 +170,7 @@ P1 = [
   [_mcq(1, r'If \(\sin\alpha=\dfrac35\) and \(\cos\alpha=\dfrac45\), what is \(\sin 2\alpha\)?', r'Nếu \(\sin\alpha=\dfrac35\) và \(\cos\alpha=\dfrac45\) thì \(\sin 2\alpha\) bằng bao nhiêu?', [r'\dfrac{12}{25}', r'\dfrac{24}{25}', r'\dfrac{7}{25}', r'\dfrac65'], 'b', r'Answer: b. \(2\cdot\dfrac35\cdot\dfrac45=\dfrac{24}{25}\).', r'Đáp án b. \(2\cdot\dfrac35\cdot\dfrac45=\dfrac{24}{25}\).'),
    _mcq(2, r'If \(\cos\alpha=\dfrac12\), what is \(\cos 2\alpha\)?', r'Nếu \(\cos\alpha=\dfrac12\) thì \(\cos 2\alpha\) bằng bao nhiêu?', [r'\dfrac12', r'-\dfrac12', '1', '0'], 'b', r'Answer: b. \(2\cos^2\alpha-1=2\cdot\dfrac14-1=-\dfrac12\).', r'Đáp án b. \(2\cos^2\alpha-1=2\cdot\dfrac14-1=-\dfrac12\).'),
    _mcq(3, r'What is \(\cos 40^\circ\cos 20^\circ-\sin 40^\circ\sin 20^\circ\)?', r'\(\cos 40^\circ\cos 20^\circ-\sin 40^\circ\sin 20^\circ\) bằng bao nhiêu?', [r'\dfrac12', r'\dfrac{\sqrt3}{2}', '0', '1'], 'a', r'Answer: a. It equals \(\cos(40^\circ+20^\circ)=\cos 60^\circ=\dfrac12\).', r'Đáp án a. Biểu thức bằng \(\cos(40^\circ+20^\circ)=\cos 60^\circ=\dfrac12\).')],
-  [TF(4, (r'\(\sin 2a=2\sin a\cos a\) for every \(a\).', r'\(\sin 2a=2\sin a\cos a\) với mọi \(a\).'), 'true', (r'True. It is the addition formula with \(b=a\).', r'Đúng. Đây là công thức cộng với \(b=a\).')),
+  [TF(4, (r'\(\sin 2a=2\sin a\cos a\) for every \(a\).', r'\(\sin 2a=2\sin a\cos a\) với mọi \(a\).'), 'true', (r'True. It is the angle sum identity with \(b=a\).', r'Đúng. Đây là công thức cộng với \(b=a\).')),
    TF(5, (r'\(\sin(a+b)=\sin a+\sin b\) for every \(a\), \(b\).', r'\(\sin(a+b)=\sin a+\sin b\) với mọi \(a\), \(b\).'), 'false', (r'False. \(\sin(a+b)=\sin a\cos b+\cos a\sin b\). For example \(a=b=\dfrac{\pi}{2}\) gives \(0\ne 2\).', r'Sai. \(\sin(a+b)=\sin a\cos b+\cos a\sin b\). Chẳng hạn \(a=b=\dfrac{\pi}{2}\) cho \(0\ne 2\).'))],
   [SHORT(6, (r'Compute \(2\sin 15^\circ\cos 15^\circ\).', r'Tính \(2\sin 15^\circ\cos 15^\circ\).'), '0.5|1/2', 'number', H, (r'Answer: \(\dfrac12\). It equals \(\sin 30^\circ\).', r'Đáp số: \(\dfrac12\). Biểu thức bằng \(\sin 30^\circ\).')),
    SHORT(7, (r'Given \(\cos 2\alpha=0.2\), find \(\sin^2\alpha\).', r'Cho \(\cos 2\alpha=0{,}2\). Tính \(\sin^2\alpha\).'), '0.4|2/5', 'number', H, (r'Answer: \(0.4\). \(\sin^2\alpha=\dfrac{1-0.2}{2}\).', r'Đáp số: \(0{,}4\). \(\sin^2\alpha=\dfrac{1-0{,}2}{2}\).'))]]
@@ -179,7 +179,7 @@ P2 = [
    _mcq(2, r'If \(\sin\alpha=\dfrac12\), what is \(\cos 2\alpha\)?', r'Nếu \(\sin\alpha=\dfrac12\) thì \(\cos 2\alpha\) bằng bao nhiêu?', [r'\dfrac12', r'-\dfrac12', '0', r'\dfrac34'], 'a', r'Answer: a. \(1-2\sin^2\alpha=1-2\cdot\dfrac14=\dfrac12\).', r'Đáp án a. \(1-2\sin^2\alpha=1-2\cdot\dfrac14=\dfrac12\).'),
    _mcq(3, r'What is \(\sin 50^\circ\cos 10^\circ+\cos 50^\circ\sin 10^\circ\)?', r'\(\sin 50^\circ\cos 10^\circ+\cos 50^\circ\sin 10^\circ\) bằng bao nhiêu?', [r'\dfrac12', r'\dfrac{\sqrt3}{2}', '1', r'\dfrac{\sqrt2}{2}'], 'b', r'Answer: b. It equals \(\sin(50^\circ+10^\circ)=\sin 60^\circ=\dfrac{\sqrt3}{2}\).', r'Đáp án b. Biểu thức bằng \(\sin(50^\circ+10^\circ)=\sin 60^\circ=\dfrac{\sqrt3}{2}\).')],
   [TF(4, (r'\(\cos 2a=\cos^2 a+\sin^2 a\) for every \(a\).', r'\(\cos 2a=\cos^2 a+\sin^2 a\) với mọi \(a\).'), 'false', (r'False. \(\cos 2a=\cos^2 a-\sin^2 a\); the sum is always \(1\).', r'Sai. \(\cos 2a=\cos^2 a-\sin^2 a\); còn tổng luôn bằng \(1\).')),
-   TF(5, (r'\(\cos(a-b)=\cos a\cos b+\sin a\sin b\) for every \(a\), \(b\).', r'\(\cos(a-b)=\cos a\cos b+\sin a\sin b\) với mọi \(a\), \(b\).'), 'true', (r'True. This is the basic addition formula.', r'Đúng. Đây là công thức cộng cơ bản.'))],
+   TF(5, (r'\(\cos(a-b)=\cos a\cos b+\sin a\sin b\) for every \(a\), \(b\).', r'\(\cos(a-b)=\cos a\cos b+\sin a\sin b\) với mọi \(a\), \(b\).'), 'true', (r'True. This is the basic angle sum identity.', r'Đúng. Đây là công thức cộng cơ bản.'))],
   [SHORT(6, (r'Compute \(4\sin 15^\circ\cos 15^\circ\).', r'Tính \(4\sin 15^\circ\cos 15^\circ\).'), '1', 'number', H, (r'Answer: 1. It equals \(2\sin 30^\circ\).', r'Đáp số: 1. Biểu thức bằng \(2\sin 30^\circ\).')),
    SHORT(7, (r'Given \(\cos 2\alpha=0.5\), find \(\sin^2\alpha\).', r'Cho \(\cos 2\alpha=0{,}5\). Tính \(\sin^2\alpha\).'), '0.25|1/4', 'number', H, (r'Answer: \(0.25\). \(\sin^2\alpha=\dfrac{1-0.5}{2}\).', r'Đáp số: \(0{,}25\). \(\sin^2\alpha=\dfrac{1-0{,}5}{2}\).'))]]
 P3 = [
@@ -205,22 +205,22 @@ summary = [
  (r'\(\cos(a\mp b)=\cos a\cos b\pm\sin a\sin b\); \(\sin(a\pm b)=\sin a\cos b\pm\cos a\sin b\); \(\tan(a\pm b)=\dfrac{\tan a\pm\tan b}{1\mp\tan a\tan b}\).', r'\(\cos(a\mp b)=\cos a\cos b\pm\sin a\sin b\); \(\sin(a\pm b)=\sin a\cos b\pm\cos a\sin b\); \(\tan(a\pm b)=\dfrac{\tan a\pm\tan b}{1\mp\tan a\tan b}\).'),
  (r'\(\sin 2a=2\sin a\cos a\); \(\cos 2a=\cos^2 a-\sin^2 a=2\cos^2 a-1=1-2\sin^2 a\); \(\tan 2a=\dfrac{2\tan a}{1-\tan^2 a}\).', r'\(\sin 2a=2\sin a\cos a\); \(\cos 2a=\cos^2 a-\sin^2 a=2\cos^2 a-1=1-2\sin^2 a\); \(\tan 2a=\dfrac{2\tan a}{1-\tan^2 a}\).'),
  (r'\(\sin^2 a=\dfrac{1-\cos 2a}{2}\), \(\cos^2 a=\dfrac{1+\cos 2a}{2}\).', r'\(\sin^2 a=\dfrac{1-\cos 2a}{2}\), \(\cos^2 a=\dfrac{1+\cos 2a}{2}\).'),
- ('Product-to-sum and sum-to-product formulas turn products into sums and sums into products; they help simplify and solve equations.', 'Công thức tích thành tổng và tổng thành tích giúp đổi qua lại giữa tích và tổng, dùng để rút gọn và giải phương trình.'),
+ ('Product-to-sum and sum-to-product identities turn products into sums and sums into products; they help simplify and solve equations.', 'Công thức tích thành tổng và tổng thành tích giúp đổi qua lại giữa tích và tổng, dùng để rút gọn và giải phương trình.'),
  ('Key English phrases: simplify the expression; prove the identity; express the product as a sum.', 'Cụm từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="simplify the expression">rút gọn biểu thức</b>; <b class="mbl-term" tabindex="0" data-en="prove the identity">chứng minh đẳng thức</b>; <b class="mbl-term" tabindex="0" data-en="express the product as a sum">biến đổi tích thành tổng</b>.'),
 ]
 checks = [
- ('I can use the addition formulas to find exact values.', 'Tôi dùng được công thức cộng để tìm giá trị chính xác.'),
+ ('I can use the angle sum identities to find exact values.', 'Tôi dùng được công thức cộng để tìm giá trị chính xác.'),
  ('I can use the double-angle and power-reducing formulas.', 'Tôi dùng được công thức nhân đôi và hạ bậc.'),
  ('I can turn products into sums and sums into products.', 'Tôi biến đổi được tích thành tổng và tổng thành tích.'),
  ('I can simplify an expression and prove a simple identity.', 'Tôi rút gọn được biểu thức và chứng minh được đẳng thức đơn giản.'),
  STD_SUMMARY_CHECK_EN(),
 ]
 
-lesson(id=LID, title_en='Trigonometric Formulas', title_vi='Công thức lượng giác', topic=TOPIC,
+lesson(id=LID, title_en='Trigonometric Identities', title_vi='Công thức lượng giác', topic=TOPIC,
        folder='trigonometric-functions', file='trigonometric-formulas',
        meta=meta, goals=goals, vocab=vocab, phrases=phrases, review=review, theory=theory, examples=examples,
        practice=practice, mistakes=mistakes, summary=summary, checks=checks,
-       description='Addition, double-angle, power-reducing, product-to-sum and sum-to-product formulas.', level='Intermediate', minutes=60,
+       description='Addition, double-angle, power-reducing, product-to-sum and sum-to-product identities.', level='Intermediate', minutes=60,
        description_vi='Bài 2 – Công thức cộng, nhân đôi, hạ bậc, biến đổi tích thành tổng và tổng thành tích.',
        tags_vi=['công thức cộng', 'công thức nhân đôi', 'hạ bậc', 'tích thành tổng', 'tổng thành tích', 'rút gọn', 'chứng minh đẳng thức'],
-       prerequisites=['g11-trigf-01'], tags=['addition formula', 'double angle', 'product to sum', 'sum to product', 'identity'], order=25)
+       prerequisites=['g11-trigf-01'], tags=['angle sum identity', 'double angle', 'product to sum', 'sum to product', 'identity'], order=25)

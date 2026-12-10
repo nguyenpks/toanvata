@@ -18,9 +18,9 @@ goals = [('recognize permutations, arrangements and combinations and their formu
          ('solve real problems (teams, lotteries, tournaments).', 'giải bài toán thực tế (lập đội, xổ số, giải đấu).')]
 phrases = [('<b>Order matters, so it is an arrangement.</b>', 'Có thứ tự nên đây là chỉnh hợp.'), ('<b>Order does not matter, so it is a combination.</b>', 'Không quan tâm thứ tự nên đây là tổ hợp.'),
            ('<b>Five factorial equals one hundred and twenty.</b>', '5 giai thừa bằng 120.'), ('<b>Treat the two friends as one block.</b>', 'Coi hai bạn là một khối.'), ('<b>Choose the boys, then the girls.</b>', 'Chọn nam, rồi chọn nữ.')]
-review = T('From Lesson 23: rule of sum (cases) and rule of product (stages). \\(n!=1\\cdot2\\cdot3\\cdots n\\), e.g. \\(4!=24\\), \\(5!=120\\), \\(6!=720\\).', 'Từ Bài 23: quy tắc cộng (trường hợp) và quy tắc nhân (công đoạn). \\(n!=1\\cdot2\\cdot3\\cdots n\\), ví dụ \\(4!=24\\), \\(5!=120\\), \\(6!=720\\).')
+review = T('From Lesson 23: addition principle (cases) and multiplication principle (stages). \\(n!=1\\cdot2\\cdot3\\cdots n\\), e.g. \\(4!=24\\), \\(5!=120\\), \\(6!=720\\).', 'Từ Bài 23: quy tắc cộng (trường hợp) và quy tắc nhân (công đoạn). \\(n!=1\\cdot2\\cdot3\\cdots n\\), ví dụ \\(4!=24\\), \\(5!=120\\), \\(6!=720\\).')
 theory = '<h3>24.1 %s</h3>' % TI('Permutations', 'Hoán vị')
-theory += BOX('blue', ('Definition and formula', 'Định nghĩa và công thức'), T('Each ordering of \\(n\\) distinct elements is a permutation. By the rule of product: \\(P_n=n\\cdot(n-1)\\cdots2\\cdot1=n!\\).', 'Mỗi cách sắp thứ tự \\(n\\) phần tử phân biệt là một hoán vị. Theo quy tắc nhân: \\(P_n=n\\cdot(n-1)\\cdots2\\cdot1=n!\\).'))
+theory += BOX('blue', ('Definition and formula', 'Định nghĩa và công thức'), T('Each ordering of \\(n\\) distinct elements is a permutation. By the multiplication principle: \\(P_n=n\\cdot(n-1)\\cdots2\\cdot1=n!\\).', 'Mỗi cách sắp thứ tự \\(n\\) phần tử phân biệt là một hoán vị. Theo quy tắc nhân: \\(P_n=n\\cdot(n-1)\\cdots2\\cdot1=n!\\).'))
 theory += '<h3>24.2 %s</h3>' % TI('Arrangements', 'Chỉnh hợp')
 theory += BOX('blue', ('Definition and formula', 'Định nghĩa và công thức'), T('Choosing \\(k\\) of \\(n\\) elements (\\(1\\le k\\le n\\)) <b>and ordering them</b> is an arrangement: \\(A_n^k=n(n-1)\\cdots(n-k+1)=\\dfrac{n!}{(n-k)!}\\). Note \\(A_n^n=P_n\\).', 'Chọn \\(k\\) phần tử trong \\(n\\) phần tử (\\(1\\le k\\le n\\)) <b>và sắp thứ tự</b> chúng là một chỉnh hợp: \\(A_n^k=n(n-1)\\cdots(n-k+1)=\\dfrac{n!}{(n-k)!}\\). Lưu ý \\(A_n^n=P_n\\).'))
 theory += '<h3>24.3 %s</h3>' % TI('Combinations', 'Tổ hợp')
@@ -40,7 +40,7 @@ examples += EXAMPLE(2, ('Basic', 'Cơ bản'), ('Order does not matter', 'Không
   T('Swapping two chosen people gives the same team / handshake.', 'Đổi chỗ hai người đã chọn vẫn là đội đó / cái bắt tay đó.'), [T('a) \\(C_{10}^3=120\\).', 'a) \\(C_{10}^3=120\\).'), T('b) \\(C_{12}^2=66\\).', 'b) \\(C_{12}^2=66\\).')], T('a) 120; b) 66.', 'a) 120; b) 66.'))
 assert C(6, 2) * C(5, 2) == 150
 examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Mixed team', 'Đội hỗn hợp'), T('A group has 6 boys and 5 girls. How many ways to choose a team of 2 boys and 2 girls?', 'Một nhóm có 6 nam và 5 nữ. Có bao nhiêu cách chọn một đội gồm 2 nam và 2 nữ?'),
-  T('Stage 1 boys, stage 2 girls.', 'Công đoạn 1 chọn nam, công đoạn 2 chọn nữ.'), [T('\\(C_6^2=15\\), \\(C_5^2=10\\); rule of product: \\(15\\cdot10\\).', '\\(C_6^2=15\\), \\(C_5^2=10\\); quy tắc nhân: \\(15\\cdot10\\).')], T('150 ways.', '150 cách.'))
+  T('Stage 1 boys, stage 2 girls.', 'Công đoạn 1 chọn nam, công đoạn 2 chọn nữ.'), [T('\\(C_6^2=15\\), \\(C_5^2=10\\); multiplication principle: \\(15\\cdot10\\).', '\\(C_6^2=15\\), \\(C_5^2=10\\); quy tắc nhân: \\(15\\cdot10\\).')], T('150 ways.', '150 cách.'))
 assert 2 * math.factorial(5) == 240 and math.factorial(6) - 240 == 480
 examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Sitting together', 'Ngồi cạnh nhau'), T('6 friends, including An and Bình, sit in a row. In how many ways a) are An and Bình next to each other? b) are they not next to each other?', '6 bạn, trong đó có An và Bình, ngồi thành một hàng. Có bao nhiêu cách xếp sao cho a) An và Bình ngồi cạnh nhau? b) An và Bình không ngồi cạnh nhau?'),
   T('a) glue them into one block; b) complement.', 'a) coi hai bạn là một khối; b) dùng phần bù.'), [T('a) 5 "objects": \\(5!\\); inside the block 2 orders: \\(2\\cdot120=240\\).', 'a) 5 "đối tượng": \\(5!\\) cách; trong khối có 2 cách: \\(2\\cdot120=240\\).'), T('b) \\(6!-240=720-240=480\\).', 'b) \\(6!-240=720-240=480\\).')], T('a) 240; b) 480.', 'a) 240; b) 480.'))
@@ -66,7 +66,7 @@ def lvl(P):
     t5 = tf(5, 'A convex polygon with %d sides has %d diagonals.' % (n5, claim), 'Đa giác lồi %d cạnh có %d đường chéo.' % (n5, claim), real == claim, '\\(C_{%d}^2-%d=%d\\).' % (n5, n5, real), '\\(C_{%d}^2-%d=%d\\).' % (n5, n5, real))
     m, f, a, b = P['team']; real6 = C(m, a) * C(f, b)
     s6 = sh(6, 'A class has %d boys and %d girls. How many ways to choose %s and %s?' % (m, f, '1 boy' if a == 1 else '%d boys' % a, '1 girl' if b == 1 else '%d girls' % b), 'Một lớp có %d nam, %d nữ. Có bao nhiêu cách chọn %d nam và %d nữ?' % (m, f, a, b), real6,
-            'Choose the boys, then the girls (rule of product): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, real6), 'Chọn nam rồi chọn nữ (quy tắc nhân): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, real6))
+            'Choose the boys, then the girls (multiplication principle): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, real6), 'Chọn nam rồi chọn nữ (quy tắc nhân): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, real6))
     (te, tv), n7, k7 = P['real']; real7 = C(n7, k7)
     assert len(str(real7)) <= 4
     s7 = sh(7, te, tv, real7, 'Order does not matter: \\(C_{%d}^{%d}=%d\\).' % (n7, k7, real7), 'Không kể thứ tự: \\(C_{%d}^{%d}=%d\\).' % (n7, k7, real7))
@@ -88,7 +88,7 @@ summary = [('\\(P_n=n!\\) (order all), \\(A_n^k=\\dfrac{n!}{(n-k)!}\\) (choose a
            ('Swap test: different outcome → order matters.', 'Phép thử đổi chỗ: kết quả khác → có thứ tự.'), ('Key words: permutation, arrangement, combination, factorial.', 'Từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="permutation">hoán vị</b>; <b class="mbl-term" tabindex="0" data-en="arrangement">chỉnh hợp</b>; <b class="mbl-term" tabindex="0" data-en="combination">tổ hợp</b>; <b class="mbl-term" tabindex="0" data-en="factorial">giai thừa</b>.')]
 checks = [('I can tell \\(P\\), \\(A\\), \\(C\\) apart.', 'Em phân biệt được \\(P\\), \\(A\\), \\(C\\).'), ('I can compute them by hand and with a calculator.', 'Em tính được bằng tay và bằng máy tính cầm tay.'),
           ('I can count seatings with conditions.', 'Em đếm được cách xếp chỗ có điều kiện.'), ('I can count teams and lottery tickets.', 'Em đếm được số đội, số vé xổ số.')]
-LL('g10-comb-02', 'Permutations, Arrangements and Combinations', CV, ('Combinatorics', 'Đại số tổ hợp'), 'combinatorics', 'permutations-combinations', 240, 'Intermediate', 75, ('counting rules', 'quy tắc đếm'),
+LL('g10-comb-02', 'Permutations, Arrangements, and Combinations', CV, ('Combinatorics', 'Đại số tổ hợp'), 'combinatorics', 'permutations-combinations', 240, 'Intermediate', 75, ('counting rules', 'quy tắc đếm'),
    'Permutations, arrangements, combinations; choosing the right formula; seatings, teams, lotteries.', 'Bài 24 – Hoán vị, chỉnh hợp, tổ hợp; chọn đúng công thức; xếp chỗ, lập đội, xổ số.',
    ['permutation', 'arrangement', 'combination'], ['hoán vị', 'chỉnh hợp', 'tổ hợp'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g10-comb-01'])

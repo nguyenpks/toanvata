@@ -102,7 +102,7 @@ summary = [('\\((a,b)\\): through a point \\(O\\) draw \\(a\'\\parallel a\\), \\
            ('Key words: angle between lines, perpendicular, skew, translate.', 'Từ cần nhớ: angle between lines, perpendicular, skew, translate.')]
 checks = [('I can define the angle between two lines in space.', 'Em nêu được định nghĩa góc giữa hai đường thẳng trong không gian.'), ('I can compute it by translating a line.', 'Em tính được góc bằng cách dời song song.'),
           ('I can prove two lines are perpendicular.', 'Em chứng minh được hai đường thẳng vuông góc.'), ('I know perpendicular lines may be skew.', 'Em biết hai đường vuông góc có thể chéo nhau.')]
-LL('g11-perp-01', 'Perpendicular Lines', CV, ('Perpendicularity in Space', 'Quan hệ vuông góc trong không gian'), 'perpendicularity-in-space', 'perpendicular-lines', 230, 'Intermediate', 70, ('lines and planes in space, parallel lines', 'đường thẳng và mặt phẳng trong không gian, hai đường thẳng song song'),
+LL('g11-perp-01', 'The Angle between Two Lines. Perpendicular Lines', CV, ('Perpendicularity in Space', 'Quan hệ vuông góc trong không gian'), 'perpendicularity-in-space', 'perpendicular-lines', 230, 'Intermediate', 70, ('lines and planes in space, parallel lines', 'đường thẳng và mặt phẳng trong không gian, hai đường thẳng song song'),
    'The angle between two lines in space; perpendicular lines (intersecting or skew).', 'Bài 22 – Góc giữa hai đường thẳng trong không gian; hai đường thẳng vuông góc (cắt nhau hoặc chéo nhau).',
    ['angle between lines', 'perpendicular', 'skew'], ['góc giữa hai đường thẳng', 'vuông góc', 'chéo nhau'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g11-space-05'])

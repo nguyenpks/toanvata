@@ -79,11 +79,11 @@ def b1_point_fig(r, lv, ctx):
     bads = [F(-a, 180), F(180 - a, 180), F(180 + a, 180)]
     bads = [b + 2 * r.choice([-1, 0, 0, 1]) for b in bads]
     opts = [pit(good)] + [pit(b) for b in bads]
-    st = V(lv, [('In the figure, \\(M\\) is a point on the trigonometric circle. Which number is a measure of the oriented angle \\((OA,OM)\\)?', 'Trong hình vẽ, \\(M\\) là một điểm trên đường tròn lượng giác. Số nào là một số đo của góc lượng giác \\((OA,OM)\\)?'),
-               ('The point \\(M\\) in the figure lies on the trigonometric circle. Which value can be a measure of the angle \\((OA,OM)\\)?', 'Điểm \\(M\\) trong hình nằm trên đường tròn lượng giác. Giá trị nào có thể là số đo của góc lượng giác \\((OA,OM)\\)?'),
-               ('Look at the point \\(M\\) on the trigonometric circle in the figure. Choose a measure of the oriented angle \\((OA,OM)\\).', 'Quan sát điểm \\(M\\) trên đường tròn lượng giác trong hình. Chọn một số đo của góc lượng giác \\((OA,OM)\\).')])
+    st = V(lv, [('In the figure, \\(M\\) is a point on the unit circle. Which number is a measure of the general angle \\((OA,OM)\\)?', 'Trong hình vẽ, \\(M\\) là một điểm trên đường tròn lượng giác. Số nào là một số đo của góc lượng giác \\((OA,OM)\\)?'),
+               ('The point \\(M\\) in the figure lies on the unit circle. Which value can be a measure of the angle \\((OA,OM)\\)?', 'Điểm \\(M\\) trong hình nằm trên đường tròn lượng giác. Giá trị nào có thể là số đo của góc lượng giác \\((OA,OM)\\)?'),
+               ('Look at the point \\(M\\) on the unit circle in the figure. Choose a measure of the general angle \\((OA,OM)\\).', 'Quan sát điểm \\(M\\) trên đường tròn lượng giác trong hình. Chọn một số đo của góc lượng giác \\((OA,OM)\\).')])
     return dict(en=st[0], vi=st[1],
-                opts=distinct4(opts), fig=G.FIG(fn, 'Point M on the trigonometric circle', 'Điểm M trên đường tròn lượng giác', 300),
+                opts=distinct4(opts), fig=G.FIG(fn, 'Point M on the unit circle', 'Điểm M trên đường tròn lượng giác', 300),
                 ee='\\(M\\) has coordinates \\(\\left(%s;\\,%s\\right)\\), so \\((OA,OM)=%s+k2\\pi\\); with \\(k=%d\\) we get \\(%s\\).' % (cx, sy, pit(F(a, 180)), k, pit(good)),
                 ev='\\(M\\) có tọa độ \\(\\left(%s;\\,%s\\right)\\) nên \\((OA,OM)=%s+k2\\pi\\); với \\(k=%d\\) được \\(%s\\).' % (cx, sy, pit(F(a, 180)), k, pit(good)))
 
@@ -147,7 +147,7 @@ def b1_points(r, lv, ctx):
     n = int(2 / step)
     st = {F(1): 'k\\pi', F(1, 2): '\\dfrac{k\\pi}{2}', F(1, 3): '\\dfrac{k\\pi}{3}', F(2, 3): '\\dfrac{k2\\pi}{3}', F(1, 4): '\\dfrac{k\\pi}{4}'}[step]
     pts = {((base + k * step) % 2) for k in range(-40, 40)}; assert len(pts) == n
-    return dict(en='How many points on the trigonometric circle represent the angles \\(\\alpha=%s+%s\\) \\((k\\in\\mathbb Z)\\)?' % (pit(base), st), vi='Có bao nhiêu điểm trên đường tròn lượng giác biểu diễn các góc \\(\\alpha=%s+%s\\) \\((k\\in\\mathbb Z)\\)?' % (pit(base), st),
+    return dict(en='How many points on the unit circle represent the angles \\(\\alpha=%s+%s\\) \\((k\\in\\mathbb Z)\\)?' % (pit(base), st), vi='Có bao nhiêu điểm trên đường tròn lượng giác biểu diễn các góc \\(\\alpha=%s+%s\\) \\((k\\in\\mathbb Z)\\)?' % (pit(base), st),
                 opts=nopts(r, n, [n // 2, 2 * n, n + 1, 1, 2, 4]),
                 ee='Consecutive points differ by \\(%s\\); a full turn \\(2\\pi\\) contains \\(%d\\) such steps, so there are \\(%d\\) points.' % (pit(step), n, n),
                 ev='Hai điểm liên tiếp cách nhau một cung \\(%s\\); một vòng \\(2\\pi\\) chứa \\(%d\\) bước như vậy nên có \\(%d\\) điểm.' % (pit(step), n, n))
@@ -164,9 +164,9 @@ def b1_sym_fig(r, lv, ctx):
     A, B = math.radians(a), math.radians(b)
     val = {'\\cos\\beta=\\cos\\alpha': abs(math.cos(B) - math.cos(A)), '\\sin\\beta=\\sin\\alpha': abs(math.sin(B) - math.sin(A)), '\\tan\\beta=\\tan\\alpha': abs(math.tan(B) - math.tan(A)), '\\sin\\beta=\\cos\\alpha': abs(math.sin(B) - math.cos(A))}
     assert val[good] < 1e-9 and all(val[o] > 1e-3 for o in opts[1:])
-    return dict(en='In the figure, the points \\(M\\) and \\(N\\) on the trigonometric circle represent the angles \\(\\alpha\\) and \\(\\beta\\); they are symmetric with respect to %s. Which equality is true?' % nm[0],
+    return dict(en='In the figure, the points \\(M\\) and \\(N\\) on the unit circle represent the angles \\(\\alpha\\) and \\(\\beta\\); they are symmetric with respect to %s. Which equality is true?' % nm[0],
                 vi='Trong hình vẽ, hai điểm \\(M\\), \\(N\\) trên đường tròn lượng giác biểu diễn các góc \\(\\alpha\\), \\(\\beta\\) và đối xứng nhau qua %s. Đẳng thức nào đúng?' % nm[1],
-                opts=opts, fig=G.FIG(fn, 'Two symmetric points on the trigonometric circle', 'Hai điểm đối xứng trên đường tròn lượng giác', 300),
+                opts=opts, fig=G.FIG(fn, 'Two symmetric points on the unit circle', 'Hai điểm đối xứng trên đường tròn lượng giác', 300),
                 ee={'x': '\\(\\beta=-\\alpha+k2\\pi\\), so the cosines are equal.', 'y': '\\(\\beta=\\pi-\\alpha+k2\\pi\\), so the sines are equal.', 'o': '\\(\\beta=\\pi+\\alpha+k2\\pi\\), so the tangents are equal.'}[typ],
                 ev={'x': '\\(\\beta=-\\alpha+k2\\pi\\) nên hai giá trị cos bằng nhau.', 'y': '\\(\\beta=\\pi-\\alpha+k2\\pi\\) nên hai giá trị sin bằng nhau.', 'o': '\\(\\beta=\\pi+\\alpha+k2\\pi\\) nên hai giá trị tan bằng nhau.'}[typ])
 
@@ -221,7 +221,7 @@ def b2_prod(r, lv, ctx):
     g = {'sc': lambda x: math.sin((m + n) * x) + math.sin((m - n) * x), 'cc': lambda x: math.cos((m + n) * x) + math.cos((m - n) * x), 'ss': lambda x: math.cos((m - n) * x) - math.cos((m + n) * x)}[k]
     assert all(abs(f(x) - g(x)) < 1e-9 for x in (0.3, 0.7, 1.9))
     return dict(en='Write \\(%s\\) as a sum.' % lhs, vi='Biến đổi \\(%s\\) thành tổng.' % lhs, opts=distinct4(opts),
-                ee='Product-to-sum formula: \\(%s=%s\\).' % (lhs, good), ev='Công thức biến đổi tích thành tổng: \\(%s=%s\\).' % (lhs, good))
+                ee='Product-to-sum identity: \\(%s=%s\\).' % (lhs, good), ev='Công thức biến đổi tích thành tổng: \\(%s=%s\\).' % (lhs, good))
 
 def b2_sum(r, lv, ctx):
     p, q = sorted(r.sample(range(1, 9), 2), reverse=True)
@@ -237,7 +237,7 @@ def b2_sum(r, lv, ctx):
     good = [t for t, g in cand.items() if all(abs(f(x) - g(x)) < 1e-9 for x in X)]; assert len(good) == 1; good = good[0]
     bad = [t for t, g in cand.items() if any(abs(f(x) - g(x)) > 1e-6 for x in X)]; r.shuffle(bad)
     return dict(en='Write \\(%s\\) as a product.' % lhs, vi='Biến đổi \\(%s\\) thành tích.' % lhs, opts=distinct4([good] + bad[:3]),
-                ee='Sum-to-product formula: \\(%s=%s\\).' % (lhs, good), ev='Công thức biến đổi tổng thành tích: \\(%s=%s\\).' % (lhs, good))
+                ee='Sum-to-product identity: \\(%s=%s\\).' % (lhs, good), ev='Công thức biến đổi tổng thành tích: \\(%s=%s\\).' % (lhs, good))
 
 TV = {('tan', 15): '2-\\sqrt3', ('tan', 75): '2+\\sqrt3', ('tan', 105): '-2-\\sqrt3', ('tan', 165): '\\sqrt3-2',
       ('sin', 15): '\\dfrac{\\sqrt6-\\sqrt2}{4}', ('sin', 75): '\\dfrac{\\sqrt6+\\sqrt2}{4}', ('sin', 105): '\\dfrac{\\sqrt6+\\sqrt2}{4}', ('sin', 165): '\\dfrac{\\sqrt6-\\sqrt2}{4}',
@@ -251,7 +251,7 @@ def b2_exact(r, lv, ctx):
     r.shuffle(same_kind); opts = [good] + same_kind[:3]
     dec = {15: '45^\\circ-30^\\circ', 75: '45^\\circ+30^\\circ', 105: '60^\\circ+45^\\circ', 165: '120^\\circ+45^\\circ'}[a]
     return dict(en='Find the exact value of \\(\\%s %d^\\circ\\).' % (fn, a), vi='Tính giá trị đúng của \\(\\%s %d^\\circ\\).' % (fn, a), opts=distinct4(opts),
-                ee='Write \\(%d^\\circ=%s\\) and use the addition formula: \\(\\%s %d^\\circ=%s\\).' % (a, dec, fn, a, good), ev='Viết \\(%d^\\circ=%s\\) rồi dùng công thức cộng: \\(\\%s %d^\\circ=%s\\).' % (a, dec, fn, a, good))
+                ee='Write \\(%d^\\circ=%s\\) and use the angle sum identity: \\(\\%s %d^\\circ=%s\\).' % (a, dec, fn, a, good), ev='Viết \\(%d^\\circ=%s\\) rồi dùng công thức cộng: \\(\\%s %d^\\circ=%s\\).' % (a, dec, fn, a, good))
 
 SIMP = [('\\dfrac{\\sin2\\alpha}{1+\\cos2\\alpha}', '\\tan\\alpha', lambda a: math.sin(2 * a) / (1 + math.cos(2 * a))),
         ('\\dfrac{1-\\cos2\\alpha}{\\sin2\\alpha}', '\\tan\\alpha', lambda a: (1 - math.cos(2 * a)) / math.sin(2 * a)),
@@ -577,11 +577,11 @@ def b4_circle_fig(r, lv, ctx):
     assert {a for a in range(0, 360, 15) if _ev_eq(eq, a)} == set(pts)
     bad = [CIRC[j][0] for j in range(len(CIRC)) if set(CIRC[j][1]) != set(pts)]; r.shuffle(bad)
     fn = G.circle_svg([(a, None) for a in pts], showA=True, dashed=[pts])
-    st = V(lv, [('The two marked points on the trigonometric circle represent all solutions of which equation?', 'Hai điểm được đánh dấu trên đường tròn lượng giác biểu diễn tất cả các nghiệm của phương trình nào?'),
-               ('All solutions of an equation are shown by the two points on the trigonometric circle. Which equation is it?', 'Tất cả các nghiệm của một phương trình được biểu diễn bởi hai điểm trên đường tròn lượng giác. Đó là phương trình nào?'),
-               ('Which equation has its solutions represented exactly by the two marked points on the trigonometric circle?', 'Phương trình nào có các nghiệm được biểu diễn đúng bởi hai điểm đánh dấu trên đường tròn lượng giác?')])
+    st = V(lv, [('The two marked points on the unit circle represent all solutions of which equation?', 'Hai điểm được đánh dấu trên đường tròn lượng giác biểu diễn tất cả các nghiệm của phương trình nào?'),
+               ('All solutions of an equation are shown by the two points on the unit circle. Which equation is it?', 'Tất cả các nghiệm của một phương trình được biểu diễn bởi hai điểm trên đường tròn lượng giác. Đó là phương trình nào?'),
+               ('Which equation has its solutions represented exactly by the two marked points on the unit circle?', 'Phương trình nào có các nghiệm được biểu diễn đúng bởi hai điểm đánh dấu trên đường tròn lượng giác?')])
     return dict(en=st[0], vi=st[1],
-                opts=[eq] + bad[:3], fig=G.FIG(fn, 'Two points on the trigonometric circle', 'Hai điểm trên đường tròn lượng giác', 280),
+                opts=[eq] + bad[:3], fig=G.FIG(fn, 'Two points on the unit circle', 'Hai điểm trên đường tròn lượng giác', 280),
                 ee='The points correspond to \\(%s\\) and \\(%s\\), which are exactly the solutions of \\(%s\\) on one turn.' % (pit(F(pts[0], 180)), pit(F(pts[1], 180)), eq),
                 ev='Hai điểm ứng với các góc \\(%s\\) và \\(%s\\), đúng là các nghiệm của \\(%s\\) trên một vòng.' % (pit(F(pts[0], 180)), pit(F(pts[1], 180)), eq))
 

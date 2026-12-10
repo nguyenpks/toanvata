@@ -16,7 +16,7 @@ vocab = defs(CV, [
 goals = [('recognize the binomial expansion of \\((a+b)^4\\) and \\((a+b)^5\\);', 'nhận biết [[công thức nhị thức Newton]] khai triển \\((a+b)^4\\), \\((a+b)^5\\);'),
          ('read the coefficients from combinations or Pascal\'s triangle;', 'đọc [[hệ số nhị thức]] bằng tổ hợp hoặc [[tam giác Pascal]];'),
          ('expand binomials and find a given coefficient or term;', 'khai triển nhị thức, tìm hệ số hoặc số hạng theo yêu cầu;'),
-         ('use expansions to approximate numbers (compound interest).', 'dùng khai triển để tính gần đúng (lãi kép).')]
+         ('use expansions to approximate values (compound interest).', 'dùng khai triển để tính gần đúng (lãi kép).')]
 phrases = [('<b>Expand the binomial.</b>', 'Khai triển nhị thức.'), ('<b>The coefficient of x cubed is ten.</b>', 'Hệ số của \\(x^3\\) bằng 10.'), ('<b>The expansion has five terms.</b>', 'Khai triển có năm số hạng.'),
            ('<b>The powers of a go down and the powers of b go up.</b>', 'Số mũ của \\(a\\) giảm dần, số mũ của \\(b\\) tăng dần.'), ('<b>Watch the sign of each term.</b>', 'Chú ý dấu của từng số hạng.')]
 review = T('From Lesson 24: \\(C_n^k=\\dfrac{n!}{k!(n-k)!}\\), \\(C_n^k=C_n^{n-k}\\). From Grade 8: \\((a+b)^2=a^2+2ab+b^2\\), \\((a+b)^3=a^3+3a^2b+3ab^2+b^3\\).', 'Từ Bài 24: \\(C_n^k=\\dfrac{n!}{k!(n-k)!}\\), \\(C_n^k=C_n^{n-k}\\). Từ lớp 8: \\((a+b)^2=a^2+2ab+b^2\\), \\((a+b)^3=a^3+3a^2b+3ab^2+b^3\\).')

@@ -8,7 +8,7 @@ import sp_g11d as S
 CV = 'Đường thẳng và mặt phẳng song song'
 vocab = defs(CV, [
  ('lpar', 'a line parallel to a plane', 'đường thẳng song song với mặt phẳng', 'a line and a plane with no common point; we write \\(a\\parallel(P)\\).', 'đường thẳng và mặt phẳng không có điểm chung; kí hiệu \\(a\\parallel(P)\\).', 'The edge \\(A′B′\\) is parallel to the plane \\((ABCD)\\).', '\\(a\\parallel(P)\\)'),
- ('lcut', 'a line cutting a plane', 'đường thẳng cắt mặt phẳng', 'a line and a plane with exactly one common point.', 'đường thẳng và mặt phẳng có đúng một điểm chung.', 'The line \\(SA\\) cuts \\((ABCD)\\) at \\(A\\).', ''),
+ ('lcut', 'a line intersecting a plane', 'đường thẳng cắt mặt phẳng', 'a line and a plane with exactly one common point.', 'đường thẳng và mặt phẳng có đúng một điểm chung.', 'The line \\(SA\\) cuts \\((ABCD)\\) at \\(A\\).', ''),
  ('lin', 'a line lying in a plane', 'đường thẳng nằm trong mặt phẳng', 'every point of the line belongs to the plane; \\(a\\subset(P)\\).', 'mọi điểm của đường thẳng đều thuộc mặt phẳng; \\(a\\subset(P)\\).', '\\(AB\\subset(ABCD)\\).', '\\(a\\subset(P)\\)'),
  ('crit', 'condition (criterion)', 'điều kiện (dấu hiệu nhận biết)', 'a fact that is enough to conclude something.', 'điều đủ để kết luận một tính chất.', 'Use the criterion for a line parallel to a plane.', ''),
  ('thales', 'Thales\' theorem', 'định lí Thalès', 'a line parallel to one side of a triangle cuts the other two sides in equal ratios.', 'đường thẳng song song với một cạnh của tam giác chắn trên hai cạnh kia những đoạn tương ứng tỉ lệ.', 'By Thales\' theorem, \\(\\frac{AM}{AB}=\\frac{AN}{AC}\\).', ''),
@@ -120,7 +120,7 @@ summary = [('Line and plane: in it, cutting it (one point), or parallel (no poin
            ('Key words: parallel to a plane, line of intersection, cross-section.', 'Từ cần nhớ: parallel to a plane, line of intersection, cross-section.')]
 checks = [('I can name the position of a line and a plane.', 'Em nêu được vị trí tương đối của đường thẳng và mặt phẳng.'), ('I can prove that a line is parallel to a plane.', 'Em chứng minh được đường thẳng song song với mặt phẳng.'),
           ('I can find a cross-section parallel to a line.', 'Em xác định được thiết diện song song với một đường thẳng.'), ('I can compute lengths with Thales\' theorem.', 'Em tính được độ dài nhờ định lí Thalès.')]
-LL('g11-space-06', 'Lines Parallel to Planes', CV, ('Parallelism in Space', 'Quan hệ song song trong không gian'), 'lines-and-planes-in-space', 'line-parallel-plane', 130, 'Intermediate', 70, ('lines and planes in space, parallel lines, midline of a triangle', 'đường thẳng và mặt phẳng trong không gian, hai đường thẳng song song, đường trung bình'),
+LL('g11-space-06', 'A Line Parallel to a Plane', CV, ('Parallelism in Space', 'Quan hệ song song trong không gian'), 'lines-and-planes-in-space', 'line-parallel-plane', 130, 'Intermediate', 70, ('lines and planes in space, parallel lines, midline of a triangle', 'đường thẳng và mặt phẳng trong không gian, hai đường thẳng song song, đường trung bình'),
    'Positions of a line and a plane, the criterion and properties of a line parallel to a plane, cross-sections.', 'Bài 12 – Vị trí tương đối, điều kiện và tính chất của đường thẳng song song với mặt phẳng; thiết diện.',
    ['line parallel to a plane', 'cross-section', 'line of intersection'], ['đường thẳng song song mặt phẳng', 'thiết diện', 'giao tuyến'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g11-space-05'])

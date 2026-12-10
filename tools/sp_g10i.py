@@ -13,19 +13,19 @@ def nums(ws): return [str(w) for w in ws]
 def q_sum(r, lv):
     a, b, c = r.randint(3, 12), r.randint(3, 12), r.randint(2, 9)
     return dict(en='A canteen offers %d kinds of rice dishes, %d kinds of noodle dishes and %d kinds of bread. A student chooses one dish. How many choices are there?' % (a, b, c), vi='Căng tin có %d món cơm, %d món bún/phở và %d loại bánh mì. Một học sinh chọn một món. Có bao nhiêu cách chọn?' % (a, b, c),
-      opts=pick_opts(r, str(a + b + c), nums([a * b * c, a * b + c, a + b * c, a + b])), ans=0, ee='Rule of sum (the three options do not overlap): \\(%d+%d+%d=%d\\).' % (a, b, c, a + b + c), ev='Quy tắc cộng (ba phương án không trùng nhau): \\(%d+%d+%d=%d\\).' % (a, b, c, a + b + c))
+      opts=pick_opts(r, str(a + b + c), nums([a * b * c, a * b + c, a + b * c, a + b])), ans=0, ee='Addition principle (the three options do not overlap): \\(%d+%d+%d=%d\\).' % (a, b, c, a + b + c), ev='Quy tắc cộng (ba phương án không trùng nhau): \\(%d+%d+%d=%d\\).' % (a, b, c, a + b + c))
 
 
 def q_prod(r, lv):
     a, b, c = r.randint(2, 7), r.randint(2, 6), r.randint(2, 5)
     return dict(en='Lan has %d shirts, %d skirts and %d pairs of shoes. An outfit is one of each. How many outfits are there?' % (a, b, c), vi='Lan có %d áo, %d chân váy và %d đôi giày. Một bộ trang phục gồm một áo, một váy, một đôi giày. Có bao nhiêu bộ?' % (a, b, c),
-      opts=pick_opts(r, str(a * b * c), nums([a + b + c, a * b + c, a * (b + c), a * b])), ans=0, ee='Rule of product (three successive choices): \\(%d\\cdot%d\\cdot%d=%d\\).' % (a, b, c, a * b * c), ev='Quy tắc nhân (chọn lần lượt ba thứ): \\(%d\\cdot%d\\cdot%d=%d\\).' % (a, b, c, a * b * c))
+      opts=pick_opts(r, str(a * b * c), nums([a + b + c, a * b + c, a * (b + c), a * b])), ans=0, ee='Multiplication principle (three successive choices): \\(%d\\cdot%d\\cdot%d=%d\\).' % (a, b, c, a * b * c), ev='Quy tắc nhân (chọn lần lượt ba thứ): \\(%d\\cdot%d\\cdot%d=%d\\).' % (a, b, c, a * b * c))
 
 
 def q_route(r, lv):
     m, n, k = r.randint(2, 6), r.randint(2, 6), r.randint(1, 4)
     return dict(en='From A to B there are %d roads, from B to C %d roads, and %d direct roads from A to C. How many ways are there to go from A to C?' % (m, n, k), vi='Từ A đến B có %d con đường, từ B đến C có %d con đường, ngoài ra có %d con đường đi thẳng từ A đến C. Có bao nhiêu cách đi từ A đến C?' % (m, n, k),
-      opts=pick_opts(r, str(m * n + k), nums([m + n + k, m * n * k, m * n, (m + k) * n])), ans=0, ee='Via B: \\(%d\\cdot%d=%d\\) ways (rule of product); direct: %d way%s; add them: %d.' % (m, n, m * n, k, '' if k == 1 else 's', m * n + k), ev='Qua B: \\(%d\\cdot%d=%d\\) cách (quy tắc nhân); đi thẳng: %d cách; cộng lại: %d.' % (m, n, m * n, k, m * n + k))
+      opts=pick_opts(r, str(m * n + k), nums([m + n + k, m * n * k, m * n, (m + k) * n])), ans=0, ee='Via B: \\(%d\\cdot%d=%d\\) ways (multiplication principle); direct: %d way%s; add them: %d.' % (m, n, m * n, k, '' if k == 1 else 's', m * n + k), ev='Qua B: \\(%d\\cdot%d=%d\\) cách (quy tắc nhân); đi thẳng: %d cách; cộng lại: %d.' % (m, n, m * n, k, m * n + k))
 
 
 def _digits(r):
@@ -39,7 +39,7 @@ def q_rep(r, lv):
     ok = (n - 1 if hz else n) * n ** (L - 1)
     return dict(en='How many %d-digit numbers can be formed from the digits \\(%s\\) (digits may repeat)?' % (L, ',\\,'.join(map(str, D))), vi='Có bao nhiêu số tự nhiên có %d chữ số được lập từ các chữ số \\(%s\\) (các chữ số có thể lặp lại)?' % (L, ',\\,'.join(map(str, D))),
       opts=pick_opts(r, str(ok), nums([n ** L, A(n, L), (n - 1) * A(n - 1, L - 1) if hz else n * (n - 1) ** (L - 1), ok + n ** (L - 1)])), ans=0,
-      ee='First digit: %d choices%s; each other digit: %d choices; rule of product.' % (n - 1 if hz else n, ' (not 0)' if hz else '', n), ev='Chữ số đầu: %d cách%s; mỗi chữ số còn lại: %d cách; quy tắc nhân.' % (n - 1 if hz else n, ' (khác 0)' if hz else '', n))
+      ee='First digit: %d choices%s; each other digit: %d choices; multiplication principle.' % (n - 1 if hz else n, ' (not 0)' if hz else '', n), ev='Chữ số đầu: %d cách%s; mỗi chữ số còn lại: %d cách; quy tắc nhân.' % (n - 1 if hz else n, ' (khác 0)' if hz else '', n))
 
 
 def q_dist(r, lv):
@@ -76,7 +76,7 @@ def q_plate(r, lv):
     ok = k ** L * 10 ** D
     return dict(en='A licence plate has %d letter(s) (from %d letters) followed by %d digits (0–9). How many plates are possible?' % (L, k, D), vi='Một biển số gồm %d chữ cái (chọn trong %d chữ cái) và tiếp theo là %d chữ số (từ 0 đến 9). Có thể tạo được bao nhiêu biển số?' % (L, k, D),
       opts=pick_opts(r, '%d' % ok, nums([k * L + 10 * D, A(k, L) * A(10, D), k ** L + 10 ** D, k * 10 ** D])), ans=0,
-      ee='Rule of product: \\(%d^{%d}\\cdot10^{%d}=%d\\).' % (k, L, D, ok), ev='Quy tắc nhân: \\(%d^{%d}\\cdot10^{%d}=%d\\).' % (k, L, D, ok))
+      ee='Multiplication principle: \\(%d^{%d}\\cdot10^{%d}=%d\\).' % (k, L, D, ok), ev='Quy tắc nhân: \\(%d^{%d}\\cdot10^{%d}=%d\\).' % (k, L, D, ok))
 
 
 M23S10 = [q_sum, q_prod, q_route, q_rep, q_dist, q_even, q_div, q_plate]
@@ -105,7 +105,7 @@ def h_group(r, lv):
     if a > m or b > f: raise AssertionError
     ok = C(m, a) * C(f, b)
     return dict(en='A class has %d boys and %d girls. Choose a team of %s and %s. How many teams?' % (m, f, '1 boy' if a == 1 else '%d boys' % a, '1 girl' if b == 1 else '%d girls' % b), vi='Một lớp có %d nam và %d nữ. Chọn một đội gồm %d nam và %d nữ. Có bao nhiêu cách?' % (m, f, a, b),
-      opts=pick_opts(r, str(ok), nums([C(m, a) + C(f, b), C(m + f, a + b), A(m, a) * A(f, b), C(m, b) * C(f, a)])), ans=0, ee='Choose the boys, then the girls (rule of product): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, ok), ev='Chọn nam rồi chọn nữ (quy tắc nhân): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, ok))
+      opts=pick_opts(r, str(ok), nums([C(m, a) + C(f, b), C(m + f, a + b), A(m, a) * A(f, b), C(m, b) * C(f, a)])), ans=0, ee='Choose the boys, then the girls (multiplication principle): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, ok), ev='Chọn nam rồi chọn nữ (quy tắc nhân): \\(C_{%d}^{%d}\\cdot C_{%d}^{%d}=%d\\).' % (m, a, f, b, ok))
 
 
 def h_hand(r, lv):

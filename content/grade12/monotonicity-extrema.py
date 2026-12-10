@@ -433,7 +433,7 @@ _T = [t for t, _ in pr3]
 S1 = [g for _, g in pr3]
 pr3 = LEVEL_PRACTICE(_T, {1: S1, 2: S2, 3: S3})
 
-build('g12-mono-03', 'Maximum and Minimum Values', 'Giá trị lớn nhất và giá trị nhỏ nhất', TOPIC,
+build('g12-mono-03', 'Absolute Maximum and Minimum Values', 'Giá trị lớn nhất và giá trị nhỏ nhất', TOPIC,
   {'level': ('Intermediate', 'Trung bình'), 'time': ('about 50 minutes', 'khoảng 50 phút'), 'before': ('critical points, local extrema, variation tables', 'điểm tới hạn, cực trị, bảng biến thiên')},
   [('find the maximum and minimum values on a closed interval;', 'tìm [[giá trị lớn nhất]] và [[giá trị nhỏ nhất]] trên một đoạn;'), ('use a variation table on other intervals;', 'dùng [[bảng biến thiên]] trên các khoảng khác;'), ('solve a simple optimization problem;', 'giải bài toán tối ưu đơn giản;'), ('explain your steps in English.', 'trình bày các bước bằng tiếng Anh.')],
   [('<b>maximum value</b> – the largest value of a function on an interval.', '[[Giá trị lớn nhất]] – giá trị lớn nhất của hàm số trên một khoảng.'), ('<b>minimum value</b> – the smallest value of a function on an interval.', '[[Giá trị nhỏ nhất]] – giá trị nhỏ nhất của hàm số trên một khoảng.'),
@@ -447,7 +447,7 @@ build('g12-mono-03', 'Maximum and Minimum Values', 'Giá trị lớn nhất và 
   [('On \\([a,b]\\): compare \\(f\\) at the critical points inside and at \\(a\\), \\(b\\).', 'Trên \\([a,b]\\): so sánh \\(f\\) tại các điểm tới hạn trong khoảng và tại \\(a\\), \\(b\\).'), ('On other intervals: use a variation table and limits.', 'Trên khoảng khác: dùng bảng biến thiên và giới hạn.'), ('For word problems: write one function of one variable, with its domain.', 'Bài toán thực tế: lập một hàm số một biến, kèm tập xác định.')],
   [('I can find max and min values on a closed interval.', 'Em tìm được giá trị lớn nhất, nhỏ nhất trên một đoạn.'), ('I can decide when a maximum or minimum does not exist.', 'Em biết khi nào không tồn tại giá trị lớn nhất hay nhỏ nhất.'), ('I can solve a simple optimization problem.', 'Em giải được bài toán tối ưu đơn giản.'), ('I understand the English instructions in this lesson.', 'Em hiểu các yêu cầu bằng tiếng Anh trong bài này.')],
   'lessons/grade12/monotonicity-extrema/maximum-and-minimum-values.html',
-  ENTRY('g12-mono-03', 'Maximum and Minimum Values', 'Find the greatest and smallest values of a function on an interval.', 'Intermediate', 50, ['g12-mono-02'], 'lessons/grade12/monotonicity-extrema/maximum-and-minimum-values.html', ['maximum', 'minimum', 'optimization', 'closed interval'], order=50))
+  ENTRY('g12-mono-03', 'Absolute Maximum and Minimum Values', 'Find the greatest and smallest values of a function on an interval.', 'Intermediate', 50, ['g12-mono-02'], 'lessons/grade12/monotonicity-extrema/maximum-and-minimum-values.html', ['maximum', 'minimum', 'optimization', 'closed interval'], order=50))
 
 
 # =====================================================================
@@ -475,7 +475,7 @@ TOPIC12 = ('Applications of Derivatives', 'Ứng dụng đạo hàm')
 _pr = _relabel(a1[10], 0, ('monotonicity', 'tính đơn điệu')) + _relabel(a2[10], 3, ('extrema', 'cực trị'))
 _prac1 = _add_self(_pr, __import__('sp_g12r2').dset(_pr, __import__('sp_g12r2').D1, (12011, 12012, 12013)), 'G', SELF_T)
 _prac1.sort(key=lambda t: t[2][0])         # giữ thứ tự theo mức học
-lesson(id='g12-mono-01', title_en='Monotonicity and Extrema of Functions', title_vi='Tính đơn điệu và cực trị của hàm số', topic=TOPIC12,
+lesson(id='g12-mono-01', title_en='Monotonicity and Local Extrema', title_vi='Tính đơn điệu và cực trị của hàm số', topic=TOPIC12,
   catalog_title_vi='Tính đơn điệu và cực trị của hàm số', description_vi='Bài 1 – Dùng đạo hàm xét chiều biến thiên, tìm cực trị bằng bảng xét dấu và đạo hàm cấp hai; bài toán tham số đơn giản.',
   tags_vi=['tính đơn điệu', 'cực trị', 'đạo hàm', 'bảng xét dấu', 'tham số'],
   meta={'level': ('Intermediate', 'Trung bình'), 'time': ('about 80 minutes', 'khoảng 80 phút'), 'before': ('derivative rules, sign of a quadratic, intervals, second derivative', 'quy tắc đạo hàm, dấu tam thức bậc hai, khoảng, đạo hàm cấp hai')},
@@ -486,7 +486,7 @@ lesson(id='g12-mono-01', title_en='Monotonicity and Extrema of Functions', title
   prerequisites=[], tags=['monotonicity', 'extrema', 'derivative', 'sign table'], order=10)
 
 _prac2 = _add_self(a3[10], __import__('sp_g12r2').dset(a3[10], __import__('sp_g12r2').D2, (12021, 12022, 12023)), 'D', SELF_T)
-lesson(id='g12-mono-03', title_en='Maximum and Minimum Values', title_vi='Giá trị lớn nhất và giá trị nhỏ nhất của hàm số', topic=TOPIC12,
+lesson(id='g12-mono-03', title_en='Absolute Maximum and Minimum Values', title_vi='Giá trị lớn nhất và giá trị nhỏ nhất của hàm số', topic=TOPIC12,
   catalog_title_vi='Giá trị lớn nhất và giá trị nhỏ nhất của hàm số', description_vi='Bài 2 – Tìm giá trị lớn nhất, nhỏ nhất trên một đoạn bằng đạo hàm; bài toán tối ưu trong thực tế.',
   tags_vi=['giá trị lớn nhất', 'giá trị nhỏ nhất', 'đoạn', 'tối ưu'],
   meta=a3[3], goals=a3[4], vocab=a3[5], phrases=a3[6], review=a3[7], theory=a3[8], examples=a3[9], practice=_prac2, mistakes=a3[11], summary=a3[12], checks=a3[13],

@@ -76,3 +76,6 @@ Mở `config/model.json`, sửa rồi chạy `python tools/build_all.py --check`
 | Công thức hiện `\\(` | Dùng hai dấu gạch trong chuỗi thô | Chỉ dùng một dấu: `r'\(x\)'` |
 | Thuật ngữ `[[abc]]` hiện nguyên | Chưa khai báo trong từ vựng | Thêm vào `ensure_vocab` |
 | Sửa xong không thấy đổi | Chưa chạy `build_all.py` hoặc trình duyệt giữ bộ nhớ đệm | Chạy lại, rồi Ctrl+F5 |
+
+## Chuẩn hoá thuật ngữ theo tài liệu của Bộ (10/12/2026)
+Tên tiếng Anh và từ vựng các bài lớp 10–12 theo *Tài liệu hướng dẫn dạy học môn Toán bằng tiếng Anh* (Bộ GD&ĐT). Danh sách từ khoá của tài liệu cho từng bài nằm ở `data/guide-vocab.json`; bộ dựng tự đổi từ Anh (`rename`) và thêm từ còn thiếu (`add`) vào mục Từ vựng. Xem bảng đối chiếu: `docs/CHUAN-HOA-THUAT-NGU.md`.
