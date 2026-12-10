@@ -25,7 +25,7 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = (iso) => { try { return new Date(iso).toLocaleString('vi-VN'); } catch (e) { return iso; } };
-  const live = () => lessons.filter((l) => !l.locked);   // bài tạm khóa không tính vào tiến độ, gợi ý, điều hướng
+  const live = () => lessons.filter((l) => !l.locked && GRADES.indexOf(l.grade) >= 0);   // bài tạm khóa / cấp học tạm khóa không tính vào tiến độ, gợi ý, điều hướng
   const byGrade = (g) => live().filter((l) => l.grade === g);
   const byId = (id) => lessons.find((l) => l.id === id);
 
@@ -46,6 +46,7 @@
   }
 
   const ttl = (l) => (l.no ? 'Bài ' + l.no + '. ' : '') + l.title;   // số bài theo SGK
+  const desc = (l) => String(l.description || '').replace(/^Bài\s*\d+\s*[–-]\s*/, '').replace(/^./, (c) => c.toUpperCase());   // mô tả không lặp lại "Bài N –"
   function lessonCard(l) {
     if (l.locked) return `<div class="card locked" aria-disabled="true">
       <span class="chips"><span class="chip">Lớp ${l.grade}</span><span class="chip lock">Tạm khóa</span></span>
@@ -54,7 +55,7 @@
     const done = P.isComplete(l.id);
     return `<a class="card ${COLOR[l.grade] || 'blue'}" href="#/lesson/${encodeURIComponent(l.id)}">
       <span class="chips"><span class="chip">Lớp ${l.grade}</span><span class="chip">${esc(LEVEL[l.level] || l.level)}</span>${done ? '<span class="chip ok">Đã hoàn thành</span>' : ''}</span>
-      <h3>${esc(ttl(l))}</h3><p>${esc(l.description)}</p>
+      <h3>${esc(ttl(l))}</h3><p>${esc(desc(l))}</p>
       <small>${esc(l.category)} – ${esc(l.estimatedMinutes)} phút</small></a>`;
   }
   function vocabCard(v) {
@@ -72,7 +73,7 @@
   function home() {
     const A = window.MathBridgeArt || { back: '', hero: '', stage: {} };
     const cards = STAGES.map((st) => { const sx = stats(st.grades), has = live().filter((l) => st.grades.indexOf(l.grade) >= 0).length;
-      const chips = st.grades.map((g) => `<a class="gchip${byGrade(g).length ? '' : ' soon'}" href="#/courses?grade=${g}">Lớp ${g}${byGrade(g).length ? '' : ' <i>sắp có</i>'}</a>`).join('');
+      const chips = st.grades.filter((g) => byGrade(g).length).map((g) => `<a class="gchip" href="#/courses?grade=${g}">Lớp ${g}</a>`).join('');   // lớp chưa có bài: không hiện
       return `<div class="card stage ${st.color}"><span class="stage-art">${A.stage[st.id] || ''}</span>
         <h3><a href="#/courses?stage=${st.id}">${st.name}</a></h3><p class="range">${st.range}</p><p>${st.desc}</p>
         <div class="gchips">${chips}</div>${has ? bar(sx.pct) + `<small>${sx.done}/${sx.total} bài đã hoàn thành</small>` : '<small>Đang biên soạn nội dung.</small>'}</div>`; }).join('');
@@ -95,8 +96,8 @@
     <h2>Phương pháp học</h2><div class="grid">
       <div class="card blue"><h3>Học thuật ngữ trước</h3><p>Làm quen từ khóa tiếng Anh cùng nghĩa tiếng Việt trước khi vào bài.</p></div>
       <div class="card mint"><h3>Lời giải hai thứ tiếng</h3><p>Mỗi câu luyện tập có đáp án và lời giải bằng tiếng Việt và tiếng Anh.</p></div>
-      <div class="card lavender"><h3>Tự xác nhận hoàn thành</h3><p>Bài chỉ được tính hoàn thành khi bạn bấm xác nhận.</p></div></div>
-    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Bấm xác nhận khi đã học xong để cập nhật tiến độ.</li></ol>
+      <div class="card lavender"><h3>Luyện tập chấm ngay</h3><p>Làm đúng từ 70% câu luyện tập, bài học tự ghi hoàn thành.</p></div></div>
+    <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: đúng từ 70% số câu là bài tự ghi hoàn thành (hoặc bấm xác nhận khi đã học xong).</li></ol>
     <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div></div>`;
   }
 
@@ -149,15 +150,15 @@
 
   function lessonView(id) {
     const l = byId(id);
-    if (!l || l.locked) return `<h1>Không tìm thấy bài học</h1>${box(`Không có bài học "${esc(id)}". <a href="#/courses">Quay lại chương trình học</a>.`)}`;
+    if (!l || l.locked || GRADES.indexOf(l.grade) < 0) return `<h1>Không tìm thấy bài học</h1>${box(`Không có bài học "${esc(id)}". <a href="#/courses">Quay lại chương trình học</a>.`)}`;
     if (l.locked) return `<nav class="crumb"><a href="#/">Trang chủ</a> / <a href="#/courses?grade=${l.grade}">Lớp ${l.grade}</a></nav><h1>${esc(l.title)}</h1>${box(`Bài này đang <b>tạm khóa</b>: ${esc(l.lockNote || '')}. <a href="#/courses?grade=${l.grade}">Quay lại danh sách bài</a>.`)}`;
     currentId = id;
     const sib = byGrade(l.grade), i = sib.indexOf(l), prev = sib[i - 1], next = sib[i + 1];
     const preL = (l.prerequisites || []).filter((id) => { const q = byId(id); return q && !q.locked; });
     const pre = preL.length ? `<p><b>Cần học trước:</b> ${preL.map(link).join(', ')}</p>` : '';
-    return `<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Trang chủ</a> / <a href="#/courses">Chương trình học</a> / <a href="#/courses?grade=${l.grade}">Lớp ${l.grade}</a> / <a href="#/courses?grade=${l.grade}&category=${encodeURIComponent(l.category)}">${esc(l.category)}</a></nav>
-    <h1>${esc(ttl(l))}</h1><p>${esc(l.description)}</p>
-    <p class="chips"><span class="chip">${esc(LEVEL[l.level] || l.level)}</span><span class="chip">${esc(l.estimatedMinutes)} phút</span>${(l.tags || []).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</p>${pre}
+    /* 10/12/2026: tên bài, mức độ, thời gian đã có ngay đầu bài học (trong khung) nên ở đây chỉ giữ đường dẫn và bài cần học trước */
+    return `<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Trang chủ</a> / <a href="#/courses">Chương trình học</a> / <a href="#/courses?grade=${l.grade}">Lớp ${l.grade}</a> / <a href="#/courses?grade=${l.grade}&category=${encodeURIComponent(l.category)}">${esc(l.category)}</a> / <span aria-current="page">Bài ${esc(l.no || '')}</span></nav>
+    ${pre ? `<div class="pre-line">${pre}</div>` : ''}
     <div id="frameWrap"><iframe id="lessonFrame" src="${esc(l.path)}" title="${esc(l.title)}"></iframe></div>
     <div id="completeBox" class="row"></div>
     <div class="row pager">${prev ? `<a class="btn ghost" href="#/lesson/${encodeURIComponent(prev.id)}">Bài trước</a>` : ''}<a class="btn ghost" href="#/courses?grade=${l.grade}">Danh sách bài</a>${next ? `<a class="btn" href="#/lesson/${encodeURIComponent(next.id)}">Bài tiếp theo</a>` : ''}</div>`;
@@ -166,7 +167,7 @@
     const b = $('#completeBox'); if (!b || !currentId) return;
     b.innerHTML = P.isComplete(currentId)
       ? '<span class="chip ok big">Bạn đã đánh dấu hoàn thành bài này</span>'
-      : `<button class="btn" data-action="complete" data-id="${esc(currentId)}">Đánh dấu đã hoàn thành</button><small class="muted">Chỉ bấm khi bạn đã học xong.</small>`;
+      : `<button class="btn" data-action="complete" data-id="${esc(currentId)}">Đánh dấu đã hoàn thành</button><small class="muted">Hoặc làm đúng từ 70% câu luyện tập, bài sẽ tự ghi hoàn thành.</small>`;
   }
   function afterLesson(l) {
     completeUI();
@@ -311,6 +312,9 @@
     } else view.innerHTML = `<h1>Không tìm thấy trang</h1>${box('<a href="#/">Về trang chủ</a>')}`;
     document.querySelectorAll('#side [data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === (route === 'lesson' ? 'courses' : route) && !(route === 'courses' && (params.get('stage') || params.get('grade')))));
     if (!error) quickMenu(route, params);
+    const TT = { home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
+    const lt = route === 'lesson' && currentId && byId(currentId) ? ttl(byId(currentId)) : '';
+    document.title = (lt || TT[route] || 'Trang chủ') + ' – Toán và Tiếng Anh';
     closeMenu(); window.scrollTo(0, 0);
     if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([view]).catch(() => {});
   }

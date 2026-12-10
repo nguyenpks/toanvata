@@ -2,7 +2,7 @@
    Khác bản v1: (a) mức học chuyển tự do, lưu LocalStorage khóa "mathbridge_learning_mode" (level1|level2|level3);
    (b) Mức 1: thuật ngữ in đậm + tooltip tiếng Anh; (c) Mức 2: mỗi khối có nút dịch riêng; (d) Mức 3: không có tiếng Việt;
    (e) đổi mức không xóa bài làm, không đặt lại điểm, không mất vị trí đang đọc.
-   Không ghi hoàn thành bài (việc đó chỉ do js/lesson-bridge.js khi học sinh bấm nút). */
+   Hoàn thành bài: học sinh bấm nút (js/lesson-bridge.js) hoặc tự động khi làm đúng từ 70% số câu luyện tập của mức đang học (autoComplete). */
 (function () {
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -217,6 +217,7 @@
     if (ex) { ex.hidden = false; typeset(ex); }
     lock(item, true);
     updateScore(item.closest('.mbl-quiz'));
+    autoComplete(item.closest('.mbl-quiz'));
     fit();
   }
   function retry(item) {
@@ -338,6 +339,7 @@
     hideTip();
     stopSpeech();
     relabelBridge();
+    renumber();
     fit();
     if (anchor) {   /* giữ nguyên vị trí học hiện tại */
       var d = anchor.el.getBoundingClientRect().top - anchor.top;
@@ -366,6 +368,7 @@
       t = Math.max(0, Math.min(t, max));
       bar.style.transform = t ? 'translateY(' + Math.round(t) + 'px)' : '';
       bar.classList.toggle('is-lifted', t > 0);
+      readProgress();
     }
     function q() { if (!queued) { queued = true; par.requestAnimationFrame(place); } }
     try { par.addEventListener('scroll', q, { passive: true }); par.addEventListener('resize', q); } catch (e) { return; }
@@ -373,6 +376,108 @@
     q();
   }
 
+
+
+  /* ---------- (10/12/2026) Đánh số lại mục lục theo các mục đang hiện ở mức đang học ----------
+     Mức 1 ẩn mục "Cụm từ" nên trước đây mục lục nhảy số 1, 2, 4, 5… Nay đánh số liên tục cho cả mục lục và số tròn ở tiêu đề mục. */
+  function shown(el) { return !!el && el.getClientRects().length > 0; }
+  function renumber() {
+    var n = 0;
+    $$('.mbl-toc li').forEach(function (li) {
+      var a = $('a', li); if (!a) return;
+      if (!shown(li)) return;
+      n += 1;
+      var t = a.firstChild;
+      if (t && t.nodeType === 3) t.nodeValue = n + '. ';
+      var id = (a.getAttribute('href') || '').slice(1), h = id && document.getElementById(id), no = h && $('.mbl-no', h);
+      if (no) no.textContent = String(n);
+    });
+  }
+
+  /* ---------- (10/12/2026) Bấm mục lục: cuộn đúng tới tiêu đề mục, không bị thanh tiêu đề và thanh chọn mức che ----------
+     Bài học nằm trong iframe tự giãn chiều cao nên trang cha mới là nơi cuộn; trên điện thoại cách nhảy mặc định để tiêu đề nằm sát đáy màn hình. */
+  function scrollToEl(el) {
+    var bar = $('.mbl-levels'), bh = bar ? bar.offsetHeight : 0, smooth = !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+    try {
+      var f = window.frameElement;
+      if (f && f.contentDocument === document) {
+        var par = window.parent, h = par.document.querySelector('.top'), hh = h ? Math.max(0, h.getBoundingClientRect().bottom) : 0;
+        var y = par.pageYOffset + f.getBoundingClientRect().top + el.getBoundingClientRect().top - hh - bh - 10;
+        par.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto' });
+        return;
+      }
+    } catch (e) { /* bỏ qua: dùng cách cuộn thường */ }
+    window.scrollTo({ top: Math.max(0, window.pageYOffset + el.getBoundingClientRect().top - bh - 10), behavior: smooth ? 'smooth' : 'auto' });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('.mbl-toc a[href^="#"]') : null;
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    scrollToEl(el);
+    try { el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); } catch (e2) { /* bỏ qua */ }
+  });
+
+  /* ---------- (10/12/2026) Thanh chọn mức gọn hơn khi cuộn, kèm vạch tiến độ đọc và tên mục đang đọc ---------- */
+  function splitLabels() {
+    $$('.mbl-levels button').forEach(function (b) {
+      if ($('.lv-k', b)) return;
+      var m = /^\s*(Mức\s*\d)\s*[–-]\s*(.+)$/.exec(b.textContent);
+      if (!m) return;
+      b.setAttribute('aria-label', b.textContent.trim());
+      b.innerHTML = '<span class="lv-k">' + m[1] + '</span><span class="lv-d"><span class="lv-dash"> – </span>' + m[2] + '</span>';
+    });
+    var bar = $('.mbl-levels');
+    if (bar && !$('.mbl-read', bar)) {
+      var r = document.createElement('div'); r.className = 'mbl-read'; r.setAttribute('aria-hidden', 'true');
+      r.innerHTML = '<span class="mbl-read-bar"><i></i></span><span class="mbl-read-sec"></span>';
+      bar.appendChild(r);
+    }
+  }
+  var secCache = null;
+  function readProgress() {
+    var bar = $('.mbl-levels'), box = bar && $('.mbl-read', bar); if (!box) return;
+    var vt = viewTop(), art = $('article') || document.body, ar = art.getBoundingClientRect();
+    var vh = 0; try { vh = vt.scroller.innerHeight; } catch (e) { vh = window.innerHeight; }
+    var span = Math.max(1, ar.height - vh * 0.6), pct = Math.max(0, Math.min(1, (vt.top - ar.top) / span));
+    $('.mbl-read-bar i', box).style.width = Math.round(pct * 100) + '%';
+    if (!secCache) secCache = $$('article h2[id]');
+    var cur = null;
+    for (var i = 0; i < secCache.length; i++) { if (!shown(secCache[i])) continue; if (secCache[i].getBoundingClientRect().top <= vt.top + 24) cur = secCache[i]; else break; }
+    var lab = $('.mbl-read-sec', box);
+    if (cur) {
+      var no = $('.mbl-no', cur), en = $('.en', cur), vi = $('.vi', cur);
+      var name = level === 3 ? (en ? en.textContent : '') : (vi ? vi.textContent : (en ? en.textContent : ''));
+      lab.textContent = (no ? no.textContent + '. ' : '') + name;
+    } else lab.textContent = '';
+  }
+  window.addEventListener('scroll', function () { try { if (!window.frameElement) readProgress(); } catch (e) { readProgress(); } }, { passive: true });
+
+  /* ---------- (10/12/2026) Tự ghi hoàn thành bài khi làm đúng từ 70% số câu luyện tập của mức đang học ---------- */
+  var AUTO = 0.7, autoDone = false;
+  function autoComplete(q) {
+    if (autoDone || !q) return;
+    var c = counts(q);
+    if (c.total < 5 || c.right < Math.ceil(AUTO * c.total)) return;
+    var id = document.body.getAttribute('data-lesson-id'); if (!id) return;
+    autoDone = true;
+    var sent = false;
+    try {
+      if (window.parent !== window) { window.parent.postMessage({ type: 'mathbridge:lesson-complete', lessonId: id, auto: true }, window.location.origin); sent = true; }
+    } catch (e) { /* bỏ qua */ }
+    if (!sent && window.MathBridgeProgress) { try { window.MathBridgeProgress.markComplete(id); sent = true; } catch (e) { /* bỏ qua */ } }
+    var pct = Math.round(100 * c.right / c.total);
+    var note = document.createElement('div');
+    note.className = 'mbl-auto-done'; note.setAttribute('role', 'status');
+    note.innerHTML = '<span class="mbl-auto-ico" aria-hidden="true">🎉</span>' + txb(
+      'Great job! ' + c.right + ' / ' + c.total + ' correct (' + pct + '%). This lesson is now marked as complete.',
+      'Tuyệt vời! Em làm đúng ' + c.right + ' / ' + c.total + ' câu (' + pct + '%). Bài học đã được ghi hoàn thành.');
+    var s = $('.mbl-score', q);
+    if (s && s.parentNode) s.parentNode.insertBefore(note, s.nextSibling); else q.appendChild(note);
+    var mb = $('.mb-complete span'); if (mb) mb.textContent = level === 3 ? 'Completion saved automatically.' : 'Đã tự ghi hoàn thành.';
+    fit();
+  }
 
   /* ---------- Tooltip thuật ngữ (Mức 1: rê chuột, chạm, hoặc focus bàn phím) ---------- */
   var tip = document.createElement('div');
@@ -480,7 +585,10 @@
   level = readMode();
   document.body.setAttribute('data-level', String(level));
   paintLevels();
+  splitLabels();
   stickBar();
+  renumber();
+  readProgress();
   window.addEventListener('DOMContentLoaded', relabelBridge);
   window.addEventListener('load', relabelBridge);
 })();

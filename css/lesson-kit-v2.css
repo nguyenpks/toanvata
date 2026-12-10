@@ -163,3 +163,27 @@ mjx-container.mbl-wide-inline{display:block!important;max-width:100%;overflow-x:
 .mbl-table.mbl-freq tr:nth-child(even) td{background:#fff}
 .mbl-table.mbl-freq tr:nth-child(even) td.mbl-freq-tot{background:#f6f6f6}
 @media (max-width:600px){.mbl-table.mbl-freq{font-size:14px}.mbl-table.mbl-freq th,.mbl-table.mbl-freq td{padding:6px 9px}}
+
+/* ===== 10/12/2026: thanh chọn mức gọn, vạch tiến độ đọc, thông báo tự hoàn thành ===== */
+.mbl-levels{flex-wrap:wrap}
+.mbl-levels button{flex:1 1 0}
+.mbl-levels .lv-k{font-weight:inherit}
+.mbl-read{flex:1 0 100%;display:none;align-items:center;gap:10px;margin-top:2px;min-height:0}
+.mbl-levels.is-lifted .mbl-read,.mbl-levels.is-stuck .mbl-read{display:flex}
+.mbl-read-bar{flex:none;width:72px;height:4px;border-radius:99px;background:var(--mbl-line,#d5e6de);overflow:hidden}
+.mbl-read-bar i{display:block;height:100%;width:0;background:var(--accent,#046B4D);border-radius:99px;transition:width .15s linear}
+.mbl-read-sec{font-size:12.5px;color:var(--muted,#5b6b65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.mbl-levels.is-lifted button{min-height:34px;padding:3px 8px;font-size:14px}
+@media (max-width:620px){
+ .mbl-levels button{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+ .mbl-levels .lv-k{font-weight:700}
+ .mbl-levels .lv-dash{display:none}
+ .mbl-levels .lv-d{font-size:12px}
+ .mbl-levels.is-lifted .lv-d{display:none}
+}
+article h2[id]{scroll-margin-top:120px}
+.mbl-auto-done{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:12px 14px;border-radius:12px;background:#e6f6ee;border:1px solid #9fd9bd;animation:mblPop .45s cubic-bezier(.2,.9,.3,1.3)}
+.mbl-auto-done .tx{margin:0}
+.mbl-auto-ico{font-size:24px;line-height:1}
+@keyframes mblPop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.mbl-auto-done{animation:none}.mbl-read-bar i{transition:none}}
