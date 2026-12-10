@@ -88,7 +88,7 @@
         <div class="gchips">${chips}</div>${has ? bar(sx.pct) + `<small>${sx.done}/${sx.total} bài đã hoàn thành</small>` : '<small>Đang biên soạn nội dung.</small>'}</div>`; }).join('');
     const all = stats();
     const DEMO = (byId('g10-vec-05') && !byId('g10-vec-05').locked) ? 'g10-vec-05' : ((live()[0] || {}).id || '');
-    return `<div class="home"><div class="home-art" aria-hidden="true">${A.back}</div>
+    return `<div class="home"><div class="home-art" aria-hidden="true">${A.back}</div>${assignBox(true)}
     <section class="hero card yellow"><div class="hero-art" aria-hidden="true">${A.hero}</div><div class="hero-text">
       <h1 class="slogan">Toán và Tiếng Anh</h1>
       <p class="lead">Hiểu Toán bằng tiếng Việt, làm quen Toán bằng tiếng Anh!</p>
@@ -115,7 +115,7 @@
     const recent = [], seen = {};
     d.history.forEach((h) => { if (h.type === 'view' && !seen[h.id] && byId(h.id) && !byId(h.id).locked && recent.length < 4) { seen[h.id] = 1; recent.push(byId(h.id)); } });
     const nx = nextFor(g);
-    return `<h1>Tổng quan học tập</h1>
+    return `<h1>Tổng quan học tập</h1>${assignBox(false)}
     <label class="field">Khối lớp đang học
       <select id="gradeSel">${gradeOptions(g)}</select></label>
     <div class="grid">
@@ -167,7 +167,7 @@
     const pre = preL.length ? `<p><b>Cần học trước:</b> ${preL.map(link).join(', ')}</p>` : '';
     /* 10/12/2026: tên bài, mức độ, thời gian đã có ngay đầu bài học (trong khung) nên ở đây chỉ giữ đường dẫn và bài cần học trước */
     /* 10/12/2026: bỏ đường dẫn phía trên; số bài (theo SGK) được ghi ngay vào tên bài trong khung – xem numberTitle() */
-    return `${pre ? `<div class="pre-line">${pre}</div>` : ''}
+    return `${assignNoteFor(l.id)}${pre ? `<div class="pre-line">${pre}</div>` : ''}
     <div id="frameWrap"><iframe id="lessonFrame" src="${esc(l.path)}" title="${esc(l.title)}"></iframe></div>
     <div id="completeBox" class="row"></div>
     <div class="row pager">${prev ? `<a class="btn ghost" href="#/lesson/${encodeURIComponent(prev.id)}">Bài trước</a>` : ''}<a class="btn ghost" href="#/courses?grade=${l.grade}">Danh sách bài</a>${next ? `<a class="btn" href="#/lesson/${encodeURIComponent(next.id)}">Bài tiếp theo</a>` : ''}</div>`;
@@ -270,9 +270,9 @@
   function loginView() {
     if (!A.enabled) return `<h1>Đăng nhập</h1>${box('Website chưa bật chức năng đăng nhập.')}`;
     const u = A.user();
-    if (u) return `<h1>Tài khoản</h1><div class="card mint acct-card"><h3>${esc(u.ten)}</h3><p>Lớp ${esc(u.lop)} · Tên đăng nhập: <b>${esc(u.tk)}</b></p>
-      <p class="muted">${esc(A.status || 'Tiến độ học của bạn được lưu vào tài khoản.')}</p>
-      <div class="row"><a class="btn" href="#/dashboard">Vào học</a><a class="btn ghost" href="#/progress">Xem tiến độ</a><button class="btn ghost" data-action="logout">Đăng xuất</button></div></div>
+    if (u) return `<h1>Tài khoản</h1><div class="card mint acct-card"><h3>${esc(u.ten)}</h3><p>${A.isTeacher() ? 'Giáo viên' + (u.lops && u.lops.length ? ' · Lớp: ' + esc(u.lops.join(', ')) : '') : 'Lớp ' + esc(u.lop)} · Tên đăng nhập: <b>${esc(u.tk)}</b></p>
+      <p class="muted">${esc(A.isTeacher() ? 'Tài khoản giáo viên: giao bài và xem bảng điểm các lớp được giao.' : (A.status || 'Tiến độ học của bạn được lưu vào tài khoản.'))}</p>
+      <div class="row">${A.isTeacher() ? '<a class="btn" href="#/teacher">Trang giáo viên</a>' : '<a class="btn" href="#/dashboard">Vào học</a><a class="btn ghost" href="#/progress">Xem tiến độ</a>'}<button class="btn ghost" data-action="logout">Đăng xuất</button></div></div>
       <form id="passForm" class="card login-card pass-card" autocomplete="off">
         <h2>Đổi mật khẩu</h2>
         <input type="text" name="username" value="${esc(u.tk)}" autocomplete="username" hidden>
@@ -316,6 +316,7 @@
     </section>`;
   }
   function acctUI() {
+    const nt = $('#navTeacher'); if (nt) nt.hidden = !(A.enabled && A.isTeacher());
     const el = $('#acct'); if (!el) return;
     if (!A.enabled) { el.innerHTML = ''; return; }
     const u = A.user();
@@ -338,6 +339,148 @@
     }).join('');
   }
 
+  /* ===== GIÁO VIÊN: lớp của tôi, giao bài, bảng điểm (10/12/2026) =====
+     Dữ liệu lấy từ máy chủ (Apps Script) qua A.api(); máy chủ chỉ trả về các lớp giáo viên được giao. */
+  const KIND = { test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
+  const KIND_HINT = { test: 'Điểm = điểm cao nhất bài Kiểm tra qua bài (20 câu); đạt từ 90%.', practice: 'Điểm = điểm cao nhất phần Luyện tập trong bài.', learn: 'Tính là xong khi học sinh hoàn thành bài (đạt Kiểm tra qua bài).' };
+  const ST = { chua: ['Chưa làm', 'st-no'], dang: ['Đang làm', 'st-mid'], xong: ['Đã xong', 'st-ok'], muon: ['Nộp muộn', 'st-late'] };
+  const dt = (iso) => { if (!iso) return ''; const d = new Date(iso); if (isNaN(d)) return ''; const p2 = (n) => String(n).padStart(2, '0');
+    return p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()); };
+  const pct = (x) => (x == null ? '–' : (Math.round(x * 10) / 10).toLocaleString('vi-VN') + '%');
+  const ten10 = (x) => (x == null ? '–' : (Math.round(x) / 10).toLocaleString('vi-VN', { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
+  const dueText = (iso) => { if (!iso) return 'Không hạn'; const ms = new Date(iso) - Date.now(), d = Math.floor(Math.abs(ms) / 864e5);
+    return ms < 0 ? 'Đã hết hạn ' + dt(iso) : 'Hạn ' + dt(iso) + (d < 1 ? ' (còn dưới 1 ngày)' : ` (còn ${d} ngày)`); };
+  const lessonName = (id, fallback) => { const l = byId(id); return l ? 'Lớp ' + l.grade + ' – ' + ttl(l) : (fallback || id); };
+  let tReq = 0;
+  /* Vẽ trang giáo viên: khung chờ ngay, dữ liệu máy chủ về thì vẽ lại (bỏ kết quả cũ nếu đã chuyển trang) */
+  function tAsync(action, data, draw) {
+    const my = ++tReq, view = $('#view');
+    A.api(action, data).then((res) => { if (my === tReq) { view.innerHTML = draw(res); afterT(); } })
+      .catch((e) => { if (my === tReq) { view.innerHTML = `<h1>Giáo viên</h1>${box(esc(e.message) + ' <a href="#/teacher">Thử lại</a>')}`; } });
+    return `<h1>Giáo viên</h1><p class="muted tload">Đang tải dữ liệu từ máy chủ…</p>`;
+  }
+  function afterT() { const w = $('#view'); if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([w]).catch(() => {}); }
+  function teacherGuard() {
+    if (!A.user()) return `<h1>Giáo viên</h1>${box('Thầy/cô hãy <a href="#/login">đăng nhập</a> bằng tài khoản giáo viên.')}`;
+    if (!A.isTeacher()) return `<h1>Giáo viên</h1>${box('Trang này dành cho tài khoản giáo viên.')}`;
+    return '';
+  }
+  function teacherView(parts, p) {
+    const g = teacherGuard(); if (g) return g;
+    const sub = parts[1] || '';
+    if (sub === 'new') return tAsync('t_overview', {}, (r) => assignForm(r, p));
+    if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
+    if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
+    return tAsync('t_overview', {}, overview);
+  }
+  function overview(r) {
+    const u = A.user(), cls = r.classes || [], list = r.assignments || [];
+    return `<h1>Giáo viên</h1><p class="muted">Chào ${esc(u.ten)}. Thầy/cô được xem ${cls.length} lớp.</p>
+    <h2>Lớp của tôi</h2>${cls.length ? `<div class="tclasses">${cls.map((c) => `<a class="tclass" href="#/teacher/class/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh</small></a>`).join('')}</div>`
+      : box('Chưa có lớp nào được giao cho tài khoản này. Hãy nhờ quản trị ghi lớp ở cột "Các lớp" trang GiaoVien.')}
+    <div class="row thead-row"><h2>Bài đã giao</h2><span class="row">${cls.length ? '<a class="btn" href="#/teacher/new">+ Giao bài mới</a>' : ''}<button class="btn ghost" type="button" data-action="trefresh" title="Tải lại số liệu mới nhất">↻ Làm mới</button></span></div>
+    ${list.length ? `<div class="tlist">${list.map((a) => {
+      const p100 = a.total ? Math.round(100 * a.done / a.total) : 0, over = a.due && new Date(a.due) < new Date();
+      return `<a class="titem" href="#/teacher/a/${encodeURIComponent(a.id)}">
+        <span class="chips"><span class="chip">${esc(a.lop)}</span><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span>${over ? '<span class="chip st-late">Hết hạn</span>' : ''}</span>
+        <b>${a.lessons.map((id, i) => esc(lessonName(id, a.titles[i]))).join('<br>')}</b>
+        <small>${esc(dueText(a.due))}${a.note ? ' · ' + esc(a.note) : ''}</small>
+        <span class="tbar">${bar(p100)}<small>${a.done}/${a.total} em đã xong · TB ${pct(a.avg)}</small></span></a>`; }).join('')}</div>`
+      : box(cls.length ? 'Chưa giao bài nào. Bấm "Giao bài mới" để bắt đầu.' : '')}`;
+  }
+  function assignForm(r, p) {
+    const cls = r.classes || []; if (!cls.length) return `<h1>Giao bài mới</h1>${box('Tài khoản chưa được giao lớp nào.')}`;
+    const pre = p.get('lop') || '', g0 = +((pre.match(/^\d+/) || [])[0]) || (GRADES.find((x) => byGrade(x).length) || 10);
+    const d = new Date(Date.now() + 7 * 864e5); d.setHours(21, 0, 0, 0);
+    const local = new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
+    const gs = GRADES.filter((x) => byGrade(x).length);
+    return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Giao bài mới</h1>
+    <form id="assignForm" class="tform">
+      <fieldset><legend>1. Lớp</legend><div class="tchecks">${cls.map((c) => `<label class="tcheck"><input type="checkbox" name="lop" value="${esc(c.lop)}"${c.lop === pre || cls.length === 1 ? ' checked' : ''}> ${esc(c.lop)} <small>(${c.n})</small></label>`).join('')}</div></fieldset>
+      <fieldset><legend>2. Loại bài</legend><div class="tchecks">${Object.keys(KIND).map((k, i) => `<label class="tcheck"><input type="radio" name="kind" value="${k}"${i === 0 ? ' checked' : ''}> ${KIND[k]}</label>`).join('')}</div>
+        <p class="muted tkhint" id="kindHint">${KIND_HINT.test}</p></fieldset>
+      <fieldset><legend>3. Bài học <small class="muted">(tối đa 10 bài)</small></legend>
+        <label class="field">Khối<select id="tGrade">${gs.map((x) => `<option value="${x}"${x === g0 ? ' selected' : ''}>Lớp ${x}</option>`).join('')}</select></label>
+        <div id="tLessons" class="tlessons">${lessonChecks(g0)}</div></fieldset>
+      <fieldset><legend>4. Hạn nộp và lời dặn</legend>
+        <label class="field">Hạn nộp<input type="datetime-local" name="due" value="${local}"></label>
+        <label class="field">Lời dặn (không bắt buộc)<input name="note" maxlength="300" placeholder="Ví dụ: làm ở Mức 2 – Song ngữ"></label></fieldset>
+      <p id="assignMsg" class="err" role="alert"></p>
+      <div class="row"><button class="btn" type="submit">Giao bài</button><a class="btn ghost" href="#/teacher">Huỷ</a></div>
+    </form>`;
+  }
+  const picked = new Set();
+  function lessonChecks(g) {
+    return byGrade(+g).map((l) => `<label class="tcheck tl"><input type="checkbox" name="lesson" value="${esc(l.id)}"${picked.has(l.id) ? ' checked' : ''}> <span>${esc(ttl(l))}<small>${esc(l.category)}</small></span></label>`).join('') || box('Khối này chưa có bài.');
+  }
+  function reportView(r) {
+    const a = r.assignment, rows = r.rows || [], act = rows.filter((x) => x.active), done = act.filter((x) => x.status === 'xong' || x.status === 'muon');
+    const sc = act.filter((x) => x.score != null).map((x) => x.score), avg = sc.length ? sc.reduce((s, x) => s + x, 0) / sc.length : null;
+    const passN = a.kind === 'test' ? act.filter((x) => x.passed).length : null;
+    const bands = [[90, 101, 'Từ 9 trở lên'], [70, 90, '7 – dưới 9'], [50, 70, '5 – dưới 7'], [0, 50, 'Dưới 5']].map((b) => [b[2], sc.filter((x) => x >= b[0] && x < b[1]).length]);
+    const mx = Math.max(1, ...bands.map((b) => b[1]));
+    const multi = a.lessons.length > 1;
+    return `<p class="back"><a href="#/teacher">← Giáo viên</a></p>
+    <h1>Bảng điểm lớp ${esc(a.lop)}</h1>
+    <p><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span> ${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join(', ')}</p>
+    <p class="muted">Giao lúc ${esc(dt(a.created))} · ${esc(dueText(a.due))}${a.note ? ' · ' + esc(a.note) : ''}</p>
+    <div class="grid tstats">
+      <div class="card blue"><small>Đã làm xong</small><div class="stat">${done.length}/${act.length}</div></div>
+      <div class="card mint"><small>Điểm trung bình</small><div class="stat">${ten10(avg)}</div><small>${pct(avg)}</small></div>
+      ${passN != null ? `<div class="card lavender"><small>Đạt từ ${r.passMark}%</small><div class="stat">${passN}/${act.length}</div></div>` : ''}
+    </div>
+    ${sc.length ? `<div class="tbands">${bands.map((b) => `<div><span>${b[0]}</span><i style="width:${Math.round(100 * b[1] / mx)}%"></i><b>${b[1]}</b></div>`).join('')}</div>` : ''}
+    <div class="row tactions"><button class="btn ghost" type="button" data-action="trefresh">↻ Làm mới</button><button class="btn ghost" type="button" data-action="tcsv">Tải bảng điểm (Excel)</button>
+      <button class="btn ghost" type="button" data-action="tsort">Sắp theo điểm</button>
+      ${a.by && A.user() && a.by.toLowerCase() === A.user().tk.toLowerCase() ? `<button class="btn ghost danger" type="button" data-action="tremove" data-id="${esc(a.id)}">Xoá lần giao này</button>` : ''}</div>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th>${multi ? a.lessons.map((id, i) => `<th title="${esc(lessonName(id, a.titles[i]))}">Bài ${esc((byId(id) || {}).no || i + 1)}</th>`).join('') : ''}<th>Điểm<br><small>(thang 10)</small></th><th>%</th><th>Lượt</th><th>Trạng thái</th><th>Lần cuối</th></tr></thead>
+    <tbody>${rows.map((x) => `<tr class="${x.active ? '' : 'off'}" data-score="${x.score == null ? -1 : x.score}" data-stt="${esc(x.stt)}">
+      <td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}${x.active ? '' : ' <small>(khoá)</small>'}</td>
+      ${multi ? x.per.map((q) => `<td>${q.best != null ? pct(q.best) : q.late != null ? `<span class="st-late">${pct(q.late)}</span>` : '–'}</td>`).join('') : ''}
+      <td><b>${ten10(x.score)}</b></td><td>${pct(x.score)}</td><td>${x.attempts || 0}</td>
+      <td><span class="chip ${ST[x.status][1]}">${ST[x.status][0]}</span>${x.passed ? ' <span class="chip st-ok">Đạt</span>' : ''}</td><td>${esc(dt(x.last))}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted small">Điểm của mỗi bài là kết quả cao nhất học sinh đạt được từ lúc giao đến hạn nộp. Làm sau hạn vẫn được ghi nhận nhưng đánh dấu "Nộp muộn". ${esc(KIND_HINT[a.kind] || '')}</p>`;
+  }
+  function classView(r) {
+    const s = r.students || [];
+    return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Lớp ${esc(r.lop)}</h1>
+    <div class="row tactions"><a class="btn" href="#/teacher/new?lop=${encodeURIComponent(r.lop)}">+ Giao bài cho lớp ${esc(r.lop)}</a><button class="btn ghost" type="button" data-action="tcsv">Tải danh sách (Excel)</button></div>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Bài hoàn thành</th><th>Lượt luyện tập</th><th>TB luyện tập</th><th>Lượt kiểm tra</th><th>Hoạt động gần nhất</th><th></th></tr></thead>
+    <tbody>${s.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.done}</td><td>${x.quizzes}</td><td>${pct(x.avg)}</td><td>${x.tests}</td><td>${esc(dt(x.last)) || '<span class="muted">Chưa học</span>'}</td>
+      <td><button class="btn small ghost" type="button" data-action="treset" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button></td></tr>`).join('')}</tbody></table></div>
+    ${s.length ? '' : box('Lớp chưa có học sinh trên trang HocSinh.')}`;
+  }
+  /* Xuất bảng đang xem ra CSV (Excel mở được, có dấu tiếng Việt) */
+  function tableCsv() {
+    const t = $('#tReport'); if (!t) return;
+    const q = (v) => '"' + String(v).replace(/\s+/g, ' ').trim().replace(/"/g, '""') + '"';
+    const lines = [...t.querySelectorAll('tr')].map((tr) => [...tr.children].filter((c) => !c.querySelector('button')).map((c) => q(c.innerText)).join(','));
+    const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = (($('#view h1') || {}).textContent || 'bang-diem').replace(/[^\wÀ-ỹ -]+/g, '').trim().replace(/\s+/g, '-') + '.csv';
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+
+  /* ===== HỌC SINH: bài được giao ===== */
+  function assignBox(compact) {
+    if (!A.user() || A.isTeacher()) return '';
+    const st = A.assignments(); if (!st || !st.list) return '';
+    const open = st.list.filter((a) => !(a.mine && (a.mine.status === 'xong' || a.mine.status === 'muon')) && !(a.due && new Date(a.due) < Date.now() - 14 * 864e5));
+    const list = compact ? open : st.list;
+    if (!list.length) return compact ? '' : `<h2>Bài được giao</h2>${box('Chưa có bài nào được giao.')}`;
+    return `<h2>Bài được giao${open.length ? ` <span class="badge">${open.length}</span>` : ''}</h2><div class="alist">${list.slice(0, compact ? 4 : 30).map((a) => {
+      const m = a.mine || {}, s = ST[m.status] || ST.chua, over = a.due && new Date(a.due) < new Date();
+      return `<div class="aitem${over && m.status !== 'xong' ? ' over' : ''}">
+        <span class="chips"><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span><span class="chip ${s[1]}">${s[0]}${m.score != null ? ' · ' + pct(m.score) : ''}</span>${m.passed ? '<span class="chip st-ok">Đạt</span>' : ''}</span>
+        <div class="alessons">${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join('<br>')}</div>
+        <small>${esc(dueText(a.due))}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small></div>`; }).join('')}</div>`;
+  }
+  function assignNoteFor(id) {
+    if (!A.user() || A.isTeacher()) return '';
+    const st = A.assignments(), a = st && st.list && st.list.find((x) => x.lessons.indexOf(id) >= 0 && !(x.mine && x.mine.status === 'xong'));
+    return a ? `<div class="anote">📌 Bài được giao: <b>${esc(KIND[a.kind] || a.kindVi)}</b> · ${esc(dueText(a.due))}${a.kind === 'test' ? ' · làm bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài' : ''}</div>` : '';
+  }
+
   function render() {
     const [path, qs] = (location.hash.slice(1) || '/').split('?');
     const params = new URLSearchParams(qs || ''), parts = path.split('/').filter(Boolean), route = parts[0] || 'home';
@@ -351,6 +494,7 @@
     else if (route === 'vocab') view.innerHTML = vocabView(params);
     else if (route === 'progress') view.innerHTML = progressView();
     else if (route === 'login') view.innerHTML = loginView();
+    else if (route === 'teacher') view.innerHTML = teacherView(parts, params);
     else if (route === 'lesson') {
       const id = decodeURIComponent(parts[1] || ''), l = byId(id);
       view.innerHTML = lessonView(id);
@@ -358,7 +502,7 @@
     } else view.innerHTML = `<h1>Không tìm thấy trang</h1>${box('<a href="#/">Về trang chủ</a>')}`;
     document.querySelectorAll('#side [data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === (route === 'lesson' ? 'courses' : route) && !(route === 'courses' && (params.get('stage') || params.get('grade')))));
     if (!error) quickMenu(route, params);
-    const TT = { home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
+    const TT = { teacher: 'Giáo viên', home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
     const lt = route === 'lesson' && currentId && byId(currentId) ? ttl(byId(currentId)) : '';
     document.title = (lt || TT[route] || 'Trang chủ') + ' – Toán và Tiếng Anh';
     closeMenu(); if (keepScroll != null) { window.scrollTo(0, keepScroll); keepScroll = null; } else window.scrollTo(0, 0);
@@ -372,8 +516,21 @@
       e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]'), msg = $('#loginMsg');
       btn.disabled = true; btn.textContent = 'Đang đăng nhập…'; msg.textContent = '';
       const fromGate = document.body.classList.contains('gated');
-      A.login(d.get('user').trim(), d.get('pass').trim()).then(() => { acctUI(); if (fromGate) render(); else go('/dashboard'); })
+      A.login(d.get('user').trim(), d.get('pass').trim()).then(() => { acctUI(); if (A.isTeacher()) { if (location.hash === '#/teacher') render(); else go('/teacher'); } else if (fromGate) render(); else go('/dashboard'); })
         .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Đăng nhập'; });
+      return;
+    }
+    if (f.id === 'assignForm') {
+      e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]'), msg = $('#assignMsg');
+      const lops = d.getAll('lop'), ids = [...picked].filter((id) => byId(id));
+      if (!lops.length) { msg.textContent = 'Hãy chọn ít nhất một lớp.'; return; }
+      if (!ids.length) { msg.textContent = 'Hãy chọn ít nhất một bài học.'; return; }
+      const dueV = String(d.get('due') || ''), due = dueV ? new Date(dueV) : null;
+      if (due && due < new Date()) { msg.textContent = 'Hạn nộp phải sau thời điểm hiện tại.'; return; }
+      btn.disabled = true; btn.textContent = 'Đang giao…'; msg.textContent = '';
+      A.api('t_assign', { lops, kind: d.get('kind'), lessons: ids.map((id) => ({ id, title: lessonName(id) })), due: due ? due.toISOString() : '', note: String(d.get('note') || '').trim() })
+        .then(() => { picked.clear(); go('/teacher'); })
+        .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Giao bài'; });
       return;
     }
     if (f.id === 'passForm') {
@@ -396,6 +553,11 @@
   });
   document.addEventListener('change', (e) => {
     if (e.target.id === 'gradeSel') { P.setGrade(+e.target.value); render(); }
+    else if (e.target.id === 'tGrade') { $('#tLessons').innerHTML = lessonChecks(e.target.value); }
+    else if (e.target.name === 'lesson' && e.target.closest('#assignForm')) {
+      if (e.target.checked) { if (picked.size >= 10) { e.target.checked = false; alert('Mỗi lần giao tối đa 10 bài.'); } else picked.add(e.target.value); } else picked.delete(e.target.value);
+    }
+    else if (e.target.name === 'kind' && e.target.closest('#assignForm')) { $('#kindHint').textContent = KIND_HINT[e.target.value] || ''; }
     else if (e.target.form && e.target.form.id === 'vocabForm' && e.target.tagName === 'SELECT') {   // đổi lớp/bài là lọc ngay
       const d = new FormData(e.target.form); go('/vocab', { g: d.get('g'), lid: e.target.name === 'g' ? '' : (d.get('lid') || ''), q: d.get('q').trim() });
     }
@@ -403,6 +565,25 @@
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-action]'); if (!b) return;
     if (b.dataset.action === 'say') { say(b.dataset.say || ''); return; }
+    if (b.dataset.action === 'tcsv') { tableCsv(); return; }
+    if (b.dataset.action === 'trefresh') { keepScroll = window.pageYOffset; render(); return; }
+    if (b.dataset.action === 'tsort') {   // sắp theo điểm ↔ theo STT
+      const tb = $('#tReport tbody'); if (!tb) return; const byScore = b.dataset.on !== '1'; b.dataset.on = byScore ? '1' : '';
+      b.textContent = byScore ? 'Sắp theo STT' : 'Sắp theo điểm';
+      [...tb.rows].sort((x, y) => (byScore ? (+y.dataset.score) - (+x.dataset.score) : (+x.dataset.stt) - (+y.dataset.stt))).forEach((r) => tb.appendChild(r));
+      return;
+    }
+    if (b.dataset.action === 'tremove') {
+      if (!confirm('Xoá lần giao bài này? Học sinh sẽ không thấy bài này nữa (kết quả làm bài vẫn giữ trong HoatDong).')) return;
+      b.disabled = true; A.api('t_remove', { id: b.dataset.id }).then(() => go('/teacher')).catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
+    if (b.dataset.action === 'treset') {
+      if (!confirm('Cấp mật khẩu mới cho ' + b.dataset.ten + '? Mật khẩu cũ sẽ không dùng được nữa.')) return;
+      b.disabled = true; A.api('t_resetPass', { tk: b.dataset.tk }).then((r) => { b.outerHTML = `<span class="newpass">Mật khẩu mới: <b>${esc(r.pass)}</b></span>`; })
+        .catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
     if (b.dataset.action === 'menu') {
       const open = document.body.classList.toggle('menu-open'); b.setAttribute('aria-expanded', String(open));
     } else if (b.dataset.action === 'closemenu') {

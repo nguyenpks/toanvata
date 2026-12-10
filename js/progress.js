@@ -61,6 +61,11 @@
     d.quiz = remote.quiz || d.quiz || {};
     save(d);
   }
+  /* Bài giáo viên giao cho lớp (máy chủ gửi kèm mỗi lần đăng nhập/đồng bộ) – lưu theo tài khoản */
+  function keepAssign(res) {
+    var s = session(); if (!s || !res || !Array.isArray(res.assignments)) return;
+    ls('tvta_assign:' + s.user.tk.toLowerCase(), JSON.stringify({ at: new Date().toISOString(), list: res.assignments }));
+  }
   function handleAuth(res) {
     if (res && res.auth) { ls(SESSION, null); Account.status = 'Phiên đăng nhập hết hạn, hãy đăng nhập lại.'; notify(); return true; }
     return false;
@@ -74,7 +79,7 @@
       if (handleAuth(res)) return;
       if (!res.ok) throw new Error(res.error || 'Lỗi máy chủ');
       var rest = outbox().filter(function (e) { return !sending.some(function (x) { return x.uid === e.uid; }); });
-      setOutbox(rest); merge(res.progress);
+      setOutbox(rest); merge(res.progress); keepAssign(res);
       Account.status = 'Đã lưu lên tài khoản lúc ' + new Date().toLocaleTimeString('vi-VN'); notify();
       if (rest.length) flushSoon();
     }).catch(function () {
@@ -128,7 +133,7 @@
       return post({ action: 'login', user: user, pass: pass }).then(function (res) {
         if (!res.ok) throw new Error(res.error || 'Đăng nhập không thành công.');
         ls(SESSION, JSON.stringify({ token: res.token, user: res.user }));
-        merge(res.progress); Account.status = 'Đã tải tiến độ từ tài khoản.'; notify(); flush();
+        merge(res.progress); keepAssign(res); Account.status = 'Đã tải tiến độ từ tài khoản.'; notify(); flush();
         return res.user;
       }, function () { throw new Error('Không kết nối được máy chủ. Kiểm tra mạng Internet.'); });
     },
@@ -136,7 +141,9 @@
     refresh: function () {
       var s = session(); if (!API || !s) return Promise.resolve();
       return post({ action: 'progress', token: s.token }).then(function (res) {
-        if (handleAuth(res) || !res.ok) return; merge(res.progress); notify(); flush();
+        if (handleAuth(res) || !res.ok) return;
+        if (res.user) { var cur = session(); if (cur) { cur.user = res.user; ls(SESSION, JSON.stringify(cur)); } }
+        merge(res.progress); keepAssign(res); notify(); flush();
       }, function () { /* mất mạng: dùng bản trên máy */ });
     },
     /* Đổi mật khẩu: cần mật khẩu hiện tại; máy chủ ghi mật khẩu mới vào trang HocSinh */
@@ -149,6 +156,22 @@
       }, function () { throw new Error('Không kết nối được máy chủ. Kiểm tra mạng Internet.'); });
     },
     pending: function () { var a = outbox(); return a ? a.length : 0; },
+    /* 10/12/2026: tài khoản giáo viên và giao bài */
+    isTeacher: function () { var u = Account.user(); return !!(u && u.role === 'gv'); },
+    assignments: function () {
+      var s = session(); if (!s) return null;
+      try { return JSON.parse(ls('tvta_assign:' + s.user.tk.toLowerCase())) || null; } catch (e) { return null; }
+    },
+    /* Gọi chức năng giáo viên trên máy chủ (t_overview, t_class, t_assign, t_report, t_remove, t_resetPass) */
+    api: function (action, data) {
+      var s = session(); if (!API || !s) return Promise.reject(new Error('Hãy đăng nhập trước.'));
+      var body = { action: action, token: s.token }; Object.keys(data || {}).forEach(function (k) { body[k] = data[k]; });
+      return post(body).then(function (res) {
+        if (handleAuth(res)) throw new Error('Phiên đăng nhập hết hạn, hãy đăng nhập lại.');
+        if (!res.ok) throw new Error(res.error || 'Máy chủ báo lỗi.');
+        return res;
+      }, function () { throw new Error('Không kết nối được máy chủ. Kiểm tra mạng Internet.'); });
+    },
     onChange: function (f) { listeners.push(f); }
   };
   if (API) {

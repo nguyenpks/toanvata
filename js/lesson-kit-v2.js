@@ -222,7 +222,11 @@
     if (ex) { ex.hidden = false; typeset(ex); }
     lock(item, true);
     if (!restoring) savePractice(item);
-    updateScore(item.closest('.mbl-quiz'));
+    var qz = item.closest('.mbl-quiz');
+    updateScore(qz);
+    /* Trả lời xong câu cuối cùng của phần luyện tập (ở mức đang học): tự hiện kết quả và gửi điểm về tài khoản
+       (giáo viên giao "Luyện tập" sẽ thấy điểm này). Chỉ gửi một lần cho mỗi phần, không gửi khi khôi phục bài cũ. */
+    if (!restoring && qz && !qz.hasAttribute('data-sent')) { var c = counts(qz); if (c.total && c.done === c.total) { qz.setAttribute('data-sent', '1'); finish(qz); } }
     fit();
   }
   /* ---------- (10/12/2026) Lưu bài làm phần Luyện tập: tải lại trang vẫn giữ câu đã trả lời, không làm lại được ---------- */
