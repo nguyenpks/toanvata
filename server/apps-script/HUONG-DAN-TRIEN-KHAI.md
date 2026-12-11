@@ -72,6 +72,14 @@ Lệnh `node tests/apps-script-sim.js 8799` chạy chính tệp `Code.gs` với 
 - Câu do máy tự sinh (không chép câu của đề cương); mỗi ô có khoảng 30 biến thể, đáp án tính lại bằng máy.
 - Tải các tệp `exam-bank/g11-*.json` lên cùng thư mục Drive với ngân hàng đề lớp 12. Không cần sửa mã máy chủ.
 
+## Đề kiểm tra Toán 11 học kì 2 (bản 11/12/2026)
+
+- 16 bài theo SGK Kết nối tri thức, dựng chung lệnh `python tools/exam/build.py 30 g11`:
+  - `tools/exam/g11e.py`: Chương VI – Lũy thừa, lôgarit, hàm số mũ và lôgarit, phương trình và bất phương trình mũ, lôgarit (Bài 18–21).
+  - `tools/exam/g11f.py`: Chương VII – Quan hệ vuông góc: hai đường thẳng vuông góc, đường thẳng vuông góc với mặt phẳng, góc, hai mặt phẳng vuông góc, khoảng cách, thể tích (Bài 22–27).
+  - `tools/exam/g11g.py`: Chương VIII – Biến cố hợp, giao, độc lập; công thức cộng, công thức nhân xác suất (Bài 28–30) và Chương IX – Đạo hàm, quy tắc tính đạo hàm, đạo hàm cấp hai (Bài 31–33).
+- Câu do máy tự sinh số liệu; mỗi ô khoảng 30 biến thể. Tải các tệp `exam-bank/g11-exp-*`, `g11-perp-*`, `g11-prob-*`, `g11-deriv-*` lên thư mục Drive ngân hàng đề.
+
 ## Chọn số câu của đề kiểm tra (bản 11/12/2026)
 
 Khi giao "Đề kiểm tra", giáo viên chọn một trong 4 phương án (tổng 10 điểm):
