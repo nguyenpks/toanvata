@@ -152,6 +152,16 @@
   window.mbSplitTeX = splitTeX;      // để kiểm thử
 })();
 
+/* 11/12/2026 – Sửa lỗi "dồn chữ" (vd. cm² thành số 2 đè lên chữ c, chữ sau đè lên đơn vị):
+   chữ trong \text{...} (mtextInheritFont) được MathJax đo bằng trình duyệt rồi ghi cứng độ rộng (style width).
+   Nếu lúc đo phần đó đang ẩn (Mức chưa chọn, lời giải đóng, tab khác) hoặc phông chưa tải xong thì độ rộng = 0
+   và chữ phía sau chồng lên. Cho độ rộng tự co giãn theo chữ thật. */
+(function () {
+  var st = document.createElement('style');
+  st.textContent = 'mjx-container mjx-utext{width:auto!important;white-space:nowrap}';
+  (document.head || document.documentElement).appendChild(st);
+})();
+
 window.MathJax = {
   tex: {
     inlineMath: [['\\(', '\\)']],
