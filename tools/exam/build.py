@@ -5,7 +5,7 @@ Ra: exam-bank/<mã bài>.json (thư mục ngoài website, đã có trong .gitign
 Tải các tệp exam-bank/*.json lên thư mục Drive "Ngân hàng đề kiểm tra" để máy chủ Apps Script dùng."""
 import sys, os, json, random, hashlib, traceback, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import core, g12, g12b, g12c, g12d, g12e, g12f, g12g, g10bank, g10x
+import core, g12, g12b, g12c, g12d, g12e, g12f, g12g, g10bank, g10x, g11, g11b, g11c, g11d
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SETS = {}
 SETS.update(g12.LESSONS)   # g12b, g12c… tự đăng kí vào g12.LESSONS qua @lesson
@@ -81,6 +81,8 @@ def main():
     ids = [x for x in a if not x.isdigit()] or list(SETS)
     if ids == ['g10']:
         ids = list(g10bank.LESSONS)
+    if ids == ['g11']:
+        ids = [x for x in SETS if x.startswith('g11-')]
     L = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'lessons.json'), encoding='utf-8'))}
     no = json.load(open(os.path.join(ROOT, 'config', 'model.json'), encoding='utf-8')).get('lessonNo', {})
     outd = os.path.join(ROOT, 'exam-bank'); os.makedirs(outd, exist_ok=True)

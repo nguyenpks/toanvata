@@ -61,3 +61,13 @@ Lệnh `node tests/apps-script-sim.js 8799` chạy chính tệp `Code.gs` với 
 - Có đề cho 25 bài: Bài 1–6, 10–27 và bài Đếm bằng biểu đồ Venn. Chưa có đề cho Bài 7–9 (vectơ không dùng tọa độ) và bài Làm quen với đại số, vì ngân hàng chưa có câu phù hợp.
 - Ô thiếu câu trong ngân hàng được bù bằng hàm sinh trong `tools/exam/g10x.py`. Phần lớn là các câu đúng/sai của bài không có câu đúng/sai trong ngân hàng.
 - Tải các tệp `exam-bank/g10-*.json` lên cùng thư mục Drive với ngân hàng đề lớp 12. Không cần sửa mã máy chủ.
+
+## Đề kiểm tra Toán 11 học kì 1 (bản 11/12/2026)
+
+- Bộ sinh câu theo đề cương ôn tập HK1 (17 chủ đề), dựng bằng `python tools/exam/build.py 30 g11`:
+  - `tools/exam/g11.py`: Chương I – Hàm số lượng giác và phương trình lượng giác (Bài 1–4).
+  - `tools/exam/g11b.py`: Chương II – Dãy số, cấp số cộng, cấp số nhân; Chương III – Mẫu số liệu ghép nhóm (Bài 5–9).
+  - `tools/exam/g11c.py`: Chương IV – Quan hệ song song trong không gian (Bài 10–14).
+  - `tools/exam/g11d.py`: Chương V – Giới hạn, hàm số liên tục (Bài 15–17).
+- Câu do máy tự sinh (không chép câu của đề cương); mỗi ô có khoảng 30 biến thể, đáp án tính lại bằng máy.
+- Tải các tệp `exam-bank/g11-*.json` lên cùng thư mục Drive với ngân hàng đề lớp 12. Không cần sửa mã máy chủ.
