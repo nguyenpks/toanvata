@@ -125,7 +125,8 @@
     const recent = [], seen = {};
     d.history.forEach((h) => { if (h.type === 'view' && !seen[h.id] && byId(h.id) && !byId(h.id).locked && recent.length < 4) { seen[h.id] = 1; recent.push(byId(h.id)); } });
     const nx = nextFor(g);
-    return `<h1>Tổng quan học tập</h1>${assignBox(false)}
+    setTimeout(rankBoxLoad, 0);
+    return `<h1>Tổng quan học tập</h1>${assignBox(false)}<div id="rankBox"></div>
     <label class="field">Khối lớp đang học
       <select id="gradeSel">${gradeOptions(g)}</select></label>
     <div class="grid">
@@ -392,6 +393,7 @@
     if (sub === 'new') return tAsync('t_overview', {}, (r) => assignForm(r, p));
     if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
     if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
+    if (sub === 'rank') return tAsync('rank', { lop: decodeURIComponent(parts[2] || ''), w: +(p.get('w') || 0) }, rankView);
     if (sub === 'paper') return tAsync('t_paper', { id: decodeURIComponent(parts[2] || ''), tk: decodeURIComponent(parts[3] || '') }, (x) => paperTeacher(x, decodeURIComponent(parts[2] || '')));
     if (sub === 'preview') return tAsync('t_preview', { lesson: decodeURIComponent(parts[2] || ''), fmt: +(parts[3] || 1) }, (x) => `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Đề mẫu: ${esc(x.title)}</h1><p class="muted">Một đề rút ngẫu nhiên từ ngân hàng (mỗi học sinh nhận một đề khác số liệu, cùng dạng, cùng mức độ). Tải lại trang để xem đề khác.</p>${x.fmt ? `<p><b>${esc(x.fmt.name)}</b>: ${esc(x.fmt.desc)}</p>` : ''}${paperHTML(x.items, 'key', null, x.fmt)}`);
     return tAsync('t_overview', {}, overview);
@@ -399,7 +401,7 @@
   function overview(r) {
     const u = A.user(), cls = r.classes || [], list = r.assignments || [];
     return `<h1>Giáo viên</h1><p class="muted">Chào ${esc(u.ten)}. Thầy/cô được xem ${cls.length} lớp.</p>
-    <h2>Lớp của tôi</h2>${cls.length ? `<div class="tclasses">${cls.map((c) => `<a class="tclass" href="#/teacher/class/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh</small></a>`).join('')}</div>`
+    <h2>Lớp của tôi</h2>${cls.length ? `<div class="tclasses">${cls.map((c) => `<span class="tclass"><a href="#/teacher/class/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh</small></a><a class="tcrank" href="#/teacher/rank/${encodeURIComponent(c.lop)}">🏆 Xếp hạng tuần</a></span>`).join('')}</div>`
       : box('Chưa có lớp nào được giao cho tài khoản này. Hãy nhờ quản trị ghi lớp ở cột "Các lớp" trang GiaoVien.')}
     <div class="row thead-row"><h2>Bài đã giao</h2><span class="row">${cls.length ? '<a class="btn" href="#/teacher/new">+ Giao bài mới</a>' : ''}<button class="btn ghost" type="button" data-action="trefresh" title="Tải lại số liệu mới nhất">↻ Làm mới</button></span></div>
     ${list.length ? `<div class="tlist">${list.map((a) => {
@@ -484,12 +486,46 @@
   function classView(r) {
     const s = r.students || [];
     return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Lớp ${esc(r.lop)}</h1>
-    <div class="row tactions"><a class="btn" href="#/teacher/new?lop=${encodeURIComponent(r.lop)}">+ Giao bài cho lớp ${esc(r.lop)}</a><button class="btn ghost" type="button" data-action="tcsv">Tải danh sách (Excel)</button></div>
+    <div class="row tactions"><a class="btn" href="#/teacher/new?lop=${encodeURIComponent(r.lop)}">+ Giao bài cho lớp ${esc(r.lop)}</a><a class="btn ghost" href="#/teacher/rank/${encodeURIComponent(r.lop)}">🏆 Xếp hạng tuần</a><button class="btn ghost" type="button" data-action="tcsv">Tải danh sách (Excel)</button></div>
     <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Bài hoàn thành</th><th>Lượt luyện tập</th><th>TB luyện tập</th><th>Lượt kiểm tra</th><th>Hoạt động gần nhất</th><th></th></tr></thead>
     <tbody>${s.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.done}</td><td>${x.quizzes}</td><td>${pct(x.avg)}</td><td>${x.tests}</td><td>${esc(dt(x.last)) || '<span class="muted">Chưa học</span>'}</td>
       <td><button class="btn small ghost" type="button" data-action="treset" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button></td></tr>`).join('')}</tbody></table></div>
     ${s.length ? '' : box('Lớp chưa có học sinh trên trang HocSinh.')}`;
   }
+  /* ===== XẾP HẠNG TUẦN (11/12/2026) ===== */
+  const MEDAL = ['', '🥇', '🥈', '🥉'];
+  const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình điểm các bài làm trong tuần, đề kiểm tra tính hệ số 2) + <b>Tiến độ</b> ${w.lessons} điểm (hoàn thành ${w.maxLessons} bài học trở lên) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
+  function podium(top) {
+    if (!top.length) return box('Tuần này lớp chưa có hoạt động học tập.');
+    return `<div class="podium">${[2, 1, 3].map((k) => { const xs = top.filter((x) => x.rank === k); return xs.length ? `<div class="pod pod${k}"><div class="pmedal">${MEDAL[k]}</div>${xs.map((x) => `<b>${esc(x.ten)}</b>`).join('')}<small>${num10(xs[0].total)} điểm</small><div class="pstep">${k}</div></div>` : `<div class="pod pod${k} empty-pod"></div>`; }).join('')}</div>`;
+  }
+  function rankView(r) {
+    const L = r.list || [], w = r.week || 0, W = r.weights;
+    const weeks = Array.from({ length: 9 }, (_, i) => i);
+    const seg = (v, cls, max) => (v > 0 ? `<span class="rseg ${cls}" style="width:${(100 * v / max).toFixed(2)}%"></span>` : '');
+    return `<p class="back"><a href="#/teacher/class/${encodeURIComponent(r.lop)}">← Lớp ${esc(r.lop)}</a></p><h1>🏆 Xếp hạng tuần – Lớp ${esc(r.lop)}</h1>
+    <div class="row tactions"><label class="field inline">Tuần <select id="rankWeek" data-lop="${esc(r.lop)}">${weeks.map((i) => `<option value="${i}"${i === w ? ' selected' : ''}>${i === 0 ? 'Tuần này' : i === 1 ? 'Tuần trước' : i + ' tuần trước'}</option>`).join('')}</select></label>
+      <span class="muted">${esc(r.label)} · ${L.length}/${r.size} học sinh có học</span><button class="btn ghost" type="button" data-action="tcsv">Tải bảng (Excel)</button></div>
+    <h2>Tuyên dương</h2>${podium(L.filter((x) => x.rank <= 3))}
+    ${L.length ? `<h2>Biểu đồ điểm tuần</h2><div class="rlegend"><span><i class="rseg r-work"></i>Làm bài</span><span><i class="rseg r-les"></i>Tiến độ</span><span><i class="rseg r-day"></i>Chuyên cần</span></div>
+    <div class="rchart">${L.map((x) => `<div class="rrow${x.rank <= 3 ? ' rtop' : ''}"><span class="rname">${x.rank <= 3 ? MEDAL[x.rank] : x.rank + '.'} ${esc(x.ten)}</span><span class="rbar">${seg(x.work, 'r-work', 100)}${seg(x.lessonsPts, 'r-les', 100)}${seg(x.daysPts, 'r-day', 100)}</span><b class="rval">${num10(x.total)}</b></div>`).join('')}</div>
+    <h2>Chi tiết</h2><div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Điểm tuần<br><small>/100</small></th><th>Làm bài<br><small>/${W.work}</small></th><th>Điểm TB<br><small>/10</small></th><th>Số bài làm<br><small>KT · LT</small></th><th>Tiến độ<br><small>/${W.lessons}</small></th><th>Bài hoàn thành</th><th>Chuyên cần<br><small>/${W.days}</small></th><th>Số ngày học</th></tr></thead>
+    <tbody>${L.map((x) => `<tr><td>${x.rank <= 3 ? MEDAL[x.rank] + ' ' : ''}${x.rank}</td><td class="tname">${esc(x.ten)}</td><td><b>${num10(x.total)}</b></td><td>${num10(x.work)}</td><td>${num10(x.avg)}</td><td>${x.exams} · ${x.quizzes}</td><td>${num10(x.lessonsPts)}</td><td>${x.lessons}</td><td>${num10(x.daysPts)}</td><td>${x.days}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    <p class="muted small">${rankRule(W)} Học sinh chưa có hoạt động nào trong tuần không được xếp hạng.</p>`;
+  }
+  /* Học sinh: bảng vàng của lớp (tuần trước) và thứ hạng của em tuần này */
+  function rankBoxLoad() {
+    const el = $('#rankBox'); if (!el || !A.user() || A.isTeacher()) return;
+    A.api('rank', {}).then((r) => {
+      if (!document.body.contains(el)) return;
+      const last = r.lastWeek || {}, me = (r.thisWeek || {}).me;
+      el.innerHTML = `<h2>🏆 Bảng vàng lớp ${esc(r.lop)}</h2><div class="grid">
+        <div class="card yellow"><small>Tuần trước (${esc(last.label || '')})</small>${last.top && last.top.length ? `<ol class="goldlist">${last.top.map((x) => `<li>${MEDAL[x.rank]} <b>${esc(x.ten)}</b> <span class="muted">${num10(x.total)} điểm</span></li>`).join('')}</ol>` : '<p class="muted">Tuần trước chưa có bạn nào được xếp hạng.</p>'}</div>
+        <div class="card mint"><small>Tuần này của em (${esc((r.thisWeek || {}).label || '')})</small>${me ? `<div class="stat">${MEDAL[me.rank] || ''} Hạng ${me.rank}<small>/${r.thisWeek.n}</small></div><p class="small">${num10(me.total)} điểm = làm bài ${num10(me.work)} + tiến độ ${num10(me.lessonsPts)} + chuyên cần ${num10(me.daysPts)}</p>` : '<p>Em chưa có hoạt động nào tuần này. Học một bài hoặc làm luyện tập để có tên trên bảng xếp hạng nhé!</p>'}</div></div>
+        <p class="muted small">${rankRule(r.weights)}</p>`;
+    }).catch(() => { el.innerHTML = ''; });
+  }
+
   /* Xuất bảng đang xem ra CSV (Excel mở được, có dấu tiếng Việt) */
   function tableCsv() {
     const t = $('#tReport'); if (!t) return;
@@ -565,7 +601,7 @@
       <p>⚠️ Em chỉ được làm <b>một lần</b>. Bấm "Bắt đầu" là bắt đầu tính giờ; bài làm được lưu tự động, tải lại trang vẫn làm tiếp được.${a.limit ? ' Hết giờ, bài được nộp tự động.' : ''}</p>
       ${a.note ? `<p>Lời dặn của giáo viên: ${esc(a.note)}</p>` : ''}
       <button class="btn" type="button" data-action="exstart" data-aid="${esc(aid)}">Bắt đầu làm bài</button></div>`;
-    if (r.state === 'done') return examHead(a) + resultHTML(r.result);
+    if (r.state === 'done') return examHead(a) + resultHTML(r.result, a);
     setTimeout(() => examRun(r, aid), 0);
     let local = {}; try { local = JSON.parse(localStorage.getItem(exKey(aid)) || '{}') || {}; } catch (e) { /* bỏ qua */ }
     const ans = Object.assign({}, r.answers || {}, local);
@@ -601,7 +637,7 @@
     const btn = document.querySelector('#examForm button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Đang nộp…'; }
     A.api('exam_submit', { aid, answers: ans }).then((r) => {
       examStop(); try { localStorage.removeItem(exKey(aid)); } catch (e) { /* bỏ qua */ }
-      A.refresh(); $('#view').innerHTML = examHead(asg) + resultHTML(r.result); window.scrollTo(0, 0); afterT();
+      A.refresh(); $('#view').innerHTML = examHead(asg) + resultHTML(r.result, asg); window.scrollTo(0, 0); afterT();
     }).catch((e) => { EX.sending = false; if (btn) { btn.disabled = false; btn.textContent = 'Nộp bài'; } alert(e.message + ' Bài làm vẫn giữ trên máy, em bấm Nộp bài lại.'); });
   }
   /* "Phần I: 2,5/3 · Phần II: …" theo phương án đề (bỏ phần không có câu) */
@@ -609,8 +645,14 @@
     const mx = (f && f.max) || [3, 4, 3];
     return [x.p1, x.p2, x.p3].map((p, i) => (mx[i] ? `Phần ${['I', 'II', 'III'][i]}: ${num10(p)}/${num10(mx[i])}` : '')).filter(String).join(' · ');
   }
-  function resultHTML(x) {
-    return `<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
+  /* 11/12/2026: điểm dưới 7 → gợi ý học lại đúng bài của đề kiểm tra */
+  function relearnHTML(a) {
+    const ids = (a && a.lessons) || []; if (!ids.length) return '';
+    return `<div class="card lavender relearn"><p><b>📚 Gợi ý ôn lại</b></p><p>Điểm chưa đạt 7. Em nên học lại bài dưới đây, làm phần Luyện tập (mỗi lần làm lại máy sinh bộ câu mới) rồi hỏi thầy cô khi cần.</p>
+      <div class="row">${ids.map((id, i) => { const l = byId(id); return l && !l.locked ? `<a class="btn" href="#/lesson/${encodeURIComponent(id)}">Học lại: ${esc(ttl(l))}</a>` : `<span class="muted">${esc((a.titles || [])[i] || id)}</span>`; }).join('')}</div></div>`;
+  }
+  function resultHTML(x, a) {
+    return `${x.passed ? '' : relearnHTML(a)}<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
       <div><p><b>${x.passed ? '🎉 Đạt' : 'Chưa đạt'}</b> (đạt từ 7 điểm)${/Hết giờ/.test(x.status || '') ? ' · hết giờ, bài được nộp tự động' : ''}</p>
       <p class="small">${partsLine(x, x.fmt)}</p></div></div>
       ${x.reveal ? '' : `<p class="anote">Đáp án và lời giải sẽ hiện sau hạn nộp (${esc(dt(x.due))}) để các bạn chưa làm không biết trước.</p>`}
@@ -657,7 +699,7 @@
         <span class="chips"><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span><span class="chip ${s[1]}">${s[0]}${m.score != null ? ' · ' + pct(m.score) : ''}</span>${m.passed ? '<span class="chip st-ok">Đạt</span>' : ''}</span>
         <div class="alessons">${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join('<br>')}</div>
         <small>${esc(dueText(a.due))}${a.kind === 'exam' ? ' · ' + (a.fmt ? a.fmt.name + ' · ' : '') + (a.limit ? a.limit + ' phút' : 'không giới hạn thời gian') + ' · làm 1 lần' : ''}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small>
-        ${a.kind === 'exam' ? `<a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>` : ''}</div>`; }).join('')}</div>`;
+        ${a.kind === 'exam' ? `<span class="row"><a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>${(m.status === 'xong' || m.status === 'muon') && m.passed === false && a.lessons[0] && byId(a.lessons[0]) ? `<a class="btn small" href="#/lesson/${encodeURIComponent(a.lessons[0])}">📚 Học lại bài</a>` : ''}</span>` : ''}</div>`; }).join('')}</div>`;
   }
   function assignNoteFor(id) {
     if (!A.user() || A.isTeacher()) return '';
@@ -743,6 +785,7 @@
   document.addEventListener('change', (e) => {
     if (e.target.id === 'gradeSel') { P.setGrade(+e.target.value); render(); }
     else if (e.target.id === 'tGrade') { $('#tLessons').innerHTML = lessonChecks(e.target.value); }
+    else if (e.target.id === 'rankWeek') { location.hash = '#/teacher/rank/' + encodeURIComponent(e.target.dataset.lop) + '?w=' + e.target.value; }
     else if (e.target.name === 'lesson' && e.target.closest('#assignForm')) {
       if (e.target.checked) {
         if (curKind() === 'exam') { picked.clear(); picked.add(e.target.value); syncAssignForm(); }

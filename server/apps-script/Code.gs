@@ -152,6 +152,7 @@ function route(req) {
     case 't_resetPass': return tResetPass(teacher(req), req);
     case 't_paper': return tPaper(teacher(req), req);
     case 't_preview': return tPreview(teacher(req), req);
+    case 'rank': return rankFor(verify(req.token), req);
     case 'exam_open': return examOpen(verify(req.token), req);
     case 'exam_start': return examStart(verify(req.token), req);
     case 'exam_save': return examSave(verify(req.token), req);
@@ -440,6 +441,68 @@ function tClass(t, req) {
       quizzes: q, avg: q ? Math.round(10 * sum / q) / 10 : null, tests: kt, last: last && last.toISOString() };
   });
   return { ok: true, lop: lopKey(req.lop), students: students };
+}
+
+/* ---------- Xếp hạng tuần theo lớp (11/12/2026) ----------
+   Điểm tuần (thang 100) = Điểm làm bài (60) + Tiến độ (25) + Chuyên cần (15):
+   - Làm bài: trung bình điểm (thang 10) các bài làm trong tuần, đề kiểm tra tính hệ số 2, luyện tập/kiểm tra qua bài hệ số 1; nhân 6.
+   - Tiến độ: số bài học hoàn thành trong tuần, tối đa 3 bài được 25 điểm.
+   - Chuyên cần: số ngày có học trong tuần, tối đa 5 ngày được 15 điểm.
+   Bằng điểm thì xét điểm làm bài, rồi số bài hoàn thành. Tuần tính từ 0 giờ thứ Hai (giờ Việt Nam). */
+const RANK_W = { work: 60, lessons: 25, days: 15, maxLessons: 3, maxDays: 5 };
+const VN_MS = 7 * 3600 * 1000, DAY_MS = 864e5;
+function vnDay(d) { return Math.floor((d.getTime() + VN_MS) / DAY_MS); }
+function weekRange(w) {
+  const today = vnDay(new Date()), mon = today - (today + 3) % 7 - 7 * w;      // 01/01/1970 là thứ Năm
+  return { start: new Date(mon * DAY_MS - VN_MS), end: new Date((mon + 7) * DAY_MS - VN_MS) };
+}
+function weekLabel(r) {
+  const f = function (d) { const x = new Date(d.getTime() + VN_MS); return ('0' + x.getUTCDate()).slice(-2) + '/' + ('0' + (x.getUTCMonth() + 1)).slice(-2); };
+  return f(r.start) + ' – ' + f(new Date(r.end.getTime() - 1));
+}
+function rankClass(lop, w) {
+  const rg = weekRange(w), st = studentsOf(lop).filter(function (s) { return s.active; });
+  const tks = mapOf(st.map(function (s) { return s.tk.toLowerCase(); }));
+  const by = {}; st.forEach(function (s) { by[s.tk.toLowerCase()] = { ten: s.ten, tk: s.tk, ex: [], q: [], done: {}, days: {} }; });
+  const inW = function (d) { return d && d >= rg.start && d < rg.end; };
+  activities(tks).forEach(function (a) {
+    const o = by[a.tk]; if (!o || !inW(a.at)) return;
+    o.days[vnDay(a.at)] = 1;
+    if (a.type === TYPE_VI.complete) o.done[a.id] = 1;
+    else if (a.type === TYPE_VI.quiz && a.pct != null) o.q.push(a.pct / 10);
+  });
+  const sh = getSS().getSheetByName(SHEETS.BT);
+  if (sh && sh.getLastRow() > 1) sh.getRange(2, 1, sh.getLastRow() - 1, 13).getValues().forEach(function (r) {
+    const o = by[String(r[1]).toLowerCase()]; if (!o || !(r[7] instanceof Date) || !inW(r[7]) || r[11] === '') return;
+    o.ex.push(+r[11]); o.days[vnDay(r[7])] = 1;
+  });
+  const r1 = function (x) { return Math.round(x * 10) / 10; };
+  const list = Object.keys(by).map(function (k) {
+    const o = by[k], nE = o.ex.length, nQ = o.q.length;
+    const sum = 2 * o.ex.reduce(function (a, b) { return a + b; }, 0) + o.q.reduce(function (a, b) { return a + b; }, 0);
+    const avg = nE + nQ ? sum / (2 * nE + nQ) : null;
+    const nL = Object.keys(o.done).length, nD = Object.keys(o.days).length;
+    const work = avg == null ? 0 : avg * RANK_W.work / 10;
+    const les = Math.min(nL, RANK_W.maxLessons) / RANK_W.maxLessons * RANK_W.lessons, days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
+    return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, quizzes: nQ, lessons: nL, days: nD };
+  }).filter(function (x) { return x.total > 0; });
+  list.sort(function (a, b) { return b.total - a.total || (b.avg || 0) - (a.avg || 0) || b.lessons - a.lessons || String(a.ten).localeCompare(String(b.ten), 'vi'); });
+  let rank = 0, prev = null;
+  list.forEach(function (x, i) { if (x.total !== prev) { rank = i + 1; prev = x.total; } x.rank = rank; });
+  return { lop: lopKey(lop), week: w, label: weekLabel(rg), from: rg.start.toISOString(), to: rg.end.toISOString(), size: st.length, list: list, weights: RANK_W };
+}
+/* Giáo viên: cả bảng xếp hạng một lớp được giao. Học sinh: ba bạn đứng đầu tuần trước và thứ hạng của em tuần này. */
+function rankFor(s, req) {
+  const w = Math.max(0, Math.min(12, Math.floor(+req.w || 0)));
+  if (s.role === 'gv') {
+    const t = teacher(req);
+    if (!canSee(t, req.lop)) fail('Thầy/cô không được giao lớp này.');
+    const r = rankClass(req.lop, w); r.ok = true; return r;
+  }
+  const last = rankClass(s.lop, 1), now = rankClass(s.lop, 0), me = now.list.filter(function (x) { return x.tk.toLowerCase() === s.tk.toLowerCase(); })[0] || null;
+  const top = function (r) { return r.list.filter(function (x) { return x.rank <= 3; }).map(function (x) { return { ten: x.ten, rank: x.rank, total: x.total }; }); };
+  return { ok: true, lop: now.lop, lastWeek: { label: last.label, top: top(last) }, thisWeek: { label: now.label, top: top(now), n: now.list.length,
+    me: me && { rank: me.rank, total: me.total, work: me.work, lessonsPts: me.lessonsPts, daysPts: me.daysPts } }, weights: RANK_W };
 }
 
 function tAssign(t, req) {
