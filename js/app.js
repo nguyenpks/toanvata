@@ -341,8 +341,13 @@
 
   /* ===== GIÁO VIÊN: lớp của tôi, giao bài, bảng điểm (10/12/2026) =====
      Dữ liệu lấy từ máy chủ (Apps Script) qua A.api(); máy chủ chỉ trả về các lớp giáo viên được giao. */
+  /* Phương án đề kiểm tra (trùng với EXAM_FMT trên máy chủ) */
+  const EFMT = [[1, '22 câu', '12 trắc nghiệm (0,25đ) · 4 đúng/sai (1đ) · 6 trả lời ngắn (0,5đ)'],
+    [2, '11 câu', '6 trắc nghiệm (0,5đ) · 2 đúng/sai (2đ) · 3 trả lời ngắn (1đ)'],
+    [3, '19 câu', '12 trắc nghiệm (0,25đ) · 4 đúng/sai (1đ) · 3 trả lời ngắn (1đ)'],
+    [4, '17 câu', '14 trắc nghiệm (0,5đ) · 3 đúng/sai (1đ)']];
   const KIND = { exam: 'Đề kiểm tra', test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
-  const KIND_HINT = { exam: 'Đề 22 câu theo Công văn 7991 (12 trắc nghiệm – 4 đúng/sai – 6 trả lời ngắn), thang 10; mỗi học sinh một đề khác số liệu, chỉ làm 1 lần; đạt từ 7 điểm. Chọn đúng 1 bài.', test: 'Điểm = điểm cao nhất bài Kiểm tra qua bài (20 câu); đạt từ 70%.', practice: 'Điểm = điểm cao nhất phần Luyện tập trong bài.', learn: 'Tính là xong khi học sinh hoàn thành bài (đạt Kiểm tra qua bài).' };
+  const KIND_HINT = { exam: 'Đề theo dạng Công văn 7991, thang 10; mỗi học sinh một đề khác số liệu, chỉ làm 1 lần; đạt từ 7 điểm. Chọn đúng 1 bài.', test: 'Điểm = điểm cao nhất bài Kiểm tra qua bài (20 câu); đạt từ 70%.', practice: 'Điểm = điểm cao nhất phần Luyện tập trong bài.', learn: 'Tính là xong khi học sinh hoàn thành bài (đạt Kiểm tra qua bài).' };
   const ST = { chua: ['Chưa làm', 'st-no'], dang: ['Đang làm', 'st-mid'], xong: ['Đã xong', 'st-ok'], muon: ['Nộp muộn', 'st-late'] };
   const dt = (iso) => { if (!iso) return ''; const d = new Date(iso); if (isNaN(d)) return ''; const p2 = (n) => String(n).padStart(2, '0');
     return p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()); };
@@ -372,7 +377,7 @@
     if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
     if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
     if (sub === 'paper') return tAsync('t_paper', { id: decodeURIComponent(parts[2] || ''), tk: decodeURIComponent(parts[3] || '') }, (x) => paperTeacher(x, decodeURIComponent(parts[2] || '')));
-    if (sub === 'preview') return tAsync('t_preview', { lesson: decodeURIComponent(parts[2] || '') }, (x) => `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Đề mẫu: ${esc(x.title)}</h1><p class="muted">Một đề rút ngẫu nhiên từ ngân hàng (mỗi học sinh nhận một đề khác số liệu, cùng dạng, cùng mức độ). Tải lại trang để xem đề khác.</p>${paperHTML(x.items, 'key')}`);
+    if (sub === 'preview') return tAsync('t_preview', { lesson: decodeURIComponent(parts[2] || ''), fmt: +(parts[3] || 1) }, (x) => `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Đề mẫu: ${esc(x.title)}</h1><p class="muted">Một đề rút ngẫu nhiên từ ngân hàng (mỗi học sinh nhận một đề khác số liệu, cùng dạng, cùng mức độ). Tải lại trang để xem đề khác.</p>${x.fmt ? `<p><b>${esc(x.fmt.name)}</b>: ${esc(x.fmt.desc)}</p>` : ''}${paperHTML(x.items, 'key', null, x.fmt)}`);
     return tAsync('t_overview', {}, overview);
   }
   function overview(r) {
@@ -401,7 +406,8 @@
       <fieldset><legend>1. Lớp</legend><div class="tchecks">${cls.map((c) => `<label class="tcheck"><input type="checkbox" name="lop" value="${esc(c.lop)}"${c.lop === pre || cls.length === 1 ? ' checked' : ''}> ${esc(c.lop)} <small>(${c.n})</small></label>`).join('')}</div></fieldset>
       <fieldset><legend>2. Loại bài</legend><div class="tchecks">${Object.keys(KIND).map((k, i) => `<label class="tcheck"><input type="radio" name="kind" value="${k}"${i === 0 ? ' checked' : ''}> ${KIND[k]}</label>`).join('')}</div>
         <p class="muted tkhint" id="kindHint">${KIND_HINT.exam}</p>
-        <label class="field" id="limitBox">Thời gian làm bài (phút, để trống nếu không giới hạn)<input type="number" name="limit" min="5" max="180" step="5" value="45" inputmode="numeric"></label></fieldset>
+        <label class="field" id="limitBox">Thời gian làm bài (phút, để trống nếu không giới hạn)<input type="number" name="limit" min="5" max="180" step="5" value="45" inputmode="numeric"></label>
+        <div id="fmtBox"><p class="small"><b>Số câu của đề</b></p><div class="tchecks">${EFMT.map((f, i) => `<label class="tcheck"><input type="radio" name="fmt" value="${f[0]}"${i === 0 ? ' checked' : ''}> <b style="white-space:nowrap">${f[1]}</b> <small>${f[2]}</small></label>`).join('')}</div></div></fieldset>
       <fieldset><legend>3. Bài học <small class="muted" id="lessonHint">(đề kiểm tra: chọn 1 bài có ngân hàng đề)</small></legend>
         <label class="field">Khối<select id="tGrade">${gs.map((x) => `<option value="${x}"${x === g0 ? ' selected' : ''}>Lớp ${x}</option>`).join('')}</select></label>
         <div id="tLessons" class="tlessons">${lessonChecks(g0)}</div>
@@ -424,11 +430,11 @@
   function syncAssignForm() {
     const ex = curKind() === 'exam';
     if (ex) { const keep = [...picked].filter((id) => examIdx[id]).slice(-1); picked.clear(); keep.forEach((id) => picked.add(id)); }
-    const lb = $('#limitBox'); if (lb) lb.hidden = !ex;
+    const lb = $('#limitBox'); if (lb) lb.hidden = !ex; const fb = $('#fmtBox'); if (fb) fb.hidden = !ex;
     const lh = $('#lessonHint'); if (lh) lh.textContent = ex ? '(đề kiểm tra: chọn 1 bài có ngân hàng đề)' : '(tối đa 10 bài)';
     const g = $('#tGrade'); if (g) $('#tLessons').innerHTML = lessonChecks(g.value);
     const pv = $('#previewLink'), one = [...picked][0];
-    if (pv) pv.innerHTML = ex && one ? `<a href="#/teacher/preview/${encodeURIComponent(one)}" target="_blank" rel="noopener">Xem thử một đề của bài này (kèm đáp án)</a>` : '';
+    if (pv) pv.innerHTML = ex && one ? `<a href="#/teacher/preview/${encodeURIComponent(one)}/${(document.querySelector('#assignForm input[name=fmt]:checked') || {}).value || 1}" target="_blank" rel="noopener">Xem thử một đề của bài này (kèm đáp án)</a>` : '';
   }
   function reportView(r) {
     if (r.exam) return examReport(r);
@@ -484,11 +490,12 @@
   const P2PTS = [0, 0.1, 0.25, 0.5, 1];
   const num10 = (x) => (x == null ? '–' : (Math.round(x * 100) / 100).toLocaleString('vi-VN'));
   /* Vẽ đề: mode 'do' (học sinh làm), 'result' (kết quả của em), 'key' (giáo viên: kèm đáp án, mức độ) */
-  function paperHTML(items, mode, ans) {
+  function paperHTML(items, mode, ans, fmt) {
     ans = ans || {};
-    const parts = [[1, 'PHẦN I. Trắc nghiệm nhiều phương án lựa chọn', 'Mỗi câu chọn một phương án (0,25 điểm/câu).'],
-      [2, 'PHẦN II. Trắc nghiệm đúng sai', 'Mỗi ý a), b), c), d) chọn Đúng hoặc Sai (tối đa 1 điểm/câu).'],
-      [3, 'PHẦN III. Trắc nghiệm trả lời ngắn', 'Ghi kết quả là một số (0,5 điểm/câu). Số thập phân dùng dấu phẩy.']];
+    const pts = (fmt && fmt.pts) || [0.25, 1, 0.5];
+    const parts = [[1, 'PHẦN I. Trắc nghiệm nhiều phương án lựa chọn', `Mỗi câu chọn một phương án (${num10(pts[0])} điểm/câu).`],
+      [2, 'PHẦN II. Trắc nghiệm đúng sai', `Mỗi ý a), b), c), d) chọn Đúng hoặc Sai (tối đa ${num10(pts[1])} điểm/câu).`],
+      [3, 'PHẦN III. Trắc nghiệm trả lời ngắn', `Ghi kết quả là một số (${num10(pts[2])} điểm/câu). Số thập phân dùng dấu phẩy.`]];
     let n = 0;
     return parts.map(([pn, title, note]) => {
       const list = items.filter((it) => it.part === pn); if (!list.length) return '';
@@ -505,7 +512,7 @@
             const mark = mode === 'result' && Array.isArray(okv) ? (okv[i] ? ' <span class="okc">✓</span>' : ' <span class="badc">✗</span>') : '';
             return `<div class="etfrow"><span class="etfs"><b>${'abcd'[i]})</b> ${x.s}${mark}${kc ? ` <span class="chip ${kc === 'D' ? 'st-ok' : 'st-no'}">${kc === 'D' ? 'Đúng' : 'Sai'}</span>` : ''}</span>
               <span class="etfbtn"><label class="${c === 'D' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="D"${c === 'D' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Đúng</label><label class="${c === 'S' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="S"${c === 'S' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Sai</label></span></div>`; }).join('')}</div>`
-            + (mode === 'result' && Array.isArray(okv) ? `<p class="small muted">Đúng ${okv.filter(Boolean).length}/4 ý → ${num10(P2PTS[okv.filter(Boolean).length])} điểm</p>` : ''); }
+            + (mode === 'result' && Array.isArray(okv) ? `<p class="small muted">Đúng ${okv.filter(Boolean).length}/4 ý → ${num10(P2PTS[okv.filter(Boolean).length] * pts[1])} điểm</p>` : ''); }
         else body = `<div class="eshort"><input type="text" name="s_${id}" value="${esc(mine == null ? '' : mine)}" inputmode="decimal" maxlength="8" autocomplete="off" placeholder="Kết quả"${mode === 'do' ? '' : ' disabled'} aria-label="Đáp số câu ${k + 1}">${key != null ? ` <span class="chip st-ok">Đáp án: ${esc(key)}</span>` : ''}</div>`;
         return `<div class="eq" data-id="${esc(id)}" data-part="${pn}">${head}<div class="eqq">${it.q}</div>${body}${it.sol ? `<details class="esol"${mode === 'key' ? '' : ''}><summary>Lời giải</summary><div>${it.sol}</div></details>` : ''}</div>`;
       }).join('')}</section>`;
@@ -547,18 +554,18 @@
     let local = {}; try { local = JSON.parse(localStorage.getItem(exKey(aid)) || '{}') || {}; } catch (e) { /* bỏ qua */ }
     const ans = Object.assign({}, r.answers || {}, local);
     return examHead(a) + `<div class="etimer" id="eTimer" aria-live="polite"></div>
-      <form id="examForm" data-aid="${esc(aid)}">${paperHTML(r.items, 'do', ans)}
+      <form id="examForm" data-aid="${esc(aid)}">${paperHTML(r.items, 'do', ans, a.fmt)}
       <div class="esubmit"><p class="muted small" id="eSaved"></p><button class="btn" type="submit">Nộp bài</button></div></form>`;
   }
   function examRun(r, aid) {
     const skew = Date.now() - new Date(r.now).getTime();          // chênh giờ máy em và máy chủ
-    EX = { aid, a: r.assignment, endsAt: r.endsAt ? new Date(r.endsAt).getTime() + skew : null, dirty: false };
+    EX = { aid, a: r.assignment, total: (r.items || []).length || 22, endsAt: r.endsAt ? new Date(r.endsAt).getTime() + skew : null, dirty: false };
     const tick = () => {
       const el = $('#eTimer'); if (!el || !EX) return examStop();
       const n = Object.keys(collectAnswers()).length;
-      if (!EX.endsAt) { el.innerHTML = `Đã làm <b>${n}/22</b> câu · không giới hạn thời gian`; return; }
+      if (!EX.endsAt) { el.innerHTML = `Đã làm <b>${n}/${EX.total}</b> câu · không giới hạn thời gian`; return; }
       const left = Math.max(0, EX.endsAt - Date.now()), mm = Math.floor(left / 6e4), ss = Math.floor(left / 1e3) % 60;
-      el.innerHTML = `⏱ Còn <b>${mm}:${String(ss).padStart(2, '0')}</b> · đã làm <b>${n}/22</b> câu`; el.classList.toggle('warn', left < 5 * 6e4);
+      el.innerHTML = `⏱ Còn <b>${mm}:${String(ss).padStart(2, '0')}</b> · đã làm <b>${n}/${EX.total}</b> câu`; el.classList.toggle('warn', left < 5 * 6e4);
       if (left <= 0) { examSubmit(true); }
     };
     tick(); EX.timer = setInterval(tick, 1000);
@@ -573,7 +580,7 @@
   function examSubmit(auto) {
     if (!EX || EX.sending) return;
     const ans = collectAnswers(), n = Object.keys(ans).length;
-    if (!auto && !confirm(n < 22 ? `Em mới làm ${n}/22 câu. Nộp bài ngay? Nộp rồi không làm lại được.` : 'Nộp bài? Nộp rồi không làm lại được.')) return;
+    if (!auto && !confirm(n < EX.total ? `Em mới làm ${n}/${EX.total} câu. Nộp bài ngay? Nộp rồi không làm lại được.` : 'Nộp bài? Nộp rồi không làm lại được.')) return;
     EX.sending = true; const aid = EX.aid, asg = EX.a; clearInterval(EX.timer);
     const btn = document.querySelector('#examForm button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Đang nộp…'; }
     A.api('exam_submit', { aid, answers: ans }).then((r) => {
@@ -581,38 +588,44 @@
       A.refresh(); $('#view').innerHTML = examHead(asg) + resultHTML(r.result); window.scrollTo(0, 0); afterT();
     }).catch((e) => { EX.sending = false; if (btn) { btn.disabled = false; btn.textContent = 'Nộp bài'; } alert(e.message + ' Bài làm vẫn giữ trên máy, em bấm Nộp bài lại.'); });
   }
+  /* "Phần I: 2,5/3 · Phần II: …" theo phương án đề (bỏ phần không có câu) */
+  function partsLine(x, f) {
+    const mx = (f && f.max) || [3, 4, 3];
+    return [x.p1, x.p2, x.p3].map((p, i) => (mx[i] ? `Phần ${['I', 'II', 'III'][i]}: ${num10(p)}/${num10(mx[i])}` : '')).filter(String).join(' · ');
+  }
   function resultHTML(x) {
     return `<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
       <div><p><b>${x.passed ? '🎉 Đạt' : 'Chưa đạt'}</b> (đạt từ 7 điểm)${/Hết giờ/.test(x.status || '') ? ' · hết giờ, bài được nộp tự động' : ''}</p>
-      <p class="small">Phần I: ${num10(x.p1)}/3 · Phần II: ${num10(x.p2)}/4 · Phần III: ${num10(x.p3)}/3</p></div></div>
+      <p class="small">${partsLine(x, x.fmt)}</p></div></div>
       ${x.reveal ? '' : `<p class="anote">Đáp án và lời giải sẽ hiện sau hạn nộp (${esc(dt(x.due))}) để các bạn chưa làm không biết trước.</p>`}
-      ${paperHTML(x.items, 'result')}`;
+      ${paperHTML(x.items, 'result', null, x.fmt)}`;
   }
   function examReport(r) {
+    const f = r.assignment.fmt || { name: '22 câu', desc: '', pts: [0.25, 1, 0.5], max: [3, 4, 3] }, PN = ['I', 'II', 'III'], show = [0, 1, 2].filter((i) => f.max[i]);
     const a = r.assignment, rows = r.rows || [], act = rows.filter((x) => x.active), done = act.filter((x) => x.status === 'xong' || x.status === 'muon');
     const sc = done.map((x) => x.score10), avg = sc.length ? sc.reduce((s2, x) => s2 + x, 0) / sc.length : null, passN = done.filter((x) => x.passed).length;
     const bands = [[9, 11, 'Từ 9 trở lên'], [7, 9, '7 – dưới 9'], [5, 7, '5 – dưới 7'], [0, 5, 'Dưới 5']].map((b) => [b[2], sc.filter((x) => x >= b[0] && x < b[1]).length]);
     const mx = Math.max(1, ...bands.map((b) => b[1]));
     return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Bảng điểm lớp ${esc(a.lop)}</h1>
-    <p><span class="chip kind-exam">Đề kiểm tra</span> ${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join(', ')} · <a href="#/teacher/preview/${encodeURIComponent(a.lessons[0])}">xem đề mẫu</a></p>
-    <p class="muted">Giao lúc ${esc(dt(a.created))} · ${esc(dueText(a.due))} · ${a.limit ? a.limit + ' phút' : 'không giới hạn thời gian'}${a.note ? ' · ' + esc(a.note) : ''}</p>
+    <p><span class="chip kind-exam">Đề kiểm tra</span> ${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join(', ')} · <a href="#/teacher/preview/${encodeURIComponent(a.lessons[0])}/${a.fmt ? a.fmt.id : 1}">xem đề mẫu</a></p>
+    <p class="muted">Giao lúc ${esc(dt(a.created))} · ${esc(dueText(a.due))} · ${a.limit ? a.limit + ' phút' : 'không giới hạn thời gian'} · ${esc(f.name)}${a.note ? ' · ' + esc(a.note) : ''}</p>
     <div class="grid tstats"><div class="card blue"><small>Đã nộp</small><div class="stat">${done.length}/${act.length}</div></div>
       <div class="card mint"><small>Điểm trung bình</small><div class="stat">${num10(avg)}</div></div>
       <div class="card lavender"><small>Đạt từ 7 điểm</small><div class="stat">${passN}/${act.length}</div></div></div>
     ${sc.length ? `<div class="tbands">${bands.map((b) => `<div><span>${b[0]}</span><i style="width:${Math.round(100 * b[1] / mx)}%"></i><b>${b[1]}</b></div>`).join('')}</div>` : ''}
     <div class="row tactions"><button class="btn ghost" type="button" data-action="trefresh">↻ Làm mới</button><button class="btn ghost" type="button" data-action="tcsv">Tải bảng điểm (Excel)</button><button class="btn ghost" type="button" data-action="tsort">Sắp theo điểm</button>
       ${a.by && A.user() && a.by.toLowerCase() === A.user().tk.toLowerCase() ? `<button class="btn ghost danger" type="button" data-action="tremove" data-id="${esc(a.id)}">Xoá lần giao này</button>` : ''}</div>
-    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Phần I<br><small>/3</small></th><th>Phần II<br><small>/4</small></th><th>Phần III<br><small>/3</small></th><th>Điểm<br><small>/10</small></th><th>Trạng thái</th><th>Nộp lúc</th><th></th></tr></thead>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th>${show.map((i) => `<th>Phần ${PN[i]}<br><small>/${num10(f.max[i])}</small></th>`).join('')}<th>Điểm<br><small>/10</small></th><th>Trạng thái</th><th>Nộp lúc</th><th></th></tr></thead>
     <tbody>${rows.map((x) => `<tr class="${x.active ? '' : 'off'}" data-score="${x.score10 == null ? -1 : x.score10}" data-stt="${esc(x.stt)}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td>
-      ${x.parts ? x.parts.map((p2) => `<td>${num10(p2)}</td>`).join('') : '<td>–</td><td>–</td><td>–</td>'}<td><b>${num10(x.score10)}</b></td>
+      ${show.map((i) => `<td>${x.parts ? num10(x.parts[i]) : '–'}</td>`).join('')}<td><b>${num10(x.score10)}</b></td>
       <td><span class="chip ${ST[x.status][1]}">${x.status === 'xong' ? 'Đã nộp' : x.status === 'dang' ? 'Đang làm' : ST[x.status][0]}</span>${x.passed ? ' <span class="chip st-ok">Đạt</span>' : ''}</td><td>${x.status === 'xong' || x.status === 'muon' ? esc(dt(x.last)) : ''}</td>
       <td>${x.status === 'xong' || x.status === 'muon' ? `<a class="btn small ghost" href="#/teacher/paper/${encodeURIComponent(a.id)}/${encodeURIComponent(x.tk)}">Xem bài</a>` : ''}</td></tr>`).join('')}</tbody></table></div>
-    <p class="muted small">Chấm theo Công văn 7991: Phần I 0,25 điểm/câu; Phần II mỗi câu 1 điểm (đúng 1 ý 0,1 – 2 ý 0,25 – 3 ý 0,5 – 4 ý 1); Phần III 0,5 điểm/câu. Học sinh hết giờ mà chưa nộp: máy chấm phần đã lưu.</p>`;
+    <p class="muted small">Đề ${esc(f.name)}: Phần I ${num10(f.pts[0])} điểm/câu; Phần II mỗi câu ${num10(f.pts[1])} điểm (đúng 1 ý ${num10(0.1 * f.pts[1])} – 2 ý ${num10(0.25 * f.pts[1])} – 3 ý ${num10(0.5 * f.pts[1])} – 4 ý ${num10(f.pts[1])})${f.max[2] ? `; Phần III ${num10(f.pts[2])} điểm/câu` : ''}. Học sinh hết giờ mà chưa nộp: máy chấm phần đã lưu.</p>`;
   }
   function paperTeacher(x, aid) {
     return `<p class="back"><a href="#/teacher/a/${encodeURIComponent(aid)}">← Bảng điểm</a></p><h1>Bài làm: ${esc(x.tk)}</h1>
-      <div class="card mint eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div><div><p class="small">Phần I: ${num10(x.p1)}/3 · Phần II: ${num10(x.p2)}/4 · Phần III: ${num10(x.p3)}/3 · ${esc(x.status)}</p></div></div>
-      ${paperHTML(x.items, 'result')}`;
+      <div class="card mint eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div><div><p class="small">${partsLine(x, x.fmt)} · ${esc(x.status)}</p></div></div>
+      ${paperHTML(x.items, 'result', null, x.fmt)}`;
   }
 
   /* ===== HỌC SINH: bài được giao ===== */
@@ -627,7 +640,7 @@
       return `<div class="aitem${over && m.status !== 'xong' ? ' over' : ''}">
         <span class="chips"><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span><span class="chip ${s[1]}">${s[0]}${m.score != null ? ' · ' + pct(m.score) : ''}</span>${m.passed ? '<span class="chip st-ok">Đạt</span>' : ''}</span>
         <div class="alessons">${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join('<br>')}</div>
-        <small>${esc(dueText(a.due))}${a.kind === 'exam' ? ' · ' + (a.limit ? a.limit + ' phút' : 'không giới hạn thời gian') + ' · làm 1 lần' : ''}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small>
+        <small>${esc(dueText(a.due))}${a.kind === 'exam' ? ' · ' + (a.fmt ? a.fmt.name + ' · ' : '') + (a.limit ? a.limit + ' phút' : 'không giới hạn thời gian') + ' · làm 1 lần' : ''}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small>
         ${a.kind === 'exam' ? `<a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>` : ''}</div>`; }).join('')}</div>`;
   }
   function assignNoteFor(id) {
@@ -686,7 +699,7 @@
       if (due && due < new Date()) { msg.textContent = 'Hạn nộp phải sau thời điểm hiện tại.'; return; }
       btn.disabled = true; btn.textContent = 'Đang giao…'; msg.textContent = '';
       if (d.get('kind') === 'exam' && ids.length !== 1) { msg.textContent = 'Đề kiểm tra: chọn đúng một bài.'; btn.disabled = false; btn.textContent = 'Giao bài'; return; }
-      A.api('t_assign', { lops, kind: d.get('kind'), limit: d.get('kind') === 'exam' ? +(d.get('limit') || 0) : 0, lessons: ids.map((id) => ({ id, title: lessonName(id) })), due: due ? due.toISOString() : '', note: String(d.get('note') || '').trim() })
+      A.api('t_assign', { lops, kind: d.get('kind'), limit: d.get('kind') === 'exam' ? +(d.get('limit') || 0) : 0, fmt: +(d.get('fmt') || 1), lessons: ids.map((id) => ({ id, title: lessonName(id) })), due: due ? due.toISOString() : '', note: String(d.get('note') || '').trim() })
         .then(() => { picked.clear(); go('/teacher'); })
         .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Giao bài'; });
       return;

@@ -71,3 +71,18 @@ Lệnh `node tests/apps-script-sim.js 8799` chạy chính tệp `Code.gs` với 
   - `tools/exam/g11d.py`: Chương V – Giới hạn, hàm số liên tục (Bài 15–17).
 - Câu do máy tự sinh (không chép câu của đề cương); mỗi ô có khoảng 30 biến thể, đáp án tính lại bằng máy.
 - Tải các tệp `exam-bank/g11-*.json` lên cùng thư mục Drive với ngân hàng đề lớp 12. Không cần sửa mã máy chủ.
+
+## Chọn số câu của đề kiểm tra (bản 11/12/2026)
+
+Khi giao "Đề kiểm tra", giáo viên chọn một trong 4 phương án (tổng 10 điểm):
+
+| Phương án | Cấu trúc | Phần I | Phần II | Phần III |
+|---|---|---|---|---|
+| 22 câu | 12 – 4 – 6 | 0,25 đ/câu (3 đ) | 1 đ/câu (4 đ) | 0,5 đ/câu (3 đ) |
+| 11 câu | 6 – 2 – 3 | 0,5 đ/câu (3 đ) | 2 đ/câu (4 đ) | 1 đ/câu (3 đ) |
+| 19 câu | 12 – 4 – 3 | 0,25 đ/câu (3 đ) | 1 đ/câu (4 đ) | 1 đ/câu (3 đ) |
+| 17 câu | 14 – 3 – 0 | 0,5 đ/câu (7 đ) | 1 đ/câu (3 đ) | – |
+
+- Phần II chấm theo số ý đúng: 1 ý 10%, 2 ý 25%, 3 ý 50%, 4 ý 100% điểm của câu.
+- Giữ cân đối mức độ: Phần I khoảng 2 câu nhận biết : 1 câu thông hiểu; Phần III luôn có câu vận dụng. Đề 17 câu lấy thêm 2 câu thông hiểu (cùng dạng, khác số liệu).
+- Cần cập nhật mã máy chủ: dán `Code.gs` mới vào Apps Script, chạy `nangCap` một lần (thêm cột "Phương án đề" ở trang GiaoBai), rồi Triển khai → Quản lý bản triển khai → sửa → Phiên bản mới. Các đề đã giao trước đó vẫn là 22 câu.
