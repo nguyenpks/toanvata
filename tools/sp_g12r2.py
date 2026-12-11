@@ -76,7 +76,7 @@ def m1_fp_dec(r, lv):
                     ("Below is the graph of the derivative \\(f'\\). The function \\(f\\) decreases on which interval?", "Dưới đây là đồ thị của đạo hàm \\(f'\\). Hàm số \\(f\\) nghịch biến trên khoảng nào sau đây?"),
                     ("The curve in the figure is \\(y=f'(x)\\) (not \\(y=f(x)\\)). Which interval is an interval where \\(f\\) is decreasing?", "Đường cong trong hình là \\(y=f'(x)\\) (không phải \\(y=f(x)\\)). Khoảng nào là một khoảng nghịch biến của \\(f\\)?")])
     return dict(en=pe, vi=pv, opts=fo(iv(*good), [iv(*x) for x in bad]), fig=G.FIG(img, "Graph of f'", "Đồ thị của f'", 330),
-                ee="\\(f\\) decreases where the graph of \\(f'\\) lies below \\(Ox\\): on \\(%s\\)." % ', '.join('\\(%s\\)' % iv(*x) for x in neg).replace('\\(\\(', '\\(').replace('\\)\\)', '\\)'),
+                ee="\\(f\\) decreases where the graph of \\(f'\\) lies below \\(Ox\\): on %s." % ', '.join('\\(%s\\)' % iv(*x) for x in neg),
                 ev="\\(f\\) nghịch biến khi đồ thị \\(f'\\) nằm dưới \\(Ox\\): trên %s." % ', '.join('\\(%s\\)' % iv(*x) for x in neg))
 
 def m1_fp_max(r, lv):

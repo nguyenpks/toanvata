@@ -665,7 +665,7 @@ def i11_second(r, lv, ctx):
 
 ST_T = [('\\displaystyle\\int kf(x)\\,dx=k\\int f(x)\\,dx\\) for every constant \\(k\\ne0', '\\displaystyle\\int kf(x)\\,dx=k\\int f(x)\\,dx\\) với mọi hằng số \\(k\\ne0'),
         ('\\displaystyle\\int f\'(x)\\,dx=f(x)+C', '\\displaystyle\\int f\'(x)\\,dx=f(x)+C'),
-        ('if \\(F\\) is an antiderivative of \\(f\\), so is \\(F(x)+5', 'nếu \\(F\\) là một nguyên hàm của \\(f\\) thì \\(F(x)+5\\) cũng vậy'),
+        ('F(x)+5\\) is an antiderivative of \\(f\\) whenever \\(F\\) is an antiderivative of \\(f', 'F(x)+5\\) là một nguyên hàm của \\(f\\) khi \\(F\\) là một nguyên hàm của \\(f'),
         ('\\displaystyle\\int\\left[f(x)+g(x)\\right]dx=\\int f(x)\\,dx+\\int g(x)\\,dx', '\\displaystyle\\int\\left[f(x)+g(x)\\right]dx=\\int f(x)\\,dx+\\int g(x)\\,dx')]
 ST_F = [('\\displaystyle\\int f(x)g(x)\\,dx=\\int f(x)\\,dx\\cdot\\int g(x)\\,dx', '\\displaystyle\\int f(x)g(x)\\,dx=\\int f(x)\\,dx\\cdot\\int g(x)\\,dx'),
         ('\\displaystyle\\int\\sin x\\,dx=\\cos x+C', '\\displaystyle\\int\\sin x\\,dx=\\cos x+C'),
