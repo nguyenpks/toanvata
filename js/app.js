@@ -14,8 +14,18 @@
   ]; /* Bản dự phòng. Nguồn chính: "stages" trong config/model.json (nạp ở init). */
   let GRADES = [], COLOR = {};
   const stageOf = (g) => STAGES.find((st) => st.grades.indexOf(g) >= 0);
-  const applyStages = (arr) => { STAGES = arr.filter((st) => !st.hidden);   /* cấp học có "hidden": true (tạm khóa) không hiện trên web */
-    GRADES = STAGES.reduce((a, st) => a.concat(st.grades), []); COLOR = {}; GRADES.forEach((g) => { COLOR[g] = stageOf(g).color; }); };
+  let ALL_STAGES = [];
+  const applyStages = (arr) => { ALL_STAGES = arr.filter((st) => !st.hidden); scopeGrades(); };   /* cấp học có "hidden": true (tạm khóa) không hiện trên web */
+  /* 11/12/2026: học sinh đăng nhập chỉ thấy khối lớp của mình (lấy từ tên lớp, ví dụ 10A3 → Lớp 10); khách và giáo viên thấy tất cả */
+  function myGrade() {
+    const u = A && A.enabled && A.user(); if (!u || u.role !== 'hs') return 0;
+    return +((String(u.lop || '').match(/^\s*(\d{1,2})/) || [])[1]) || 0;
+  }
+  function scopeGrades() {
+    const g = myGrade(), st = g && ALL_STAGES.find((x) => x.grades.indexOf(g) >= 0);
+    STAGES = st ? [Object.assign({}, st, { grades: [g], range: 'Lớp ' + g })] : ALL_STAGES;
+    GRADES = STAGES.reduce((a, x) => a.concat(x.grades), []); COLOR = {}; GRADES.forEach((x) => { COLOR[x] = stageOf(x).color; });
+  }
   applyStages(STAGES);
   const gradeOptions = (cur, all) => (all ? '<option value="">Tất cả</option>' : '') + STAGES.map((st) =>
     `<optgroup label="${st.name}">${st.grades.map((x) => `<option value="${x}"${x === cur ? ' selected' : ''}>Lớp ${x}</option>`).join('')}</optgroup>`).join('');
@@ -303,14 +313,14 @@
     return `<section class="gate" aria-labelledby="gateTitle">
       <div class="gate-box">
         <div class="gate-brand" id="gateTitle">TOÁN VÀ TIẾNG ANH<small>Toán thật dễ, Tiếng Anh thật hay</small></div>
-        <button class="btn gate-guest" type="button" data-action="guest">Vào học ngay&nbsp;<span>(khách)</span></button>
-        <div class="gate-or"><span>hoặc đăng nhập</span></div>
         <form id="loginForm" class="gate-login" autocomplete="on">
           <input name="user" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Tên đăng nhập" aria-label="Tên đăng nhập">
           <input name="pass" type="password" required autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
           <p id="loginMsg" class="err" role="alert"></p>
-          <button class="btn ghost" type="submit">Đăng nhập</button>
+          <button class="btn gate-guest" type="submit">Đăng nhập</button>
         </form>
+        <div class="gate-or"><span>hoặc</span></div>
+        <button class="btn ghost gate-guest" type="button" data-action="guest">Vào học với tư cách khách</button>
         <p class="gate-note">Khách: tiến độ chỉ lưu trên máy này. Tài khoản do giáo viên cấp: lưu tiến độ, học tiếp trên máy khác.</p>
       </div>
     </section>`;
@@ -320,8 +330,14 @@
     const el = $('#acct'); if (!el) return;
     if (!A.enabled) { el.innerHTML = ''; return; }
     const u = A.user();
-    el.innerHTML = u ? `<a class="acct-chip" href="#/login" title="Tài khoản"><span class="acct-dot">${esc((u.ten.split(' ').pop() || '?')[0])}</span><span class="acct-name">${esc(u.ten.split(' ').slice(-2).join(' '))}</span></a>`
-      : `<span class="acct-guest">Khách</span><a class="btn small ghost" href="#/login">Đăng nhập</a>`;
+    let bell = '';
+    if (u && u.role === 'hs') {          /* chuông đỏ: số bài được giao chưa làm, còn hạn */
+      const st = A.assignments(), now = Date.now();
+      const n = st && st.list ? st.list.filter((a) => !(a.mine && (a.mine.status === 'xong' || a.mine.status === 'muon')) && !(a.due && new Date(a.due) < now)).length : 0;
+      if (n) bell = `<a class="acct-bell" href="#/dashboard" title="Có ${n} bài được giao chưa làm" aria-label="Có ${n} bài được giao chưa làm"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2z"/></svg><b>${n > 9 ? '9+' : n}</b></a>`;
+    }
+    el.innerHTML = bell + (u ? `<a class="acct-chip" href="#/login" title="Tài khoản"><span class="acct-dot">${esc((u.ten.split(' ').pop() || '?')[0])}</span><span class="acct-name">${esc(u.ten.split(' ').slice(-2).join(' '))}</span></a>`
+      : `<span class="acct-guest">Khách</span><a class="btn small ghost" href="#/login">Đăng nhập</a>`);
   }
 
   /* ===== ĐIỀU HƯỚNG ===== */
@@ -335,7 +351,7 @@
       const gs = st.grades.filter((x) => byGrade(x).length);
       const on = route === 'courses' && !g && sid === st.id;
       const sub = gs.map((x) => `<a class="qg${route === 'courses' && g === x ? ' on' : ''}" href="#/courses?grade=${x}">Lớp ${x}<small>${byGrade(x).length} bài</small></a>`).join('');
-      return `<a class="qs${on ? ' on' : ''}" href="#/courses?stage=${st.id}">${st.name}<small>Lớp ${st.grades[0]} – ${st.grades[st.grades.length - 1]}</small></a>${sub}`;
+      return `<a class="qs${on ? ' on' : ''}" href="#/courses?stage=${st.id}">${st.name}<small>${st.grades.length > 1 ? `Lớp ${st.grades[0]} – ${st.grades[st.grades.length - 1]}` : `Lớp ${st.grades[0]}`}</small></a>${sub}`;
     }).join('');
   }
 
@@ -653,6 +669,7 @@
     const [path, qs] = (location.hash.slice(1) || '/').split('?');
     const params = new URLSearchParams(qs || ''), parts = path.split('/').filter(Boolean), route = parts[0] || 'home';
     const view = $('#view'); currentId = null; if (route !== 'exam') examStop();
+    scopeGrades();
     document.body.classList.toggle('gated', !error && needGate());
     if (error) view.innerHTML = `<h1>Không tải được dữ liệu</h1>${box(esc(error))}`;
     else if (needGate()) { view.innerHTML = gateView(); closeMenu(); window.scrollTo(0, 0); return; }
