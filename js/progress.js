@@ -9,7 +9,7 @@
   'use strict';
   /* Địa chỉ máy chủ tài khoản. Từ 12/12/2026: Cloudflare Workers + D1 (server/cloudflare/), thay cho Apps Script.
      Để trống thì website chạy như cũ, không có đăng nhập. */
-  var API = w.MATHBRIDGE_API || 'https://toanvata.toanvata.workers.dev/';
+  var API = w.MATHBRIDGE_API || 'https://script.google.com/macros/s/AKfycbyA7C_jhTamq9t7PSOjrr8db5dcUTMK31O8g9OtTBvDxMBMS_puxIh1r4xAUrVtT7nN/exec';   // tạm dùng lại Apps Script (12/12/2026): D1 hết hạn mức ghi trong ngày do tải ngân hàng đề
   var BASE = 'mathbridge_progress', SESSION = 'mathbridge_session', OUTBOX = 'mathbridge_outbox';
   var listeners = [];
 
