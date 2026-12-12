@@ -391,6 +391,7 @@
     const g = teacherGuard(); if (g) return g;
     const sub = parts[1] || '';
     if (sub === 'new') return tAsync('t_overview', {}, (r) => assignForm(r, p));
+    if (sub === 'admin') return isAdmin() ? tAsync('a_list', parts[2] === 'lop' ? { lop: decodeURIComponent(parts[3] || '') } : {}, parts[2] === 'lop' ? adminClass : adminHome) : `<h1>Quản lý tài khoản</h1>${box('Chức năng này chỉ dành cho tài khoản giáo viên "Tất cả".')}`;
     if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
     if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
     if (sub === 'rank') return tAsync('rank', { lop: decodeURIComponent(parts[2] || ''), w: +(p.get('w') || 0) }, rankView);
@@ -400,9 +401,9 @@
   }
   function overview(r) {
     const u = A.user(), cls = r.classes || [], list = r.assignments || [];
-    return `<h1>Giáo viên</h1><p class="muted">Chào ${esc(u.ten)}. Thầy/cô được xem ${cls.length} lớp.</p>
+    return `<h1>Giáo viên</h1><p class="muted">Chào ${esc(u.ten)}. Thầy/cô được xem ${cls.length} lớp.</p>${isAdmin() ? '<p><a class="btn ghost" href="#/teacher/admin">⚙️ Quản lý tài khoản</a></p>' : ''}
     <h2>Lớp của tôi</h2>${cls.length ? `<div class="tclasses">${cls.map((c) => `<span class="tclass"><a href="#/teacher/class/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh</small></a><a class="tcrank" href="#/teacher/rank/${encodeURIComponent(c.lop)}">🏆 Xếp hạng tuần</a></span>`).join('')}</div>`
-      : box('Chưa có lớp nào được giao cho tài khoản này. Hãy nhờ quản trị ghi lớp ở cột "Các lớp" trang GiaoVien.')}
+      : box('Chưa có lớp nào được giao cho tài khoản này. Hãy nhờ quản trị thêm lớp cho tài khoản ở trang Quản lý tài khoản.')}
     <div class="row thead-row"><h2>Bài đã giao</h2><span class="row">${cls.length ? '<a class="btn" href="#/teacher/new">+ Giao bài mới</a>' : ''}<button class="btn ghost" type="button" data-action="trefresh" title="Tải lại số liệu mới nhất">↻ Làm mới</button></span></div>
     ${list.length ? `<div class="tlist">${list.map((a) => {
       const p100 = a.total ? Math.round(100 * a.done / a.total) : 0, over = a.due && new Date(a.due) < new Date();
@@ -492,6 +493,66 @@
       <td><button class="btn small ghost" type="button" data-action="treset" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button></td></tr>`).join('')}</tbody></table></div>
     ${s.length ? '' : box('Lớp chưa có học sinh trên trang HocSinh.')}`;
   }
+  /* ===== QUẢN LÝ TÀI KHOẢN (12/12/2026) – chỉ tài khoản giáo viên "Tất cả" ===== */
+  const isAdmin = () => { const u = A.user(); return !!(u && u.role === 'gv' && (u.lops || []).indexOf('Tất cả') >= 0 && /workers\.dev/.test(A.server || '')); };   // chỉ có trên máy chủ Cloudflare
+  const onOff = (x) => (x ? '<span class="chip st-done">Hoạt động</span>' : '<span class="chip st-late">Đã khóa</span>');
+  function adminHome(r) {
+    const cls = r.classes || [], T = r.teachers || [];
+    return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>⚙️ Quản lý tài khoản</h1>
+    <p class="muted">Bấm vào một lớp để xem, khóa/mở, sửa hoặc cấp lại mật khẩu học sinh. Mật khẩu mới chỉ hiện một lần – thầy/cô ghi lại hoặc tải danh sách.</p>
+    <h2>Lớp (${cls.length}) · ${cls.reduce((a, c) => a + c.n, 0)} học sinh</h2>
+    <div class="tclasses">${cls.map((c) => `<span class="tclass"><a href="#/teacher/admin/lop/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh${c.act < c.n ? ' · ' + (c.n - c.act) + ' khóa' : ''}</small></a></span>`).join('')}</div>
+    <details class="tform"><summary><b>+ Thêm học sinh cả lớp (dán từ Excel)</b></summary>
+      <form id="aImportForm"><label class="field">Lớp<input name="lop" placeholder="Ví dụ 10A1" required></label>
+      <label class="field">Danh sách: mỗi dòng một học sinh – STT, Họ và tên, Mã học sinh (chép 3 cột từ Excel rồi dán; chỉ có họ tên cũng được)
+      <textarea name="rows" rows="8" placeholder="1&#9;Nguyễn Văn An&#9;2412345678&#10;2&#9;Trần Thị Bình"></textarea></label>
+      <button class="btn" type="submit">Tạo tài khoản</button></form><div id="aImportOut"></div></details>
+    <h2>Giáo viên (${T.length})</h2>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Các lớp</th><th>Trạng thái</th><th></th></tr></thead><tbody>
+    ${T.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.all ? '<b>Tất cả</b>' : esc(x.lops.join(', ')) || '<span class="muted">Chưa có</span>'}</td><td>${onOff(x.active)}</td>
+      <td class="tbtns"><button class="btn small ghost" type="button" data-action="ateaedit" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}" data-lops="${esc(x.all ? 'Tất cả' : x.lops.join(', '))}">Sửa lớp</button>
+      <button class="btn small ghost" type="button" data-action="areset" data-who="gv" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button>
+      <button class="btn small ghost" type="button" data-action="aactive" data-who="gv" data-tk="${esc(x.tk)}" data-on="${x.active ? 0 : 1}">${x.active ? 'Khóa' : 'Mở khóa'}</button></td></tr>`).join('')}</tbody></table></div>
+    <details class="tform"><summary><b>+ Thêm giáo viên</b></summary>
+      <form id="aTeaForm"><label class="field">Họ và tên<input name="ten" required></label>
+      <label class="field">Tên đăng nhập (để trống: tự tạo, ví dụ Đỗ Quang Toan → DQToan)<input name="tk" autocapitalize="off"></label>
+      <label class="field">Các lớp được xem (cách nhau dấu phẩy, ví dụ 10A1, 11B2; ghi "Tất cả" cho quản trị)<input name="lops"></label>
+      <button class="btn" type="submit">Tạo tài khoản giáo viên</button></form><div id="aTeaOut"></div></details>`;
+  }
+  function adminClass(r) {
+    const S = r.students || [];
+    return `<p class="back"><a href="#/teacher/admin">← Quản lý tài khoản</a></p><h1>Tài khoản lớp ${esc(r.lop)}</h1>
+    <div class="row tactions"><button class="btn ghost" type="button" data-action="tcsv">Tải danh sách (Excel)</button></div>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Mã HS</th><th>Tên đăng nhập</th><th>Trạng thái</th><th></th></tr></thead><tbody>
+    ${S.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td>${esc(x.ma)}</td><td><code>${esc(x.tk)}</code></td><td>${onOff(x.active)}</td>
+      <td class="tbtns"><button class="btn small ghost" type="button" data-action="aedit" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}" data-lop="${esc(r.lop)}" data-stt="${esc(x.stt)}" data-ma="${esc(x.ma)}">Sửa</button>
+      <button class="btn small ghost" type="button" data-action="areset" data-who="hs" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button>
+      <button class="btn small ghost" type="button" data-action="aactive" data-who="hs" data-tk="${esc(x.tk)}" data-on="${x.active ? 0 : 1}">${x.active ? 'Khóa' : 'Mở khóa'}</button></td></tr>`).join('')}</tbody></table></div>
+    ${S.length ? '' : box('Lớp chưa có học sinh.')}
+    <details class="tform"><summary><b>+ Thêm một học sinh vào lớp ${esc(r.lop)}</b></summary>
+      <form id="aStuForm"><input type="hidden" name="lop" value="${esc(r.lop)}"><label class="field">Họ và tên<input name="ten" required></label>
+      <label class="field">STT<input name="stt" inputmode="numeric" value="${S.length + 1}"></label><label class="field">Mã học sinh<input name="ma"></label>
+      <label class="field">Tên đăng nhập (để trống: tự tạo theo quy ước, ví dụ NVAn${esc(r.lop.toLowerCase())})<input name="tk" autocapitalize="off"></label>
+      <button class="btn" type="submit">Tạo tài khoản</button></form><div id="aStuOut"></div></details>`;
+  }
+  /* Bảng tài khoản vừa tạo + nút tải về (CSV mở bằng Excel) */
+  function newAccTable(list, lop) {
+    if (!list.length) return '';
+    const csv = ['STT,Lớp,Họ và tên,Mã HS,Tên đăng nhập,Mật khẩu'].concat(list.map((x) => [x.stt || '', lop || x.lop || '', x.ten, x.ma || '', x.tk, x.pass].map((v) => '"' + String(v).replace(/"/g, '""') + '"').join(','))).join('\r\n');
+    const href = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }));
+    return `<div class="newacc"><p><b>Đã tạo ${list.length} tài khoản.</b> Mật khẩu chỉ hiện lần này: <a class="btn small" href="${href}" download="Tai_khoan_moi_${esc(lop || 'gv')}.csv">Tải danh sách mật khẩu (Excel)</a></p>
+      <div class="twrap"><table class="ttable"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Mật khẩu</th></tr></thead><tbody>${list.map((x) => `<tr><td>${esc(x.stt || '')}</td><td>${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td><b>${esc(x.pass)}</b></td></tr>`).join('')}</tbody></table></div></div>`;
+  }
+  function parseRows(txt) {
+    return String(txt || '').split(/\r?\n/).map((l) => l.split(/\t|;|\s{2,}/).map((x) => x.trim()).filter(Boolean)).filter((c) => c.length && !c.some((x) => /^(stt|tt|số tt|h[oọ] (và )?t[eê]n|h[oọ] t[eê]n)$/i.test(x))).map((c) => {
+      let stt = '', ten = '', ma = '';
+      if (/^\d{1,3}$/.test(c[0])) { stt = c[0]; c = c.slice(1); }
+      ten = c[0] || ''; ma = c[1] || '';
+      if (/^\d{4,}$/.test(ten) && c[1]) { ma = ten; ten = c[1]; }
+      return { stt, ten, ma };
+    }).filter((x) => x.ten && !/^h[oọ] (và )?t[eê]n$/i.test(x.ten));
+  }
+
   /* ===== XẾP HẠNG TUẦN (11/12/2026) ===== */
   const MEDAL = ['', '🥇', '🥈', '🥉'];
   const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình điểm các bài làm trong tuần, đề kiểm tra tính hệ số 2) + <b>Tiến độ</b> ${w.lessons} điểm (hoàn thành ${w.maxLessons} bài học trở lên) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
@@ -740,6 +801,25 @@
 
   document.addEventListener('submit', (e) => {
     const f = e.target;
+    if (f.id === 'aImportForm' || f.id === 'aStuForm' || f.id === 'aTeaForm') {
+      e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]');
+      const out = $(f.id === 'aImportForm' ? '#aImportOut' : f.id === 'aStuForm' ? '#aStuOut' : '#aTeaOut');
+      let call;
+      if (f.id === 'aImportForm') {
+        const rows = parseRows(d.get('rows'));
+        if (!rows.length) { out.innerHTML = box('Chưa có dòng nào hợp lệ.'); return; }
+        if (!confirm('Tạo ' + rows.length + ' tài khoản cho lớp ' + d.get('lop').toUpperCase() + '?')) return;
+        call = A.api('a_import', { lop: d.get('lop'), rows }).then((r) => newAccTable(r.created, r.lop) + (r.skipped.length ? `<p class="muted">Bỏ qua ${r.skipped.length} em đã có tài khoản: ${r.skipped.map((x) => esc(x.ten) + (x.tk ? ' (' + esc(x.tk) + ')' : '')).join(', ')}.</p>` : ''));
+      } else if (f.id === 'aStuForm') {
+        call = A.api('a_student', { isNew: true, ten: d.get('ten'), lop: d.get('lop'), stt: d.get('stt'), ma: d.get('ma'), tk: d.get('tk').trim() }).then((r) => newAccTable([Object.assign({ ma: d.get('ma') }, r)], r.lop));
+      } else {
+        const lops = String(d.get('lops') || ''), all = /^t[aấ]t c[aả]$/i.test(lops.trim());
+        call = A.api('a_teacher', { isNew: true, ten: d.get('ten'), tk: d.get('tk').trim(), lops: all ? '' : lops, all }).then((r) => newAccTable([r], ''));
+      }
+      btn.disabled = true; out.innerHTML = '<p class="muted">Đang tạo…</p>';
+      call.then((html) => { out.innerHTML = html; f.reset(); }).catch((err) => { out.innerHTML = box(esc(err.message)); }).finally(() => { btn.disabled = false; });
+      return;
+    }
     if (f.id === 'loginForm') {
       e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]'), msg = $('#loginMsg');
       btn.disabled = true; btn.textContent = 'Đang đăng nhập…'; msg.textContent = '';
@@ -819,6 +899,31 @@
     if (b.dataset.action === 'tremove') {
       if (!confirm('Xoá lần giao bài này? Học sinh sẽ không thấy bài này nữa (kết quả làm bài vẫn giữ trong HoatDong).')) return;
       b.disabled = true; A.api('t_remove', { id: b.dataset.id }).then(() => go('/teacher')).catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
+    if (b.dataset.action === 'aactive') {
+      const on = b.dataset.on === '1';
+      if (!on && !confirm('Khóa tài khoản ' + b.dataset.tk + '? Người dùng sẽ không đăng nhập được cho tới khi mở khóa.')) return;
+      b.disabled = true; A.api('a_active', { who: b.dataset.who, tk: b.dataset.tk, active: on }).then(() => render()).catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
+    if (b.dataset.action === 'areset') {
+      if (!confirm('Cấp mật khẩu mới cho ' + b.dataset.ten + '? Mật khẩu cũ sẽ không dùng được nữa.')) return;
+      b.disabled = true; A.api('a_reset', { who: b.dataset.who, tk: b.dataset.tk }).then((r) => { b.outerHTML = `<span class="newpass">Mật khẩu mới: <b>${esc(r.pass)}</b></span>`; })
+        .catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
+    if (b.dataset.action === 'aedit') {
+      const ten = prompt('Họ và tên:', b.dataset.ten); if (ten == null) return;
+      const lop = prompt('Lớp (đổi lớp nếu học sinh chuyển lớp):', b.dataset.lop); if (lop == null) return;
+      const stt = prompt('STT:', b.dataset.stt); if (stt == null) return;
+      b.disabled = true; A.api('a_student', { tk: b.dataset.tk, ten, lop, stt, ma: b.dataset.ma }).then(() => render()).catch((err) => { alert(err.message); b.disabled = false; });
+      return;
+    }
+    if (b.dataset.action === 'ateaedit') {
+      const lops = prompt('Các lớp của ' + b.dataset.ten + ' (cách nhau dấu phẩy; ghi "Tất cả" cho quản trị):', b.dataset.lops); if (lops == null) return;
+      const all = /^t[aấ]t c[aả]$/i.test(lops.trim());
+      b.disabled = true; A.api('a_teacher', { tk: b.dataset.tk, ten: b.dataset.ten, lops: all ? '' : lops, all }).then(() => render()).catch((err) => { alert(err.message); b.disabled = false; });
       return;
     }
     if (b.dataset.action === 'treset') {

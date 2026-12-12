@@ -127,6 +127,7 @@
   /* ---------- Tài khoản ---------- */
   var Account = w.MathBridgeAccount = {
     enabled: !!API,
+    server: API,
     status: '',
     user: function () { var s = session(); return s ? s.user : null; },
     login: function (user, pass) {

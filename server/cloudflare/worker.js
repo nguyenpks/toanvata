@@ -76,6 +76,12 @@ async function route(c, req) {
     case 'exam_start': return examStart(c, await verify(c, req.token), req);
     case 'exam_save': return examSave(c, await verify(c, req.token), req);
     case 'exam_submit': return examSubmit(c, await verify(c, req.token), req);
+    case 'a_list': return aList(c, await admin(c, req), req);
+    case 'a_student': return aStudent(c, await admin(c, req), req);
+    case 'a_import': return aImport(c, await admin(c, req), req);
+    case 'a_teacher': return aTeacher(c, await admin(c, req), req);
+    case 'a_active': return aActive(c, await admin(c, req), req);
+    case 'a_reset': return aReset(c, await admin(c, req), req);
   }
   return { ok: false, error: 'Không rõ yêu cầu.' };
 }
@@ -638,4 +644,103 @@ async function tPreview(c, t, req) {
   if (!b) fail('Bài này chưa có ngân hàng đề kiểm tra.');
   const fmt = fmtOf(req.fmt), items = await itemsById(c, lid, (await pickExam(c, lid, fmt)).map((v) => v.vid));
   return { ok: true, title: b.title, fmt: fmtInfo(fmt), items: items.map((it) => { const o = publicItem(it); o.key = keyOf(it); o.sol = it.sol; o.lv = lvOf(it); return o; }) };
+}
+
+/* ============================== QUẢN TRỊ TÀI KHOẢN (chỉ giáo viên "Tất cả") ============================== */
+async function admin(c, req) { const t = await teacher(c, req); if (!t.all) fail('Chức năng quản trị chỉ dành cho tài khoản giáo viên "Tất cả".'); return t; }
+const newPass = () => String(100000 + (crypto.getRandomValues(new Uint32Array(1))[0] % 900000));
+const plain = (x) => norm(x).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D');
+const validTk = (tk) => /^[A-Za-z0-9._-]{3,30}$/.test(tk);
+/* Tên đăng nhập theo quy ước của trường: chữ đầu họ + đệm, tên đầy đủ, lớp. "Nguyễn Phan Anh Thư", 10V2 → NPAThu10v2 */
+function makeTk(ten, lop) {
+  const w = plain(ten).split(/\s+/).filter(Boolean); if (!w.length) return '';
+  const last = w.pop(), cap = (x) => x.charAt(0).toUpperCase() + x.slice(1).toLowerCase();
+  return w.map((x) => x.charAt(0).toUpperCase()).join('') + cap(last) + lopKey(lop).toLowerCase();
+}
+async function taken(c, k) { return !!((await c.first('SELECT k FROM students WHERE k=?', k)) || (await c.first('SELECT k FROM teachers WHERE k=?', k))); }
+async function aList(c, t, req) {
+  const classes = (await c.all('SELECT lopk lop, COUNT(*) n, SUM(active) act FROM students GROUP BY lopk ORDER BY lopk')).filter((x) => x.lop);
+  const teachers = (await c.all('SELECT * FROM teachers ORDER BY CAST(stt AS INTEGER), stt')).map((r) => ({ tk: r.tk, ten: r.ten, stt: r.stt, all: !!r.allc, lops: r.allc ? [] : norm(r.lops).split(',').filter(String), active: !!r.active }));
+  const out = { ok: true, classes, teachers };
+  if (req.lop) out.students = (await studentsOf(c, req.lop)).map((s) => ({ stt: s.stt, ten: s.ten, ma: s.ma, tk: s.tk, active: s.active }));
+  if (req.lop) out.lop = lopKey(req.lop);
+  return out;
+}
+/* Thêm hoặc sửa một học sinh. Thêm mới: trả mật khẩu (chỉ hiện một lần). Không đổi tên đăng nhập (tiến độ gắn với tên này). */
+async function aStudent(c, t, req) {
+  const ten = norm(req.ten).slice(0, 80), lop = lopKey(req.lop), stt = norm(req.stt).slice(0, 6), ma = norm(req.ma).slice(0, 30);
+  if (!ten) return { ok: false, error: 'Hãy nhập họ và tên.' };
+  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
+  const cur = req.tk ? await findStudent(c, req.tk) : null;
+  if (req.tk && !req.isNew) {
+    if (!cur) return { ok: false, error: 'Không tìm thấy học sinh này.' };
+    await c.run('UPDATE students SET ten=?, lop=?, lopk=?, stt=?, ma=? WHERE k=?', ten, lop, lop, stt, ma, cur.k);
+    await c.run('UPDATE prog SET lop=? WHERE k=?', lop, cur.k);
+    return { ok: true, tk: cur.tk };
+  }
+  let tk = norm(req.tk) || makeTk(ten, lop);
+  if (!validTk(tk)) return { ok: false, error: 'Tên đăng nhập chỉ gồm chữ không dấu, số, dấu chấm hoặc gạch (3–30 kí tự).' };
+  if (await taken(c, tk.toLowerCase())) {
+    if (norm(req.tk)) return { ok: false, error: 'Tên đăng nhập ' + tk + ' đã có người dùng.' };
+    let i = 2; while (await taken(c, (tk + i).toLowerCase())) i++; tk = tk + i;
+  }
+  const pass = newPass();
+  await c.run('INSERT INTO students(k,tk,stt,lop,lopk,ten,ma,mk,active) VALUES(?,?,?,?,?,?,?,?,1)', tk.toLowerCase(), tk, stt, lop, lop, ten, ma, await hashPass(pass));
+  return { ok: true, tk, pass, ten, lop, stt };
+}
+/* Thêm cả danh sách lớp (dán từ Excel): rows = [{ stt, ten, ma }] */
+async function aImport(c, t, req) {
+  const lop = lopKey(req.lop), rows = (Array.isArray(req.rows) ? req.rows : []).slice(0, 80);
+  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
+  if (!rows.length) return { ok: false, error: 'Danh sách trống.' };
+  const have = {}; (await studentsOf(c, lop)).forEach((s) => { have[low(s.ten) + '|' + low(s.ma)] = s; });
+  const used = {}, created = [], skipped = [], stmts = [];
+  const ins = c.db.prepare('INSERT INTO students(k,tk,stt,lop,lopk,ten,ma,mk,active) VALUES(?,?,?,?,?,?,?,?,1)');
+  for (const r of rows) {
+    const ten = norm(r.ten).slice(0, 80), ma = norm(r.ma).slice(0, 30), stt = norm(r.stt).slice(0, 6);
+    if (!ten) continue;
+    if (have[low(ten) + '|' + low(ma)]) { skipped.push({ ten, tk: have[low(ten) + '|' + low(ma)].tk }); continue; }
+    let tk = makeTk(ten, lop), i = 2;
+    if (!validTk(tk)) { skipped.push({ ten, tk: '', why: 'tên không hợp lệ' }); continue; }
+    const base = tk; while (used[tk.toLowerCase()] || (await taken(c, tk.toLowerCase()))) tk = base + (i++);
+    used[tk.toLowerCase()] = 1;
+    const pass = newPass();
+    stmts.push(ins.bind(tk.toLowerCase(), tk, stt, lop, lop, ten, ma, await hashPass(pass)));
+    created.push({ stt, ten, ma, tk, pass });
+  }
+  if (stmts.length) await c.db.batch(stmts);
+  return { ok: true, lop, created, skipped };
+}
+async function aTeacher(c, t, req) {
+  const ten = norm(req.ten).slice(0, 80), all = !!req.all;
+  const lops = all ? '' : [...new Set((Array.isArray(req.lops) ? req.lops : norm(req.lops).split(/[,;\s]+/)).map(lopKey).filter(String))].join(',');
+  if (!ten) return { ok: false, error: 'Hãy nhập họ và tên.' };
+  const cur = req.tk && !req.isNew ? await findTeacher(c, req.tk) : null;
+  if (req.tk && !req.isNew) {
+    if (!cur) return { ok: false, error: 'Không tìm thấy giáo viên này.' };
+    if (cur.k === t.k && !all) return { ok: false, error: 'Không tự bỏ quyền "Tất cả" của chính mình.' };
+    await c.run('UPDATE teachers SET ten=?, lops=?, allc=? WHERE k=?', ten, lops, all ? 1 : 0, cur.k);
+    return { ok: true, tk: cur.tk };
+  }
+  const tk = norm(req.tk) || plain(ten).split(/\s+/).filter(Boolean).map((x, i, a) => (i < a.length - 1 ? x.charAt(0).toUpperCase() : x.charAt(0).toUpperCase() + x.slice(1).toLowerCase())).join('');
+  if (!validTk(tk)) return { ok: false, error: 'Tên đăng nhập chỉ gồm chữ không dấu, số, dấu chấm hoặc gạch (3–30 kí tự).' };
+  if (await taken(c, tk.toLowerCase())) return { ok: false, error: 'Tên đăng nhập ' + tk + ' đã có người dùng. Hãy nhập tên khác.' };
+  const n = await c.first('SELECT COUNT(*) n FROM teachers'), pass = newPass();
+  await c.run('INSERT INTO teachers(k,tk,stt,ten,mk,lops,allc,active) VALUES(?,?,?,?,?,?,?,1)', tk.toLowerCase(), tk, String((n ? n.n : 0) + 1), ten, await hashPass(pass), lops, all ? 1 : 0);
+  return { ok: true, tk, pass, ten };
+}
+async function aActive(c, t, req) {
+  const gv = req.who === 'gv', u = gv ? await findTeacher(c, req.tk) : await findStudent(c, req.tk);
+  if (!u) return { ok: false, error: 'Không tìm thấy tài khoản.' };
+  if (gv && u.k === t.k) return { ok: false, error: 'Không tự khóa tài khoản của chính mình.' };
+  await c.run(`UPDATE ${gv ? 'teachers' : 'students'} SET active=? WHERE k=?`, req.active ? 1 : 0, u.k);
+  return { ok: true, tk: u.tk, active: !!req.active };
+}
+async function aReset(c, t, req) {
+  const gv = req.who === 'gv', u = gv ? await findTeacher(c, req.tk) : await findStudent(c, req.tk);
+  if (!u) return { ok: false, error: 'Không tìm thấy tài khoản.' };
+  const pass = newPass();
+  await c.run(`UPDATE ${gv ? 'teachers' : 'students'} SET mk=? WHERE k=?`, await hashPass(pass), u.k);
+  await c.run('DELETE FROM guard WHERE k=?', 'fail_' + u.k);
+  return { ok: true, tk: u.tk, pass };
 }
