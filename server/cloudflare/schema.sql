@@ -19,3 +19,5 @@ CREATE TABLE IF NOT EXISTS guard (k TEXT PRIMARY KEY, n INTEGER, exp INTEGER);
 CREATE TABLE IF NOT EXISTS banks (lid TEXT PRIMARY KEY, title TEXT, nslots INTEGER, nitems INTEGER, updated INTEGER);
 CREATE TABLE IF NOT EXISTS bank_items (lid TEXT, slot INTEGER, vid TEXT, body TEXT, PRIMARY KEY (lid, slot, vid));
 CREATE INDEX IF NOT EXISTS bank_items_vid ON bank_items(lid, vid);
+-- Lượt truy cập theo ngày (ngày = số ngày giờ Việt Nam kể từ 1/1/1970): mỗi phiên trình duyệt đếm 1 lượt.
+CREATE TABLE IF NOT EXISTS hits (day INTEGER PRIMARY KEY, total INTEGER DEFAULT 0, guest INTEGER DEFAULT 0, hs INTEGER DEFAULT 0, gv INTEGER DEFAULT 0, newdev INTEGER DEFAULT 0, logins INTEGER DEFAULT 0) WITHOUT ROWID;

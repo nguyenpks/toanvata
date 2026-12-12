@@ -381,7 +381,7 @@
       .catch((e) => { if (my === tReq) { view.innerHTML = `<h1>Giáo viên</h1>${box(esc(e.message) + ' <a href="#/teacher">Thử lại</a>')}`; } });
     return `<h1>Giáo viên</h1><p class="muted tload">Đang tải dữ liệu từ máy chủ…</p>`;
   }
-  function afterT() { if ($('#assignForm')) syncAssignForm(); const w = $('#view'); if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([w]).catch(() => {}); }
+  function afterT() { if ($('#aStats')) statsLoad(); if ($('#assignForm')) syncAssignForm(); const w = $('#view'); if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([w]).catch(() => {}); }
   function teacherGuard() {
     if (!A.user()) return `<h1>Giáo viên</h1>${box('Thầy/cô hãy <a href="#/login">đăng nhập</a> bằng tài khoản giáo viên.')}`;
     if (!A.isTeacher()) return `<h1>Giáo viên</h1>${box('Trang này dành cho tài khoản giáo viên.')}`;
@@ -499,6 +499,7 @@
   function adminHome(r) {
     const cls = r.classes || [], T = r.teachers || [];
     return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>⚙️ Quản lý tài khoản</h1>
+    <div id="aStats" class="astats"><p class="muted">Đang tải thống kê truy cập…</p></div>
     <p class="muted">Bấm vào một lớp để xem, khóa/mở, sửa hoặc cấp lại mật khẩu học sinh. Mật khẩu mới chỉ hiện một lần – thầy/cô ghi lại hoặc tải danh sách.</p>
     <h2>Lớp (${cls.length}) · ${cls.reduce((a, c) => a + c.n, 0)} học sinh</h2>
     <div class="tclasses">${cls.map((c) => `<span class="tclass"><a href="#/teacher/admin/lop/${encodeURIComponent(c.lop)}"><b>${esc(c.lop)}</b><small>${c.n} học sinh${c.act < c.n ? ' · ' + (c.n - c.act) + ' khóa' : ''}</small></a></span>`).join('')}</div>
@@ -518,6 +519,23 @@
       <label class="field">Tên đăng nhập (để trống: tự tạo, ví dụ Đỗ Quang Toan → DQToan)<input name="tk" autocapitalize="off"></label>
       <label class="field">Các lớp được xem (cách nhau dấu phẩy, ví dụ 10A1, 11B2; ghi "Tất cả" cho quản trị)<input name="lops"></label>
       <button class="btn" type="submit">Tạo tài khoản giáo viên</button></form><div id="aTeaOut"></div></details>`;
+  }
+  function statsLoad() {
+    const el = $('#aStats'); if (!el) return;
+    A.api('a_stats', {}).then((r) => {
+      if (!document.body.contains(el)) return;
+      const n = (x) => Number(x || 0).toLocaleString('vi-VN'), max = Math.max(1, ...r.days.map((d) => d.total));
+      el.innerHTML = `<h2>📊 Lượt truy cập</h2>
+      <div class="grid astatgrid">
+        <div class="card mint"><small>Tổng lượt truy cập${r.since ? ' (từ ' + esc(r.since) + ')' : ''}</small><div class="stat">${n(r.total)}</div><p class="small">Khách ${n(r.guest)} · Học sinh ${n(r.hs)} · Giáo viên ${n(r.gv)}</p></div>
+        <div class="card yellow"><small>Hôm nay · 7 ngày qua</small><div class="stat">${n(r.today)} <small>· ${n(r.week)}</small></div><p class="small">Thiết bị mới: ${n(r.newdev)} · Lượt đăng nhập: ${n(r.logins)}</p></div>
+        <div class="card"><small>Học sinh</small><div class="stat">${n(r.students.used)}<small>/${n(r.students.active)}</small></div><p class="small">đã học trên website · hoạt động hôm nay ${n(r.students.d1)}, 7 ngày ${n(r.students.d7)}</p></div>
+        <div class="card"><small>Giao bài · bài kiểm tra đã nộp</small><div class="stat">${n(r.assigns)} <small>· ${n(r.exams)}</small></div></div>
+      </div>
+      <div class="hitchart">${r.days.map((d) => `<div class="hcol" title="${esc(d.label)}: ${d.total} lượt (khách ${d.guest}, HS ${d.hs}, GV ${d.gv})"><b>${d.total || ''}</b><span class="hbar"><i class="h-hs" style="height:${(100 * d.hs / max).toFixed(1)}%"></i><i class="h-gv" style="height:${(100 * d.gv / max).toFixed(1)}%"></i><i class="h-guest" style="height:${(100 * d.guest / max).toFixed(1)}%"></i></span><small>${esc(d.label.slice(0, 5))}</small></div>`).join('')}</div>
+      <div class="rlegend"><span><i class="h-hs"></i>Học sinh</span><span><i class="h-gv"></i>Giáo viên</span><span><i class="h-guest"></i>Khách</span></div>
+      <p class="muted small">Mỗi lần mở website trên một trình duyệt tính 1 lượt (mở lại trong cùng phiên không tính thêm). Bắt đầu đếm từ khi chuyển sang máy chủ Cloudflare.</p>`;
+    }).catch(() => { el.innerHTML = ''; });
   }
   function adminClass(r) {
     const S = r.students || [];

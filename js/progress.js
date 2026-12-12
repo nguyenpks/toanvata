@@ -47,6 +47,16 @@
   }
   var timer = null, busy = false;
   function flushSoon() { if (!timer) timer = setTimeout(function () { timer = null; flush(); }, 800); }
+  /* Đếm lượt truy cập: mỗi phiên trình duyệt gửi một lần (chỉ khi dùng máy chủ Cloudflare) */
+  function hitOnce() {
+    try {
+      if (!/workers\.dev/.test(API) || w.sessionStorage.getItem('mb_hit')) return;
+      w.sessionStorage.setItem('mb_hit', '1');
+      var first = !w.localStorage.getItem('mb_dev'); if (first) w.localStorage.setItem('mb_dev', '1');
+      var s = session(), role = s && s.user ? (s.user.role === 'gv' ? 'gv' : 'hs') : 'guest';
+      setTimeout(function () { post({ action: 'hit', role: role, first: first }).catch(function () {}); }, 1500);
+    } catch (e) {}
+  }
   function post(body) {
     return fetch(API, { method: 'POST', body: JSON.stringify(body) }).then(function (r) { return r.json(); });
   }
@@ -179,5 +189,6 @@
   if (API) {
     w.addEventListener('online', function () { flush(); });
     if (session()) flushSoon();
+    hitOnce();
   }
 })(window);

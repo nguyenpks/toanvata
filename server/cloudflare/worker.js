@@ -76,6 +76,8 @@ async function route(c, req) {
     case 'exam_start': return examStart(c, await verify(c, req.token), req);
     case 'exam_save': return examSave(c, await verify(c, req.token), req);
     case 'exam_submit': return examSubmit(c, await verify(c, req.token), req);
+    case 'hit': return hit(c, req);
+    case 'a_stats': return aStats(c, await admin(c, req));
     case 'a_list': return aList(c, await admin(c, req), req);
     case 'a_student': return aStudent(c, await admin(c, req), req);
     case 'a_import': return aImport(c, await admin(c, req), req);
@@ -131,6 +133,7 @@ async function login(c, req) {
   if (!u || !(await passOk(u.mk, pass))) { await g.bad(); return { ok: false, error: 'Sai tên đăng nhập hoặc mật khẩu.' }; }
   if (!u.active) return { ok: false, error: 'Tài khoản đang bị khóa. Hãy liên hệ giáo viên.' };
   await g.ok();
+  await bump(c, 'logins');
   const res = await progressOf(c, u);
   res.token = await sign(c, (u.role === 'gv' ? 'gv:' : '') + u.tk);
   return res;
@@ -743,4 +746,36 @@ async function aReset(c, t, req) {
   await c.run(`UPDATE ${gv ? 'teachers' : 'students'} SET mk=? WHERE k=?`, await hashPass(pass), u.k);
   await c.run('DELETE FROM guard WHERE k=?', 'fail_' + u.k);
   return { ok: true, tk: u.tk, pass };
+}
+
+/* ============================== LƯỢT TRUY CẬP ============================== */
+async function bump(c, ...cols) {
+  const day = vnDay(new Date()), set = cols.map((x) => `${x}=${x}+1`).join(',');
+  await c.run(`INSERT INTO hits(day, ${cols.join(',')}) VALUES(?, ${cols.map(() => 1).join(',')}) ON CONFLICT(day) DO UPDATE SET ${set}`, day);
+}
+/* Trình duyệt gửi một lần mỗi phiên: role = guest | hs | gv; first = máy lần đầu vào website */
+async function hit(c, req) {
+  const role = { guest: 'guest', hs: 'hs', gv: 'gv' }[req.role] || 'guest';
+  const cols = ['total', role]; if (req.first) cols.push('newdev');
+  await bump(c, ...cols);
+  return { ok: true };
+}
+async function aStats(c, t) {
+  const today = vnDay(new Date());
+  const rows = await c.all('SELECT * FROM hits WHERE day>? ORDER BY day', today - 30);
+  const all = await c.first('SELECT SUM(total) total, SUM(guest) guest, SUM(hs) hs, SUM(gv) gv, SUM(newdev) newdev, SUM(logins) logins, MIN(day) since FROM hits');
+  const now = Date.now();
+  const act = await c.first(`SELECT COUNT(*) n, SUM(CASE WHEN json_extract(data,'$.last')>? THEN 1 ELSE 0 END) d1,
+      SUM(CASE WHEN json_extract(data,'$.last')>? THEN 1 ELSE 0 END) d7 FROM prog`, now - DAY_MS, now - 7 * DAY_MS);
+  const st = await c.first('SELECT COUNT(*) n, SUM(active) act FROM students');
+  const ex = await c.first('SELECT COUNT(*) n FROM exams WHERE submitted IS NOT NULL');
+  const as = await c.first('SELECT COUNT(*) n FROM assigns WHERE removed=0');
+  const label = (d) => { const x = new Date(d * DAY_MS); return ('0' + x.getUTCDate()).slice(-2) + '/' + ('0' + (x.getUTCMonth() + 1)).slice(-2); };
+  const byDay = {}; rows.forEach((r) => { byDay[r.day] = r; });
+  const days = []; for (let d = today - 13; d <= today; d++) { const r = byDay[d] || {}; days.push({ label: label(d), total: r.total || 0, guest: r.guest || 0, hs: r.hs || 0, gv: r.gv || 0, logins: r.logins || 0 }); }
+  const sum = (k, n) => days.slice(-n).reduce((a, x) => a + x[k], 0);
+  return { ok: true, since: all && all.since != null ? label(all.since) + '/' + new Date(all.since * DAY_MS).getUTCFullYear() : null,
+    total: (all && all.total) || 0, guest: (all && all.guest) || 0, hs: (all && all.hs) || 0, gv: (all && all.gv) || 0, newdev: (all && all.newdev) || 0, logins: (all && all.logins) || 0,
+    today: days[days.length - 1].total, week: sum('total', 7), days,
+    students: { total: st.n, active: st.act || 0, used: act.n || 0, d1: act.d1 || 0, d7: act.d7 || 0 }, exams: ex.n, assigns: as.n };
 }
