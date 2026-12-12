@@ -1,0 +1,19 @@
+-- Cơ sở dữ liệu D1 của máy chủ Toán và Tiếng Anh (Cloudflare). Thời điểm lưu dạng mili giây (UTC).
+CREATE TABLE IF NOT EXISTS students (k TEXT PRIMARY KEY, tk TEXT NOT NULL, stt TEXT, lop TEXT, lopk TEXT, ten TEXT, ma TEXT, mk TEXT, active INTEGER DEFAULT 1);
+CREATE INDEX IF NOT EXISTS students_lop ON students(lopk);
+CREATE TABLE IF NOT EXISTS teachers (k TEXT PRIMARY KEY, tk TEXT NOT NULL, stt TEXT, ten TEXT, mk TEXT, lops TEXT, allc INTEGER DEFAULT 0, active INTEGER DEFAULT 1);
+CREATE TABLE IF NOT EXISTS acts (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER, at_dev INTEGER, k TEXT, tk TEXT, ten TEXT, lop TEXT, type TEXT,
+  lid TEXT, title TEXT, level TEXT, rgt REAL, tot REAL, done REAL, pct REAL, uid TEXT UNIQUE);
+CREATE INDEX IF NOT EXISTS acts_k ON acts(k, at);
+CREATE INDEX IF NOT EXISTS acts_lop ON acts(lop, at);
+CREATE TABLE IF NOT EXISTS assigns (id TEXT PRIMARY KEY, created INTEGER, by TEXT, lop TEXT, kind TEXT, lessons TEXT, titles TEXT, due INTEGER, note TEXT,
+  removed INTEGER DEFAULT 0, lim INTEGER DEFAULT 0, fmt INTEGER);
+CREATE INDEX IF NOT EXISTS assigns_lop ON assigns(lop, created);
+CREATE TABLE IF NOT EXISTS exams (aid TEXT, k TEXT, tk TEXT, ten TEXT, lop TEXT, lesson TEXT, start INTEGER, ends INTEGER, submitted INTEGER,
+  p1 REAL, p2 REAL, p3 REAL, score REAL, status TEXT, ids TEXT, answers TEXT, PRIMARY KEY (aid, k));
+CREATE INDEX IF NOT EXISTS exams_k ON exams(k);
+CREATE INDEX IF NOT EXISTS exams_lop ON exams(lop, submitted);
+CREATE TABLE IF NOT EXISTS guard (k TEXT PRIMARY KEY, n INTEGER, exp INTEGER);
+CREATE TABLE IF NOT EXISTS banks (lid TEXT PRIMARY KEY, title TEXT, nslots INTEGER, nitems INTEGER, updated INTEGER);
+CREATE TABLE IF NOT EXISTS bank_items (lid TEXT, slot INTEGER, vid TEXT, body TEXT, PRIMARY KEY (lid, slot, vid));
+CREATE INDEX IF NOT EXISTS bank_items_vid ON bank_items(lid, vid);

@@ -1,14 +1,15 @@
 /* Lưu tiến độ học.
    - Chưa đăng nhập: lưu trên trình duyệt (LocalStorage, khóa "mathbridge_progress"), như trước.
    - Đã đăng nhập: lưu theo từng tài khoản (khóa "mathbridge_progress:<tên đăng nhập>") và gửi về
-     máy chủ (Google Apps Script + Google Sheets của giáo viên). Đăng nhập ở máy khác sẽ tải lại tiến độ.
+     máy chủ (Cloudflare Workers + D1; trước 12/12/2026 là Google Apps Script + Google Sheets). Đăng nhập ở máy khác sẽ tải lại tiến độ.
    Cấu trúc: { version:1, grade:10, lastLesson:"id", completed:{ "id":{completedAt:"ISO"} },
                history:[{id,type:"view"|"complete",at:"ISO"}], quiz:{ "id|mức":{attempts,best,last,lastAt} } }
    MathBridgeProgress.markComplete(id) chỉ gọi khi học sinh chủ động bấm xác nhận. */
 (function (w) {
   'use strict';
-  /* Địa chỉ Web app Apps Script (…/exec). Để trống thì website chạy như cũ, không có đăng nhập. */
-  var API = w.MATHBRIDGE_API || 'https://script.google.com/macros/s/AKfycbyA7C_jhTamq9t7PSOjrr8db5dcUTMK31O8g9OtTBvDxMBMS_puxIh1r4xAUrVtT7nN/exec';
+  /* Địa chỉ máy chủ tài khoản. Từ 12/12/2026: Cloudflare Workers + D1 (server/cloudflare/), thay cho Apps Script.
+     Để trống thì website chạy như cũ, không có đăng nhập. */
+  var API = w.MATHBRIDGE_API || 'https://toanvata.toanvata.workers.dev/';
   var BASE = 'mathbridge_progress', SESSION = 'mathbridge_session', OUTBOX = 'mathbridge_outbox';
   var listeners = [];
 

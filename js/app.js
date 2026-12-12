@@ -357,7 +357,7 @@
   }
 
   /* ===== GIÁO VIÊN: lớp của tôi, giao bài, bảng điểm (10/12/2026) =====
-     Dữ liệu lấy từ máy chủ (Apps Script) qua A.api(); máy chủ chỉ trả về các lớp giáo viên được giao. */
+     Dữ liệu lấy từ máy chủ (Cloudflare Workers) qua A.api(); máy chủ chỉ trả về các lớp giáo viên được giao. */
   /* Phương án đề kiểm tra (trùng với EXAM_FMT trên máy chủ) */
   const EFMT = [[1, '22 câu', '12 trắc nghiệm (0,25đ) · 4 đúng/sai (1đ) · 6 trả lời ngắn (0,5đ)'],
     [2, '11 câu', '6 trắc nghiệm (0,5đ) · 2 đúng/sai (2đ) · 3 trả lời ngắn (1đ)'],
