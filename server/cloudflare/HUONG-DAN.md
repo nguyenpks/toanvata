@@ -19,8 +19,11 @@ Máy chủ thay cho Google Apps Script (`server/apps-script/Code.gs`, giữ lạ
 
 Ngân hàng đề có đáp án chỉ nằm trong D1 (và bản dự phòng trên Google Drive), không đưa lên GitHub.
 
-## Hạn mức miễn phí (Workers Free)
-100.000 yêu cầu/ngày; D1: 5 GB, 5 triệu dòng đọc/ngày, 100.000 dòng ghi/ngày. 755 học sinh dùng hằng ngày chỉ chiếm một phần nhỏ.
+## Hạn mức miễn phí (Workers Free) – cần giữ
+100.000 yêu cầu/ngày; D1: 5 GB, 5 triệu dòng đọc/ngày, **100.000 dòng ghi/ngày** (mỗi chỉ mục cũng tính một dòng ghi). Hết hạn mức thì đến 7 giờ sáng (0 giờ UTC) mới ghi lại được.
+- 12/12/2026: tải ngân hàng đề hai lần (36.207 câu × chỉ mục) làm hết hạn mức ghi trong ngày → phải tạm quay lại Apps Script. **Chỉ tải lại ngân hàng của bài vừa sửa**, không tải cả 77 bài.
+- Thiết kế tiết kiệm: mỗi học sinh một dòng tổng hợp `prog` (đăng nhập/đồng bộ đọc 1 dòng); bảng `acts` chỉ lưu "hoàn thành bài" và "luyện tập", không lưu "mở bài", mỗi sự kiện tốn 2 dòng ghi; xếp hạng tuần đọc 1 dòng/học sinh.
+- Ước tính 755 học sinh, mỗi em 15 sự kiện/ngày: khoảng 15.000–25.000 dòng ghi/ngày.
 
 ## Kiểm thử (12/12/2026)
 - `tests/worker-sim.js` + kịch bản chức năng: 25/25 đạt; đề kiểm tra 4 phương án: 180/180 phép thử (trừ Toán 10 Bài 1 phương án 17 câu lệch mức độ, giống bản cũ); kịch bản đề kiểm tra (hết giờ, hạn nộp, quyền giáo viên): 22/22.

@@ -2,10 +2,12 @@
 CREATE TABLE IF NOT EXISTS students (k TEXT PRIMARY KEY, tk TEXT NOT NULL, stt TEXT, lop TEXT, lopk TEXT, ten TEXT, ma TEXT, mk TEXT, active INTEGER DEFAULT 1);
 CREATE INDEX IF NOT EXISTS students_lop ON students(lopk);
 CREATE TABLE IF NOT EXISTS teachers (k TEXT PRIMARY KEY, tk TEXT NOT NULL, stt TEXT, ten TEXT, mk TEXT, lops TEXT, allc INTEGER DEFAULT 0, active INTEGER DEFAULT 1);
-CREATE TABLE IF NOT EXISTS acts (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER, at_dev INTEGER, k TEXT, tk TEXT, ten TEXT, lop TEXT, type TEXT,
-  lid TEXT, title TEXT, level TEXT, rgt REAL, tot REAL, done REAL, pct REAL, uid TEXT UNIQUE);
-CREATE INDEX IF NOT EXISTS acts_k ON acts(k, at);
-CREATE INDEX IF NOT EXISTS acts_lop ON acts(lop, at);
+-- Sự kiện "hoàn thành bài" và "luyện tập" (dùng để chấm bài được giao). WITHOUT ROWID + một chỉ mục: mỗi sự kiện tốn 2 lượt ghi.
+CREATE TABLE IF NOT EXISTS acts (uid TEXT PRIMARY KEY, at INTEGER, at_dev INTEGER, k TEXT, tk TEXT, ten TEXT, lop TEXT, type TEXT,
+  lid TEXT, title TEXT, level TEXT, rgt REAL, tot REAL, done REAL, pct REAL) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS acts_kl ON acts(k, lid, at);
+-- Một dòng tổng hợp cho mỗi học sinh (JSON): bài đã hoàn thành, lịch sử, luyện tập, thống kê theo tuần cho xếp hạng.
+CREATE TABLE IF NOT EXISTS prog (k TEXT PRIMARY KEY, lop TEXT, data TEXT, ver INTEGER) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS assigns (id TEXT PRIMARY KEY, created INTEGER, by TEXT, lop TEXT, kind TEXT, lessons TEXT, titles TEXT, due INTEGER, note TEXT,
   removed INTEGER DEFAULT 0, lim INTEGER DEFAULT 0, fmt INTEGER);
 CREATE INDEX IF NOT EXISTS assigns_lop ON assigns(lop, created);

@@ -160,52 +160,98 @@ async function changePass(c, req) {
   return { ok: true };
 }
 
-/* ---------- Ghi hoạt động học sinh ---------- */
+/* ---------- Ghi hoạt động học sinh ----------
+   Tiết kiệm hạn mức D1: mỗi học sinh có MỘT dòng tổng hợp (bảng prog: bài đã hoàn thành, lịch sử, luyện tập, thống kê theo tuần).
+   Đăng nhập/đồng bộ chỉ đọc dòng này; bảng acts chỉ lưu sự kiện "hoàn thành bài" và "luyện tập" (để chấm bài được giao). */
 const num = (x) => { const n = Number(x); return x !== '' && x != null && isFinite(n) ? n : null; };
+const WEEKS_KEEP = 14;
+const monOf = (day) => day - (day + 3) % 7;           // thứ Hai của tuần chứa ngày day (số ngày VN kể từ 1/1/1970)
+function emptyProg() { return { completed: {}, history: [], lastLesson: null, quiz: {}, opened: {}, qn: 0, qsum: 0, kt: 0, last: null, weeks: {}, seen: [] }; }
+function week(d, at) {
+  const day = vnDay(new Date(at)), key = String(monOf(day));
+  const w = d.weeks[key] || (d.weeks[key] = { days: {}, done: {}, q: [], ex: [] });
+  w.days[day] = 1;
+  const keys = Object.keys(d.weeks).map(Number).sort((a, b) => b - a);
+  keys.slice(WEEKS_KEEP).forEach((k) => { delete d.weeks[k]; });
+  return w;
+}
+/* Cộng một sự kiện vào dòng tổng hợp (cùng quy tắc với bản Apps Script). ev: { type, id, level, pct, at(ms) } */
+function applyEvent(d, ev) {
+  const at = new Date(ev.at).toISOString(), w = week(d, ev.at);
+  d.last = Math.max(d.last || 0, ev.at);
+  if (ev.type === 'complete') { if (!d.completed[ev.id]) d.completed[ev.id] = { completedAt: at }; d.history.unshift({ id: ev.id, type: 'complete', at }); w.done[ev.id] = 1; }
+  else if (ev.type === 'view') { d.history.unshift({ id: ev.id, type: 'view', at }); d.lastLesson = ev.id; d.opened[ev.id] = 1; }
+  else if (ev.type === 'quiz') {
+    const k = ev.id + '|' + ev.level, q = d.quiz[k] || (d.quiz[k] = { id: ev.id, level: ev.level, attempts: 0, best: 0, last: 0, lastAt: at });
+    q.attempts++; q.last = ev.pct || 0; q.best = Math.max(q.best, q.last); q.lastAt = at;
+    if (ev.level === 'KT') d.kt++; else { d.qn++; d.qsum += ev.pct || 0; }
+    if (ev.pct != null) w.q.push(Math.round(ev.pct) / 10);
+  }
+  if (d.history.length > 100) { d.history.sort((a, b) => (a.at < b.at ? 1 : -1)); d.history = d.history.slice(0, 100); }
+}
+async function loadProg(c, k) {
+  const r = await c.first('SELECT data, ver FROM prog WHERE k=?', k);
+  let d = r ? safeJSON(r.data) : null; d = Object.assign(emptyProg(), d || {});
+  return { d, ver: r ? r.ver : null };
+}
+/* Đọc – sửa – ghi dòng tổng hợp; nếu máy khác vừa ghi (ver đổi) thì đọc lại và làm lại (tối đa 4 lần) */
+async function updateProg(c, s, fn) {
+  for (let i = 0; i < 4; i++) {
+    const { d, ver } = await loadProg(c, s.k);
+    if (fn(d) === false) return d;
+    const data = JSON.stringify(d);
+    const r = ver == null
+      ? await c.run('INSERT OR IGNORE INTO prog(k, lop, data, ver) VALUES(?,?,?,1)', s.k, lopKey(s.lop), data)
+      : await c.run('UPDATE prog SET data=?, lop=?, ver=ver+1 WHERE k=? AND ver=?', data, lopKey(s.lop), s.k, ver);
+    if (r.meta && r.meta.changes) return d;
+  }
+  fail('Máy chủ đang bận, em thử lại sau ít phút.');
+}
 async function sync(c, req) {
   const s = await verify(c, req.token);
   if (s.role === 'gv') return progressOf(c, s);
-  const evs = Array.isArray(req.events) ? req.events.slice(0, 200) : [];
-  const now = Date.now(), stmts = [];
-  const ins = c.db.prepare('INSERT OR IGNORE INTO acts(at,at_dev,k,tk,ten,lop,type,lid,title,level,rgt,tot,done,pct,uid) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)');
-  evs.forEach((e, i) => {
-    if (!e || !TYPES[e.type] || !e.id) return;
-    const q = e.type === 'quiz', right = num(e.right), total = num(e.total), dev = e.at ? Date.parse(e.at) : NaN;
-    stmts.push(ins.bind(now, isFinite(dev) ? dev : null, s.k, s.tk, s.ten, lopKey(s.lop), e.type, norm(e.id).slice(0, 80), norm(e.title).slice(0, 200),
-      norm(e.level).slice(0, 10), q ? right : null, q ? total : null, q ? num(e.done) : null, q && total ? Math.round(1000 * right / total) / 10 : null,
-      norm(e.uid).slice(0, 40) || ('srv-' + now + '-' + i + '-' + Math.random().toString(36).slice(2, 8))));
+  const evs = (Array.isArray(req.events) ? req.events.slice(0, 200) : []).filter((e) => e && TYPES[e.type] && e.id);
+  const now = Date.now();
+  let saved = 0, newEvs = [];
+  const d = await updateProg(c, s, (d) => {
+    const seen = new Set(d.seen); newEvs = [];
+    evs.forEach((e, i) => {
+      const uid = norm(e.uid).slice(0, 40) || ('srv-' + now + '-' + i);
+      if (seen.has(uid)) return; seen.add(uid);
+      const q = e.type === 'quiz', right = num(e.right), total = num(e.total);
+      const ev = { uid, type: e.type, id: norm(e.id).slice(0, 80), title: norm(e.title).slice(0, 200), level: norm(e.level).slice(0, 10),
+        right: q ? right : null, total: q ? total : null, done: q ? num(e.done) : null, pct: q && total ? Math.round(1000 * right / total) / 10 : null,
+        at: now + i, dev: e.at ? Date.parse(e.at) : NaN };
+      applyEvent(d, ev); newEvs.push(ev);
+    });
+    if (!newEvs.length) return false;
+    d.seen = [...seen].slice(-300);
   });
-  let saved = 0;
-  if (stmts.length) { const r = await c.db.batch(stmts); r.forEach((x) => { saved += (x.meta && x.meta.changes) || 0; }); }
-  const res = await progressOf(c, s); res.saved = saved; return res;
+  saved = newEvs.length;
+  const keep = newEvs.filter((e) => e.type !== 'view');       // "mở bài" chỉ cần trong dòng tổng hợp
+  if (keep.length) {
+    const ins = c.db.prepare('INSERT OR IGNORE INTO acts(uid,at,at_dev,k,tk,ten,lop,type,lid,title,level,rgt,tot,done,pct) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)');
+    await c.db.batch(keep.map((e) => ins.bind(e.uid, e.at, isFinite(e.dev) ? e.dev : null, s.k, s.tk, s.ten, lopKey(s.lop), e.type, e.id, e.title, e.level, e.right, e.total, e.done, e.pct)));
+  }
+  const res = await progressOf(c, s, d); res.saved = saved; return res;
 }
 function actRow(r) { return { k: r.k, at: r.at == null ? null : new Date(r.at), type: r.type, id: r.lid, level: norm(r.level), pct: r.pct == null ? null : +r.pct }; }
-async function actsOf(c, k) { return (await c.all('SELECT k,at,type,lid,level,pct FROM acts WHERE k=? ORDER BY at, id', k)).map(actRow); }
-async function actsOfMany(c, ks, extra, ...p) {
-  if (!ks.length) return [];
-  return (await c.all(`SELECT k,at,type,lid,level,pct FROM acts WHERE k IN (SELECT value FROM json_each(?))${extra || ''} ORDER BY at, id`, JSON.stringify(ks), ...p)).map(actRow);
+/* Sự kiện (hoàn thành, luyện tập) của các học sinh ks với các bài lids, từ thời điểm since */
+async function actsFor(c, ks, lids, since) {
+  if (!ks.length || !lids.length) return [];
+  return (await c.all('SELECT k,at,type,lid,level,pct FROM acts WHERE k IN (SELECT value FROM json_each(?)) AND lid IN (SELECT value FROM json_each(?)) AND at>=? ORDER BY at',
+    JSON.stringify(ks), JSON.stringify([...new Set(lids)]), since || 0)).map(actRow);
 }
 
-async function progressOf(c, s) {
+async function progressOf(c, s, d) {
   if (s.role === 'gv') {
     return { ok: true, user: { tk: s.tk, ten: s.ten, role: 'gv', lops: s.all ? ['Tất cả'] : s.lops }, progress: { completed: {}, history: [], lastLesson: null, quiz: {} } };
   }
-  const acts = await actsOf(c, s.k);
-  const completed = {}, history = [], quiz = {};
-  let lastLesson = null;
-  acts.forEach((a) => {
-    const at = (a.at || new Date()).toISOString();
-    if (a.type === 'complete') { if (!completed[a.id]) completed[a.id] = { completedAt: at }; history.push({ id: a.id, type: 'complete', at }); }
-    else if (a.type === 'view') { history.push({ id: a.id, type: 'view', at }); lastLesson = a.id; }
-    else if (a.type === 'quiz') {
-      const k = a.id + '|' + a.level, q = quiz[k] || (quiz[k] = { id: a.id, level: a.level, attempts: 0, best: 0, last: 0, lastAt: at });
-      q.attempts++; q.last = a.pct || 0; q.best = Math.max(q.best, q.last); q.lastAt = at;
-    }
-  });
-  history.sort((a, b) => (a.at < b.at ? 1 : -1));
+  d = d || (await loadProg(c, s.k)).d;
+  const history = d.history.slice().sort((a, b) => (a.at < b.at ? 1 : -1)).slice(0, 100);
   return { ok: true, user: { tk: s.tk, ten: s.ten, lop: s.lop, role: 'hs' },
-    progress: { completed, history: history.slice(0, 100), lastLesson, quiz },
-    assignments: await assignmentsFor(c, s, acts) };
+    progress: { completed: d.completed, history, lastLesson: d.lastLesson, quiz: d.quiz },
+    assignments: await assignmentsFor(c, s) };
 }
 
 /* ---------- Giao bài ---------- */
@@ -244,8 +290,11 @@ function resultOf(a, acts) {
   return { per: per.map((p) => ({ id: p.id, best: p.best, late: p.late, n: p.n })), score, status, passed,
     attempts: per.reduce((s, p) => s + p.n, 0), last: per.reduce((m, p) => (p.last && (!m || p.last > m) ? p.last : m), null) };
 }
-async function assignmentsFor(c, s, acts) {
+async function assignmentsFor(c, s) {
   const list = (await c.all('SELECT * FROM assigns WHERE lop=? AND removed=0 ORDER BY created DESC LIMIT 30', lopKey(s.lop))).map(asg);
+  const nonEx = list.filter((a) => a.kind !== 'exam'), lids = [];
+  nonEx.forEach((a) => a.lessons.forEach((l) => lids.push(l)));
+  const acts = nonEx.length ? await actsFor(c, [s.k], lids, Math.min(...nonEx.map((a) => (a.created ? a.created.getTime() : 0)))) : [];
   const exIds = list.filter((a) => a.kind === 'exam').map((a) => a.id);
   const mineEx = {};
   if (exIds.length) (await c.all('SELECT * FROM exams WHERE k=? AND aid IN (SELECT value FROM json_each(?))', s.k, JSON.stringify(exIds))).forEach((r) => { mineEx[r.aid] = exRow(r); });
@@ -280,7 +329,7 @@ async function tOverview(c, t) {
   if (nonExam.length) {
     const since = Math.min(...nonExam.map((a) => (a.created ? a.created.getTime() : 0)));
     const lids = []; nonExam.forEach((a) => a.lessons.forEach((l) => lids.push(l)));
-    actsBy = groupBy(await actsOfMany(c, ks, " AND at>=? AND type IN ('complete','quiz') AND lid IN (SELECT value FROM json_each(?))", since, JSON.stringify(lids)));
+    actsBy = groupBy(await actsFor(c, ks, lids, since));
   }
   const assignments = [];
   for (const a of list) {
@@ -296,21 +345,18 @@ async function tOverview(c, t) {
   }
   return { ok: true, user: { tk: t.tk, ten: t.ten, role: 'gv' }, classes, assignments };
 }
+async function progsOf(c, ks) {
+  const m = {};
+  if (ks.length) (await c.all('SELECT k, data FROM prog WHERE k IN (SELECT value FROM json_each(?))', JSON.stringify(ks))).forEach((r) => { m[r.k] = Object.assign(emptyProg(), safeJSON(r.data) || {}); });
+  return m;
+}
 async function tClass(c, t, req) {
   if (!canSee(t, req.lop)) fail('Thầy/cô không được giao lớp này.');
-  const st = await studentsOf(c, req.lop);
-  const sums = {};
-  (await c.all(`SELECT k, MAX(at) last,
-      COUNT(DISTINCT CASE WHEN type='complete' THEN lid END) done,
-      COUNT(DISTINCT CASE WHEN type='view' THEN lid END) opened,
-      SUM(CASE WHEN type='quiz' AND level<>'KT' THEN 1 ELSE 0 END) q,
-      SUM(CASE WHEN type='quiz' AND level<>'KT' THEN COALESCE(pct,0) ELSE 0 END) qsum,
-      SUM(CASE WHEN type='quiz' AND level='KT' THEN 1 ELSE 0 END) kt
-    FROM acts WHERE lop=? GROUP BY k`, lopKey(req.lop))).forEach((r) => { sums[r.k] = r; });
+  const st = await studentsOf(c, req.lop), P = await progsOf(c, st.map((s) => s.k));
   const students = st.map((s) => {
-    const r = sums[s.k] || { done: 0, opened: 0, q: 0, qsum: 0, kt: 0, last: null };
-    return { ten: s.ten, tk: s.tk, stt: s.stt, active: s.active, done: r.done || 0, opened: r.opened || 0,
-      quizzes: r.q || 0, avg: r.q ? Math.round(10 * r.qsum / r.q) / 10 : null, tests: r.kt || 0, last: iso(r.last) };
+    const d = P[s.k] || emptyProg();
+    return { ten: s.ten, tk: s.tk, stt: s.stt, active: s.active, done: Object.keys(d.completed).length, opened: Object.keys(d.opened).length,
+      quizzes: d.qn, avg: d.qn ? Math.round(10 * d.qsum / d.qn) / 10 : null, tests: d.kt, last: iso(d.last) };
   });
   return { ok: true, lop: lopKey(req.lop), students };
 }
@@ -327,16 +373,11 @@ function weekLabel(r) {
 }
 async function rankClass(c, lop, w) {
   const rg = weekRange(w), st = (await studentsOf(c, lop)).filter((s) => s.active);
-  const by = {}; st.forEach((s) => { by[s.k] = { ten: s.ten, tk: s.tk, ex: [], q: [], done: {}, days: {} }; });
-  const a0 = rg.start.getTime(), a1 = rg.end.getTime();
-  (await c.all("SELECT k,at,type,lid,pct FROM acts WHERE lop=? AND at>=? AND at<? AND type IN ('view','complete','quiz')", lopKey(lop), a0, a1)).forEach((r) => {
-    const o = by[r.k]; if (!o) return;
-    const at = new Date(r.at); o.days[vnDay(at)] = 1;
-    if (r.type === 'complete') o.done[r.lid] = 1;
-    else if (r.type === 'quiz' && r.pct != null) o.q.push(r.pct / 10);
-  });
-  (await c.all('SELECT k, submitted, score FROM exams WHERE lop=? AND submitted>=? AND submitted<? AND score IS NOT NULL', lopKey(lop), a0, a1)).forEach((r) => {
-    const o = by[r.k]; if (!o) return; o.ex.push(+r.score); o.days[vnDay(new Date(r.submitted))] = 1;
+  const P = await progsOf(c, st.map((s) => s.k)), key = String(monOf(vnDay(rg.start)));
+  const by = {};
+  st.forEach((s) => {
+    const wk = (P[s.k] && P[s.k].weeks[key]) || { days: {}, done: {}, q: [], ex: [] };
+    by[s.k] = { ten: s.ten, tk: s.tk, ex: wk.ex || [], q: wk.q || [], done: wk.done || {}, days: wk.days || {} };
   });
   const r1 = (x) => Math.round(x * 10) / 10;
   const list = Object.keys(by).map((k) => {
@@ -416,7 +457,7 @@ async function tReport(c, t, req) {
     }
     return { ok: true, assignment: pub(a), rows: list, passMark: PASS_TEST, exam: true };
   }
-  const acts = groupBy(await actsOfMany(c, st.map((s) => s.k), " AND lid IN (SELECT value FROM json_each(?))", JSON.stringify(a.lessons)));
+  const acts = groupBy(await actsFor(c, st.map((s) => s.k), a.lessons, a.created ? a.created.getTime() : 0));
   const list = st.map((s) => {
     const r = resultOf(a, acts[s.k] || []);
     return { stt: s.stt, ten: s.ten, tk: s.tk, active: s.active, score: r.score, status: r.status, passed: r.passed, attempts: r.attempts, last: r.last && r.last.toISOString(), per: r.per };
@@ -446,7 +487,7 @@ async function examAssign(c, s, aid) {
   return a;
 }
 function exRow(r) {
-  return { aid: r.aid, k: r.k, tk: r.tk, lesson: r.lesson, start: r.start == null ? null : new Date(r.start), end: r.ends == null ? null : new Date(r.ends),
+  return { aid: r.aid, k: r.k, tk: r.tk, lop: r.lop, lesson: r.lesson, start: r.start == null ? null : new Date(r.start), end: r.ends == null ? null : new Date(r.ends),
     submitted: r.submitted == null ? null : new Date(r.submitted), p1: r.p1, p2: r.p2, p3: r.p3, score: r.score == null ? null : +r.score, status: norm(r.status),
     ids: norm(r.ids) ? norm(r.ids).split(',') : [], answers: safeJSON(r.answers) || {} };
 }
@@ -569,6 +610,7 @@ async function gradeAndStore(c, a, e, status) {
   const r = await c.run('UPDATE exams SET submitted=?, p1=?, p2=?, p3=?, score=?, status=?, answers=? WHERE aid=? AND k=? AND submitted IS NULL',
     now, g.p1, g.p2, g.p3, g.total, status, JSON.stringify(e.answers), e.aid, e.k);
   if (!(r.meta && r.meta.changes)) return (await examOne(c, e.aid, e.k)) || e;     // máy khác vừa nộp trước: dùng bản đã lưu
+  await updateProg(c, { k: e.k, lop: e.lop || a.lop }, (d) => { const wk = week(d, now); wk.ex.push(g.total); d.last = Math.max(d.last || 0, now); });
   return Object.assign(e, { submitted: new Date(now), p1: g.p1, p2: g.p2, p3: g.p3, score: g.total, status });
 }
 async function examResult(c, a, e) {
