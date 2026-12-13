@@ -31,7 +31,9 @@ const TYPES = { view: 1, complete: 1, quiz: 1 };
 const KIND_VI = { exam: 'Đề kiểm tra', test: 'Kiểm tra qua bài', practice: 'Luyện tập', learn: 'Học bài' };
 const PASS_TEST = 70;
 const TOKEN_DAYS = 60;
-const RANK_W = { work: 60, lessons: 25, days: 15, maxLessons: 3, maxDays: 5 };
+/* 13/12/2026: Tiến độ = điểm học tập trong tuần (hoàn thành bài: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm), tối đa 40 */
+const RANK_W = { work: 45, lessons: 40, days: 15, maxDays: 5, lvPts: [0, 5, 8, 10] };
+const LV_PTS = RANK_W.lvPts;
 const VN_MS = 7 * 3600 * 1000, DAY_MS = 864e5;
 
 /* ============================== HTTP ============================== */
@@ -189,7 +191,15 @@ function week(d, at) {
 function applyEvent(d, ev) {
   const at = new Date(ev.at).toISOString(), w = week(d, ev.at);
   d.last = Math.max(d.last || 0, ev.at);
-  if (ev.type === 'complete') { if (!d.completed[ev.id]) d.completed[ev.id] = { completedAt: at }; d.history.unshift({ id: ev.id, type: 'complete', at }); w.done[ev.id] = 1; }
+  if (ev.type === 'complete') {
+    const lv = Math.max(1, Math.min(3, +ev.lv || 1)), c = d.completed[ev.id];
+    if (!c) {                                                     // hoàn thành lần đầu
+      d.completed[ev.id] = { completedAt: at, lv }; d.history.unshift({ id: ev.id, type: 'complete', at });
+      w.done[ev.id] = lv; w.lp = (w.lp || 0) + LV_PTS[lv];
+    } else if (lv > (c.lv || 1)) {                                // học lại ở mức cao hơn: cộng phần chênh
+      w.lp = (w.lp || 0) + LV_PTS[lv] - LV_PTS[c.lv || 1]; c.lv = lv; c.upAt = at; w.done[ev.id] = lv;
+    }
+  }
   else if (ev.type === 'view') { d.history.unshift({ id: ev.id, type: 'view', at }); d.lastLesson = ev.id; d.opened[ev.id] = 1; }
   else if (ev.type === 'quiz') {
     const k = ev.id + '|' + ev.level, q = d.quiz[k] || (d.quiz[k] = { id: ev.id, level: ev.level, attempts: 0, best: 0, last: 0, lastAt: at });
@@ -229,7 +239,7 @@ async function sync(c, req) {
       const uid = norm(e.uid).slice(0, 40) || ('srv-' + now + '-' + i);
       if (seen.has(uid)) return; seen.add(uid);
       const q = e.type === 'quiz', right = num(e.right), total = num(e.total);
-      const ev = { uid, type: e.type, id: norm(e.id).slice(0, 80), title: norm(e.title).slice(0, 200), level: norm(e.level).slice(0, 10),
+      const ev = { uid, type: e.type, id: norm(e.id).slice(0, 80), title: norm(e.title).slice(0, 200), level: e.type === 'complete' ? String(Math.max(1, Math.min(3, +e.lv || 1))) : norm(e.level).slice(0, 10), lv: +e.lv || 1,
         right: q ? right : null, total: q ? total : null, done: q ? num(e.done) : null, pct: q && total ? Math.round(1000 * right / total) / 10 : null,
         at: now + i, dev: e.at ? Date.parse(e.at) : NaN };
       applyEvent(d, ev); newEvs.push(ev);
@@ -355,6 +365,8 @@ async function tOverview(c, t) {
   }
   return { ok: true, user: { tk: t.tk, ten: t.ten, role: 'gv' }, classes, assignments };
 }
+/* Điểm học tập cộng dồn: mỗi bài hoàn thành Mức 1/2/3 = 5/8/10 điểm */
+function learnPts(completed) { return Object.keys(completed || {}).reduce((a, k) => a + LV_PTS[Math.max(1, Math.min(3, +completed[k].lv || 1))], 0); }
 async function progsOf(c, ks) {
   const m = {};
   if (ks.length) (await c.all('SELECT k, data FROM prog WHERE k IN (SELECT value FROM json_each(?))', JSON.stringify(ks))).forEach((r) => { m[r.k] = Object.assign(emptyProg(), safeJSON(r.data) || {}); });
@@ -365,7 +377,7 @@ async function tClass(c, t, req) {
   const st = await studentsOf(c, req.lop), P = await progsOf(c, st.map((s) => s.k));
   const students = st.map((s) => {
     const d = P[s.k] || emptyProg();
-    return { ten: s.ten, tk: s.tk, stt: s.stt, active: s.active, done: Object.keys(d.completed).length, opened: Object.keys(d.opened).length,
+    return { ten: s.ten, tk: s.tk, stt: s.stt, active: s.active, done: Object.keys(d.completed).length, opened: Object.keys(d.opened).length, pts: learnPts(d.completed),
       quizzes: d.qn, avg: d.qn ? Math.round(10 * d.qsum / d.qn) / 10 : null, tests: d.kt, last: iso(d.last) };
   });
   return { ok: true, lop: lopKey(req.lop), students };
@@ -387,7 +399,8 @@ async function rankClass(c, lop, w) {
   const by = {};
   st.forEach((s) => {
     const wk = (P[s.k] && P[s.k].weeks[key]) || { days: {}, done: {}, q: [], ex: [] };
-    by[s.k] = { ten: s.ten, tk: s.tk, ex: wk.ex || [], q: wk.q || [], done: wk.done || {}, days: wk.days || {} };
+    by[s.k] = { ten: s.ten, tk: s.tk, ex: wk.ex || [], q: wk.q || [], done: wk.done || {}, days: wk.days || {},
+      lp: wk.lp != null ? wk.lp : Object.keys(wk.done || {}).length * LV_PTS[1] };     // tuần cũ chưa ghi mức: tính Mức 1
   });
   const r1 = (x) => Math.round(x * 10) / 10;
   const list = Object.keys(by).map((k) => {
@@ -396,7 +409,7 @@ async function rankClass(c, lop, w) {
     const avg = nE + nQ ? sum / (2 * nE + nQ) : null;
     const nL = Object.keys(o.done).length, nD = Object.keys(o.days).length;
     const work = avg == null ? 0 : avg * RANK_W.work / 10;
-    const les = Math.min(nL, RANK_W.maxLessons) / RANK_W.maxLessons * RANK_W.lessons, days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
+    const les = Math.min(o.lp, RANK_W.lessons), days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
     return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, quizzes: nQ, lessons: nL, days: nD };
   }).filter((x) => x.total > 0);
   list.sort((a, b) => b.total - a.total || (b.avg || 0) - (a.avg || 0) || b.lessons - a.lessons || String(a.ten).localeCompare(String(b.ten), 'vi'));

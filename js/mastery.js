@@ -224,8 +224,10 @@
     try { res.scrollIntoView({ block: 'center' }); } catch (e) { /* bỏ qua */ }
   }
   function complete() {
-    try { if (window.parent !== window) { window.parent.postMessage({ type: 'mathbridge:lesson-complete', lessonId: LID, test: true }, window.location.origin); return; } } catch (e) { /* bỏ qua */ }
-    if (window.MathBridgeProgress) try { window.MathBridgeProgress.markComplete(LID); } catch (e) { /* bỏ qua */ }
+    // 13/12/2026: gửi kèm mức ngôn ngữ đang học (Mức 1/2/3 → 5/8/10 điểm học tập)
+    var lang = 1; try { lang = (window.mbLevel && window.mbLevel()) || parseInt(document.body.getAttribute('data-level'), 10) || 1; } catch (e) { /* bỏ qua */ }
+    try { if (window.parent !== window) { window.parent.postMessage({ type: 'mathbridge:lesson-complete', lessonId: LID, test: true, lang: lang }, window.location.origin); return; } } catch (e) { /* bỏ qua */ }
+    if (window.MathBridgeProgress) try { window.MathBridgeProgress.markComplete(LID, lang); } catch (e) { /* bỏ qua */ }
   }
 
   box.addEventListener('click', function (e) {

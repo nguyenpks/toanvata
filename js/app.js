@@ -57,14 +57,21 @@
 
   const ttl = (l) => (l.no ? 'Bài ' + l.no + '. ' : '') + l.title;   // số bài theo SGK
   const desc = (l) => String(l.description || '').replace(/^Bài\s*\d+\s*[–-]\s*/, '').replace(/^./, (c) => c.toUpperCase());   // mô tả không lặp lại "Bài N –"
+  /* Điểm học tập: hoàn thành bài ở Mức 1/2/3 = 5/8/10 điểm (13/12/2026) */
+  const LVP = [0, 5, 8, 10];
+  function learnStats() {
+    const c = P.get().completed || {}, n = [0, 0, 0, 0];
+    Object.keys(c).forEach((id) => { if (byId(id)) n[Math.max(1, Math.min(3, +c[id].lv || 1))]++; });
+    return { pts: n[1] * 5 + n[2] * 8 + n[3] * 10, n };
+  }
   function lessonCard(l) {
     if (l.locked) return `<div class="card locked" aria-disabled="true">
       <span class="chips"><span class="chip">Lớp ${l.grade}</span><span class="chip lock">Tạm khóa</span></span>
       <h3>${esc(l.title)}</h3><p>${esc(l.lockNote || 'Bài này tạm thời chưa mở.')}</p>
       <small>${esc(l.category)}</small></div>`;
-    const done = P.isComplete(l.id);
+    const done = P.isComplete(l.id), dlv = done ? (P.get().completed[l.id].lv || 1) : 0;
     return `<a class="card ${COLOR[l.grade] || 'blue'}" href="#/lesson/${encodeURIComponent(l.id)}">
-      <span class="chips"><span class="chip">Lớp ${l.grade}</span><span class="chip">${esc(LEVEL[l.level] || l.level)}</span>${done ? '<span class="chip ok">Đã hoàn thành</span>' : ''}</span>
+      <span class="chips"><span class="chip">Lớp ${l.grade}</span><span class="chip">${esc(LEVEL[l.level] || l.level)}</span>${done ? `<span class="chip ok">✓ Mức ${dlv} · +${LVP[dlv]} điểm</span>` : ''}</span>
       <h3>${esc(ttl(l))}</h3><p>${esc(desc(l))}</p>
       <small>${esc(l.category)} – ${esc(l.estimatedMinutes)} phút</small></a>`;
   }
@@ -129,10 +136,11 @@
     return `<h1>Tổng quan học tập</h1>${assignBox(false)}<div id="rankBox"></div>
     <label class="field">Khối lớp đang học
       <select id="gradeSel">${gradeOptions(g)}</select></label>
-    <div class="grid">
-      <div class="card blue"><small>Tổng số bài lớp ${g}</small><div class="stat">${s.total}</div></div>
-      <div class="card mint"><small>Đã hoàn thành</small><div class="stat">${s.done}</div></div>
-      <div class="card lavender"><small>Tỷ lệ hoàn thành</small><div class="stat">${s.pct}%</div>${bar(s.pct)}</div></div>
+    ${(() => { const L = learnStats(); return `<div class="grid lpgrid">
+      <div class="card yellow lpcard"><small>⭐ Điểm học tập</small><div class="stat">${L.pts}</div>
+        <p class="small lplv"><span>Mức 1: <b>${L.n[1]}</b> bài × 5</span><span>Mức 2: <b>${L.n[2]}</b> bài × 8</span><span>Mức 3: <b>${L.n[3]}</b> bài × 10</span></p>
+        <p class="small muted">Hoàn thành bài (đạt Kiểm tra qua bài) ở mức ngôn ngữ cao hơn được nhiều điểm hơn; học lại ở mức cao hơn được cộng thêm phần chênh.</p></div>
+      <div class="card mint"><small>Đã hoàn thành lớp ${g}</small><div class="stat">${s.done}<small>/${s.total}</small></div>${bar(s.pct)}<p class="small">${s.pct}% số bài</p></div></div>`; })()}
     <h2>Bài học gợi ý tiếp theo</h2>${nx ? `<div class="grid">${lessonCard(nx)}</div>` : box(s.total ? 'Bạn đã hoàn thành mọi bài của lớp này.' : 'Lớp này chưa có bài học.')}
     <h2>Bài học gần đây</h2>${recent.length ? `<div class="grid">${recent.map(lessonCard).join('')}</div>` : box('Bạn chưa mở bài học nào.')}
     <h2>Truy cập nhanh</h2><div class="row"><a class="btn" href="#/vocab">Từ vựng Toán học</a><a class="btn ghost" href="#/courses?grade=${g}">Danh sách bài lớp ${g}</a></div>`;
@@ -489,8 +497,8 @@
     const s = r.students || [];
     return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>Lớp ${esc(r.lop)}</h1>
     <div class="row tactions"><a class="btn" href="#/teacher/new?lop=${encodeURIComponent(r.lop)}">+ Giao bài cho lớp ${esc(r.lop)}</a><a class="btn ghost" href="#/teacher/rank/${encodeURIComponent(r.lop)}">🏆 Xếp hạng tuần</a><button class="btn ghost" type="button" data-action="tcsv">Tải danh sách (Excel)</button></div>
-    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Bài hoàn thành</th><th>Lượt luyện tập</th><th>TB luyện tập</th><th>Lượt kiểm tra</th><th>Hoạt động gần nhất</th><th></th></tr></thead>
-    <tbody>${s.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.done}</td><td>${x.quizzes}</td><td>${pct(x.avg)}</td><td>${x.tests}</td><td>${esc(dt(x.last)) || '<span class="muted">Chưa học</span>'}</td>
+    <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th><th>Tên đăng nhập</th><th>Bài hoàn thành</th><th>Điểm học tập</th><th>Lượt luyện tập</th><th>TB luyện tập</th><th>Lượt kiểm tra</th><th>Hoạt động gần nhất</th><th></th></tr></thead>
+    <tbody>${s.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.done}</td><td>${x.pts != null ? x.pts : ''}</td><td>${x.quizzes}</td><td>${pct(x.avg)}</td><td>${x.tests}</td><td>${esc(dt(x.last)) || '<span class="muted">Chưa học</span>'}</td>
       <td><button class="btn small ghost" type="button" data-action="treset" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button></td></tr>`).join('')}</tbody></table></div>
     ${s.length ? '' : box('Lớp chưa có học sinh trên trang HocSinh.')}`;
   }
@@ -589,7 +597,7 @@
 
   /* ===== XẾP HẠNG TUẦN (11/12/2026) ===== */
   const MEDAL = ['', '🥇', '🥈', '🥉'];
-  const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình điểm các bài làm trong tuần, đề kiểm tra tính hệ số 2) + <b>Tiến độ</b> ${w.lessons} điểm (hoàn thành ${w.maxLessons} bài học trở lên) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
+  const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình điểm các bài làm trong tuần, đề kiểm tra tính hệ số 2) + <b>Tiến độ</b> tối đa ${w.lessons} điểm (mỗi bài hoàn thành trong tuần: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm; học lại ở mức cao hơn được cộng phần chênh) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
   function podium(top) {
     if (!top.length) return box('Tuần này lớp chưa có hoạt động học tập.');
     return `<div class="podium">${[2, 1, 3].map((k) => { const xs = top.filter((x) => x.rank === k); return xs.length ? `<div class="pod pod${k}"><div class="pmedal">${MEDAL[k]}</div>${xs.map((x) => `<b>${esc(x.ten)}</b>`).join('')}<small>${num10(xs[0].total)} điểm</small><div class="pstep">${k}</div></div>` : `<div class="pod pod${k} empty-pod"></div>`; }).join('')}</div>`;
@@ -1012,7 +1020,7 @@
     if (!f || e.source !== f.contentWindow) return;
     const d = e.data;
     if (!d || d.type !== 'mathbridge:lesson-complete' || d.lessonId !== currentId) return;
-    P.markComplete(d.lessonId); completeUI();
+    P.markComplete(d.lessonId, d.lang); completeUI();
   });
   let keepScroll = null;   // "Xem thêm" ở trang Từ vựng: giữ nguyên vị trí cuộn
   document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[data-keep-scroll]'); if (a) keepScroll = window.pageYOffset; }, true);

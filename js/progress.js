@@ -64,7 +64,8 @@
   function merge(remote) {
     if (!remote) return;
     var d = load();
-    Object.keys(remote.completed || {}).forEach(function (id) { if (!d.completed[id]) d.completed[id] = remote.completed[id]; });
+    Object.keys(remote.completed || {}).forEach(function (id) { var r = remote.completed[id], c = d.completed[id];
+      if (!c) d.completed[id] = r; else if ((r.lv || 1) > (c.lv || 1)) c.lv = r.lv; });
     var seen = {}; d.history = (remote.history || []).concat(d.history).filter(function (h) {
       var k = h.id + h.type + h.at; if (seen[k]) return false; seen[k] = 1; return true;
     }).sort(function (a, b) { return a.at < b.at ? 1 : -1; }).slice(0, 100);
@@ -102,11 +103,14 @@
     get KEY() { return key(); },
     get: load,
     isComplete: function (id) { return !!load().completed[id]; },
-    markComplete: function (id) {
-      var d = load(), isNew = !d.completed[id];
-      if (isNew) { d.completed[id] = { completedAt: new Date().toISOString() }; log(d, id, 'complete'); }
+    /* lang = mức ngôn ngữ lúc hoàn thành (1, 2, 3 → 5, 8, 10 điểm học tập); học lại ở mức cao hơn thì nâng mức */
+    markComplete: function (id, lang) {
+      lang = Math.max(1, Math.min(3, parseInt(lang, 10) || 1));
+      var d = load(), c = d.completed[id], isNew = !c, up = !!c && lang > (c.lv || 1);
+      if (isNew) { d.completed[id] = { completedAt: new Date().toISOString(), lv: lang }; log(d, id, 'complete'); }
+      else if (up) { c.lv = lang; c.upAt = new Date().toISOString(); }
       var ok = save(d);
-      if (isNew) queue({ type: 'complete', id: id, title: titleOf(id) });
+      if (isNew || up) queue({ type: 'complete', id: id, title: titleOf(id), lv: lang });
       return ok;
     },
     recordView: function (id) {
