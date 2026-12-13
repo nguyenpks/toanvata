@@ -597,7 +597,7 @@
 
   /* ===== XẾP HẠNG TUẦN (11/12/2026) ===== */
   const MEDAL = ['', '🥇', '🥈', '🥉'];
-  const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình điểm các bài làm trong tuần, đề kiểm tra tính hệ số 2) + <b>Tiến độ</b> tối đa ${w.lessons} điểm (mỗi bài hoàn thành trong tuần: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm; học lại ở mức cao hơn được cộng phần chênh) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
+  const rankRule = (w) => `Điểm tuần (thang 100) = <b>Làm bài</b> ${w.work} điểm (trung bình: đề kiểm tra hệ số 2, mỗi bài học lấy kết quả luyện tập/kiểm tra qua bài cao nhất trong tuần; luyện tập thêm không bao giờ làm giảm điểm) + <b>Tiến độ</b> tối đa ${w.lessons} điểm (mỗi bài hoàn thành trong tuần: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm; học lại ở mức cao hơn được cộng phần chênh) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm làm bài. Tuần tính từ thứ Hai.`;
   function podium(top) {
     if (!top.length) return box('Tuần này lớp chưa có hoạt động học tập.');
     return `<div class="podium">${[2, 1, 3].map((k) => { const xs = top.filter((x) => x.rank === k); return xs.length ? `<div class="pod pod${k}"><div class="pmedal">${MEDAL[k]}</div>${xs.map((x) => `<b>${esc(x.ten)}</b>`).join('')}<small>${num10(xs[0].total)} điểm</small><div class="pstep">${k}</div></div>` : `<div class="pod pod${k} empty-pod"></div>`; }).join('')}</div>`;

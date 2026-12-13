@@ -120,6 +120,10 @@
     },
     /* Kết quả khi học sinh bấm "Nộp bài / Xem kết quả" ở phần luyện tập */
     recordQuiz: function (id, r) {
+      /* bấm "Nộp bài" nhiều lần liên tiếp với cùng kết quả: chỉ ghi một lần (13/12/2026) */
+      var sig = id + '|' + r.level + '|' + r.right + '|' + r.total + '|' + r.done, now = Date.now();
+      if (P._lastQ && P._lastQ.sig === sig && now - P._lastQ.at < 15000) return;
+      P._lastQ = { sig: sig, at: now };
       var d = load(), k = id + '|' + r.level, q = d.quiz[k] || (d.quiz[k] = { id: id, level: r.level, attempts: 0, best: 0, last: 0 });
       var pct = r.total ? Math.round(1000 * r.right / r.total) / 10 : 0;
       q.attempts++; q.last = pct; q.best = Math.max(q.best, pct); q.lastAt = new Date().toISOString();

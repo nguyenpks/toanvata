@@ -195,9 +195,11 @@ function applyEvent(d, ev) {
     const lv = Math.max(1, Math.min(3, +ev.lv || 1)), c = d.completed[ev.id];
     if (!c) {                                                     // hoàn thành lần đầu
       d.completed[ev.id] = { completedAt: at, lv }; d.history.unshift({ id: ev.id, type: 'complete', at });
-      w.done[ev.id] = lv; w.lp = (w.lp || 0) + LV_PTS[lv];
-    } else if (lv > (c.lv || 1)) {                                // học lại ở mức cao hơn: cộng phần chênh
-      w.lp = (w.lp || 0) + LV_PTS[lv] - LV_PTS[c.lv || 1]; c.lv = lv; c.upAt = at; w.done[ev.id] = lv;
+      w.done[ev.id] = lv;
+    } else if (lv > (c.lv || 1)) {                                // học lại ở mức cao hơn: tuần này được cộng phần chênh
+      const sameWeek = c.upAt && monOf(vnDay(new Date(c.upAt))) === monOf(vnDay(new Date(ev.at)));
+      if (!sameWeek) c.upFrom = c.lv || 1;
+      c.lv = lv; c.upAt = at; w.done[ev.id] = lv;
     }
   }
   else if (ev.type === 'view') { d.history.unshift({ id: ev.id, type: 'view', at }); d.lastLesson = ev.id; d.opened[ev.id] = 1; }
@@ -205,7 +207,7 @@ function applyEvent(d, ev) {
     const k = ev.id + '|' + ev.level, q = d.quiz[k] || (d.quiz[k] = { id: ev.id, level: ev.level, attempts: 0, best: 0, last: 0, lastAt: at });
     q.attempts++; q.last = ev.pct || 0; q.best = Math.max(q.best, q.last); q.lastAt = at;
     if (ev.level === 'KT') d.kt++; else { d.qn++; d.qsum += ev.pct || 0; }
-    if (ev.pct != null) w.q.push(Math.round(ev.pct) / 10);
+    if (ev.pct != null) { w.q.push(Math.round(ev.pct) / 10); w.qb = w.qb || {}; w.qb[ev.id] = Math.max(w.qb[ev.id] || 0, Math.round(ev.pct) / 10); }   // mỗi bài học: lần cao nhất trong tuần
   }
   if (d.history.length > 100) { d.history.sort((a, b) => (a.at < b.at ? 1 : -1)); d.history = d.history.slice(0, 100); }
 }
@@ -399,18 +401,25 @@ async function rankClass(c, lop, w) {
   const by = {};
   st.forEach((s) => {
     const wk = (P[s.k] && P[s.k].weeks[key]) || { days: {}, done: {}, q: [], ex: [] };
-    by[s.k] = { ten: s.ten, tk: s.tk, ex: wk.ex || [], q: wk.q || [], done: wk.done || {}, days: wk.days || {},
-      lp: wk.lp != null ? wk.lp : Object.keys(wk.done || {}).length * LV_PTS[1] };     // tuần cũ chưa ghi mức: tính Mức 1
+    const cm = (P[s.k] && P[s.k].completed) || {}, inW = (t) => { const x = t ? Date.parse(t) : NaN; return x >= rg.start.getTime() && x < rg.end.getTime(); };
+    let lp = 0, nL = 0;
+    Object.keys(cm).forEach((id) => {          // điểm hoàn thành bài trong tuần: lần đầu = điểm theo mức; nâng mức = phần chênh
+      const c0 = cm[id], lv = Math.max(1, Math.min(3, +c0.lv || 1));
+      if (inW(c0.completedAt)) { lp += LV_PTS[lv]; nL++; }
+      else if (inW(c0.upAt) && c0.upFrom) { lp += LV_PTS[lv] - LV_PTS[c0.upFrom]; nL++; }
+    });
+    by[s.k] = { ten: s.ten, tk: s.tk, ex: wk.ex || [], qb: wk.qb ? Object.values(wk.qb) : (wk.q || []), days: wk.days || {}, lp, nL };
   });
   const r1 = (x) => Math.round(x * 10) / 10;
   const list = Object.keys(by).map((k) => {
-    const o = by[k], nE = o.ex.length, nQ = o.q.length;
-    const sum = 2 * o.ex.reduce((a, b) => a + b, 0) + o.q.reduce((a, b) => a + b, 0);
-    const avg = nE + nQ ? sum / (2 * nE + nQ) : null;
-    const nL = Object.keys(o.done).length, nD = Object.keys(o.days).length;
+    /* Làm bài (13/12/2026): đề kiểm tra hệ số 2; mỗi bài học lấy kết quả CAO NHẤT trong tuần (luyện tập hoặc kiểm tra qua bài).
+       Có đề kiểm tra thì luyện tập chỉ được làm tăng, không làm giảm điểm (lấy số lớn hơn giữa TB đề và TB chung). */
+    const o = by[k], nE = o.ex.length, nQ = o.qb.length, sE = o.ex.reduce((a, b) => a + b, 0), sQ = o.qb.reduce((a, b) => a + b, 0);
+    const all = nE + nQ ? (2 * sE + sQ) / (2 * nE + nQ) : null, avg = nE ? Math.max(sE / nE, all) : all;
+    const nD = Object.keys(o.days).length;
     const work = avg == null ? 0 : avg * RANK_W.work / 10;
     const les = Math.min(o.lp, RANK_W.lessons), days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
-    return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, quizzes: nQ, lessons: nL, days: nD };
+    return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, quizzes: nQ, lessons: o.nL, days: nD };
   }).filter((x) => x.total > 0);
   list.sort((a, b) => b.total - a.total || (b.avg || 0) - (a.avg || 0) || b.lessons - a.lessons || String(a.ten).localeCompare(String(b.ten), 'vi'));
   let rank = 0, prev = null;
