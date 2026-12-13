@@ -660,7 +660,7 @@
             return `<div class="etfrow"><span class="etfs"><b>${'abcd'[i]})</b> ${x.s}${mark}${kc ? ` <span class="chip ${kc === 'D' ? 'st-ok' : 'st-no'}">${kc === 'D' ? 'Đúng' : 'Sai'}</span>` : ''}</span>
               <span class="etfbtn"><label class="${c === 'D' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="D"${c === 'D' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Đúng</label><label class="${c === 'S' ? 'on' : ''}"><input type="radio" name="tf_${id}_${i}" value="S"${c === 'S' ? ' checked' : ''}${mode === 'do' ? '' : ' disabled'}>Sai</label></span></div>`; }).join('')}</div>`
             + (mode === 'result' && Array.isArray(okv) ? `<p class="small muted">Đúng ${okv.filter(Boolean).length}/4 ý → ${num10(P2PTS[okv.filter(Boolean).length] * pts[1])} điểm</p>` : ''); }
-        else body = `<div class="eshort"><input type="text" name="s_${id}" value="${esc(mine == null ? '' : mine)}" inputmode="decimal" maxlength="8" autocomplete="off" placeholder="Kết quả"${mode === 'do' ? '' : ' disabled'} aria-label="Đáp số câu ${k + 1}">${key != null ? ` <span class="chip st-ok">Đáp án: ${esc(key)}</span>` : ''}</div>`;
+        else body = `<div class="eshort"><input type="text" name="s_${id}" value="${esc(mine == null ? '' : mine)}" inputmode="decimal" maxlength="8" autocomplete="off" placeholder="Kết quả"${mode === 'do' ? '' : ' disabled'} aria-label="Đáp số câu ${k + 1}">${mode === 'do' ? `<button type="button" class="btn small ghost esign" data-action="exsign" data-for="s_${id}" aria-label="Đổi dấu âm/dương">± Dấu âm</button>` : ''}${key != null ? ` <span class="chip st-ok">Đáp án: ${esc(key)}</span>` : ''}</div>`;
         return `<div class="eq" data-id="${esc(id)}" data-part="${pn}">${head}<div class="eqq">${it.q}</div>${body}${it.sol ? `<details class="esol"${mode === 'key' ? '' : ''}><summary>Lời giải</summary><div>${it.sol}</div></details>` : ''}</div>`;
       }).join('')}</section>`;
     }).join('');
@@ -935,6 +935,12 @@
       b.disabled = true; b.textContent = 'Đang phát đề…';
       A.api('exam_start', { aid: b.dataset.aid }).then((r) => { $('#view').innerHTML = examScreen(r, b.dataset.aid); window.scrollTo(0, 0); })
         .catch((err) => { alert(err.message); b.disabled = false; b.textContent = 'Bắt đầu làm bài'; });
+      return;
+    }
+    if (b.dataset.action === 'exsign') {   // bàn phím số trên iPhone không có dấu "-": bấm nút để thêm/bỏ dấu âm
+      const inp = document.querySelector(`#examForm input[name="${b.dataset.for}"]`); if (!inp) return;
+      const v = inp.value.trim(); inp.value = v.charAt(0) === '-' ? v.slice(1) : '-' + v;
+      inp.dispatchEvent(new Event('input', { bubbles: true })); inp.focus();
       return;
     }
     if (b.dataset.action === 'exretake') {
