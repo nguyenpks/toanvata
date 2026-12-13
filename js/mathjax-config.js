@@ -145,8 +145,27 @@
         return html;
       });
       if (changed) node.nodeValue = v;
+      breakBetween(node);
     });
     return count;
+  }
+  /* 13/12/2026 (theo GV): "\(60^\circ\): \(6^2\cos60^\circ=18\)" – dấu ":" hoặc "." nằm giữa hai công thức dễ bị đọc
+     thành phép chia / phép nhân. Giữ dấu câu nhưng cho công thức sau xuống dòng. */
+  var GAP = /\\\)(\s*[:.])[ \t\u00A0]*(?=\\\()/g;
+  function breakBetween(node) {
+    var v = node.nodeValue, par = node.parentNode, m, last = 0, frag;
+    if (!par || v.indexOf('\\(') < 0) return;
+    GAP.lastIndex = 0;
+    while ((m = GAP.exec(v))) {
+      frag = frag || document.createDocumentFragment();
+      var cut = m.index + 2 + m[1].length;
+      frag.appendChild(document.createTextNode(v.slice(last, cut)));
+      var br = document.createElement('br'); br.className = 'mb-br'; frag.appendChild(br);
+      last = m.index + m[0].length;
+    }
+    if (!frag) return;
+    frag.appendChild(document.createTextNode(v.slice(last)));
+    par.replaceChild(frag, node);
   }
   window.mbSplitMath = splitMath;
   window.mbSplitTeX = splitTeX;      // để kiểm thử
@@ -176,6 +195,14 @@ window.MathJax = {
     matchFontHeight: true
   },
   startup: {
+    ready: function () {             // mọi lần dựng công thức (kể cả nội dung thêm sau) đều qua bước tách/xuống dòng
+      MathJax.startup.defaultReady();
+      var tp = MathJax.typesetPromise;
+      if (tp) MathJax.typesetPromise = function (els) {
+        try { (els && els.length ? els : [document.body]).forEach(function (e) { if (e && e.nodeType === 1) window.mbSplitMath(e); }); } catch (e) {}
+        return tp.apply(MathJax, arguments);
+      };
+    },
     pageReady: function () {         // tách công thức dài trước khi dựng trang (xem ghi chú ở đầu tệp)
       try { window.mbSplitMath(document.body); } catch (e) { if (window.console) console.warn('[mbSplitMath]', e); }
       return MathJax.startup.defaultPageReady();
