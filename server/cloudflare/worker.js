@@ -32,9 +32,9 @@ const KIND_VI = { exam: 'Đề kiểm tra', test: 'Kiểm tra qua bài', practic
 const PASS_TEST = 70;
 const TOKEN_DAYS = 60;
 /* 13/12/2026: Tiến độ = điểm học tập trong tuần (hoàn thành bài: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm), tối đa 40 */
-/* 13/12/2026 (theo GV): Đề kiểm tra tối đa 100 – chia đều cho số đề giao cho lớp trong tuần (2 đề → mỗi đề 50), đề không làm = 0;
-   luyện tập không liên quan điểm đề. Tổng tối đa 100 + 40 + 15 = 155. */
-const RANK_W = { work: 100, lessons: 40, days: 15, maxDays: 5, max: 155, lvPts: [0, 5, 8, 10] };
+/* 13/12/2026 (theo GV): mỗi đề kiểm tra tối đa 50 điểm (điểm đề/10 × 50), tính vào tuần HẾT HẠN NỘP; đề không làm thì không có điểm;
+   luyện tập chỉ để qua bài – qua bài tính Tiến độ theo mức 5/8/10 (tối đa 40/tuần); Chuyên cần 15. */
+const RANK_W = { perExam: 50, lessons: 40, days: 15, maxDays: 5, lvPts: [0, 5, 8, 10] };
 const LV_PTS = RANK_W.lvPts;
 const VN_MS = 7 * 3600 * 1000, DAY_MS = 864e5;
 
@@ -401,7 +401,7 @@ async function rankClass(c, lop, w) {
   const rg = weekRange(w), st = (await studentsOf(c, lop)).filter((s) => s.active);
   const P = await progsOf(c, st.map((s) => s.k)), key = String(monOf(vnDay(rg.start)));
   /* Đề kiểm tra giao cho lớp trong tuần (theo ngày giao) và điểm (lần làm lại thay lần 1) */
-  const exA = (await c.all("SELECT id FROM assigns WHERE lop=? AND kind='exam' AND removed=0 AND created>=? AND created<?", lopKey(lop), rg.start.getTime(), rg.end.getTime())).map((r) => r.id);
+  const exA = (await c.all("SELECT id FROM assigns WHERE lop=? AND kind='exam' AND removed=0 AND COALESCE(due, created)>=? AND COALESCE(due, created)<?", lopKey(lop), rg.start.getTime(), rg.end.getTime())).map((r) => r.id);
   const exS = {};
   if (exA.length) (await c.all('SELECT aid, k, score FROM exams WHERE aid IN (SELECT value FROM json_each(?)) AND submitted IS NOT NULL AND score IS NOT NULL', JSON.stringify(exA))).forEach((r) => { (exS[r.k] = exS[r.k] || []).push(+r.score); });
   const by = {};
@@ -419,7 +419,7 @@ async function rankClass(c, lop, w) {
   const r1 = (x) => Math.round(x * 10) / 10;
   const list = Object.keys(by).map((k) => {
     const o = by[k], nE = o.ex.length, sE = o.ex.reduce((a, b) => a + b, 0);
-    const work = exA.length ? sE / 10 * RANK_W.work / exA.length : 0;          // mỗi đề tối đa 100/số đề
+    const work = sE / 10 * RANK_W.perExam;          // mỗi đề tối đa 50 điểm, tính vào tuần hết hạn nộp; không làm = không có điểm
     const nD = Object.keys(o.days).length, avg = nE ? sE / nE : null;
     const les = Math.min(o.lp, RANK_W.lessons), days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
     return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, examsAssigned: exA.length, quizzes: 0, lessons: o.nL, days: nD };
@@ -427,7 +427,7 @@ async function rankClass(c, lop, w) {
   list.sort((a, b) => b.total - a.total || (b.avg || 0) - (a.avg || 0) || b.lessons - a.lessons || String(a.ten).localeCompare(String(b.ten), 'vi'));
   let rank = 0, prev = null;
   list.forEach((x, i) => { if (x.total !== prev) { rank = i + 1; prev = x.total; } x.rank = rank; });
-  return { lop: lopKey(lop), week: w, label: weekLabel(rg), from: rg.start.toISOString(), to: rg.end.toISOString(), size: st.length, examsAssigned: exA.length, list, weights: RANK_W };
+  return { lop: lopKey(lop), week: w, label: weekLabel(rg), from: rg.start.toISOString(), to: rg.end.toISOString(), size: st.length, examsAssigned: exA.length, list, weights: Object.assign({}, RANK_W, { work: RANK_W.perExam * exA.length, max: RANK_W.perExam * exA.length + RANK_W.lessons + RANK_W.days }) };
 }
 async function rankFor(c, s, req) {
   const w = Math.max(0, Math.min(12, Math.floor(+req.w || 0)));
