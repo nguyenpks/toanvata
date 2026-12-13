@@ -149,6 +149,27 @@
         return res.user;
       }, function () { throw new Error('Không kết nối được máy chủ. Kiểm tra mạng Internet.'); });
     },
+    /* Kết quả học lúc chưa đăng nhập (chế độ Khách) trên máy này */
+    guestSummary: function () {
+      try { var d = JSON.parse(ls(BASE)); if (!d || !d.completed) return null;
+        var nq = Object.keys(d.quiz || {}).length, nc = Object.keys(d.completed).length;
+        return nq || nc ? { quizzes: nq, completed: nc } : null; } catch (e) { return null; }
+    },
+    /* Chuyển kết quả Khách vào tài khoản vừa đăng nhập rồi xoá bản Khách (học sinh đồng ý trước) */
+    importGuest: function () {
+      var d; try { d = JSON.parse(ls(BASE)); } catch (e) { d = null; }
+      if (!d || !session()) return 0;
+      var n = 0, seen = {};
+      (d.history || []).slice(0, 30).reverse().forEach(function (h) { if (h.type === 'view' && !seen[h.id]) { seen[h.id] = 1; queue({ type: 'view', id: h.id, title: titleOf(h.id), guest: 1 }); n++; } });
+      Object.keys(d.quiz || {}).forEach(function (k) { var q = d.quiz[k]; queue({ type: 'quiz', id: q.id, title: titleOf(q.id), level: q.level, right: q.best, total: 100, done: 100, guest: 1 }); n++; });
+      Object.keys(d.completed || {}).forEach(function (id) { queue({ type: 'complete', id: id, title: titleOf(id), guest: 1 }); n++; });
+      var mine = load();                                            // gộp vào bản trên máy của tài khoản
+      Object.keys(d.completed || {}).forEach(function (id) { if (!mine.completed[id]) mine.completed[id] = d.completed[id]; });
+      Object.keys(d.quiz || {}).forEach(function (k) { if (!mine.quiz[k]) mine.quiz[k] = d.quiz[k]; });
+      save(mine); ls(BASE, null); notify(); flush();
+      return n;
+    },
+    dropGuest: function () { ls(BASE, null); },
     logout: function () { var go = function () { ls(SESSION, null); Account.status = ''; notify(); }; return flush().then(go, go); },
     refresh: function () {
       var s = session(); if (!API || !s) return Promise.resolve();

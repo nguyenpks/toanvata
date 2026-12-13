@@ -76,6 +76,7 @@ async function route(c, req) {
     case 'exam_start': return examStart(c, await verify(c, req.token), req);
     case 'exam_save': return examSave(c, await verify(c, req.token), req);
     case 'exam_submit': return examSubmit(c, await verify(c, req.token), req);
+    case 'exam_retake': return examRetake(c, await verify(c, req.token), req);
     case 'hit': return hit(c, req);
     case 'a_stats': return aStats(c, await admin(c, req));
     case 'a_list': return aList(c, await admin(c, req), req);
@@ -310,7 +311,7 @@ async function assignmentsFor(c, s) {
   const out = [];
   for (const a of list) {
     const o = pub(a);
-    if (a.kind === 'exam') o.mine = await examMine(c, a, mineEx[a.id]);
+    if (a.kind === 'exam') { o.mine = await examMine(c, a, mineEx[a.id]); if (o.mine.passed === false) o.mine.retake = await retakeInfo(c, a, mineEx[a.id]); }
     else { const r = resultOf(a, acts); o.mine = { score: r.score, status: r.status, passed: r.passed, per: r.per }; }
     out.push(o);
   }
@@ -462,7 +463,7 @@ async function tReport(c, t, req) {
     for (const s of st) {
       const e = ex[s.k], r = await examMine(c, a, e);
       list.push({ stt: s.stt, ten: s.ten, tk: s.tk, active: s.active, score: r.score10 != null ? r.score10 * 10 : null, score10: r.score10, status: r.status, passed: r.passed,
-        parts: r.parts, attempts: e ? 1 : 0, last: e && (e.submitted || e.start) ? (e.submitted || e.start).toISOString() : null, started: e && e.start ? e.start.toISOString() : null, per: [] });
+        parts: r.parts, attempts: e ? e.attempt : 0, prevScore: e && e.prev ? e.prev.score : null, last: e && (e.submitted || e.start) ? (e.submitted || e.start).toISOString() : null, started: e && e.start ? e.start.toISOString() : null, per: [] });
     }
     return { ok: true, assignment: pub(a), rows: list, passMark: PASS_TEST, exam: true };
   }
@@ -498,7 +499,7 @@ async function examAssign(c, s, aid) {
 function exRow(r) {
   return { aid: r.aid, k: r.k, tk: r.tk, lop: r.lop, lesson: r.lesson, start: r.start == null ? null : new Date(r.start), end: r.ends == null ? null : new Date(r.ends),
     submitted: r.submitted == null ? null : new Date(r.submitted), p1: r.p1, p2: r.p2, p3: r.p3, score: r.score == null ? null : +r.score, status: norm(r.status),
-    ids: norm(r.ids) ? norm(r.ids).split(',') : [], answers: safeJSON(r.answers) || {} };
+    ids: norm(r.ids) ? norm(r.ids).split(',') : [], answers: safeJSON(r.answers) || {}, attempt: +r.attempt || 1, prev: safeJSON(r.prev) };
 }
 async function examRows(c, aid) { const res = {}; (await c.all('SELECT * FROM exams WHERE aid=?', aid)).forEach((r) => { res[r.k] = exRow(r); }); return res; }
 async function examOne(c, aid, k) { const r = await c.first('SELECT * FROM exams WHERE aid=? AND k=?', aid, k); return r ? exRow(r) : null; }
@@ -506,9 +507,10 @@ function safeJSON(x) { try { return JSON.parse(String(x || '')); } catch (e) { r
 async function examMine(c, a, e) {
   if (!e) return { status: 'chua', score: null, score10: null, passed: null, parts: null };
   if (!e.submitted && e.end && Date.now() > e.end.getTime() + GRACE_MS) e = await gradeAndStore(c, a, e, 'Hết giờ (tự nộp)');
-  if (!e.submitted) return { status: 'dang', score: null, score10: null, passed: null, parts: null };
+  if (!e.submitted) return { status: 'dang', score: null, score10: null, passed: null, parts: null, attempt: e.attempt, prevScore: e.prev ? e.prev.score : null };
   const late = a.due && e.submitted > new Date(a.due.getTime() + GRACE_MS);
-  return { status: late ? 'muon' : 'xong', score: e.score * 10, score10: e.score, passed: e.score >= EXAM_PASS, parts: [e.p1, e.p2, e.p3], max: fmtInfo(a.fmt).max };
+  return { status: late ? 'muon' : 'xong', score: e.score * 10, score10: e.score, passed: e.score >= EXAM_PASS, parts: [e.p1, e.p2, e.p3], max: fmtInfo(a.fmt).max,
+    attempt: e.attempt, prevScore: e.prev ? e.prev.score : null };
 }
 function publicItem(it) {
   if (it.part === 1) return { id: it.id, part: 1, q: it.q, opts: it.opts };
@@ -526,8 +528,8 @@ async function examOpen(c, s, req) {
   const fi = fmtInfo(a.fmt), info = { ok: true, assignment: pub(a), questions: fi.total, parts: fi.desc };
   if (!e) { info.state = a.due && Date.now() > a.due.getTime() ? 'closed' : 'ready'; return info; }
   const mine = await examMine(c, a, e);
-  if (mine.status === 'xong' || mine.status === 'muon') { info.state = 'done'; info.result = await examResult(c, a, await examOne(c, a.id, s.k)); return info; }
-  info.state = 'doing'; Object.assign(info, await examPaper(c, e)); return info;
+  if (mine.status === 'xong' || mine.status === 'muon') { const e2 = await examOne(c, a.id, s.k); info.state = 'done'; info.result = await examResult(c, a, e2); info.result.retake = await retakeInfo(c, a, e2); return info; }
+  info.state = 'doing'; info.attempt = e.attempt; info.prevScore = e.prev ? e.prev.score : null; Object.assign(info, await examPaper(c, e)); return info;
 }
 async function examPaper(c, e) {
   return { items: (await itemsById(c, e.lesson, e.ids)).map(publicItem), answers: e.answers, endsAt: e.end ? e.end.toISOString() : null, now: new Date().toISOString() };
@@ -568,7 +570,8 @@ async function examSubmit(c, s, req) {
     e.answers = late ? e.answers : cleanAnswers(req.answers);
     e = await gradeAndStore(c, a, e, late ? 'Hết giờ (tự nộp)' : 'Đã nộp');
   }
-  return { ok: true, state: 'done', result: await examResult(c, a, e) };
+  const result = await examResult(c, a, e); result.retake = await retakeInfo(c, a, e);
+  return { ok: true, state: 'done', result };
 }
 /* Rút đề theo phương án: giữ thứ tự ô, mỗi câu một biến thể khác nhau */
 async function pickExam(c, lid, fmt) {
@@ -619,14 +622,21 @@ async function gradeAndStore(c, a, e, status) {
   const r = await c.run('UPDATE exams SET submitted=?, p1=?, p2=?, p3=?, score=?, status=?, answers=? WHERE aid=? AND k=? AND submitted IS NULL',
     now, g.p1, g.p2, g.p3, g.total, status, JSON.stringify(e.answers), e.aid, e.k);
   if (!(r.meta && r.meta.changes)) return (await examOne(c, e.aid, e.k)) || e;     // máy khác vừa nộp trước: dùng bản đã lưu
-  await updateProg(c, { k: e.k, lop: e.lop || a.lop }, (d) => { const wk = week(d, now); wk.ex.push(g.total); d.last = Math.max(d.last || 0, now); });
+  await updateProg(c, { k: e.k, lop: e.lop || a.lop }, (d) => {
+    if (e.prev && e.prev.submitted && e.prev.score != null) {        // làm lại: điểm lần 2 thay điểm lần 1 trong thống kê tuần
+      const old = d.weeks[String(monOf(vnDay(new Date(e.prev.submitted))))];
+      if (old) { const i = old.ex.indexOf(e.prev.score); if (i >= 0) old.ex.splice(i, 1); }
+    }
+    const wk = week(d, now); wk.ex.push(g.total); d.last = Math.max(d.last || 0, now);
+  });
   return Object.assign(e, { submitted: new Date(now), p1: g.p1, p2: g.p2, p3: g.p3, score: g.total, status });
 }
 async function examResult(c, a, e) {
   const items = await itemsById(c, e.lesson, e.ids), g = grade(items, e.answers, a.fmt);
-  const reveal = !a.due || Date.now() > a.due.getTime();
+  const pending = e.attempt < 2 && e.score != null && e.score < EXAM_PASS && (!a.due || Date.now() <= a.due.getTime());   // còn lượt làm lại: chưa hiện đáp án
+  const reveal = (!a.due || Date.now() > a.due.getTime()) && !pending;
   return { p1: g.p1, p2: g.p2, p3: g.p3, total: g.total, fmt: fmtInfo(a.fmt), passed: g.total >= EXAM_PASS, status: e.status, submitted: e.submitted && e.submitted.toISOString(),
-    reveal, due: a.due && a.due.toISOString(),
+    reveal, due: a.due && a.due.toISOString(), attempt: e.attempt, prevScore: e.prev ? e.prev.score : null,
     items: items.map((it) => {
       const o = publicItem(it); o.mine = e.answers[it.id]; o.ok = g.detail[it.id];
       if (reveal) { o.key = it.part === 2 ? it.items.map((x) => (x.ans ? 'D' : 'S')).join('') : it.ans; o.sol = it.sol; }
@@ -778,4 +788,40 @@ async function aStats(c, t) {
     total: (all && all.total) || 0, guest: (all && all.guest) || 0, hs: (all && all.hs) || 0, gv: (all && all.gv) || 0, newdev: (all && all.newdev) || 0, logins: (all && all.logins) || 0,
     today: days[days.length - 1].total, week: sum('total', 7), days,
     students: { total: st.n, active: st.act || 0, used: act.n || 0, d1: act.d1 || 0, d7: act.d7 || 0 }, exams: ex.n, assigns: as.n };
+}
+
+/* ============================== LÀM LẠI ĐỀ KIỂM TRA (13/12/2026) ==============================
+   Điểm dưới 7 → học sinh học lại bài; khi đạt "Kiểm tra qua bài" từ 70% (sau lúc nộp đề) thì được làm lại 1 lần
+   (đề mới), điểm lần 2 thay điểm lần 1. Phải làm trước hạn nộp (nếu giáo viên đặt hạn). */
+async function retakeInfo(c, a, e) {
+  if (!e || !e.submitted) return null;
+  const overdue = !!(a.due && Date.now() > a.due.getTime());
+  const allowed = e.attempt < 2 && e.score < EXAM_PASS && !overdue;
+  let studied = false;
+  if (allowed) studied = !!(await c.first("SELECT 1 x FROM acts WHERE k=? AND lid=? AND type='quiz' AND level='KT' AND pct>=? AND at>? LIMIT 1",
+    e.k, a.lessons[0], PASS_TEST, e.submitted.getTime()));
+  return { allowed, studied, used: e.attempt >= 2, overdue, lesson: a.lessons[0], passMark: PASS_TEST };
+}
+async function examRetake(c, s, req) {
+  const a = await examAssign(c, s, req.aid), e = await examOne(c, a.id, s.k);
+  if (e && !e.submitted && e.attempt >= 2) return examOpen(c, s, req);   // đang làm lần 2 (bấm hai lần)
+  const info = await retakeInfo(c, a, e);
+  if (!info) return { ok: false, error: 'Em chưa nộp bài lần 1.' };
+  if (info.used) return { ok: false, error: 'Em đã dùng lượt làm lại của đề này.' };
+  if (info.overdue) return { ok: false, error: 'Đã hết hạn nộp nên không làm lại được.' };
+  if (!info.allowed) return { ok: false, error: 'Em đã đạt từ 7 điểm, không cần làm lại.' };
+  if (!info.studied) return { ok: false, error: 'Em cần học lại bài và đạt Kiểm tra qua bài từ ' + PASS_TEST + '% trước khi làm lại.' };
+  const old = new Set(e.ids), pick = await pickExam(c, a.lessons[0], a.fmt);
+  const ids = pick.map((v) => v.vid);
+  const now = new Date();
+  let end = a.limit ? new Date(now.getTime() + a.limit * 60000) : null;
+  if (a.due && end && end > a.due) end = a.due;
+  const prev = JSON.stringify({ score: e.score, p1: e.p1, p2: e.p2, p3: e.p3, submitted: e.submitted.getTime(), start: e.start && e.start.getTime(), ids: e.ids, answers: e.answers, status: e.status,
+    same: ids.filter((x) => old.has(x)).length });
+  const r = await c.run("UPDATE exams SET prev=?, attempt=2, start=?, ends=?, submitted=NULL, p1=NULL, p2=NULL, p3=NULL, score=NULL, status='Làm lại', ids=?, answers='{}' WHERE aid=? AND k=? AND COALESCE(attempt,1)=1 AND submitted IS NOT NULL",
+    prev, now.getTime(), end ? end.getTime() : null, ids.join(','), a.id, s.k);
+  if (!(r.meta && r.meta.changes)) return examOpen(c, s, req);           // bấm hai lần: trả về đề đang làm
+  const e2 = await examOne(c, a.id, s.k);
+  const out = { ok: true, assignment: pub(a), state: 'doing', attempt: 2, prevScore: e.score }; Object.assign(out, await examPaper(c, e2));
+  return out;
 }

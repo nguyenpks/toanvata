@@ -327,6 +327,7 @@
     </section>`;
   }
   function acctUI() {
+    try { guestBar(); } catch (e) { /* bỏ qua */ }
     const nt = $('#navTeacher'); if (nt) nt.hidden = !(A.enabled && A.isTeacher());
     const el = $('#acct'); if (!el) return;
     if (!A.enabled) { el.innerHTML = ''; return; }
@@ -492,6 +493,21 @@
     <tbody>${s.map((x) => `<tr class="${x.active ? '' : 'off'}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td><td><code>${esc(x.tk)}</code></td><td>${x.done}</td><td>${x.quizzes}</td><td>${pct(x.avg)}</td><td>${x.tests}</td><td>${esc(dt(x.last)) || '<span class="muted">Chưa học</span>'}</td>
       <td><button class="btn small ghost" type="button" data-action="treset" data-tk="${esc(x.tk)}" data-ten="${esc(x.ten)}">Cấp lại mật khẩu</button></td></tr>`).join('')}</tbody></table></div>
     ${s.length ? '' : box('Lớp chưa có học sinh trên trang HocSinh.')}`;
+  }
+  /* ===== NHẮC ĐĂNG NHẬP (13/12/2026): khách học không được tính điểm ===== */
+  function guestBar() {
+    let el = document.getElementById('guestBar');
+    const show = A.enabled && !A.user() && !/^#\/login/.test(location.hash) && !(sessionStorage.getItem('mb_gbar') === 'off');
+    if (!show) { if (el) el.remove(); return; }
+    if (!el) { el = document.createElement('div'); el.id = 'guestBar'; el.className = 'guestbar'; const h = document.querySelector('header') || document.body.firstChild; h.parentNode.insertBefore(el, h.nextSibling); }
+    el.innerHTML = `<span class="gbt">⚠️ Em đang học với tư cách <b>khách</b>: kết quả chỉ lưu trên máy này, <b>không được tính điểm, không có tên trên bảng xếp hạng</b>.</span><a class="btn small" href="#/login">Đăng nhập</a><button type="button" class="gbx" aria-label="Ẩn" onclick="sessionStorage.setItem('mb_gbar','off');this.parentNode.remove()">×</button>`;
+  }
+  function offerGuestImport() {
+    if (!A.guestSummary || A.isTeacher()) return;
+    const g = A.guestSummary(); if (!g) return;
+    const msg = `Máy này có kết quả học khi CHƯA đăng nhập (${g.completed} bài hoàn thành, ${g.quizzes} phần luyện tập).\n\nĐó có phải bài của em không? Bấm OK để chuyển vào tài khoản ${A.user().tk}.\n(Bấm Hủy nếu là của bạn khác dùng chung máy.)`;
+    if (confirm(msg)) { const n = A.importGuest(); setTimeout(() => alert('Đã chuyển ' + n + ' kết quả vào tài khoản của em.'), 300); }
+    else if (confirm('Xoá kết quả học khi chưa đăng nhập trên máy này để không hỏi lại?')) A.dropGuest();
   }
   /* ===== QUẢN LÝ TÀI KHOẢN (12/12/2026) – chỉ tài khoản giáo viên "Tất cả" ===== */
   const isAdmin = () => { const u = A.user(); return !!(u && u.role === 'gv' && (u.lops || []).indexOf('Tất cả') >= 0 && /workers\.dev/.test(A.server || '')); };   // chỉ có trên máy chủ Cloudflare
@@ -677,14 +693,14 @@
     if (r.state === 'ready') return examHead(a) + `<div class="card mint eintro">
       <p><b>${esc(r.parts)}</b> – thang điểm 10, đạt từ 7 điểm.</p>
       <p>Thời gian: <b>${a.limit ? a.limit + ' phút' : 'không giới hạn'}</b>${a.due ? ' · Hạn nộp: <b>' + esc(dt(a.due)) + '</b>' : ''}.</p>
-      <p>⚠️ Em chỉ được làm <b>một lần</b>. Bấm "Bắt đầu" là bắt đầu tính giờ; bài làm được lưu tự động, tải lại trang vẫn làm tiếp được.${a.limit ? ' Hết giờ, bài được nộp tự động.' : ''}</p>
+      <p>⚠️ Em làm <b>một lần</b>; nếu dưới 7 điểm, em được học lại bài và <b>làm lại 1 lần</b> (đề mới, lấy điểm lần sau). Bấm "Bắt đầu" là bắt đầu tính giờ; bài làm được lưu tự động, tải lại trang vẫn làm tiếp được.${a.limit ? ' Hết giờ, bài được nộp tự động.' : ''}</p>
       ${a.note ? `<p>Lời dặn của giáo viên: ${esc(a.note)}</p>` : ''}
       <button class="btn" type="button" data-action="exstart" data-aid="${esc(aid)}">Bắt đầu làm bài</button></div>`;
     if (r.state === 'done') return examHead(a) + resultHTML(r.result, a);
     setTimeout(() => examRun(r, aid), 0);
     let local = {}; try { local = JSON.parse(localStorage.getItem(exKey(aid)) || '{}') || {}; } catch (e) { /* bỏ qua */ }
     const ans = Object.assign({}, r.answers || {}, local);
-    return examHead(a) + `<div class="etimer" id="eTimer" aria-live="polite"></div>
+    return examHead(a) + (r.attempt >= 2 ? `<div class="anote">🔁 <b>Làm lại lần 2</b> – đề mới; điểm lần này thay điểm lần 1 (${num10(r.prevScore)}).</div>` : '') + `<div class="etimer" id="eTimer" aria-live="polite"></div>
       <form id="examForm" data-aid="${esc(aid)}">${paperHTML(r.items, 'do', ans, a.fmt)}
       <div class="esubmit"><p class="muted small" id="eSaved"></p><button class="btn" type="submit">Nộp bài</button></div></form>`;
   }
@@ -730,11 +746,22 @@
     return `<div class="card lavender relearn"><p><b>📚 Gợi ý ôn lại</b></p><p>Điểm chưa đạt 7. Em nên học lại bài dưới đây, làm phần Luyện tập (mỗi lần làm lại máy sinh bộ câu mới) rồi hỏi thầy cô khi cần.</p>
       <div class="row">${ids.map((id, i) => { const l = byId(id); return l && !l.locked ? `<a class="btn" href="#/lesson/${encodeURIComponent(id)}">Học lại: ${esc(ttl(l))}</a>` : `<span class="muted">${esc((a.titles || [])[i] || id)}</span>`; }).join('')}</div></div>`;
   }
+  /* 13/12/2026: dưới 7 điểm → học lại bài, đạt Kiểm tra qua bài ≥70% → làm lại 1 lần (lấy điểm lần 2) */
+  function retakeHTML(rt, a) {
+    const id = rt.lesson || (a.lessons || [])[0], l = id && byId(id), name = l ? ttl(l) : ((a.titles || [])[0] || id);
+    if (rt.used) return `<div class="card lavender relearn"><p><b>📚 Ôn lại</b></p><p>Em đã dùng lượt làm lại của đề này. Em vẫn nên học lại bài để nắm chắc kiến thức.</p>${l ? `<a class="btn ghost" href="#/lesson/${encodeURIComponent(id)}">Học lại: ${esc(name)}</a>` : ''}</div>`;
+    if (rt.overdue || !rt.allowed) return relearnHTML(a);
+    return `<div class="card lavender relearn retake"><p><b>🔁 Em được làm lại bài kiểm tra 1 lần</b></p>
+      <ol class="rsteps"><li class="${rt.studied ? 'done' : 'now'}"><b>Học lại bài</b> ${esc(name)} và làm <b>Kiểm tra qua bài</b> ở cuối bài, đạt từ ${rt.passMark}%.
+        ${rt.studied ? '<span class="chip st-ok">✓ Đã đạt</span>' : (l ? `<br><a class="btn small" href="#/lesson/${encodeURIComponent(id)}">📚 Học lại bài</a>` : '')}</li>
+      <li class="${rt.studied ? 'now' : ''}"><b>Làm lại bài kiểm tra</b> – đề mới cùng dạng, điểm lần 2 <b>thay điểm lần 1</b>.${a.due ? ' Làm trước hạn ' + esc(dt(a.due)) + '.' : ''}
+        <br><button class="btn small" type="button" data-action="exretake" data-aid="${esc(a.id)}"${rt.studied ? '' : ' disabled'}>Làm lại bài kiểm tra</button>${rt.studied ? '' : ' <span class="muted small">(mở khi em đạt bước 1)</span>'}</li></ol></div>`;
+  }
   function resultHTML(x, a) {
-    return `${x.passed ? '' : relearnHTML(a)}<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
+    return `${x.passed ? '' : (x.retake ? retakeHTML(x.retake, a) : relearnHTML(a))}<div class="card ${x.passed ? 'mint' : 'yellow'} eres"><div class="eresbig">${num10(x.total)}<small>/10</small></div>
       <div><p><b>${x.passed ? '🎉 Đạt' : 'Chưa đạt'}</b> (đạt từ 7 điểm)${/Hết giờ/.test(x.status || '') ? ' · hết giờ, bài được nộp tự động' : ''}</p>
-      <p class="small">${partsLine(x, x.fmt)}</p></div></div>
-      ${x.reveal ? '' : `<p class="anote">Đáp án và lời giải sẽ hiện sau hạn nộp (${esc(dt(x.due))}) để các bạn chưa làm không biết trước.</p>`}
+      <p class="small">${partsLine(x, x.fmt)}</p>${x.attempt >= 2 ? `<p class="small">Lần 2 · điểm lần 1: ${num10(x.prevScore)} (đã thay bằng điểm lần 2)</p>` : ''}</div></div>
+      ${x.reveal ? '' : `<p class="anote">${x.retake && x.retake.allowed ? 'Đáp án và lời giải sẽ hiện sau khi em làm lại (hoặc sau hạn nộp), để em tự học lại bài trước.' : `Đáp án và lời giải sẽ hiện sau hạn nộp (${esc(dt(x.due))}) để các bạn chưa làm không biết trước.`}</p>`}
       ${paperHTML(x.items, 'result', null, x.fmt)}`;
   }
   function examReport(r) {
@@ -755,7 +782,7 @@
     <div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>STT</th><th>Họ và tên</th>${show.map((i) => `<th>Phần ${PN[i]}<br><small>/${num10(f.max[i])}</small></th>`).join('')}<th>Điểm<br><small>/10</small></th><th>Trạng thái</th><th>Nộp lúc</th><th></th></tr></thead>
     <tbody>${rows.map((x) => `<tr class="${x.active ? '' : 'off'}" data-score="${x.score10 == null ? -1 : x.score10}" data-stt="${esc(x.stt)}"><td>${esc(x.stt)}</td><td class="tname">${esc(x.ten)}</td>
       ${show.map((i) => `<td>${x.parts ? num10(x.parts[i]) : '–'}</td>`).join('')}<td><b>${num10(x.score10)}</b></td>
-      <td><span class="chip ${ST[x.status][1]}">${x.status === 'xong' ? 'Đã nộp' : x.status === 'dang' ? 'Đang làm' : ST[x.status][0]}</span>${x.passed ? ' <span class="chip st-ok">Đạt</span>' : ''}</td><td>${x.status === 'xong' || x.status === 'muon' ? esc(dt(x.last)) : ''}</td>
+      <td><span class="chip ${ST[x.status][1]}">${x.status === 'xong' ? 'Đã nộp' : x.status === 'dang' ? 'Đang làm' : ST[x.status][0]}</span>${x.passed ? ' <span class="chip st-ok">Đạt</span>' : ''}${x.attempts >= 2 ? ` <span class="chip">Lần 2 · lần 1: ${num10(x.prevScore)}</span>` : ''}</td><td>${x.status === 'xong' || x.status === 'muon' ? esc(dt(x.last)) : ''}</td>
       <td>${x.status === 'xong' || x.status === 'muon' ? `<a class="btn small ghost" href="#/teacher/paper/${encodeURIComponent(a.id)}/${encodeURIComponent(x.tk)}">Xem bài</a>` : ''}</td></tr>`).join('')}</tbody></table></div>
     <p class="muted small">Đề ${esc(f.name)}: Phần I ${num10(f.pts[0])} điểm/câu; Phần II mỗi câu ${num10(f.pts[1])} điểm (đúng 1 ý ${num10(0.1 * f.pts[1])} – 2 ý ${num10(0.25 * f.pts[1])} – 3 ý ${num10(0.5 * f.pts[1])} – 4 ý ${num10(f.pts[1])})${f.max[2] ? `; Phần III ${num10(f.pts[2])} điểm/câu` : ''}. Học sinh hết giờ mà chưa nộp: máy chấm phần đã lưu.</p>`;
   }
@@ -778,11 +805,13 @@
         <span class="chips"><span class="chip kind-${a.kind}">${esc(KIND[a.kind] || a.kindVi)}</span><span class="chip ${s[1]}">${s[0]}${m.score != null ? ' · ' + pct(m.score) : ''}</span>${m.passed ? '<span class="chip st-ok">Đạt</span>' : ''}</span>
         <div class="alessons">${a.lessons.map((id, i) => link(id) || esc(a.titles[i])).join('<br>')}</div>
         <small>${esc(dueText(a.due))}${a.kind === 'exam' ? ' · ' + (a.fmt ? a.fmt.name + ' · ' : '') + (a.limit ? a.limit + ' phút' : 'không giới hạn thời gian') + ' · làm 1 lần' : ''}${a.note ? ' · Lời dặn: ' + esc(a.note) : ''}</small>
-        ${a.kind === 'exam' ? `<span class="row"><a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>${(m.status === 'xong' || m.status === 'muon') && m.passed === false && a.lessons[0] && byId(a.lessons[0]) ? `<a class="btn small" href="#/lesson/${encodeURIComponent(a.lessons[0])}">📚 Học lại bài</a>` : ''}</span>` : ''}</div>`; }).join('')}</div>`;
+        ${a.kind === 'exam' ? `<span class="row"><a class="btn small${m.status === 'xong' || m.status === 'muon' ? ' ghost' : ''}" href="#/exam/${encodeURIComponent(a.id)}">${m.status === 'xong' || m.status === 'muon' ? 'Xem kết quả' : m.status === 'dang' ? 'Làm tiếp' : 'Làm bài kiểm tra'}</a>${(m.status === 'xong' || m.status === 'muon') && m.passed === false && a.lessons[0] && byId(a.lessons[0]) && !(m.retake && m.retake.studied && m.retake.allowed) ? `<a class="btn small" href="#/lesson/${encodeURIComponent(a.lessons[0])}">📚 Học lại bài</a>` : ''}${m.retake && m.retake.allowed && m.retake.studied ? `<a class="btn small" href="#/exam/${encodeURIComponent(a.id)}">🔁 Làm lại bài kiểm tra</a>` : ''}</span>${m.retake && m.retake.allowed ? `<small class="rhint">${m.retake.studied ? 'Em đã học lại xong – được làm lại 1 lần, lấy điểm lần 2.' : 'Dưới 7 điểm: học lại bài, đạt Kiểm tra qua bài từ 70% để được làm lại 1 lần.'}</small>` : ''}${m.attempt >= 2 && m.prevScore != null ? `<small>Lần 2 · điểm lần 1: ${num10(m.prevScore)}</small>` : ''}` : ''}</div>`; }).join('')}</div>`;
   }
   function assignNoteFor(id) {
     if (!A.user() || A.isTeacher()) return '';
-    const st = A.assignments(), a = st && st.list && st.list.find((x) => x.lessons.indexOf(id) >= 0 && !(x.mine && x.mine.status === 'xong'));
+    const st = A.assignments(), rt = st && st.list && st.list.find((x) => x.kind === 'exam' && x.lessons[0] === id && x.mine && x.mine.retake && x.mine.retake.allowed);
+    if (rt) return `<div class="anote">🔁 Em đang học lại để <b>làm lại đề kiểm tra</b>: ${rt.mine.retake.studied ? '<b>đã đạt</b> – <a href="#/exam/' + encodeURIComponent(rt.id) + '">làm lại bài kiểm tra ngay</a>.' : 'học bài rồi làm <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài, đạt từ 70% để mở lượt làm lại.'}</div>`;
+    const a = st && st.list && st.list.find((x) => x.lessons.indexOf(id) >= 0 && !(x.mine && x.mine.status === 'xong'));
     return a ? `<div class="anote">📌 Bài được giao: <b>${esc(KIND[a.kind] || a.kindVi)}</b> · ${esc(dueText(a.due))}${a.kind === 'test' ? ' · làm bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài' : ''}</div>` : '';
   }
 
@@ -807,6 +836,7 @@
       view.innerHTML = lessonView(id);
       if (l) { P.recordView(id); afterLesson(l); }
     } else view.innerHTML = `<h1>Không tìm thấy trang</h1>${box('<a href="#/">Về trang chủ</a>')}`;
+    guestBar();
     document.querySelectorAll('#side [data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === (route === 'lesson' ? 'courses' : route) && !(route === 'courses' && (params.get('stage') || params.get('grade')))));
     if (!error) quickMenu(route, params);
     const TT = { exam: 'Đề kiểm tra', teacher: 'Giáo viên', home: 'Trang chủ', dashboard: 'Tổng quan học tập', courses: 'Chương trình học', vocab: 'Từ vựng Toán học', progress: 'Tiến độ học tập', login: 'Tài khoản' };
@@ -842,7 +872,7 @@
       e.preventDefault(); const d = new FormData(f), btn = f.querySelector('button[type=submit]'), msg = $('#loginMsg');
       btn.disabled = true; btn.textContent = 'Đang đăng nhập…'; msg.textContent = '';
       const fromGate = document.body.classList.contains('gated');
-      A.login(d.get('user').trim(), d.get('pass').trim()).then(() => { acctUI(); if (A.isTeacher()) { if (location.hash === '#/teacher') render(); else go('/teacher'); } else if (fromGate) render(); else go('/dashboard'); })
+      A.login(d.get('user').trim(), d.get('pass').trim()).then(() => { acctUI(); offerGuestImport(); if (A.isTeacher()) { if (location.hash === '#/teacher') render(); else go('/teacher'); } else if (fromGate) render(); else go('/dashboard'); })
         .catch((err) => { msg.textContent = err.message; btn.disabled = false; btn.textContent = 'Đăng nhập'; });
       return;
     }
@@ -905,6 +935,13 @@
       b.disabled = true; b.textContent = 'Đang phát đề…';
       A.api('exam_start', { aid: b.dataset.aid }).then((r) => { $('#view').innerHTML = examScreen(r, b.dataset.aid); window.scrollTo(0, 0); })
         .catch((err) => { alert(err.message); b.disabled = false; b.textContent = 'Bắt đầu làm bài'; });
+      return;
+    }
+    if (b.dataset.action === 'exretake') {
+      if (!confirm('Làm lại bài kiểm tra? Đây là lượt làm lại duy nhất; điểm lần này sẽ thay điểm lần 1.')) return;
+      b.disabled = true; b.textContent = 'Đang phát đề mới…';
+      A.api('exam_retake', { aid: b.dataset.aid }).then((r) => { $('#view').innerHTML = examScreen(r, b.dataset.aid); window.scrollTo(0, 0); A.refresh(); })
+        .catch((err) => { alert(err.message); b.disabled = false; b.textContent = 'Làm lại bài kiểm tra'; });
       return;
     }
     if (b.dataset.action === 'trefresh') { keepScroll = window.pageYOffset; render(); return; }

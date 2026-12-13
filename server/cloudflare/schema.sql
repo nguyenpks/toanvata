@@ -12,7 +12,8 @@ CREATE TABLE IF NOT EXISTS assigns (id TEXT PRIMARY KEY, created INTEGER, by TEX
   removed INTEGER DEFAULT 0, lim INTEGER DEFAULT 0, fmt INTEGER);
 CREATE INDEX IF NOT EXISTS assigns_lop ON assigns(lop, created);
 CREATE TABLE IF NOT EXISTS exams (aid TEXT, k TEXT, tk TEXT, ten TEXT, lop TEXT, lesson TEXT, start INTEGER, ends INTEGER, submitted INTEGER,
-  p1 REAL, p2 REAL, p3 REAL, score REAL, status TEXT, ids TEXT, answers TEXT, PRIMARY KEY (aid, k));
+  p1 REAL, p2 REAL, p3 REAL, score REAL, status TEXT, ids TEXT, answers TEXT, attempt INTEGER DEFAULT 1, prev TEXT, PRIMARY KEY (aid, k));
+-- 13/12/2026: attempt = lần làm (1 hoặc 2), prev = JSON bài làm lần 1 khi học sinh làm lại (điểm dưới 7, đã học lại bài).
 CREATE INDEX IF NOT EXISTS exams_k ON exams(k);
 CREATE INDEX IF NOT EXISTS exams_lop ON exams(lop, submitted);
 CREATE TABLE IF NOT EXISTS guard (k TEXT PRIMARY KEY, n INTEGER, exp INTEGER);
