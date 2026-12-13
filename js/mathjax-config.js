@@ -151,7 +151,7 @@
   }
   /* 13/12/2026 (theo GV): "\(60^\circ\): \(6^2\cos60^\circ=18\)" – dấu ":" hoặc "." nằm giữa hai công thức dễ bị đọc
      thành phép chia / phép nhân. Giữ dấu câu nhưng cho công thức sau xuống dòng. */
-  var GAP = /\\\)(\s*[:.])[ \t\u00A0]*(?=\\\()/g;
+  var GAP = /\\\)([:.])[ \t ]+(?=\\\()/g;      // chỉ khi là dấu câu: sát công thức trước, có dấu cách sau
   function breakBetween(node) {
     var v = node.nodeValue, par = node.parentNode, m, last = 0, frag;
     if (!par || v.indexOf('\\(') < 0) return;
