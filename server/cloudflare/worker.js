@@ -48,6 +48,7 @@ export default {
     if (request.method !== 'POST') return json({ ok: true, service: 'Toán và Tiếng Anh' });
     let req;
     try { req = JSON.parse(await request.text()); } catch (e) { return json({ ok: false, error: 'Yêu cầu không hợp lệ.' }); }
+    if (env.MAINT === '1' && req && req.action !== 'hit') return json({ ok: false, maint: true, error: 'Hệ thống đang nâng cấp trong khoảng 2 phút. Bài làm của em vẫn được giữ trên máy, em thử lại sau ít phút nhé.' });
     const ctx = new Ctx(env);
     try { return json(await route(ctx, req || {})); }
     catch (err) { return json({ ok: false, error: String((err && err.message) || err), auth: !!(err && err.auth) || undefined }); }
