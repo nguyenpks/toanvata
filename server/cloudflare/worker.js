@@ -49,6 +49,7 @@ export default {
     let req;
     try { req = JSON.parse(await request.text()); } catch (e) { return json({ ok: false, error: 'Yêu cầu không hợp lệ.' }); }
     if (env.MAINT === '1' && req && req.action !== 'hit') return json({ ok: false, maint: true, error: 'Hệ thống đang nâng cấp trong khoảng 2 phút. Bài làm của em vẫn được giữ trên máy, em thử lại sau ít phút nhé.' });
+    if (isBotReq(req) && !botBucket()) return json({ ok: false, rate: true, error: 'Vượt giới hạn tốc độ của tài khoản thử nghiệm.' }, 429);
     const ctx = new Ctx(env);
     try { return json(await route(ctx, req || {})); }
     catch (err) { return json({ ok: false, error: String((err && err.message) || err), auth: !!(err && err.auth) || undefined }); }
@@ -90,6 +91,10 @@ async function route(c, req) {
     case 'a_teacher': return aTeacher(c, await admin(c, req), req);
     case 'a_active': return aActive(c, await admin(c, req), req);
     case 'a_reset': return aReset(c, await admin(c, req), req);
+    case 'bot_status': return botStatus(c, await admin(c, req));
+    case 'bot_setup': return botSetup(c, await admin(c, req), req);
+    case 'bot_clear': return botClear(c, await admin(c, req), req);
+    case 'bot_report': return botReport(c, await admin(c, req), req);
   }
   return { ok: false, error: 'Không rõ yêu cầu.' };
 }
@@ -102,9 +107,9 @@ const mapOf = (a) => { const m = {}; a.forEach((k) => { m[k] = 1; }); return m; 
 const groupBy = (acts) => { const m = {}; acts.forEach((a) => { (m[a.k] = m[a.k] || []).push(a); }); return m; };
 
 /* ---------- Tài khoản ---------- */
-function stu(r) { return r && { role: 'hs', k: r.k, tk: r.tk, ten: r.ten, lop: r.lop, mk: r.mk, stt: r.stt, ma: r.ma, active: !!r.active }; }
+function stu(r) { return r && { role: 'hs', k: r.k, tk: r.tk, ten: r.ten, lop: r.lop, mk: r.mk, stt: r.stt, ma: r.ma, active: !!r.active, test: !!r.is_test_account }; }
 function tea(r) {
-  return r && { role: 'gv', k: r.k, tk: r.tk, ten: r.ten, mk: r.mk, all: !!r.allc, lops: r.allc ? [] : norm(r.lops).split(',').filter(String), active: !!r.active };
+  return r && { role: 'gv', k: r.k, tk: r.tk, ten: r.ten, mk: r.mk, all: !!r.allc && !r.is_test_account, lops: r.allc && !r.is_test_account ? [] : norm(r.lops).split(',').filter(String), active: !!r.active, test: !!r.is_test_account };
 }
 async function findStudent(c, tk) { const k = low(tk); return k ? stu(await c.first('SELECT * FROM students WHERE k=?', k)) : null; }
 async function findTeacher(c, tk) { const k = low(tk); return k ? tea(await c.first('SELECT * FROM teachers WHERE k=?', k)) : null; }
@@ -139,7 +144,7 @@ async function login(c, req) {
   if (!u || !(await passOk(u.mk, pass))) { await g.bad(); return { ok: false, error: 'Sai tên đăng nhập hoặc mật khẩu.' }; }
   if (!u.active) return { ok: false, error: 'Tài khoản đang bị khóa. Hãy liên hệ giáo viên.' };
   await g.ok();
-  await bump(c, 'logins');
+  if (!u.test) await bump(c, 'logins');          // đăng nhập của tài khoản thử nghiệm không cộng vào thống kê
   const res = await progressOf(c, u);
   res.token = await sign(c, (u.role === 'gv' ? 'gv:' : '') + u.tk);
   return res;
@@ -255,8 +260,8 @@ async function sync(c, req) {
   saved = newEvs.length;
   const keep = newEvs.filter((e) => e.type !== 'view');       // "mở bài" chỉ cần trong dòng tổng hợp
   if (keep.length) {
-    const ins = c.db.prepare('INSERT OR IGNORE INTO acts(uid,at,at_dev,k,tk,ten,lop,type,lid,title,level,rgt,tot,done,pct) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)');
-    await c.db.batch(keep.map((e) => ins.bind(e.uid, e.at, isFinite(e.dev) ? e.dev : null, s.k, s.tk, s.ten, lopKey(s.lop), e.type, e.id, e.title, e.level, e.right, e.total, e.done, e.pct)));
+    const ins = c.db.prepare('INSERT OR IGNORE INTO acts(uid,at,at_dev,k,tk,ten,lop,type,lid,title,level,rgt,tot,done,pct,src) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)');
+    await c.db.batch(keep.map((e) => ins.bind(e.uid, e.at, isFinite(e.dev) ? e.dev : null, s.k, s.tk, s.ten, lopKey(s.lop), e.type, e.id, e.title, e.level, e.right, e.total, e.done, e.pct, s.test ? 'bot' : null)));
   }
   const res = await progressOf(c, s, d); res.saved = saved; return res;
 }
@@ -339,7 +344,7 @@ async function studentsOf(c, lop) {
 }
 async function classesOf(c, t) {
   const cnt = {};
-  (await c.all('SELECT lopk, COUNT(*) n FROM students WHERE active=1 GROUP BY lopk')).forEach((r) => { if (r.lopk && canSee(t, r.lopk)) cnt[r.lopk] = r.n; });
+  (await c.all('SELECT lopk, COUNT(*) n FROM students WHERE active=1 AND COALESCE(is_test_account,0)=? GROUP BY lopk', t.test ? 1 : 0)).forEach((r) => { if (r.lopk && canSee(t, r.lopk)) cnt[r.lopk] = r.n; });
   if (!t.all) t.lops.forEach((k) => { if (!(k in cnt)) cnt[k] = 0; });
   return Object.keys(cnt).sort().map((k) => ({ lop: k, n: cnt[k] }));
 }
@@ -569,8 +574,8 @@ async function examStart(c, s, req) {
   let end = a.limit ? new Date(now.getTime() + a.limit * 60000) : null;
   if (a.due && end && end > a.due) end = a.due;
   // INSERT OR IGNORE: bấm hai lần / hai máy cùng lúc thì chỉ lần đầu được ghi, lần sau nhận lại đúng đề đó
-  await c.run("INSERT OR IGNORE INTO exams(aid,k,tk,ten,lop,lesson,start,ends,status,ids,answers) VALUES(?,?,?,?,?,?,?,?,'Đang làm',?,'{}')",
-    a.id, s.k, s.tk, s.ten, lopKey(s.lop), a.lessons[0], now.getTime(), end ? end.getTime() : null, ids.join(','));
+  await c.run("INSERT OR IGNORE INTO exams(aid,k,tk,ten,lop,lesson,start,ends,status,ids,answers,src) VALUES(?,?,?,?,?,?,?,?,'Đang làm',?,'{}',?)",
+    a.id, s.k, s.tk, s.ten, lopKey(s.lop), a.lessons[0], now.getTime(), end ? end.getTime() : null, ids.join(','), s.test ? 'bot' : null);
   const e = await examOne(c, a.id, s.k);
   const out = { ok: true, assignment: pub(a), state: 'doing' }; Object.assign(out, await examPaper(c, e));
   return out;
@@ -698,8 +703,8 @@ function makeTk(ten, lop) {
 }
 async function taken(c, k) { return !!((await c.first('SELECT k FROM students WHERE k=?', k)) || (await c.first('SELECT k FROM teachers WHERE k=?', k))); }
 async function aList(c, t, req) {
-  const classes = (await c.all('SELECT lopk lop, COUNT(*) n, SUM(active) act FROM students GROUP BY lopk ORDER BY lopk')).filter((x) => x.lop);
-  const teachers = (await c.all('SELECT * FROM teachers ORDER BY CAST(stt AS INTEGER), stt')).map((r) => ({ tk: r.tk, ten: r.ten, stt: r.stt, all: !!r.allc, lops: r.allc ? [] : norm(r.lops).split(',').filter(String), active: !!r.active }));
+  const classes = (await c.all('SELECT lopk lop, COUNT(*) n, SUM(active) act FROM students WHERE COALESCE(is_test_account,0)=0 GROUP BY lopk ORDER BY lopk')).filter((x) => x.lop);
+  const teachers = (await c.all('SELECT * FROM teachers WHERE COALESCE(is_test_account,0)=0 ORDER BY CAST(stt AS INTEGER), stt')).map((r) => ({ tk: r.tk, ten: r.ten, stt: r.stt, all: !!r.allc, lops: r.allc ? [] : norm(r.lops).split(',').filter(String), active: !!r.active }));
   const out = { ok: true, classes, teachers };
   if (req.lop) out.students = (await studentsOf(c, req.lop)).map((s) => ({ stt: s.stt, ten: s.ten, ma: s.ma, tk: s.tk, active: s.active }));
   if (req.lop) out.lop = lopKey(req.lop);
@@ -709,7 +714,8 @@ async function aList(c, t, req) {
 async function aStudent(c, t, req) {
   const ten = norm(req.ten).slice(0, 80), lop = lopKey(req.lop), stt = norm(req.stt).slice(0, 6), ma = norm(req.ma).slice(0, 30);
   if (!ten) return { ok: false, error: 'Hãy nhập họ và tên.' };
-  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
+  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop) || isBotLop(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
+  if (isBotTk(req.tk)) return { ok: false, error: 'Tên đăng nhập bắt đầu bằng "bot_" dành cho tài khoản thử nghiệm.' };
   const cur = req.tk ? await findStudent(c, req.tk) : null;
   if (req.tk && !req.isNew) {
     if (!cur) return { ok: false, error: 'Không tìm thấy học sinh này.' };
@@ -730,7 +736,7 @@ async function aStudent(c, t, req) {
 /* Thêm cả danh sách lớp (dán từ Excel): rows = [{ stt, ten, ma }] */
 async function aImport(c, t, req) {
   const lop = lopKey(req.lop), rows = (Array.isArray(req.rows) ? req.rows : []).slice(0, 80);
-  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
+  if (!/^[0-9]{1,2}[A-Z0-9]{1,6}$/.test(lop) || isBotLop(lop)) return { ok: false, error: 'Lớp không hợp lệ (ví dụ 10A1).' };
   if (!rows.length) return { ok: false, error: 'Danh sách trống.' };
   const have = {}; (await studentsOf(c, lop)).forEach((s) => { have[low(s.ten) + '|' + low(s.ma)] = s; });
   const used = {}, created = [], skipped = [], stmts = [];
@@ -754,6 +760,7 @@ async function aTeacher(c, t, req) {
   const ten = norm(req.ten).slice(0, 80), all = !!req.all;
   const lops = all ? '' : [...new Set((Array.isArray(req.lops) ? req.lops : norm(req.lops).split(/[,;\s]+/)).map(lopKey).filter(String))].join(',');
   if (!ten) return { ok: false, error: 'Hãy nhập họ và tên.' };
+  if (isBotTk(req.tk) || lops.split(',').some(isBotLop)) return { ok: false, error: 'Tên đăng nhập "bot_…" và lớp "…BOT" dành cho kiểm thử.' };
   const cur = req.tk && !req.isNew ? await findTeacher(c, req.tk) : null;
   if (req.tk && !req.isNew) {
     if (!cur) return { ok: false, error: 'Không tìm thấy giáo viên này.' };
@@ -802,10 +809,10 @@ async function aStats(c, t) {
   const all = await c.first('SELECT SUM(total) total, SUM(guest) guest, SUM(hs) hs, SUM(gv) gv, SUM(newdev) newdev, SUM(logins) logins, MIN(day) since FROM hits');
   const now = Date.now();
   const act = await c.first(`SELECT COUNT(*) n, SUM(CASE WHEN json_extract(data,'$.last')>? THEN 1 ELSE 0 END) d1,
-      SUM(CASE WHEN json_extract(data,'$.last')>? THEN 1 ELSE 0 END) d7 FROM prog`, now - DAY_MS, now - 7 * DAY_MS);
-  const st = await c.first('SELECT COUNT(*) n, SUM(active) act FROM students');
-  const ex = await c.first('SELECT COUNT(*) n FROM exams WHERE submitted IS NOT NULL');
-  const as = await c.first('SELECT COUNT(*) n FROM assigns WHERE removed=0');
+      SUM(CASE WHEN json_extract(data,'$.last')>? THEN 1 ELSE 0 END) d7 FROM prog WHERE lop NOT LIKE '%BOT'`, now - DAY_MS, now - 7 * DAY_MS);
+  const st = await c.first('SELECT COUNT(*) n, SUM(active) act FROM students WHERE COALESCE(is_test_account,0)=0');
+  const ex = await c.first("SELECT COUNT(*) n FROM exams WHERE submitted IS NOT NULL AND COALESCE(src,'')<>'bot' AND lop NOT LIKE '%BOT'");
+  const as = await c.first("SELECT COUNT(*) n FROM assigns WHERE removed=0 AND lop NOT LIKE '%BOT'");
   const label = (d) => { const x = new Date(d * DAY_MS); return ('0' + x.getUTCDate()).slice(-2) + '/' + ('0' + (x.getUTCMonth() + 1)).slice(-2); };
   const byDay = {}; rows.forEach((r) => { byDay[r.day] = r; });
   const days = []; for (let d = today - 13; d <= today; d++) { const r = byDay[d] || {}; days.push({ label: label(d), total: r.total || 0, guest: r.guest || 0, hs: r.hs || 0, gv: r.gv || 0, logins: r.logins || 0 }); }
@@ -850,4 +857,98 @@ async function examRetake(c, s, req) {
   const e2 = await examOne(c, a.id, s.k);
   const out = { ok: true, assignment: pub(a), state: 'doing', attempt: 2, prevScore: e.score }; Object.assign(out, await examPaper(c, e2));
   return out;
+}
+
+/* ============================== KIỂM THỬ ĐĂNG NHẬP VÀ HOẠT ĐỘNG (bot) – 17/12/2026 ==============================
+   Tài khoản thử nghiệm: is_test_account = 1, tên đăng nhập "bot_…", lớp "<khối>BOT" (ví dụ 10BOT) – tách hẳn khỏi lớp thật.
+   Hoạt động của bot: acts.src = exams.src = 'bot'. Không cộng vào lượt truy cập, lượt đăng nhập, thống kê quản trị, xếp hạng lớp thật.
+   Mật khẩu bot: sinh ngẫu nhiên mỗi lần chuẩn bị, chỉ trả về một lần cho trình duyệt của quản trị viên; máy chủ chỉ lưu dạng băm. */
+const BOT_MAX = { students: 200, teachers: 5, rps: 30 };
+const isBotLop = (l) => /BOT$/.test(lopKey(l));
+const isBotTk = (tk) => /^bot_/i.test(norm(tk));
+function isBotReq(req) {
+  if (!req) return false;
+  if (req.action === 'login') return isBotTk(req.user);
+  const id = norm(req.token).split('|')[0];
+  return isBotTk(id) || isBotTk(id.replace(/^gv:/, ''));
+}
+let bucket = { t: 0, n: 0 };
+function botBucket() {                                    // giới hạn tốc độ bot trên mỗi phiên bản máy chủ (cửa sổ 1 giây)
+  const now = Date.now();
+  if (now - bucket.t >= 1000) bucket = { t: now, n: 0 };
+  return ++bucket.n <= BOT_MAX.rps;
+}
+const randPass = () => { const a = crypto.getRandomValues(new Uint8Array(9)); return 'Bt' + [...a].map((b) => 'abcdefghjkmnpqrstuvwxyz23456789'[b % 31]).join(''); };
+async function botCounts(c) {
+  const one = async (sql) => ((await c.first(sql)) || {}).n || 0;
+  return {
+    students: await one('SELECT COUNT(*) n FROM students WHERE is_test_account=1'),
+    teachers: await one('SELECT COUNT(*) n FROM teachers WHERE is_test_account=1'),
+    acts: await one("SELECT COUNT(*) n FROM acts WHERE src='bot'"),
+    exams: await one("SELECT COUNT(*) n FROM exams WHERE src='bot' OR lop LIKE '%BOT'"),
+    assigns: await one("SELECT COUNT(*) n FROM assigns WHERE lop LIKE '%BOT'"),
+    progs: await one("SELECT COUNT(*) n FROM prog WHERE lop LIKE '%BOT'")
+  };
+}
+async function botStatus(c, t) {
+  const runs = (await c.all('SELECT id, at, by, target, summary FROM bot_runs ORDER BY at DESC LIMIT 10')).map((r) => ({ id: r.id, at: iso(r.at), by: r.by, target: r.target, summary: safeJSON(r.summary) }));
+  return { ok: true, counts: await botCounts(c), limits: BOT_MAX, runs };
+}
+/* Tạo (hoặc dùng lại) n tài khoản học sinh, m giáo viên thử nghiệm của khối g, cấp mật khẩu mới; bảo đảm có 1 đề kiểm tra thử nghiệm */
+async function botSetup(c, t, req) {
+  const n = Math.max(1, Math.min(BOT_MAX.students, Math.floor(+req.students || 10)));
+  const m = Math.max(0, Math.min(BOT_MAX.teachers, Math.floor(+req.teachers || 0)));
+  const g = [10, 11, 12].indexOf(+req.grade) >= 0 ? +req.grade : 10, lop = g + 'BOT';
+  const p3 = (i) => String(i).padStart(3, '0'), accounts = [], stmts = [];
+  const insS = c.db.prepare(`INSERT INTO students(k,tk,stt,lop,lopk,ten,ma,mk,active,is_test_account) VALUES(?,?,?,?,?,?,'BOT',?,1,1)
+    ON CONFLICT(k) DO UPDATE SET mk=excluded.mk, lop=excluded.lop, lopk=excluded.lopk, active=1, is_test_account=1`);
+  const insT = c.db.prepare(`INSERT INTO teachers(k,tk,stt,ten,mk,lops,allc,active,is_test_account) VALUES(?,?,?,?,?,?,0,1,1)
+    ON CONFLICT(k) DO UPDATE SET mk=excluded.mk, lops=excluded.lops, allc=0, active=1, is_test_account=1`);
+  for (let i = 1; i <= n; i++) {
+    const tk = 'bot_hs_' + p3(i), pass = randPass();
+    stmts.push(insS.bind(tk, tk, String(i), lop, lop, 'Bot học sinh ' + p3(i), await hashPass(pass)));
+    accounts.push({ role: 'hs', tk, pass });
+  }
+  for (let i = 1; i <= m; i++) {
+    const tk = 'bot_gv_' + p3(i), pass = randPass();
+    stmts.push(insT.bind(tk, tk, 'B' + i, 'Bot giáo viên ' + p3(i), await hashPass(pass), lop));
+    accounts.push({ role: 'gv', tk, pass });
+  }
+  // tài khoản thật không bao giờ trùng: mọi tên "bot_…" chỉ được tạo ở đây
+  const clash = await c.first("SELECT k FROM students WHERE k LIKE 'bot\\_%' ESCAPE '\\' AND COALESCE(is_test_account,0)=0 UNION SELECT k FROM teachers WHERE k LIKE 'bot\\_%' ESCAPE '\\' AND COALESCE(is_test_account,0)=0 LIMIT 1");
+  if (clash) return { ok: false, error: 'Có tài khoản thật tên ' + clash.k + ' – không tạo bot để tránh ghi đè.' };
+  stmts.push(c.db.prepare("DELETE FROM guard WHERE k LIKE 'fail_bot\\_%' ESCAPE '\\'").bind());
+  for (let i = 0; i < stmts.length; i += 50) await c.db.batch(stmts.slice(i, i + 50));
+  // đề kiểm tra thử nghiệm cho lớp bot (một đề đang mở là đủ)
+  let a = (await c.all("SELECT * FROM assigns WHERE lop=? AND kind='exam' AND removed=0 ORDER BY created DESC LIMIT 1", lop)).map(asg)[0];
+  if (!a || (a.due && a.due.getTime() < Date.now() + 3600e3)) {
+    const b = await c.first('SELECT lid, title FROM banks WHERE lid LIKE ? ORDER BY lid LIMIT 1', 'g' + g + '-%') || await c.first('SELECT lid, title FROM banks ORDER BY lid LIMIT 1');
+    if (b) {
+      const now = new Date(), id = 'BOT' + vnStamp(now) + '-' + lop;
+      await c.run("INSERT OR REPLACE INTO assigns(id,created,by,lop,kind,lessons,titles,due,note,removed,lim,fmt) VALUES(?,?,?,?,'exam',?,?,?,?,0,0,2)",
+        id, now.getTime(), t.tk, lop, b.lid, b.title, now.getTime() + 7 * DAY_MS, 'Đề thử nghiệm của bot');
+      a = asg(await c.first('SELECT * FROM assigns WHERE id=?', id));
+    }
+  }
+  return { ok: true, lop, grade: g, accounts, exam: a ? { id: a.id, lesson: a.lessons[0], title: a.titles[0] } : null, counts: await botCounts(c), limits: BOT_MAX };
+}
+async function botClear(c, t, req) {
+  const before = await botCounts(c);
+  const ks = "SELECT k FROM students WHERE is_test_account=1";
+  await c.db.batch([
+    c.db.prepare(`DELETE FROM acts WHERE src='bot' OR k IN (${ks})`).bind(),
+    c.db.prepare(`DELETE FROM prog WHERE lop LIKE '%BOT' OR k IN (${ks})`).bind(),
+    c.db.prepare("DELETE FROM exams WHERE src='bot' OR lop LIKE '%BOT'").bind(),
+    c.db.prepare("DELETE FROM assigns WHERE lop LIKE '%BOT'").bind(),
+    c.db.prepare("DELETE FROM guard WHERE k LIKE 'fail_bot\\_%' ESCAPE '\\'").bind(),
+    c.db.prepare('DELETE FROM students WHERE is_test_account=1').bind(),
+    c.db.prepare('DELETE FROM teachers WHERE is_test_account=1').bind()
+  ].concat(req.runs ? [c.db.prepare('DELETE FROM bot_runs').bind()] : []));
+  return { ok: true, deleted: before, counts: await botCounts(c) };
+}
+async function botReport(c, t, req) {
+  const sum = JSON.stringify(req.summary || {}).slice(0, 20000), cfg = JSON.stringify(req.cfg || {}).slice(0, 4000);
+  const id = 'RUN' + vnStamp(new Date()) + '-' + Math.random().toString(36).slice(2, 6);
+  await c.run('INSERT INTO bot_runs(id, at, by, target, cfg, summary) VALUES(?,?,?,?,?,?)', id, Date.now(), t.tk, norm(req.target).slice(0, 200), cfg, sum);
+  return { ok: true, id };
 }

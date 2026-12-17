@@ -401,6 +401,7 @@
     const sub = parts[1] || '';
     if (sub === 'new') return tAsync('t_overview', {}, (r) => assignForm(r, p));
     if (sub === 'admin') return isAdmin() ? tAsync('a_list', parts[2] === 'lop' ? { lop: decodeURIComponent(parts[3] || '') } : {}, parts[2] === 'lop' ? adminClass : adminHome) : `<h1>Quản lý tài khoản</h1>${box('Chức năng này chỉ dành cho tài khoản giáo viên "Tất cả".')}`;
+    if (sub === 'bots') return isAdmin() && window.BotLab ? window.BotLab.html() : `<h1>Kiểm thử bot</h1>${box('Chức năng này chỉ dành cho tài khoản quản trị.')}`;
     if (sub === 'a') return tAsync('t_report', { id: decodeURIComponent(parts[2] || '') }, reportView);
     if (sub === 'class') return tAsync('t_class', { lop: decodeURIComponent(parts[2] || '') }, classView);
     if (sub === 'rank') return tAsync('rank', { lop: decodeURIComponent(parts[2] || ''), w: +(p.get('w') || 0) }, rankView);
@@ -523,6 +524,7 @@
   function adminHome(r) {
     const cls = r.classes || [], T = r.teachers || [];
     return `<p class="back"><a href="#/teacher">← Giáo viên</a></p><h1>⚙️ Quản lý tài khoản</h1>
+    <p><a class="btn ghost" href="#/teacher/bots">🤖 Kiểm thử đăng nhập và hoạt động (bot)</a></p>
     <div id="aStats" class="astats"><p class="muted">Đang tải thống kê truy cập…</p></div>
     <p class="muted">Bấm vào một lớp để xem, khóa/mở, sửa hoặc cấp lại mật khẩu học sinh. Mật khẩu mới chỉ hiện một lần – thầy/cô ghi lại hoặc tải danh sách.</p>
     <h2>Lớp (${cls.length}) · ${cls.reduce((a, c) => a + c.n, 0)} học sinh</h2>
@@ -827,6 +829,7 @@
     const [path, qs] = (location.hash.slice(1) || '/').split('?');
     const params = new URLSearchParams(qs || ''), parts = path.split('/').filter(Boolean), route = parts[0] || 'home';
     const view = $('#view'); currentId = null; if (route !== 'exam') examStop();
+    if (window.BotLab && window.BotLab.state().running && !(route === 'teacher' && parts[1] === 'bots')) window.BotLab.stop();   // rời trang kiểm thử thì dừng bot
     scopeGrades();
     document.body.classList.toggle('gated', !error && needGate());
     if (error) view.innerHTML = `<h1>Không tải được dữ liệu</h1>${box(esc(error))}`;
@@ -837,7 +840,7 @@
     else if (route === 'vocab') view.innerHTML = vocabView(params);
     else if (route === 'progress') view.innerHTML = progressView();
     else if (route === 'login') view.innerHTML = loginView();
-    else if (route === 'teacher') view.innerHTML = teacherView(parts, params);
+    else if (route === 'teacher') { view.innerHTML = teacherView(parts, params); if (window.BotLab && $('#bLive')) window.BotLab.mount(); }
     else if (route === 'exam') view.innerHTML = examView(parts);
     else if (route === 'lesson') {
       const id = decodeURIComponent(parts[1] || ''), l = byId(id);

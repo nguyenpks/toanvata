@@ -336,3 +336,21 @@ details.tform textarea{width:100%;font:inherit;padding:8px;border:1px solid var(
 /* Điểm học tập (13/12/2026) */
 .lpcard .lplv{display:flex;flex-wrap:wrap;gap:4px 12px}
 .stat small{font-size:.5em;color:var(--muted,#667)}
+
+/* 17/12/2026: kiểm thử đăng nhập và hoạt động (bot) */
+.bcard{margin:12px 0}.bcard h2{margin-top:0}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:4px 14px}
+.bgrid .field small{display:block;font-weight:400}
+.bradio,.bchk{display:block;margin:6px 0;line-height:1.4}.bchk{display:inline-block;margin-right:14px}
+.brow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end}.brow .field{flex:1;min-width:150px}
+.bbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;position:sticky;top:56px;z-index:5;background:var(--bg,#f6faf8);padding:8px 0}
+.btn.bdanger{background:#c9353b;border-color:#c9353b;color:#fff}.btn.bdanger2{color:#b3262c;border-color:#e2a3a6}
+.bstats{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.bok{color:#14845c}.bfail{color:#c9353b}
+.bprog{position:relative;height:18px;border-radius:9px;background:#e6efeb;overflow:hidden;margin:6px 0 4px}
+.bprog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#42c494,#1f9d74);transition:width .4s}
+.bprog span{position:relative;display:block;text-align:center;font-size:12px;line-height:18px;font-weight:600}
+#bChart{width:100%;display:block}
+.bl-req,.bl-err,.bl-ms{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.bl-req{background:#7fcfae}.bl-err{background:#e0565b}.bl-ms{background:#2f5fbf;height:3px;vertical-align:3px}
+.blog{max-height:220px;overflow:auto;font-size:13px;line-height:1.5;font-family:ui-monospace,Menlo,monospace}
