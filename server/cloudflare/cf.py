@@ -95,9 +95,11 @@ def deploy():
     s = state(); acc = account()
     code = open(os.path.join(HERE, 'worker.js'), 'rb').read()
     meta = {'main_module': 'worker.js', 'compatibility_date': '2026-11-01',
-            'bindings': [{'type': 'd1', 'name': 'DB', 'id': s['db']}, {'type': 'secret_text', 'name': 'SECRET', 'text': s['secret']}]
+            # không có SECRET trong tệp trạng thái (máy làm việc mới) → giữ nguyên SECRET đang có trên Cloudflare để phiên đăng nhập không bị huỷ
+            'bindings': [{'type': 'd1', 'name': 'DB', 'id': s['db']}] + ([{'type': 'secret_text', 'name': 'SECRET', 'text': s['secret']}] if s.get('secret') else [])
                         + ([{'type': 'plain_text', 'name': 'MAINT', 'text': '1'}] if os.environ.get('MAINT') == '1' else []),
             'observability': {'enabled': True},
+            **({} if s.get('secret') else {'keep_bindings': ['secret_text']}),
             # 14/12/2026: chạy worker ngay cạnh cơ sở dữ liệu D1 (đặt ở Bắc Mỹ) – mỗi lần gọi chỉ 1 chặng xa thay vì mỗi truy vấn 1 chặng
             'placement': {'mode': 'smart'}}
     b = 'mbFormBoundary' + uuid.uuid4().hex
