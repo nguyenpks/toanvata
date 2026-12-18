@@ -1050,5 +1050,20 @@
     }
     acctUI(); render(); A.refresh(); if (window.CheckIn) setTimeout(window.CheckIn.maybe, 600);
   }
+  /* Có bản web mới (đã đẩy lên GitHub) mà học sinh vẫn để trang cũ mở: khi quay lại tab thì tự tải lại trang.
+     Không tải lại khi đang làm đề kiểm tra hoặc trang quản trị bot. */
+  const myVer = (document.querySelector('script[src*="js/app.js"]') || {}).getAttribute ? document.querySelector('script[src*="js/app.js"]').getAttribute('src') : '';
+  let verAt = Date.now();
+  function checkVersion() {
+    if (document.visibilityState !== 'visible' || Date.now() - verAt < 60000) return;
+    verAt = Date.now();
+    const route = (location.hash.slice(1) || '/').split('/')[1] || '';
+    if (route === 'exam' || route === 'teacher') return;
+    fetch('index.html', NC).then((r) => (r.ok ? r.text() : '')).then((t) => {
+      const m = /src="(js\/app\.js[^"]*)"/.exec(t);
+      if (m && myVer && m[1] !== myVer) location.reload();
+    }).catch(() => {});
+  }
+  document.addEventListener('visibilitychange', checkVersion);
   init();
 })();

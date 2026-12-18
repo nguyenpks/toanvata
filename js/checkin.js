@@ -133,6 +133,11 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('#ciOverlay')) close(); });
   document.addEventListener('click', (e) => { if (e.target.id === 'ciOverlay') close(); });
   if (A) A.onChange(() => { if (!isHs()) { st = null; close(); } else maybe(); });
+  /* Học sinh để web mở sẵn trong tab (điện thoại giữ trang từ hôm trước): quay lại tab là kiểm tra lại ngay */
+  function wake() { if (document.visibilityState === 'visible') maybe(); }
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('pageshow', (e) => { if (e.persisted) maybe(); });
+  window.addEventListener('focus', wake);
 
   window.CheckIn = { maybe, boxUI, open: () => load(true).then((s) => s && open(s)) };
 })();
