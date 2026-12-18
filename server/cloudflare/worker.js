@@ -34,7 +34,7 @@ const TOKEN_DAYS = 60;
 /* 13/12/2026: Tiến độ = điểm học tập trong tuần (hoàn thành bài: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm), tối đa 40 */
 /* 13/12/2026 (theo GV): mỗi đề kiểm tra tối đa 50 điểm (điểm đề/10 × 50), tính vào tuần HẾT HẠN NỘP; đề không làm thì không có điểm;
    luyện tập chỉ để qua bài – qua bài tính Tiến độ theo mức 5/8/10 (tối đa 40/tuần); Chuyên cần 15. */
-const RANK_W = { perExam: 50, lessons: 40, days: 15, maxDays: 5, lvPts: [0, 5, 8, 10] };
+const RANK_W = { perExam: 50, lessons: 40, days: 15, maxDays: 5, lvPts: [0, 5, 8, 10], ciGoal: 14, ciMin: 10, ciMax: 20 };
 const LV_PTS = RANK_W.lvPts;
 const VN_MS = 7 * 3600 * 1000, DAY_MS = 864e5;
 
@@ -78,6 +78,8 @@ async function route(c, req) {
     case 't_paper': return tPaper(c, await teacher(c, req), req);
     case 't_preview': return tPreview(c, await teacher(c, req), req);
     case 'rank': return rankFor(c, await verify(c, req.token), req);
+    case 'ci_status': return ciStatus(c, await verify(c, req.token));
+    case 'ci_check': return ciCheck(c, await verify(c, req.token));
     case 'exam_open': return examOpen(c, await verify(c, req.token), req);
     case 'exam_start': return examStart(c, await verify(c, req.token), req);
     case 'exam_save': return examSave(c, await verify(c, req.token), req);
@@ -408,7 +410,8 @@ async function rankClass(c, lop, w) {
   const P = await progsOf(c, st.map((s) => s.k)), key = String(monOf(vnDay(rg.start)));
   /* Đề kiểm tra giao cho lớp trong tuần (theo ngày giao) và điểm (lần làm lại thay lần 1) */
   const exA = (await c.all("SELECT id FROM assigns WHERE lop=? AND kind='exam' AND removed=0 AND COALESCE(due, created)>=? AND COALESCE(due, created)<?", lopKey(lop), rg.start.getTime(), rg.end.getTime())).map((r) => r.id);
-  const exS = {};
+  const exS = {}, bon = {};
+  (await c.all('SELECT k, pts FROM checkin_bonus WHERE day>=? AND day<?', vnDay(rg.start), vnDay(rg.start) + 7)).forEach((r) => { bon[r.k] = (bon[r.k] || 0) + (+r.pts || 0); });
   if (exA.length) (await c.all('SELECT aid, k, score FROM exams WHERE aid IN (SELECT value FROM json_each(?)) AND submitted IS NOT NULL AND score IS NOT NULL', JSON.stringify(exA))).forEach((r) => { (exS[r.k] = exS[r.k] || []).push(+r.score); });
   const by = {};
   st.forEach((s) => {
@@ -420,7 +423,7 @@ async function rankClass(c, lop, w) {
       if (inW(c0.completedAt)) { lp += LV_PTS[lv]; nL++; }
       else if (inW(c0.upAt) && c0.upFrom) { lp += LV_PTS[lv] - LV_PTS[c0.upFrom]; nL++; }
     });
-    by[s.k] = { ten: s.ten, tk: s.tk, ex: exS[s.k] || [], days: wk.days || {}, lp, nL };
+    by[s.k] = { ten: s.ten, tk: s.tk, ex: exS[s.k] || [], days: wk.days || {}, lp, nL, bonus: bon[s.k] || 0 };
   });
   const r1 = (x) => Math.round(x * 10) / 10;
   const list = Object.keys(by).map((k) => {
@@ -428,7 +431,7 @@ async function rankClass(c, lop, w) {
     const work = sE / 10 * RANK_W.perExam;          // mỗi đề tối đa 50 điểm, tính vào tuần hết hạn nộp; không làm = không có điểm
     const nD = Object.keys(o.days).length, avg = nE ? sE / nE : null;
     const les = Math.min(o.lp, RANK_W.lessons), days = Math.min(nD, RANK_W.maxDays) / RANK_W.maxDays * RANK_W.days;
-    return { ten: o.ten, tk: o.tk, total: r1(work + les + days), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), avg: avg == null ? null : r1(avg), exams: nE, examsAssigned: exA.length, quizzes: 0, lessons: o.nL, days: nD };
+    return { ten: o.ten, tk: o.tk, total: r1(work + les + days + o.bonus), work: r1(work), lessonsPts: r1(les), daysPts: r1(days), bonusPts: o.bonus, avg: avg == null ? null : r1(avg), exams: nE, examsAssigned: exA.length, quizzes: 0, lessons: o.nL, days: nD };
   }).filter((x) => x.total > 0);
   list.sort((a, b) => b.total - a.total || (b.avg || 0) - (a.avg || 0) || b.lessons - a.lessons || String(a.ten).localeCompare(String(b.ten), 'vi'));
   let rank = 0, prev = null;
@@ -444,7 +447,39 @@ async function rankFor(c, s, req) {
   const last = await rankClass(c, s.lop, 1), now = await rankClass(c, s.lop, 0), me = now.list.filter((x) => low(x.tk) === s.k)[0] || null;
   const top = (r) => r.list.filter((x) => x.rank <= 3).map((x) => ({ ten: x.ten, rank: x.rank, total: x.total }));
   return { ok: true, lop: now.lop, lastWeek: { label: last.label, top: top(last) }, thisWeek: { label: now.label, top: top(now), n: now.list.length,
-    me: me && { rank: me.rank, total: me.total, work: me.work, lessonsPts: me.lessonsPts, daysPts: me.daysPts } }, weights: RANK_W };
+    me: me && { rank: me.rank, total: me.total, work: me.work, lessonsPts: me.lessonsPts, daysPts: me.daysPts, bonusPts: me.bonusPts } }, weights: RANK_W };
+}
+
+/* ---------- Điểm danh hằng ngày (18/12/2026) ----------
+   Mỗi ngày (giờ Việt Nam) học sinh bấm điểm danh một lần. Trong một tháng, lần điểm danh thứ 14 được thưởng
+   ngẫu nhiên 10–20 điểm (một lần/tháng); điểm thưởng cộng vào xếp hạng của tuần chứa ngày đạt mốc. */
+const ymOf = (day) => new Date(day * DAY_MS).toISOString().slice(0, 7);
+function monthDays(day) { const d = new Date(day * DAY_MS), first = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) / DAY_MS, next = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) / DAY_MS; return [first, next]; }
+async function ciState(c, s, today) {
+  const [a, b] = monthDays(today), ym = ymOf(today);
+  const days = (await c.all('SELECT day FROM checkin WHERE k=? AND day>=? AND day<? ORDER BY day', s.k, a, b)).map((r) => r.day - a + 1);
+  const bo = await c.first('SELECT pts, day FROM checkin_bonus WHERE k=? AND ym=?', s.k, ym);
+  let streak = 0; const set = mapOf(days.map((d) => d + a - 1));
+  for (let d = set[today] ? today : today - 1; set[d]; d--) streak++;
+  return { ok: true, ym, today: today - a + 1, len: b - a, firstDow: (new Date(a * DAY_MS).getUTCDay() + 6) % 7, days, count: days.length, done: !!set[today], streak,
+    goal: RANK_W.ciGoal, min: RANK_W.ciMin, max: RANK_W.ciMax, bonus: bo ? { pts: bo.pts, day: bo.day - a + 1 } : null };
+}
+async function ciStatus(c, s) { if (s.role !== 'hs') fail('Chỉ học sinh mới điểm danh.'); return ciState(c, s, vnDay(new Date())); }
+async function ciCheck(c, s) {
+  if (s.role !== 'hs') fail('Chỉ học sinh mới điểm danh.');
+  const today = vnDay(new Date()), [a, b] = monthDays(today), ym = ymOf(today);
+  const ins = await c.db.prepare('INSERT OR IGNORE INTO checkin(k, day, at) VALUES(?,?,?)').bind(s.k, today, Date.now()).run();
+  let gained = null;
+  if (ins.meta && ins.meta.changes) {
+    const n = (await c.first('SELECT COUNT(*) AS n FROM checkin WHERE k=? AND day>=? AND day<?', s.k, a, b)).n;
+    if (n >= RANK_W.ciGoal) {
+      const r = new Uint32Array(1); crypto.getRandomValues(r);
+      const pts = RANK_W.ciMin + r[0] % (RANK_W.ciMax - RANK_W.ciMin + 1);
+      const bi = await c.db.prepare('INSERT OR IGNORE INTO checkin_bonus(k, ym, pts, day, at) VALUES(?,?,?,?,?)').bind(s.k, ym, pts, today, Date.now()).run();
+      if (bi.meta && bi.meta.changes) gained = pts;
+    }
+  }
+  const st = await ciState(c, s, today); st.gained = gained; st.isNew = !!(ins.meta && ins.meta.changes); return st;
 }
 
 function vnStamp(d) {
@@ -938,6 +973,8 @@ async function botClear(c, t, req) {
   await c.db.batch([
     c.db.prepare(`DELETE FROM acts WHERE src='bot' OR k IN (${ks})`).bind(),
     c.db.prepare(`DELETE FROM prog WHERE lop LIKE '%BOT' OR k IN (${ks})`).bind(),
+    c.db.prepare(`DELETE FROM checkin WHERE k IN (${ks})`).bind(),
+    c.db.prepare(`DELETE FROM checkin_bonus WHERE k IN (${ks})`).bind(),
     c.db.prepare("DELETE FROM exams WHERE src='bot' OR lop LIKE '%BOT'").bind(),
     c.db.prepare("DELETE FROM assigns WHERE lop LIKE '%BOT'").bind(),
     c.db.prepare("DELETE FROM guard WHERE k LIKE 'fail_bot\\_%' ESCAPE '\\'").bind(),

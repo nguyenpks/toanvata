@@ -23,3 +23,7 @@ CREATE TABLE IF NOT EXISTS bank_items (lid TEXT, slot INTEGER, vid TEXT, body TE
 CREATE TABLE IF NOT EXISTS hits (day INTEGER PRIMARY KEY, total INTEGER DEFAULT 0, guest INTEGER DEFAULT 0, hs INTEGER DEFAULT 0, gv INTEGER DEFAULT 0, newdev INTEGER DEFAULT 0, logins INTEGER DEFAULT 0) WITHOUT ROWID;
 -- 17/12/2026: kiểm thử đăng nhập và hoạt động (bot). is_test_account = 1: tài khoản thử nghiệm; src = 'bot': hoạt động mô phỏng.
 CREATE TABLE IF NOT EXISTS bot_runs (id TEXT PRIMARY KEY, at INTEGER, by TEXT, target TEXT, cfg TEXT, summary TEXT);
+-- 18/12/2026: điểm danh hằng ngày và điểm thưởng tháng
+CREATE TABLE IF NOT EXISTS checkin (k TEXT, day INTEGER, at INTEGER, PRIMARY KEY (k, day)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS checkin_bonus (k TEXT, ym TEXT, pts INTEGER, day INTEGER, at INTEGER, PRIMARY KEY (k, ym)) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS checkin_bonus_day ON checkin_bonus(day);

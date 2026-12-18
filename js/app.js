@@ -132,8 +132,8 @@
     const recent = [], seen = {};
     d.history.forEach((h) => { if (h.type === 'view' && !seen[h.id] && byId(h.id) && !byId(h.id).locked && recent.length < 4) { seen[h.id] = 1; recent.push(byId(h.id)); } });
     const nx = nextFor(g);
-    setTimeout(rankBoxLoad, 0);
-    return `<h1>Tổng quan học tập</h1>${assignBox(false)}<div id="rankBox"></div>
+    setTimeout(() => { rankBoxLoad(); if (window.CheckIn) window.CheckIn.boxUI(); }, 0);
+    return `<h1>Tổng quan học tập</h1><div id="ciBox"></div>${assignBox(false)}<div id="rankBox"></div>
     <label class="field">Khối lớp đang học
       <select id="gradeSel">${gradeOptions(g)}</select></label>
     ${(() => { const L = learnStats(); return `<div class="grid lpgrid">
@@ -599,7 +599,7 @@
 
   /* ===== XẾP HẠNG TUẦN (11/12/2026) ===== */
   const MEDAL = ['', '🥇', '🥈', '🥉'];
-  const rankRule = (w) => `Điểm tuần = <b>Đề kiểm tra</b>: mỗi đề tối đa ${w.perExam || 50} điểm (điểm đề 10 → ${w.perExam || 50}, điểm 8 → ${(w.perExam || 50) * 0.8}), tính vào tuần hết hạn nộp; đề không làm thì không có điểm; luyện tập chỉ để qua bài, không tính vào phần này + <b>Tiến độ</b> tối đa ${w.lessons} điểm (mỗi bài hoàn thành trong tuần: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm; học lại ở mức cao hơn được cộng phần chênh) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên). Bằng điểm thì xét điểm đề kiểm tra. Tuần tính từ thứ Hai.`;
+  const rankRule = (w) => `Điểm tuần = <b>Đề kiểm tra</b>: mỗi đề tối đa ${w.perExam || 50} điểm (điểm đề 10 → ${w.perExam || 50}, điểm 8 → ${(w.perExam || 50) * 0.8}), tính vào tuần hết hạn nộp; đề không làm thì không có điểm; luyện tập chỉ để qua bài, không tính vào phần này + <b>Tiến độ</b> tối đa ${w.lessons} điểm (mỗi bài hoàn thành trong tuần: Mức 1 = 5, Mức 2 = 8, Mức 3 = 10 điểm; học lại ở mức cao hơn được cộng phần chênh) + <b>Chuyên cần</b> ${w.days} điểm (học từ ${w.maxDays} ngày trở lên) + <b>Điểm danh</b>: đủ ${w.ciGoal || 14} ngày điểm danh trong tháng được thưởng ngẫu nhiên ${w.ciMin || 10}–${w.ciMax || 20} điểm, cộng vào tuần đạt mốc. Bằng điểm thì xét điểm đề kiểm tra. Tuần tính từ thứ Hai.`;
   function podium(top) {
     if (!top.length) return box('Tuần này lớp chưa có hoạt động học tập.');
     return `<div class="podium">${[2, 1, 3].map((k) => { const xs = top.filter((x) => x.rank === k); return xs.length ? `<div class="pod pod${k}"><div class="pmedal">${MEDAL[k]}</div>${xs.map((x) => `<b>${esc(x.ten)}</b>`).join('')}<small>${num10(xs[0].total)} điểm</small><div class="pstep">${k}</div></div>` : `<div class="pod pod${k} empty-pod"></div>`; }).join('')}</div>`;
@@ -607,15 +607,16 @@
   function rankView(r) {
     const L = r.list || [], w = r.week || 0, W = r.weights;
     const weeks = Array.from({ length: 9 }, (_, i) => i);
+    const SC = Math.max(W.max || 55, ...L.map((x) => x.total || 0));
     const seg = (v, cls, max) => (v > 0 ? `<span class="rseg ${cls}" style="width:${(100 * v / max).toFixed(2)}%"></span>` : '');
     return `<p class="back"><a href="#/teacher/class/${encodeURIComponent(r.lop)}">← Lớp ${esc(r.lop)}</a></p><h1>🏆 Xếp hạng tuần – Lớp ${esc(r.lop)}</h1>
     <div class="row tactions"><label class="field inline">Tuần <select id="rankWeek" data-lop="${esc(r.lop)}">${weeks.map((i) => `<option value="${i}"${i === w ? ' selected' : ''}>${i === 0 ? 'Tuần này' : i === 1 ? 'Tuần trước' : i + ' tuần trước'}</option>`).join('')}</select></label>
       <span class="muted">${esc(r.label)} · ${L.length}/${r.size} học sinh có học · ${r.examsAssigned || 0} đề kiểm tra được giao</span><button class="btn ghost" type="button" data-action="tcsv">Tải bảng (Excel)</button></div>
     <h2>Tuyên dương</h2>${podium(L.filter((x) => x.rank <= 3))}
-    ${L.length ? `<h2>Biểu đồ điểm tuần</h2><div class="rlegend"><span><i class="rseg r-work"></i>Đề kiểm tra</span><span><i class="rseg r-les"></i>Tiến độ</span><span><i class="rseg r-day"></i>Chuyên cần</span></div>
-    <div class="rchart">${L.map((x) => `<div class="rrow${x.rank <= 3 ? ' rtop' : ''}"><span class="rname">${x.rank <= 3 ? MEDAL[x.rank] : x.rank + '.'} ${esc(x.ten)}</span><span class="rbar">${seg(x.work, 'r-work', W.max || 55)}${seg(x.lessonsPts, 'r-les', W.max || 55)}${seg(x.daysPts, 'r-day', W.max || 55)}</span><b class="rval">${num10(x.total)}</b></div>`).join('')}</div>
-    <h2>Chi tiết</h2><div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Điểm tuần<br><small>tối đa ${W.max}</small></th><th>Đề kiểm tra<br><small>${W.work ? 'tối đa ' + W.work : 'tuần này không có đề'}</small></th><th>Điểm TB đề<br><small>/10</small></th><th>Số đề làm<br><small>/ số đề giao</small></th><th>Tiến độ<br><small>/${W.lessons}</small></th><th>Bài hoàn thành</th><th>Chuyên cần<br><small>/${W.days}</small></th><th>Số ngày học</th></tr></thead>
-    <tbody>${L.map((x) => `<tr><td>${x.rank <= 3 ? MEDAL[x.rank] + ' ' : ''}${x.rank}</td><td class="tname">${esc(x.ten)}</td><td><b>${num10(x.total)}</b></td><td>${num10(x.work)}</td><td>${num10(x.avg)}</td><td>${x.exams}/${x.examsAssigned || 0}</td><td>${num10(x.lessonsPts)}</td><td>${x.lessons}</td><td>${num10(x.daysPts)}</td><td>${x.days}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    ${L.length ? `<h2>Biểu đồ điểm tuần</h2><div class="rlegend"><span><i class="rseg r-work"></i>Đề kiểm tra</span><span><i class="rseg r-les"></i>Tiến độ</span><span><i class="rseg r-day"></i>Chuyên cần</span><span><i class="rseg r-bon"></i>Điểm danh</span></div>
+    <div class="rchart">${L.map((x) => `<div class="rrow${x.rank <= 3 ? ' rtop' : ''}"><span class="rname">${x.rank <= 3 ? MEDAL[x.rank] : x.rank + '.'} ${esc(x.ten)}</span><span class="rbar">${seg(x.work, 'r-work', SC)}${seg(x.lessonsPts, 'r-les', SC)}${seg(x.daysPts, 'r-day', SC)}${seg(x.bonusPts || 0, 'r-bon', SC)}</span><b class="rval">${num10(x.total)}</b></div>`).join('')}</div>
+    <h2>Chi tiết</h2><div class="twrap"><table class="ttable" id="tReport"><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Điểm tuần<br><small>tối đa ${W.max}</small></th><th>Đề kiểm tra<br><small>${W.work ? 'tối đa ' + W.work : 'tuần này không có đề'}</small></th><th>Điểm TB đề<br><small>/10</small></th><th>Số đề làm<br><small>/ số đề giao</small></th><th>Tiến độ<br><small>/${W.lessons}</small></th><th>Bài hoàn thành</th><th>Chuyên cần<br><small>/${W.days}</small></th><th>Số ngày học</th><th>Thưởng điểm danh</th></tr></thead>
+    <tbody>${L.map((x) => `<tr><td>${x.rank <= 3 ? MEDAL[x.rank] + ' ' : ''}${x.rank}</td><td class="tname">${esc(x.ten)}</td><td><b>${num10(x.total)}</b></td><td>${num10(x.work)}</td><td>${num10(x.avg)}</td><td>${x.exams}/${x.examsAssigned || 0}</td><td>${num10(x.lessonsPts)}</td><td>${x.lessons}</td><td>${num10(x.daysPts)}</td><td>${x.days}</td><td>${x.bonusPts ? '🎁 ' + x.bonusPts : ''}</td></tr>`).join('')}</tbody></table></div>` : ''}
     <p class="muted small">${rankRule(W)} Học sinh chưa có hoạt động nào trong tuần không được xếp hạng.</p>`;
   }
   /* Học sinh: bảng vàng của lớp (tuần trước) và thứ hạng của em tuần này */
@@ -626,7 +627,7 @@
       const last = r.lastWeek || {}, me = (r.thisWeek || {}).me;
       el.innerHTML = `<h2>🏆 Bảng vàng lớp ${esc(r.lop)}</h2><div class="grid">
         <div class="card yellow"><small>Tuần trước (${esc(last.label || '')})</small>${last.top && last.top.length ? `<ol class="goldlist">${last.top.map((x) => `<li>${MEDAL[x.rank]} <b>${esc(x.ten)}</b> <span class="muted">${num10(x.total)} điểm</span></li>`).join('')}</ol>` : '<p class="muted">Tuần trước chưa có bạn nào được xếp hạng.</p>'}</div>
-        <div class="card mint"><small>Tuần này của em (${esc((r.thisWeek || {}).label || '')})</small>${me ? `<div class="stat">${MEDAL[me.rank] || ''} Hạng ${me.rank}<small>/${r.thisWeek.n}</small></div><p class="small">${num10(me.total)} điểm = đề kiểm tra ${num10(me.work)} + tiến độ ${num10(me.lessonsPts)} + chuyên cần ${num10(me.daysPts)}</p>` : '<p>Em chưa có hoạt động nào tuần này. Học một bài hoặc làm luyện tập để có tên trên bảng xếp hạng nhé!</p>'}</div></div>
+        <div class="card mint"><small>Tuần này của em (${esc((r.thisWeek || {}).label || '')})</small>${me ? `<div class="stat">${MEDAL[me.rank] || ''} Hạng ${me.rank}<small>/${r.thisWeek.n}</small></div><p class="small">${num10(me.total)} điểm = đề kiểm tra ${num10(me.work)} + tiến độ ${num10(me.lessonsPts)} + chuyên cần ${num10(me.daysPts)}${me.bonusPts ? ' + 🎁 điểm danh ' + me.bonusPts : ''}</p>` : '<p>Em chưa có hoạt động nào tuần này. Học một bài hoặc làm luyện tập để có tên trên bảng xếp hạng nhé!</p>'}</div></div>
         <p class="muted small">${rankRule(r.weights)}</p>`;
     }).catch(() => { el.innerHTML = ''; });
   }
@@ -1047,7 +1048,7 @@
     } catch (e) {
       error = 'Hãy chạy website bằng máy chủ tĩnh (xem README.md), không mở trực tiếp file index.html. Chi tiết: ' + e.message;
     }
-    acctUI(); render(); A.refresh();
+    acctUI(); render(); A.refresh(); if (window.CheckIn) setTimeout(window.CheckIn.maybe, 600);
   }
   init();
 })();
