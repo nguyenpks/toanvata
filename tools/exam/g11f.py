@@ -62,10 +62,10 @@ CUBE_ANG = [
     ("AC", "A'B", 60, "\\(AC\\parallel A'C'\\), tam giác \\(A'BC'\\) đều."),
     ("AB'", "BC'", 60, "\\(AB'\\parallel DC'\\), tam giác \\(BDC'\\) đều."),
     ("AD", "B'C", 45, "\\(B'C\\parallel A'D\\), góc \\(\\widehat{A'DA}=45^\\circ\\)."),
-    ("A'C", "BD", 90, "\\(BD\\perp(ACC'A')\\supset A'C\\)."),
+    ("A'C", "BD", 90, "Gọi \\(O\\) là tâm hình vuông \\(ABCD\\), \\(I\\) là trung điểm \\(AA'\\): \\(OI\\parallel A'C\\), \\(IB=ID\\) nên \\(OI\\perp BD\\)."),
     ("AB'", "CD'", 90, "\\(AB'\\parallel DC'\\perp CD'\\) (hai đường chéo của hình vuông \\(CDD'C'\\))."),
     ("AC", "DA'", 60, "\\(AC\\parallel A'C'\\), tam giác \\(A'C'D\\) đều."),
-    ("AA'", "BD", 90, "\\(AA'\\perp(ABCD)\\supset BD\\)."),
+    ("AA'", "BD", 90, "\\(AA'\\parallel BB'\\), tứ giác \\(BDD'B'\\) là hình chữ nhật nên \\(BB'\\perp BD\\)."),
     ("BC'", "AD", 45, "\\(AD\\parallel BC\\), góc \\(\\widehat{C'BC}=45^\\circ\\)."),
     ("A'C'", "BD", 90, "\\(A'C'\\parallel AC\\perp BD\\)."),
     ("AB", "C'D'", 0, "\\(AB\\parallel C'D'\\)."),
@@ -95,6 +95,43 @@ PYR_F = [
     ('VD', '\\((SBD)\\perp(SAC)\\)', '\\((SBD)\\perp(SAB)\\)'),
     ('VD', 'Góc giữa \\(SC\\) và \\((ABCD)\\) là góc \\(\\widehat{SCA}\\)', 'Góc giữa \\(SC\\) và \\((ABCD)\\) là góc \\(\\widehat{SCB}\\)'),
     ('VD', 'Góc giữa hai mặt phẳng \\((SBC)\\) và \\((ABCD)\\) là góc \\(\\widehat{SBA}\\)', 'Góc giữa hai mặt phẳng \\((SBC)\\) và \\((ABCD)\\) là góc \\(\\widehat{SCA}\\)'),
+    ('VD', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp(SBC)\\)', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp(SCD)\\)'),
+    ('VD', 'Kẻ \\(AK\\perp SD\\) tại \\(K\\); khi đó \\(AK\\perp SC\\)', 'Kẻ \\(AK\\perp SD\\) tại \\(K\\); khi đó \\(AK\\perp SB\\)'),
+]
+
+
+def need(t):
+    """bài đầu tiên (22–25) mà học sinh đủ kiến thức để xét mệnh đề t"""
+    if 'hai mặt phẳng' in t or t.startswith('\\((S'):
+        return 25
+    return 24 if 'Góc giữa' in t or 'Hình chiếu' in t else 23
+
+
+def at(b, pool):
+    return [x for x in pool if max(need(x[1]), need(x[2])) <= b]
+
+
+# Bài 22: chỉ dùng góc giữa hai đường thẳng (chưa học đường thẳng vuông góc với mặt phẳng)
+P22 = 'Cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình vuông tâm \\(O\\), \\(SA\\perp AB\\), \\(SA\\perp AD\\) và \\(SA=AB\\).'
+P22_F = [
+    ('NB', '\\(BC\\perp AB\\)', '\\(BC\\perp AC\\)'),
+    ('NB', '\\(AC\\perp BD\\)', '\\(AC\\perp AD\\)'),
+    ('NB', '\\(SA\\perp CD\\)', '\\(SA\\perp SB\\)'),
+    ('NB', '\\(SA\\perp BC\\)', '\\(SA\\perp SD\\)'),
+    ('TH', 'Góc giữa hai đường thẳng \\(SB\\) và \\(CD\\) bằng \\(45^\\circ\\)', 'Góc giữa hai đường thẳng \\(SB\\) và \\(CD\\) bằng \\(60^\\circ\\)'),
+    ('TH', 'Góc giữa hai đường thẳng \\(SD\\) và \\(BC\\) bằng \\(45^\\circ\\)', 'Góc giữa hai đường thẳng \\(SD\\) và \\(BC\\) bằng \\(90^\\circ\\)'),
+    ('TH', 'Góc giữa hai đường thẳng \\(AC\\) và \\(CD\\) bằng \\(45^\\circ\\)', 'Góc giữa hai đường thẳng \\(AC\\) và \\(CD\\) bằng \\(90^\\circ\\)'),
+    ('VD', 'Góc giữa hai đường thẳng \\(SB\\) và \\(BD\\) bằng \\(60^\\circ\\)', 'Góc giữa hai đường thẳng \\(SB\\) và \\(BD\\) bằng \\(45^\\circ\\)'),
+    ('VD', 'Gọi \\(M, N\\) lần lượt là trung điểm của \\(SB, SD\\); khi đó \\(MN\\perp AC\\)', 'Gọi \\(M, N\\) lần lượt là trung điểm của \\(SB, SD\\); khi đó \\(MN\\perp BD\\)'),
+]
+L22 = 'Cho hình lăng trụ \\(ABC.A\'B\'C\'\\) có đáy là tam giác đều và các mặt bên là hình vuông.'
+L22_F = [
+    ('NB', '\\(AA\'\\perp BC\\)', '\\(AA\'\\parallel BC\\)'),
+    ('NB', 'Góc giữa \\(AB\\) và \\(B\'C\'\\) bằng \\(60^\\circ\\)', 'Góc giữa \\(AB\\) và \\(B\'C\'\\) bằng \\(120^\\circ\\)'),
+    ('TH', 'Góc giữa \\(AA\'\\) và \\(BC\'\\) bằng \\(45^\\circ\\)', 'Góc giữa \\(AA\'\\) và \\(BC\'\\) bằng \\(60^\\circ\\)'),
+    ('TH', 'Góc giữa \\(AB\'\\) và \\(CC\'\\) bằng \\(45^\\circ\\)', 'Góc giữa \\(AB\'\\) và \\(CC\'\\) bằng \\(90^\\circ\\)'),
+    ('TH', '\\(CC\'\\perp A\'B\'\\)', '\\(CC\'\\) và \\(A\'B\'\\) song song với nhau'),
+    ('TH', 'Góc giữa \\(A\'B\\) và \\(AB\'\\) bằng \\(90^\\circ\\)', 'Góc giữa \\(A\'B\\) và \\(AB\'\\) bằng \\(45^\\circ\\)'),
 ]
 OH_T = [(1, 1, 2), (1, 2, 3), (1, 2, 8), (1, 3, 4), (1, 4, 5), (1, 5, 6), (2, 2, 4), (2, 3, 5), (2, 3, 9), (2, 4, 6), (2, 5, 7), (2, 6, 8), (3, 3, 6), (3, 4, 7), (3, 5, 8), (3, 6, 9), (4, 4, 8), (4, 5, 9), (4, 6, 10), (4, 7, 7), (5, 5, 10), (6, 7, 7), (6, 7, 9), (6, 8, 9)]
 
@@ -113,6 +150,8 @@ TRI_F = [
     ('VD', '\\((SBC)\\perp(SAB)\\)', '\\((SBC)\\perp(SAC)\\)'),
     ('VD', 'Góc giữa \\(SC\\) và \\((ABC)\\) là \\(\\widehat{SCA}\\)', 'Góc giữa \\(SC\\) và \\((ABC)\\) là \\(\\widehat{SCB}\\)'),
     ('VD', 'Góc giữa hai mặt phẳng \\((SBC)\\) và \\((ABC)\\) là \\(\\widehat{SBA}\\)', 'Góc giữa hai mặt phẳng \\((SBC)\\) và \\((ABC)\\) là \\(\\widehat{SCA}\\)'),
+    ('VD', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp(SBC)\\)', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp(SAC)\\)'),
+    ('VD', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp SC\\)', 'Kẻ \\(AH\\perp SB\\) tại \\(H\\); khi đó \\(AH\\perp AC\\)'),
 ]
 
 
@@ -142,6 +181,11 @@ H_SO = [(F(1, 2), 2, 45), (F(1, 2), 6, 60), (F(1, 6), 6, 30)]   # tan(SOA) = h/(
 # =====================================================================
 # Bài 22. Hai đường thẳng vuông góc
 # =====================================================================
+# (MN, MP, NP) và góc giữa hai đường thẳng MN, MP
+T3 = [(3, 5, 7, 60), (5, 3, 7, 60), (3, 8, 7, 60), (8, 3, 7, 60), (5, 8, 7, 60), (8, 5, 7, 60), (7, 8, 13, 60), (8, 7, 13, 60), (5, 7, 8, None), (3, 4, 5, 90), (4, 3, 5, 90), (6, 8, 10, 90), (5, 12, 13, 90), (12, 5, 13, 90), (8, 6, 10, 90), (4, 4, 4, 60), (6, 6, 6, 60), (5, 16, 19, 60)]
+T3 = [t for t in T3 if t[3]]
+
+
 @lesson('g11-perp-01')
 def _b22():
     def i1(r):
@@ -164,26 +208,24 @@ def _b22():
         return ang_mcq(r, 'Cho tứ diện đều \\(ABCD\\). Góc giữa hai đường thẳng \\(%s\\) và \\(%s\\) bằng' % (k[0], k[1]), k[2],
                        'Hai cạnh đối của tứ diện đều vuông góc; hai cạnh chung đỉnh tạo góc \\(60^\\circ\\) (các mặt là tam giác đều).', 'NB')
 
-    def i5(r):     # hình chóp đáy vuông SA ⊥ đáy
-        k = pick(r, [('SA', 'BC', 90), ('SA', 'CD', 90), ('SA', 'BD', 90), ('BC', 'SB', 90), ('CD', 'SD', 90), ('AB', 'SD', 90)])
-        return ang_mcq(r, PYR + ' Góc giữa hai đường thẳng \\(%s\\) và \\(%s\\) bằng' % (k[0], k[1]), k[2],
-                       '\\(SA\\perp(ABCD)\\); \\(BC\\perp(SAB)\\), \\(CD\\perp(SAD)\\), \\(AB\\perp(SAD)\\).', 'NB')
+    def i5(r):     # hình chóp đáy vuông, SA vuông góc với AB, AD
+        k = pick(r, [('SA', 'BC', 90), ('SA', 'CD', 90), ('SA', 'AB', 90), ('AC', 'BD', 90), ('BC', 'CD', 90), ('SB', 'CD', 45), ('SD', 'BC', 45), ('SB', 'AB', 45), ('AC', 'CD', 45), ('SD', 'AD', 45)])
+        return ang_mcq(r, P22 + ' Góc giữa hai đường thẳng \\(%s\\) và \\(%s\\) bằng' % (k[0], k[1]), k[2],
+                       '\\(AB\\parallel CD\\), \\(AD\\parallel BC\\); các tam giác \\(SAB, SAD\\) vuông cân tại \\(A\\).', 'NB')
 
     def i6(r):
         return cube_q(r, 'NB')
 
-    def i7(r):     # tích vô hướng → góc
-        u, v = r.randint(1, 6), r.randint(1, 6)
-        d = pick(r, [30, 45, 60, 90, 120, 135, 150])
-        cosv = {30: '\\dfrac{\\sqrt3}{2}', 45: '\\dfrac{\\sqrt2}{2}', 60: '\\dfrac12', 90: '0', 120: '-\\dfrac12', 135: '-\\dfrac{\\sqrt2}{2}', 150: '-\\dfrac{\\sqrt3}{2}'}[d]
-        dot = {30: (u * v, 3, F(1, 2)), 45: (u * v, 2, F(1, 2)), 60: (u * v, 1, F(1, 2)), 90: (0, 1, 1), 120: (-u * v, 1, F(1, 2)), 135: (-u * v, 2, F(1, 2)), 150: (-u * v, 3, F(1, 2))}[d]
-        dt = sym(dot[0] * dot[2], dot[1], 0) if dot[0] else '0'
-        line = 180 - d if d > 90 else d
-        return ang_mcq(r, 'Cho hai đường thẳng có vectơ chỉ phương \\(\\vec u, \\vec v\\) với \\(|\\vec u|=%d\\), \\(|\\vec v|=%d\\), \\(\\vec u\\cdot\\vec v=%s\\). Góc giữa hai đường thẳng đó bằng' % (u, v, dt), line,
-                       '\\(\\cos(\\vec u,\\vec v)=%s\\) nên \\((\\vec u,\\vec v)=%d^\\circ\\); góc giữa hai đường thẳng bằng \\(%d^\\circ\\).' % (cosv, d, line), 'NB')
+    def i7(r):     # hình hộp chữ nhật: góc giữa đường chéo mặt đáy và cạnh
+        a = r.randint(1, 6)
+        c, s, d = pick(r, [(1, 1, 45), (1, 3, 60), (F(1, 3), 3, 30)])
+        e, g = pick(r, [("A'C'", 'AB'), ("A'C'", 'CD'), ("B'D'", 'AB'), ("B'D'", 'CD')])
+        ang = '\\widehat{CAB}' if e == "A'C'" else '\\widehat{DBA}'
+        return ang_mcq(r, 'Cho hình hộp chữ nhật \\(ABCD.A\'B\'C\'D\'\\) có \\(AB=%s\\), \\(AD=%s\\). Góc giữa hai đường thẳng \\(%s\\) và \\(%s\\) bằng' % (sym(a), sym(F(c) * a, s), e, g), d,
+                       'Đưa về góc \\(%s\\) trong mặt đáy \\(ABCD\\): \\(\\tan%s=\\dfrac{AD}{AB}=%s\\).' % (ang, ang, sym(c, s, 0)), 'NB')
 
     def i8(r):
-        return fact_mcq(r, PYR, [x for x in PYR_F if x[0] == 'NB'] + PYR_F[4:8], 'NB')
+        return fact_mcq(r, P22, P22_F, 'NB')
 
     def i9(r):     # tứ diện, trung điểm
         a = pick(r, ['a', '2a', '3a']); n_ = {'a': 1, '2a': 2, '3a': 3}[a]
@@ -203,7 +245,7 @@ def _b22():
                        '\\(CD\\parallel AB\\) nên góc cần tìm là \\(\\widehat{B\'AB}\\) với \\(\\tan\\widehat{B\'AB}=\\dfrac{BB\'}{AB}=%s\\).' % ('1' if k == 1 else '\\sqrt3'), 'TH')
 
     def i12(r):
-        return fact_mcq(r, TRI, TRI_F, 'TH')
+        return fact_mcq(r, L22, L22_F, 'TH')
 
     def ii1(r):
         ps = r.sample(CUBE_ANG, 4)
@@ -214,52 +256,45 @@ def _b22():
         return pool_tf(r, CUBE, items, ' '.join('(%s, %s): %s' % (a, b, s) for a, b, d, s in ps))
 
     def ii2(r):
-        return fact_tf(r, PYR, PYR_F)
+        return fact_tf(r, P22, P22_F)
 
     def ii3(r):    # tứ diện đều
         return pool_tf(r, 'Cho tứ diện đều \\(ABCD\\) cạnh \\(a\\); \\(M\\) là trung điểm của \\(CD\\).', [
             ('\\(AM\\perp CD\\)', '\\(AM\\parallel CD\\)', 'NB'),
             ('Góc giữa \\(AB\\) và \\(BC\\) bằng \\(60^\\circ\\)', 'Góc giữa \\(AB\\) và \\(BC\\) bằng \\(90^\\circ\\)', 'NB'),
-            ('\\(CD\\perp(ABM)\\)', '\\(CD\\perp(ACM)\\)', 'TH'),
+            ('\\(BM\\perp CD\\)', '\\(BM\\perp AB\\)', 'TH'),
             ('Góc giữa hai đường thẳng \\(AB\\) và \\(CD\\) bằng \\(90^\\circ\\)', 'Góc giữa hai đường thẳng \\(AB\\) và \\(CD\\) bằng \\(60^\\circ\\)', 'VD')],
-            'Các tam giác \\(ACD, BCD\\) đều nên \\(AM\\perp CD\\), \\(BM\\perp CD\\), suy ra \\(CD\\perp(ABM)\\supset AB\\).')
+            'Các tam giác \\(ACD, BCD\\) đều nên \\(AM\\perp CD\\), \\(BM\\perp CD\\). Gọi \\(E, F, G\\) lần lượt là trung điểm của \\(AC, BC, AD\\): \\(EF\\parallel AB\\), \\(EG\\parallel CD\\), \\(EF=EG=\\dfrac a2\\), \\(FG=\\dfrac{a\\sqrt2}{2}\\) nên \\(\\widehat{FEG}=90^\\circ\\), tức là \\(AB\\perp CD\\).')
 
-    def ii4(r):    # tích vô hướng
-        u, v = r.randint(1, 6), r.randint(1, 6)
-        d = pick(r, [60, 120])
-        dot = F(u * v, 2) * (1 if d == 60 else -1)
-        A = tv(r, dot, -dot)
-        B = TF(r)
-        Cc = tv(r, 60, 120)
-        n2 = u * u + v * v + 2 * dot
-        D = tv(r, n2, u * u + v * v)
-        return tf('Hai đường thẳng \\(d_1, d_2\\) có vectơ chỉ phương \\(\\vec u, \\vec v\\) với \\(|\\vec u|=%d\\), \\(|\\vec v|=%d\\) và \\((\\vec u,\\vec v)=%d^\\circ\\).' % (u, v, d),
-                  [('\\(\\vec u\\cdot\\vec v=%s\\).' % num(A[0]), A[1], 'NB'),
-                   ('\\(\\cos(\\vec u,\\vec v)=%s\\).' % ('\\dfrac12' if d == 60 else '-\\dfrac12') if B else '\\(\\cos(\\vec u,\\vec v)=%s\\).' % ('-\\dfrac12' if d == 60 else '\\dfrac12'), B, 'NB'),
-                   ('Góc giữa hai đường thẳng \\(d_1, d_2\\) bằng \\(%d^\\circ\\).' % Cc[0], Cc[1], 'TH'),
-                   ('\\(|\\vec u+\\vec v|^2=%s\\).' % num(D[0]), D[1], 'VD')],
-                  '\\(\\vec u\\cdot\\vec v=%d\\cdot %d\\cdot\\cos %d^\\circ=%s\\); góc giữa hai đường thẳng là \\(60^\\circ\\); \\(|\\vec u+\\vec v|^2=%d+%d+2(%s)=%s\\).' % (u, v, d, num(dot), u * u, v * v, num(dot), num(n2)))
+    def ii4(r):    # góc giữa hai cạnh đối của tứ diện
+        x, y, z, d = pick(r, T3)
+        cosv = F(x * x + y * y - z * z, 2 * x * y)
+        A, B, Cc, D = TF(r), tv(r, y, 2 * y), TF(r), TF(r)
+        return tf('Cho tứ diện \\(ABCD\\) có \\(AB=%d\\), \\(CD=%d\\). Gọi \\(M, N, P\\) lần lượt là trung điểm của \\(AC, BC, AD\\); biết \\(NP=%d\\).' % (2 * x, 2 * y, z),
+                  [('\\(MN\\parallel AB\\) và \\(MN=%d\\).' % x if A else '\\(MN\\parallel CD\\) và \\(MN=%d\\).' % x, A, 'NB'), ('\\(MP=%d\\).' % B[0], B[1], 'NB'),
+                   ('Góc giữa hai đường thẳng \\(AB\\) và \\(CD\\) bằng góc giữa hai đường thẳng \\(%s\\).' % ('MN' + '\\) và \\(' + 'MP' if Cc else 'MN' + '\\) và \\(' + 'NP'), Cc, 'TH'),
+                   ('Góc giữa hai đường thẳng \\(AB\\) và \\(CD\\) bằng \\(%d^\\circ\\).' % (d if D else (60 if d == 90 else 90)), D, 'VD')],
+                  '\\(MN\\parallel AB\\), \\(MN=%d\\); \\(MP\\parallel CD\\), \\(MP=%d\\); \\(\\cos\\widehat{NMP}=\\dfrac{MN^2+MP^2-NP^2}{2MN\\cdot MP}=%s\\) nên góc giữa \\(AB\\) và \\(CD\\) bằng \\(%d^\\circ\\).' % (x, y, num(cosv), d))
 
     def iii1(r):
         a, b, d, sol = pick(r, CUBE_ANG)
         return short(CUBE + ' Tính số đo (độ) góc giữa hai đường thẳng \\(%s\\) và \\(%s\\).' % (a, b), d, sol, 'TH')
 
-    def iii2(r):
-        u, v = r.randint(1, 8), r.randint(1, 8)
-        d = pick(r, [30, 45, 60, 120, 135, 150])
-        dv = u * v * math.cos(math.radians(d))
-        return sa('Cho \\(|\\vec u|=%d\\), \\(|\\vec v|=%d\\), \\((\\vec u,\\vec v)=%d^\\circ\\). Tính \\(\\vec u\\cdot\\vec v\\).' % (u, v, d), dv,
-                  '\\(\\vec u\\cdot\\vec v=%d\\cdot %d\\cdot\\cos %d^\\circ\\).' % (u, v, d), 'TH')
+    def iii2(r):   # hình hộp chữ nhật: đường chéo mặt bên và cạnh đáy
+        a, c = r.randint(1, 9), r.randint(1, 9)
+        e, g, h = pick(r, [("AB'", 'CD', '\\widehat{B\'AB}'), ("A'B", 'CD', '\\widehat{A\'BA}'), ("DC'", 'AB', '\\widehat{C\'DC}')])
+        return sa('Cho hình hộp chữ nhật \\(ABCD.A\'B\'C\'D\'\\) có \\(AB=%d\\), \\(AA\'=%d\\). Tính số đo (độ) góc giữa hai đường thẳng \\(%s\\) và \\(%s\\).' % (a, c, e, g), math.degrees(math.atan(c / a)),
+                  '\\(AB\\parallel CD\\) nên góc cần tìm là \\(%s\\) với \\(\\tan%s=\\dfrac{AA\'}{AB}=%s\\).' % (h, h, num(F(c, a))), 'TH')
 
     def iii3(r):
         k = pick(r, [('AB', 'CD', 90), ('AB', 'BC', 60), ('AC', 'BD', 90), ('AD', 'DC', 60), ('AD', 'BC', 90), ('BD', 'BC', 60), ('AC', 'AB', 60)])
         return short('Cho tứ diện đều \\(ABCD\\) cạnh \\(%d\\). Tính' % r.randint(1, 9) + ' số đo (độ) góc giữa \\(%s\\) và \\(%s\\).' % (k[0], k[1]), k[2], 'Cạnh đối vuông góc; cạnh chung đỉnh tạo góc \\(60^\\circ\\).', 'TH')
 
-    def iii4(r):
-        u, v = r.randint(1, 8), r.randint(1, 8)
-        dot = F(u * v, 2) * pick(r, [1, -1])
-        return short('Cho \\(|\\vec u|=%d\\), \\(|\\vec v|=%d\\), \\(\\vec u\\cdot\\vec v=%s\\). Tính số đo (độ) góc giữa hai đường thẳng có vectơ chỉ phương \\(\\vec u\\) và \\(\\vec v\\).' % (u, v, num(dot)), 60,
-                     '\\(\\cos(\\vec u,\\vec v)=%s\\); góc giữa hai đường thẳng là \\(60^\\circ\\).' % ('\\dfrac12' if dot > 0 else '-\\dfrac12'), 'TH')
+    def iii4(r):   # góc giữa hai cạnh đối của tứ diện qua ba trung điểm
+        x, y, z, d = pick(r, T3); k = r.randint(1, 3)
+        x, y, z = x * k, y * k, z * k
+        return short('Cho tứ diện \\(ABCD\\) có \\(AB=%d\\), \\(CD=%d\\). Gọi \\(M, N, P\\) lần lượt là trung điểm của \\(AC, BC, AD\\); biết \\(NP=%d\\). Tính số đo (độ) góc giữa hai đường thẳng \\(AB\\) và \\(CD\\).' % (2 * x, 2 * y, z), d,
+                     '\\(MN\\parallel AB\\), \\(MP\\parallel CD\\), \\(MN=%d\\), \\(MP=%d\\); \\(\\cos\\widehat{NMP}=%s\\).' % (x, y, num(F(x * x + y * y - z * z, 2 * x * y))), 'TH')
 
     def iii5(r):   # tứ diện MN
         n_ = r.randint(1, 6)
@@ -272,7 +307,7 @@ def _b22():
         # góc giữa AC' và AB: cos = a / sqrt(a²+b²+c²)
         v = math.degrees(math.acos(a / math.sqrt(a * a + b * b + c * c)))
         return sa('Cho hình hộp chữ nhật \\(ABCD.A\'B\'C\'D\'\\) có \\(AB=%d\\), \\(AD=%d\\), \\(AA\'=%d\\). Tính số đo (độ) góc giữa hai đường thẳng \\(AC\'\\) và \\(CD\\).' % (a, b, c), v,
-                  '\\(CD\\parallel AB\\); \\(BC\'\\perp AB\\) nên tam giác \\(ABC\'\\) vuông tại \\(B\\): \\(\\cos\\widehat{BAC\'}=\\dfrac{AB}{AC\'}=\\dfrac{%d}{\\sqrt{%d}}\\).' % (a, a * a + b * b + c * c), 'VD')
+                  '\\(CD\\parallel AB\\); tam giác \\(ABC\'\\) có \\(AC\'^2=AB^2+BC\'^2\\) nên vuông tại \\(B\\): \\(\\cos\\widehat{BAC\'}=\\dfrac{AB}{AC\'}=\\dfrac{%d}{\\sqrt{%d}}\\).' % (a, a * a + b * b + c * c), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -288,7 +323,7 @@ LP = [
     ('Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau', 'Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì cắt nhau'),
     ('Nếu \\(a\\parallel(P)\\) và \\(d\\perp(P)\\) thì \\(d\\perp a\\)', 'Nếu \\(a\\parallel(P)\\) và \\(d\\perp(P)\\) thì \\(d\\parallel a\\)'),
 ]
-OABC = 'Cho tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc; \\(H\\) là hình chiếu vuông góc của \\(O\\) trên \\((ABC)\\).'
+OABC = 'Cho tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc; đường thẳng đi qua \\(O\\) và vuông góc với \\((ABC)\\) cắt \\((ABC)\\) tại \\(H\\).'
 OABC_F = [
     ('NB', '\\(OA\\perp(OBC)\\)', '\\(OA\\perp(ABC)\\)'),
     ('NB', '\\(OA\\perp BC\\)', '\\(OA\\perp AB\\)'),
@@ -311,7 +346,7 @@ def _b23():
                    '\\(%s\\) vuông góc với \\(SA\\) và với một đường thẳng cắt \\(SA\\) trong mặt phẳng \\(%s\\).' % k, 'NB')
 
     def i3(r):
-        return fact_mcq(r, PYR, PYR_F, 'NB')
+        return fact_mcq(r, PYR, at(23, PYR_F), 'NB')
 
     def i4(r):
         return fact_mcq(r, OABC, OABC_F, 'NB')
@@ -333,7 +368,7 @@ def _b23():
                    'Dùng \\(SA\\perp(ABCD)\\), \\(BC\\perp(SAB)\\), \\(CD\\perp(SAD)\\).', 'NB')
 
     def i8(r):
-        return fact_mcq(r, TRI, TRI_F, 'NB')
+        return fact_mcq(r, TRI, at(23, TRI_F), 'NB')
 
     def i9(r):     # SC
         a, h = r.randint(1, 9), r.randint(1, 9)
@@ -351,20 +386,20 @@ def _b23():
         inv = F(1, a * a) + F(1, b * b) + F(1, c * c)
         oh2 = 1 / inv
         oh = F(math.isqrt(oh2.numerator), math.isqrt(oh2.denominator))
-        return mcq(r, 'Cho tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc, \\(OA=%d\\), \\(OB=%d\\), \\(OC=%d\\). Khoảng cách từ \\(O\\) đến mặt phẳng \\((ABC)\\) bằng' % (a, b, c),
+        return mcq(r, 'Cho tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc, \\(OA=%d\\), \\(OB=%d\\), \\(OC=%d\\). Đường thẳng đi qua \\(O\\) và vuông góc với \\((ABC)\\) cắt \\((ABC)\\) tại \\(H\\). Độ dài \\(OH\\) bằng' % (a, b, c),
                    m(num(oh)), [m(num(x)) for x in (F(a * b * c, a + b + c), F(a + b + c, 3), oh2, oh * 2)], '\\(\\dfrac{1}{OH^2}=\\dfrac{1}{%d}+\\dfrac{1}{%d}+\\dfrac{1}{%d}=%s\\).' % (a * a, b * b, c * c, num(inv)), 'TH')
 
     def i12(r):
-        return fact_mcq(r, PYR, PYR_F, 'TH')
+        return fact_mcq(r, PYR, at(23, PYR_F), 'TH')
 
     def ii1(r):
-        return fact_tf(r, PYR, PYR_F)
+        return fact_tf(r, PYR, at(23, PYR_F))
 
     def ii2(r):
         return fact_tf(r, OABC, OABC_F)
 
     def ii3(r):
-        return fact_tf(r, TRI, TRI_F)
+        return fact_tf(r, TRI, at(23, TRI_F))
 
     def ii4(r):    # độ dài
         a, h = r.randint(1, 6), r.randint(1, 6)
@@ -398,14 +433,14 @@ def _b23():
     def iii5(r):   # OH
         a, b, c = r.randint(1, 9), r.randint(1, 9), r.randint(1, 9)
         v = 1 / math.sqrt(1 / a ** 2 + 1 / b ** 2 + 1 / c ** 2)
-        return sa('Tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc, \\(OA=%d\\), \\(OB=%d\\), \\(OC=%d\\). Tính khoảng cách từ \\(O\\) đến \\((ABC)\\).' % (a, b, c), v,
+        return sa('Tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc, \\(OA=%d\\), \\(OB=%d\\), \\(OC=%d\\). Đường thẳng đi qua \\(O\\) và vuông góc với \\((ABC)\\) cắt \\((ABC)\\) tại \\(H\\). Tính độ dài \\(OH\\).' % (a, b, c), v,
                   '\\(\\dfrac{1}{OH^2}=\\dfrac{1}{%d}+\\dfrac{1}{%d}+\\dfrac{1}{%d}\\).' % (a * a, b * b, c * c), 'VD')
 
     def iii6(r):   # đường cao tam giác ABC trong OABC: diện tích ABC
         a, b, c = r.randint(1, 8), r.randint(1, 8), r.randint(1, 8)
         S = 0.5 * math.sqrt((a * b) ** 2 + (b * c) ** 2 + (c * a) ** 2)
         return sa('Tứ diện \\(OABC\\) có \\(OA, OB, OC\\) đôi một vuông góc, \\(OA=%d\\), \\(OB=%d\\), \\(OC=%d\\). Tính diện tích tam giác \\(ABC\\).' % (a, b, c), S,
-                  '\\(S_{ABC}^2=S_{OAB}^2+S_{OBC}^2+S_{OCA}^2\\) (hoặc tính qua \\(V=\\dfrac16 OA\\cdot OB\\cdot OC=\\dfrac13 S_{ABC}\\cdot OH\\)).', 'VD')
+                  'Kẻ \\(OK\\perp BC\\) tại \\(K\\): \\(BC\\perp(OAK)\\) nên \\(AK\\perp BC\\); \\(OK=\\dfrac{OB\\cdot OC}{BC}\\), \\(AK=\\sqrt{OA^2+OK^2}\\), \\(S_{ABC}=\\dfrac12 AK\\cdot BC\\).', 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -480,11 +515,11 @@ def _b24():
 
     def i11(r):    # lăng trụ đứng: góc A'B với đáy
         h, d = h_angle(r, H_SB)
-        return ang_mcq(r, 'Cho lăng trụ đứng \\(ABC.A\'B\'C\'\\) có đáy là tam giác đều cạnh \\(a\\) và \\(AA\'=%s\\). Góc giữa \\(A\'B\\) và mặt phẳng \\((ABC)\\) bằng' % h, d,
+        return ang_mcq(r, 'Cho hình lăng trụ \\(ABC.A\'B\'C\'\\) có đáy là tam giác đều cạnh \\(a\\), \\(AA\'\\perp(ABC)\\) và \\(AA\'=%s\\). Góc giữa \\(A\'B\\) và mặt phẳng \\((ABC)\\) bằng' % h, d,
                        '\\(AA\'\\perp(ABC)\\), góc cần tìm là \\(\\widehat{A\'BA}\\), \\(\\tan\\widehat{A\'BA}=\\dfrac{AA\'}{AB}\\).', 'TH')
 
     def i12(r):
-        return fact_mcq(r, TRI, TRI_F, 'TH')
+        return fact_mcq(r, TRI, at(24, TRI_F), 'TH')
 
     def ii1(r):
         c, s, dSB = pick(r, H_SB)
@@ -510,7 +545,7 @@ def _b24():
                        'Định nghĩa góc giữa đường thẳng và mặt phẳng; định lí ba đường vuông góc.')
 
     def ii4(r):
-        return fact_tf(r, TRI, TRI_F)
+        return fact_tf(r, TRI, at(24, TRI_F))
 
     def iii1(r):
         n_ = r.randint(1, 9); c, s_, d = pick(r, H_SB); h = sym(F(c) * n_, s_, 0)
@@ -543,8 +578,8 @@ def _b24():
         if l * l <= a * a / 2:
             raise ValueError
         v = math.degrees(math.acos((a / math.sqrt(2)) / l))
-        return sa('Hình chóp tứ giác đều \\(S.ABCD\\) có cạnh đáy bằng \\(%d\\), cạnh bên bằng \\(%d\\). Tính số đo (độ) góc giữa cạnh bên và mặt đáy.' % (a, l), v,
-                  'Gọi \\(O\\) là tâm đáy: \\(OA=\\dfrac{%d\\sqrt2}{2}\\), \\(\\cos\\widehat{SAO}=\\dfrac{OA}{SA}\\).' % a, 'VD')
+        return sa('Hình chóp \\(S.ABCD\\) có đáy là hình vuông cạnh \\(%d\\), các cạnh bên cùng bằng \\(%d\\). Tính số đo (độ) góc giữa cạnh bên và mặt đáy.' % (a, l), v,
+                  'Gọi \\(O\\) là tâm đáy: \\(SO\\perp AC\\), \\(SO\\perp BD\\) nên \\(SO\\perp(ABCD)\\); \\(OA=\\dfrac{%d\\sqrt2}{2}\\), \\(\\cos\\widehat{SAO}=\\dfrac{OA}{SA}\\).' % a, 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 

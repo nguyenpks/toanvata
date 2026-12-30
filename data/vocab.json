@@ -1219,14 +1219,6 @@
     "symbol": "\\(x=\\alpha+k2\\pi\\)"
   },
   {
-    "id": "g11-arcsine",
-    "term": "arcsine",
-    "vi": "arcsin",
-    "category": "Phương trình lượng giác",
-    "example": "The arcsine of 1/2 is pi/6.",
-    "symbol": "\\(\\arcsin m\\)"
-  },
-  {
     "id": "g11-no-solution",
     "term": "no solution",
     "vi": "vô nghiệm",
@@ -1742,7 +1734,7 @@
   {
     "id": "q-relfreq",
     "term": "relative frequency",
-    "vi": "tần suất",
+    "vi": "tần số tương đối",
     "category": "Mẫu số liệu ghép nhóm",
     "example": "The relative frequency is 25 percent.",
     "symbol": "\\(f_i\\)"
@@ -2102,13 +2094,6 @@
     "vi": "tứ diện",
     "category": "Đường thẳng và mặt phẳng trong không gian",
     "example": "Tetrahedron \\(ABCD\\)."
-  },
-  {
-    "id": "q-section",
-    "term": "cross-section",
-    "vi": "thiết diện",
-    "category": "Đường thẳng và mặt phẳng trong không gian",
-    "example": "Find the cross-section."
   },
   {
     "id": "q-parl",
@@ -3099,13 +3084,6 @@
     "symbol": "\\(\\log_a x\\)"
   },
   {
-    "id": "q-asym0",
-    "term": "horizontal / vertical asymptote",
-    "vi": "tiệm cận ngang / tiệm cận đứng (đồ thị mũ, lôgarit)",
-    "category": "Hàm số mũ và hàm số lôgarit",
-    "example": "The x-axis is an asymptote of y = 2^x."
-  },
-  {
     "id": "q-expgrow",
     "term": "exponential growth / decay",
     "vi": "tăng trưởng / suy giảm theo hàm mũ",
@@ -3591,13 +3569,6 @@
     "example": "Repeated penalty kicks are modelled as independent trials."
   },
   {
-    "id": "q-reliab",
-    "term": "reliability",
-    "vi": "độ tin cậy",
-    "category": "Công thức nhân xác suất",
-    "example": "Two backup pumps increase the reliability."
-  },
-  {
     "id": "q-deriv31",
     "term": "derivative at a point",
     "vi": "đạo hàm tại một điểm",
@@ -3666,14 +3637,6 @@
     "category": "Đạo hàm cấp hai",
     "example": "The instantaneous acceleration at t = 2 s is 0.",
     "symbol": "\\(s″(t)\\)"
-  },
-  {
-    "id": "q-higherder",
-    "term": "higher-order derivative",
-    "vi": "đạo hàm cấp cao",
-    "category": "Đạo hàm cấp hai",
-    "example": "The fourth derivative of sin x is sin x.",
-    "symbol": "\\(f^{(n)}\\)"
   },
   {
     "id": "g9-lin2",
@@ -6330,20 +6293,6 @@
     "example": ""
   },
   {
-    "id": "moet-g11-limits-03-convergent-sequence",
-    "term": "convergent sequence",
-    "vi": "dãy số hội tụ",
-    "category": "Giới hạn. Hàm số liên tục",
-    "example": ""
-  },
-  {
-    "id": "moet-g11-limits-03-divergent-sequence",
-    "term": "divergent sequence",
-    "vi": "dãy số phân kì",
-    "category": "Giới hạn. Hàm số liên tục",
-    "example": ""
-  },
-  {
     "id": "moet-g11-limits-03-tend-to-infinity",
     "term": "tend to infinity",
     "vi": "dần tới vô cực",
@@ -6368,13 +6317,6 @@
     "id": "moet-g11-limits-04-left-hand-right-hand-limit",
     "term": "left-hand / right-hand limit",
     "vi": "giới hạn trái / giới hạn phải",
-    "category": "Giới hạn. Hàm số liên tục",
-    "example": ""
-  },
-  {
-    "id": "moet-g11-limits-05-removable-jump-discontinuity",
-    "term": "removable / jump discontinuity",
-    "vi": "gián đoạn có thể khử / gián đoạn dạng bước nhảy",
     "category": "Giới hạn. Hàm số liên tục",
     "example": ""
   },
@@ -7119,5 +7061,35 @@
     "vi": "xác suất trên một nhánh",
     "category": "Xác suất có điều kiện",
     "example": ""
+  },
+  {
+    "id": "q-growthfac",
+    "term": "position of the graph",
+    "vi": "vị trí của đồ thị",
+    "category": "Hàm số mũ và hàm số lôgarit",
+    "example": "The graph of y = 2^x lies above the x-axis."
+  },
+  {
+    "id": "q-lateral",
+    "term": "lateral face",
+    "vi": "mặt bên",
+    "category": "Đường thẳng và mặt phẳng trong không gian",
+    "example": "The pyramid \\(S.ABCD\\) has four lateral faces.",
+    "symbol": "\\((SAB)\\)"
+  },
+  {
+    "id": "q-speedchg",
+    "term": "speeding up / slowing down",
+    "vi": "chuyển động nhanh dần / chậm dần",
+    "category": "Đạo hàm cấp hai",
+    "example": "The car is slowing down."
+  },
+  {
+    "id": "g11-approx-sol",
+    "term": "approximate solution",
+    "vi": "nghiệm gần đúng",
+    "category": "Phương trình lượng giác",
+    "example": "Use a calculator to find an approximate solution.",
+    "symbol": "\\(x\\approx 0.3\\)"
   }
 ]

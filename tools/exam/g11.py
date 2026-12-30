@@ -938,17 +938,14 @@ def _b3():
         e = ('%d' % a if a else '') + ('+' if b > 0 and a else '-' if b < 0 else '') + ('' if abs(b) == 1 else str(abs(b))) + '\\%s\\left(x+\\dfrac{\\pi}{%d}\\right)' % (f, pick(r, [3, 4, 6]))
         return short('Tìm giá trị %s của hàm số \\(y=%s\\).' % ('lớn nhất' if mx else 'nhỏ nhất', e), v, '\\(%d\\le y\\le %d\\).' % (a - abs(b), a + abs(b)), 'TH')
 
-    def iii3(r):   # M - m của a sin x + b cos x + c
-        p, q, h = pick(r, [(3, 4, 5), (6, 8, 10), (5, 12, 13), (8, 15, 17), (1, 1, None), (1, 3, None)])
-        c = r.randint(-5, 5)
-        a, b = p * pick(r, [1, -1]), q * pick(r, [1, -1])
-        Rr = math.sqrt(a * a + b * b)
-        kind = pick(r, ['M-m', 'M'])
-        v = 2 * Rr if kind == 'M-m' else Rr + c
-        ans, w = fit4(v)
-        ex = abs(v - float(ans.replace(',', '.'))) < 1e-9
-        return short('Gọi \\(M, m\\) lần lượt là giá trị lớn nhất, nhỏ nhất của hàm số \\(y=%s%s\\). Tính \\(%s\\)%s.' % (lincomb(a, '\\sin x', b, '\\cos x'), ('%+d' % c) if c else '', 'M-m' if kind == 'M-m' else 'M', '' if ex else ' (làm tròn kết quả đến %s)' % w),
-                     ans, '\\(%s=%s\\sin(x+\\varphi)\\) nên \\(%d-%s\\le y\\le %d+%s\\).' % (lincomb(a, '\\sin x', b, '\\cos x'), sq(a * a + b * b), c, sq(a * a + b * b), c, sq(a * a + b * b)), 'TH')
+    def iii3(r):   # M - m của a sin x cos x + c (công thức nhân đôi)
+        b, c = nz(r, -12, 12), r.randint(-5, 5)
+        if abs(b) == 1:
+            raise ValueError
+        kind = pick(r, ['M-m', 'M', 'm'])
+        v = {'M-m': F(abs(b)), 'M': F(abs(b), 2) + c, 'm': c - F(abs(b), 2)}[kind]
+        return short('Gọi \\(M, m\\) lần lượt là giá trị lớn nhất, giá trị nhỏ nhất của hàm số \\(y=%d\\sin x\\cos x%s\\). Tính \\(%s\\).' % (b, ('%+d' % c) if c else '', kind),
+                     fit4(float(v))[0], '\\(%d\\sin x\\cos x=%s\\sin 2x\\) và \\(-1\\le\\sin 2x\\le 1\\) nên \\(M=%s\\), \\(m=%s\\).' % (b, '' if b == 2 else '-' if b == -2 else num(F(b, 2)), num(F(abs(b), 2) + c), num(c - F(abs(b), 2))), 'TH')
 
     def iii4(r):
         f = pick(r, ['sin', 'cos'])

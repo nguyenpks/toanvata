@@ -114,15 +114,15 @@
    "level": 1,
    "section": "C",
    "type": "short",
-   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
-   "en": "Find the sum of the solutions of \\(4^x-5\\cdot2^x+4=0\\).",
-   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(4^x-5\\cdot2^x+4=0\\).",
+   "form": "Find the sum of the solutions of \\(#^{x^#-#x+#}=#\\).",
+   "en": "Find the sum of the solutions of \\(2^{x^2-4x+5}=4\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(2^{x^2-4x+5}=4\\).",
    "options": [],
-   "answer": "2",
-   "explain_en": "Put \\(t=2^x\\gt0\\): \\(t=1\\), \\(t=4\\Rightarrow x=0,\\ x=2\\); the sum is 2.",
-   "explain_vi": "Đặt \\(t=2^x\\gt0\\): \\(t=1\\), \\(t=4\\Rightarrow x=0,\\ x=2\\); tổng bằng 2.",
+   "answer": "4",
+   "explain_en": "\\(4=2^{2}\\Rightarrow x^2-4x+5=2\\iff x=1\\) or \\(x=3\\); the sum is 4.",
+   "explain_vi": "\\(4=2^{2}\\Rightarrow x^2-4x+5=2\\iff x=1\\) hoặc \\(x=3\\); tổng bằng 4.",
    "images": [],
-   "id": "5c0ce0795c52",
+   "id": "54cb6b3ff456",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -439,15 +439,15 @@
    "level": 2,
    "section": "C",
    "type": "short",
-   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
-   "en": "Find the sum of the solutions of \\(9^x-4\\cdot3^x+3=0\\).",
-   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(9^x-4\\cdot3^x+3=0\\).",
+   "form": "Find the sum of the solutions of \\(#^{x^#-#x-#}=#\\).",
+   "en": "Find the sum of the solutions of \\(3^{x^2-3x-3}=3\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(3^{x^2-3x-3}=3\\).",
    "options": [],
-   "answer": "1",
-   "explain_en": "Put \\(t=3^x\\gt0\\): \\(t=1\\), \\(t=3\\Rightarrow x=0,\\ x=1\\); the sum is 1.",
-   "explain_vi": "Đặt \\(t=3^x\\gt0\\): \\(t=1\\), \\(t=3\\Rightarrow x=0,\\ x=1\\); tổng bằng 1.",
+   "answer": "3",
+   "explain_en": "\\(3=3^{1}\\Rightarrow x^2-3x-3=1\\iff x=-1\\) or \\(x=4\\); the sum is 3.",
+   "explain_vi": "\\(3=3^{1}\\Rightarrow x^2-3x-3=1\\iff x=-1\\) hoặc \\(x=4\\); tổng bằng 3.",
    "images": [],
-   "id": "50f70f4b6009",
+   "id": "57e8579fee27",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -764,15 +764,15 @@
    "level": 3,
    "section": "C",
    "type": "short",
-   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
-   "en": "Find the sum of the solutions of \\(9^x-12\\cdot3^x+27=0\\).",
-   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(9^x-12\\cdot3^x+27=0\\).",
+   "form": "Find the sum of the solutions of \\(#^{x^#-x-#}=#\\).",
+   "en": "Find the sum of the solutions of \\(5^{x^2-x-5}=5\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(5^{x^2-x-5}=5\\).",
    "options": [],
-   "answer": "3",
-   "explain_en": "Put \\(t=3^x\\gt0\\): \\(t=3\\), \\(t=9\\Rightarrow x=1,\\ x=2\\); the sum is 3.",
-   "explain_vi": "Đặt \\(t=3^x\\gt0\\): \\(t=3\\), \\(t=9\\Rightarrow x=1,\\ x=2\\); tổng bằng 3.",
+   "answer": "1",
+   "explain_en": "\\(5=5^{1}\\Rightarrow x^2-x-5=1\\iff x=-2\\) or \\(x=3\\); the sum is 1.",
+   "explain_vi": "\\(5=5^{1}\\Rightarrow x^2-x-5=1\\iff x=-2\\) hoặc \\(x=3\\); tổng bằng 1.",
    "images": [],
-   "id": "b7434a5b86da",
+   "id": "340e62289d81",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1028,6 +1028,24 @@
   },
   {
    "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
+   "en": "Find the sum of the solutions of \\(4^x-5\\cdot2^x+4=0\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(4^x-5\\cdot2^x+4=0\\).",
+   "options": [],
+   "answer": "2",
+   "explain_en": "Put \\(t=2^x\\gt0\\): \\(t=1\\), \\(t=4\\Rightarrow x=0,\\ x=2\\); the sum is 2.",
+   "explain_vi": "Đặt \\(t=2^x\\gt0\\): \\(t=1\\), \\(t=4\\Rightarrow x=0,\\ x=2\\); tổng bằng 2.",
+   "images": [],
+   "id": "5c0ce0795c52",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
    "section": "D",
    "type": "mcq",
    "form": "Money is saved at #%/year compound interest. After at least how many full years is it at least # times the deposit?",
@@ -1258,6 +1276,24 @@
   },
   {
    "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
+   "en": "Find the sum of the solutions of \\(9^x-4\\cdot3^x+3=0\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(9^x-4\\cdot3^x+3=0\\).",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Put \\(t=3^x\\gt0\\): \\(t=1\\), \\(t=3\\Rightarrow x=0,\\ x=1\\); the sum is 1.",
+   "explain_vi": "Đặt \\(t=3^x\\gt0\\): \\(t=1\\), \\(t=3\\Rightarrow x=0,\\ x=1\\); tổng bằng 1.",
+   "images": [],
+   "id": "50f70f4b6009",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
    "section": "D",
    "type": "mcq",
    "form": "Money is saved at #%/year compound interest. After at least how many full years is it at least # times the deposit?",
@@ -1484,6 +1520,24 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the sum of the solutions of \\(#^x-#\\cdot#^x+#=#\\).",
+   "en": "Find the sum of the solutions of \\(9^x-12\\cdot3^x+27=0\\).",
+   "vi": "Tính tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of an equation\">nghiệm của phương trình</b> \\(9^x-12\\cdot3^x+27=0\\).",
+   "options": [],
+   "answer": "3",
+   "explain_en": "Put \\(t=3^x\\gt0\\): \\(t=3\\), \\(t=9\\Rightarrow x=1,\\ x=2\\); the sum is 3.",
+   "explain_vi": "Đặt \\(t=3^x\\gt0\\): \\(t=3\\), \\(t=9\\Rightarrow x=1,\\ x=2\\); tổng bằng 3.",
+   "images": [],
+   "id": "b7434a5b86da",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {

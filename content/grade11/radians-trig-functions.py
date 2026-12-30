@@ -86,7 +86,7 @@ theory += BOX('mint', ('Definition', 'Định nghĩa'),
   T(r'Rotate a ray \(Ou\) about \(O\) until it reaches the ray \(Ov\). The rotation has a <b>direction</b>: anticlockwise is positive, clockwise is negative. The result is an <b>general angle</b> with initial side \(Ou\) and terminal side \(Ov\), written \((Ou,Ov)\).',
     r'Quay tia \(Ou\) quanh \(O\) đến khi trùng tia \(Ov\). Phép quay có <b>chiều</b>: ngược chiều kim đồng hồ là chiều dương, cùng chiều kim đồng hồ là chiều âm. Kết quả là một <b>[[góc lượng giác]]</b> có [[tia đầu]] \(Ou\), [[tia cuối]] \(Ov\), kí hiệu \((Ou,Ov)\).'),
   T(r'If one measure of \((Ou,Ov)\) is \(\alpha\), every measure has the form', r'Nếu một số đo của \((Ou,Ov)\) là \(\alpha\) thì mọi số đo của nó có dạng'),
-  M(r'\alpha+k\cdot 360^\circ\quad\text{or}\quad \alpha+k\cdot 2\pi\ \ (k\in\mathbb{Z}).'))
+  M(r'\alpha+k\cdot 360^\circ\,;\qquad \alpha+k\cdot 2\pi\qquad (k\in\mathbb{Z}).'))
 theory += BOX('yellow', ('Watch out!', 'Lưu ý'),
   T(r'Different angles such as \(\dfrac{\pi}{3}\) and \(\dfrac{7\pi}{3}\) have the same terminal side, but they are different general angles. Two angles have the same terminal side exactly when they differ by a multiple of \(2\pi\).',
     r'Các góc như \(\dfrac{\pi}{3}\) và \(\dfrac{7\pi}{3}\) có cùng tia cuối nhưng là những góc lượng giác khác nhau. Hai góc có cùng tia cuối khi và chỉ khi hiệu của chúng là bội của \(2\pi\).'))
@@ -149,12 +149,12 @@ examples += EXAMPLE(2, ('Basic', 'Cơ bản'), ('General angles', 'Góc lượng
   (r'Add a multiple of \(2\pi\) until the result lies in \([0;2\pi)\).', r'Cộng thêm bội của \(2\pi\) cho đến khi kết quả thuộc \([0;2\pi)\).'),
   [T(r'\(-\dfrac{11\pi}{6}+2\pi=\dfrac{\pi}{6}\in[0;2\pi)\).', r'\(-\dfrac{11\pi}{6}+2\pi=\dfrac{\pi}{6}\in[0;2\pi)\).'),
    T(r'All measures: \(\dfrac{\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).', r'Mọi số đo: \(\dfrac{\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).')],
-  r'\(\dfrac{\pi}{6}\); all measures \(\dfrac{\pi}{6}+k2\pi\).')
+  T(r'\(\dfrac{\pi}{6}\); all measures \(\dfrac{\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).', r'\(\dfrac{\pi}{6}\); mọi số đo có dạng \(\dfrac{\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).'))
 examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Arc length', 'Độ dài cung'),
   T(r'A circle has radius \(6\) cm. Find the length of the arc subtended by a central angle of \(120^\circ\).', r'Một đường tròn có bán kính \(6\) cm. Tính độ dài cung chắn bởi góc ở tâm \(120^\circ\).'),
   (r'First change the angle to radians, then use \(\ell=R\alpha\).', r'Đổi góc sang radian trước, rồi dùng \(\ell=R\alpha\).'),
   [T(r'\(120^\circ=\dfrac{2\pi}{3}\) rad.', r'\(120^\circ=\dfrac{2\pi}{3}\) rad.'), T(r'\(\ell=6\cdot\dfrac{2\pi}{3}=4\pi\approx 12.57\) cm.', r'\(\ell=6\cdot\dfrac{2\pi}{3}=4\pi\approx 12{,}57\) cm.')],
-  r'\(\ell=4\pi\approx 12.57\) cm.')
+  T(r'\(\ell=4\pi\approx 12.57\) cm.', r'\(\ell=4\pi\approx 12{,}57\) cm.'))
 examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Related angles', 'Góc liên quan đặc biệt'),
   T(r'Find \(\cos\dfrac{5\pi}{6}\), \(\sin\dfrac{7\pi}{6}\) and \(\tan\left(-\dfrac{\pi}{3}\right)\).', r'Tính \(\cos\dfrac{5\pi}{6}\), \(\sin\dfrac{7\pi}{6}\) và \(\tan\left(-\dfrac{\pi}{3}\right)\).'),
   (r'Write each angle as \(\pi-\alpha\), \(\pi+\alpha\) or \(-\alpha\) with a special angle \(\alpha\).', r'Viết mỗi góc dưới dạng \(\pi-\alpha\), \(\pi+\alpha\) hoặc \(-\alpha\) với \(\alpha\) là góc đặc biệt.'),

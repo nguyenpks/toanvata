@@ -71,7 +71,7 @@ def lvl(P):
     t5 = tf(5, '\\(f(x)=%s\\) for \\(x\\lt%d\\), \\(f(x)=%s\\) for \\(x\\ge%d\\). \\(\\lim\\limits_{x\\to%d}f(x)\\) exists.' % (poly([m, p_], 'x'), x0, poly([q, c], 'x'), x0, x0), 'Cho \\(f(x)=%s\\) khi \\(x\\lt%d\\), \\(f(x)=%s\\) khi \\(x\\ge%d\\). Tồn tại \\(\\lim\\limits_{x\\to%d}f(x)\\).' % (poly([m, p_], 'x'), x0, poly([q, c], 'x'), x0, x0), L_ == R_,
             'Left limit \\(%d\\), right limit \\(%d\\).' % (L_, R_), 'Giới hạn trái \\(%d\\), giới hạn phải \\(%d\\).' % (L_, R_))
     a6 = P['cube']
-    s6 = sh(6, 'Find \\(%s\\dfrac{x^3%+d}{x%+d}\\).' % (LX(a6), -a6 ** 3, -a6), 'Tính \\(%s\\dfrac{x^3%+d}{x%+d}\\).' % (LX(a6), -a6 ** 3, -a6), 3 * a6 * a6, '\\(x^2%+dx%+d\\to3\\cdot%d=%d\\).' % (a6, a6 * a6, a6 * a6, 3 * a6 * a6), '\\(x^2%+dx%+d\\to3\\cdot%d=%d\\).' % (a6, a6 * a6, a6 * a6, 3 * a6 * a6))
+    s6 = sh(6, 'Find \\(%s\\dfrac{x^3%+d}{x%+d}\\).' % (LX(a6), -a6 ** 3, -a6), 'Tính \\(%s\\dfrac{x^3%+d}{x%+d}\\).' % (LX(a6), -a6 ** 3, -a6), 3 * a6 * a6, '\\(x^2%sx%+d\\to3\\cdot%d=%d\\).' % ({1: '+', -1: '-'}.get(a6, '%+d' % a6), a6 * a6, a6 * a6, 3 * a6 * a6), '\\(x^2%sx%+d\\to3\\cdot%d=%d\\).' % ({1: '+', -1: '-'}.get(a6, '%+d' % a6), a6 * a6, a6 * a6, 3 * a6 * a6))
     V0, conc, rate = P['tank']
     s7 = sh(7, 'A tank has \\(%d\\) l of pure water. Salt water of \\(%d\\) g/l is added at \\(%d\\) l/min, so \\(C(t)=\\dfrac{%d\\cdot%d t}{%d+%dt}\\) (g/l). Find \\(\\lim\\limits_{t\\to+\\infty}C(t)\\).' % (V0, conc, rate, conc, rate, V0, rate),
             'Bể chứa \\(%d\\) l nước tinh khiết. Bơm vào nước muối \\(%d\\) g/l với tốc độ \\(%d\\) l/phút, nồng độ \\(C(t)=\\dfrac{%d\\cdot%d t}{%d+%dt}\\) (g/l). Tính \\(\\lim\\limits_{t\\to+\\infty}C(t)\\).' % (V0, conc, rate, conc, rate, V0, rate), conc,

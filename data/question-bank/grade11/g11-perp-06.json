@@ -96,15 +96,15 @@
    "level": 1,
    "section": "B",
    "type": "tf",
-   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
-   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
-   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "form": "The prism \\(ABC.A'B'C'\\) has volume #. Then the pyramid \\(A'.ABC\\) has volume #.",
+   "en": "The prism \\(ABC.A'B'C'\\) has volume 24. Then the pyramid \\(A'.ABC\\) has volume 8.",
+   "vi": "Khối lăng trụ \\(ABC.A'B'C'\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 24. Khi đó khối chóp \\(A'.ABC\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 8.",
    "options": [],
    "answer": "true",
-   "explain_en": "Ratio \\(=\\dfrac{1}{2}\\cdot\\dfrac{1}{3}\\cdot1=\\dfrac{1}{6}\\).",
-   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{1}{2}\\cdot\\dfrac{1}{3}\\cdot1=\\dfrac{1}{6}\\).",
+   "explain_en": "Same base and same height: \\(V=\\dfrac13\\cdot24=8\\).",
+   "explain_vi": "Hai khối có cùng đáy và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"same direction\">cùng chiều</b> cao: \\(V=\\dfrac13\\cdot24=8\\).",
    "images": [],
-   "id": "68b7f22d529d",
+   "id": "f9331e572c15",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -288,20 +288,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "form": "The pyramid \\(S.ABCD\\) has a square base of side #, \\(SA\\perp(ABCD)\\) and the angle between \\(SD\\) and the base is \\(#^\\circ\\). Its volume is…",
+   "en": "The pyramid \\(S.ABCD\\) has a square base of side 6, \\(SA\\perp(ABCD)\\) and the angle between \\(SD\\) and the base is \\(30^\\circ\\). Its volume is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">Hình chóp</b> \\(S.ABCD\\) có đáy là hình vuông cạnh 6, \\(SA\\perp(ABCD)\\), góc giữa \\(SD\\) và mặt đáy bằng \\(30^\\circ\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume of a pyramid\">Thể tích khối chóp</b> là…",
    "options": [
-    "\\(\\dfrac{1}{36}\\)",
-    "\\(\\dfrac{5}{6}\\)",
-    "\\(\\dfrac{1}{6}\\)",
-    "\\(\\dfrac{11}{12}\\)"
+    "\\(48\\sqrt3\\)",
+    "\\(72\\sqrt3\\)",
+    "\\(12\\sqrt3\\)",
+    "\\(24\\sqrt3\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. \\(SA=AD\\tan30^\\circ\\), so \\(V=\\dfrac13\\cdot36\\cdot SA=24\\sqrt3\\).",
+   "explain_vi": "Đáp án d. \\(SA=AD\\cdot\\tan30^\\circ\\) nên \\(V=\\dfrac13\\cdot36\\cdot SA=24\\sqrt3\\).",
    "images": [],
-   "id": "e021c03d7932",
+   "id": "7aa7ae87ebaa",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -421,15 +421,15 @@
    "level": 2,
    "section": "B",
    "type": "tf",
-   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
-   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{2}{3}\\,SA\\), \\(SN=\\dfrac{1}{2}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
-   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{2}{3}\\,SA\\), \\(SN=\\dfrac{1}{2}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "form": "The prism \\(ABC.A'B'C'\\) has volume #. Then the pyramid \\(A'.ABC\\) has volume #.",
+   "en": "The prism \\(ABC.A'B'C'\\) has volume 30. Then the pyramid \\(A'.ABC\\) has volume 15.",
+   "vi": "Khối lăng trụ \\(ABC.A'B'C'\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 30. Khi đó khối chóp \\(A'.ABC\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 15.",
    "options": [],
    "answer": "false",
-   "explain_en": "Ratio \\(=\\dfrac{2}{3}\\cdot\\dfrac{1}{2}\\cdot1=\\dfrac{1}{3}\\).",
-   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{2}{3}\\cdot\\dfrac{1}{2}\\cdot1=\\dfrac{1}{3}\\).",
+   "explain_en": "Same base and same height: \\(V=\\dfrac13\\cdot30=10\\).",
+   "explain_vi": "Hai khối có cùng đáy và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"same direction\">cùng chiều</b> cao: \\(V=\\dfrac13\\cdot30=10\\).",
    "images": [],
-   "id": "6947087256a0",
+   "id": "89062e7bf65c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -591,19 +591,19 @@
    "section": "D",
    "type": "mcq",
    "form": "A water tank is a box # dm long, # dm wide and # dm high. How many liters does it hold when full?",
-   "en": "A water tank is a box 11 dm long, 7 dm wide and 6 dm high. How many liters does it hold when full?",
-   "vi": "Một bể nước <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelepiped\">hình hộp</b> chữ nhật dài 11 dm, rộng 7 dm, cao 6 dm. Khi đầy, bể chứa bao nhiêu lít nước?",
+   "en": "A water tank is a box 11 dm long, 5 dm wide and 10 dm high. How many liters does it hold when full?",
+   "vi": "Một bể nước <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelepiped\">hình hộp</b> chữ nhật dài 11 dm, rộng 5 dm, cao 10 dm. Khi đầy, bể chứa bao nhiêu lít nước?",
    "options": [
-    "\\(4620\\)",
-    "\\(370\\)",
-    "\\(462\\)",
-    "\\(\\dfrac{231}{5}\\)"
+    "\\(430\\)",
+    "\\(55\\)",
+    "\\(550\\)",
+    "\\(5500\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(V=11\\cdot7\\cdot6=462\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) liter.",
-   "explain_vi": "Đáp án c. \\(V=11\\cdot7\\cdot6=462\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) lít.",
+   "explain_en": "Answer: c. \\(V=11\\cdot5\\cdot10=550\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) liter.",
+   "explain_vi": "Đáp án c. \\(V=11\\cdot5\\cdot10=550\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) lít.",
    "images": [],
-   "id": "9026efa81e51",
+   "id": "ad4b7865499a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -613,20 +613,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{4}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{4}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "form": "The pyramid \\(S.ABCD\\) has a square base of side #, \\(SA\\perp(ABCD)\\) and the angle between \\(SD\\) and the base is \\(#^\\circ\\). Its volume is…",
+   "en": "The pyramid \\(S.ABCD\\) has a square base of side 2, \\(SA\\perp(ABCD)\\) and the angle between \\(SD\\) and the base is \\(45^\\circ\\). Its volume is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">Hình chóp</b> \\(S.ABCD\\) có đáy là hình vuông cạnh 2, \\(SA\\perp(ABCD)\\), góc giữa \\(SD\\) và mặt đáy bằng \\(45^\\circ\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume of a pyramid\">Thể tích khối chóp</b> là…",
    "options": [
-    "\\(\\dfrac{3}{4}\\)",
-    "\\(\\dfrac{7}{8}\\)",
-    "\\(\\dfrac{1}{8}\\)",
-    "\\(\\dfrac{1}{64}\\)"
+    "\\(8\\)",
+    "\\(\\dfrac{4}{3}\\)",
+    "\\(\\dfrac{16}{3}\\)",
+    "\\(\\dfrac{8}{3}\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{8}\\).",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{8}\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. \\(SA=AD\\tan45^\\circ\\), so \\(V=\\dfrac13\\cdot4\\cdot SA=\\dfrac{8}{3}\\).",
+   "explain_vi": "Đáp án d. \\(SA=AD\\cdot\\tan45^\\circ\\) nên \\(V=\\dfrac13\\cdot4\\cdot SA=\\dfrac{8}{3}\\).",
    "images": [],
-   "id": "381309093208",
+   "id": "25bb8e62a590",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -746,15 +746,15 @@
    "level": 3,
    "section": "B",
    "type": "tf",
-   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
-   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{3}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{2}\\,V_{S.ABC}\\).",
-   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{3}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{2}\\,V_{S.ABC}\\).",
+   "form": "The prism \\(ABC.A'B'C'\\) has volume #. Then the pyramid \\(A'.ABC\\) has volume #.",
+   "en": "The prism \\(ABC.A'B'C'\\) has volume 45. Then the pyramid \\(A'.ABC\\) has volume 15.",
+   "vi": "Khối lăng trụ \\(ABC.A'B'C'\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 45. Khi đó khối chóp \\(A'.ABC\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> bằng 15.",
    "options": [],
    "answer": "true",
-   "explain_en": "Ratio \\(=\\dfrac{3}{4}\\cdot\\dfrac{2}{3}\\cdot1=\\dfrac{1}{2}\\).",
-   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{3}{4}\\cdot\\dfrac{2}{3}\\cdot1=\\dfrac{1}{2}\\).",
+   "explain_en": "Same base and same height: \\(V=\\dfrac13\\cdot45=15\\).",
+   "explain_vi": "Hai khối có cùng đáy và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"same direction\">cùng chiều</b> cao: \\(V=\\dfrac13\\cdot45=15\\).",
    "images": [],
-   "id": "54dfe036b818",
+   "id": "54e2c898cedc",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -938,20 +938,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
-   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "form": "The pyramid \\(S.ABCD\\) has a square base of side #, \\(SA\\perp(ABCD)\\) and the angle between \\(SB\\) and the base is \\(#^\\circ\\). Its volume is…",
+   "en": "The pyramid \\(S.ABCD\\) has a square base of side 2, \\(SA\\perp(ABCD)\\) and the angle between \\(SB\\) and the base is \\(60^\\circ\\). Its volume is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">Hình chóp</b> \\(S.ABCD\\) có đáy là hình vuông cạnh 2, \\(SA\\perp(ABCD)\\), góc giữa \\(SB\\) và mặt đáy bằng \\(60^\\circ\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume of a pyramid\">Thể tích khối chóp</b> là…",
    "options": [
-    "\\(\\dfrac{5}{6}\\)",
-    "\\(\\dfrac{1}{6}\\)",
-    "\\(\\dfrac{1}{2}\\)",
-    "\\(\\dfrac{1}{36}\\)"
+    "\\(8\\sqrt3\\)",
+    "\\(\\dfrac{8\\sqrt3}{3}\\)",
+    "\\(\\dfrac{16\\sqrt3}{3}\\)",
+    "\\(\\dfrac{4\\sqrt3}{3}\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "explain_en": "Answer: b. \\(SA=AB\\tan60^\\circ\\), so \\(V=\\dfrac13\\cdot4\\cdot SA=\\dfrac{8\\sqrt3}{3}\\).",
+   "explain_vi": "Đáp án b. \\(SA=AB\\cdot\\tan60^\\circ\\) nên \\(V=\\dfrac13\\cdot4\\cdot SA=\\dfrac{8\\sqrt3}{3}\\).",
    "images": [],
-   "id": "3bbb6eb9545a",
+   "id": "0e438e664719",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -976,6 +976,24 @@
    "images": [],
    "id": "c76b2993aaff",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
+   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Ratio \\(=\\dfrac{1}{2}\\cdot\\dfrac{1}{3}\\cdot1=\\dfrac{1}{6}\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{1}{2}\\cdot\\dfrac{1}{3}\\cdot1=\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "68b7f22d529d",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]
@@ -1022,6 +1040,47 @@
    ]
   },
   {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "options": [
+    "\\(\\dfrac{1}{36}\\)",
+    "\\(\\dfrac{5}{6}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{11}{12}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "e021c03d7932",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
+   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{2}{3}\\,SA\\), \\(SN=\\dfrac{1}{2}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{2}{3}\\,SA\\), \\(SN=\\dfrac{1}{2}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{6}\\,V_{S.ABC}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "Ratio \\(=\\dfrac{2}{3}\\cdot\\dfrac{1}{2}\\cdot1=\\dfrac{1}{3}\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{2}{3}\\cdot\\dfrac{1}{2}\\cdot1=\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "6947087256a0",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 2,
    "section": "C",
    "type": "short",
@@ -1037,6 +1096,29 @@
    "status": "đã thay ra",
    "sources": [
     "bản trước sửa lỗi trình bày 23/11/2026"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "A water tank is a box # dm long, # dm wide and # dm high. How many liters does it hold when full?",
+   "en": "A water tank is a box 11 dm long, 7 dm wide and 6 dm high. How many liters does it hold when full?",
+   "vi": "Một bể nước <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelepiped\">hình hộp</b> chữ nhật dài 11 dm, rộng 7 dm, cao 6 dm. Khi đầy, bể chứa bao nhiêu lít nước?",
+   "options": [
+    "\\(4620\\)",
+    "\\(370\\)",
+    "\\(462\\)",
+    "\\(\\dfrac{231}{5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(V=11\\cdot7\\cdot6=462\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) liter.",
+   "explain_vi": "Đáp án c. \\(V=11\\cdot7\\cdot6=462\\text{ dm}^3\\); \\(1\\text{ dm}^3=1\\) lít.",
+   "images": [],
+   "id": "9026efa81e51",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1060,6 +1142,47 @@
    "status": "đã thay ra",
    "sources": [
     "bản trước sửa lỗi trình bày 23/11/2026"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{4}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{4}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "options": [
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{7}{8}\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(\\dfrac{1}{64}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{8}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{8}\\).",
+   "images": [],
+   "id": "381309093208",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{#}{#}\\,V_{S.ABC}\\).",
+   "en": "In \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{3}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Then \\(V_{S.MNC}=\\dfrac{1}{2}\\,V_{S.ABC}\\).",
+   "vi": "Trong khối chóp \\(S.ABC\\), \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{3}{4}\\,SA\\), \\(SN=\\dfrac{2}{3}\\,SB\\). Khi đó \\(V_{S.MNC}=\\dfrac{1}{2}\\,V_{S.ABC}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Ratio \\(=\\dfrac{3}{4}\\cdot\\dfrac{2}{3}\\cdot1=\\dfrac{1}{2}\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(=\\dfrac{3}{4}\\cdot\\dfrac{2}{3}\\cdot1=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "54dfe036b818",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1101,6 +1224,29 @@
    "status": "đã thay ra",
    "sources": [
     "bản trước sửa lỗi trình bày 23/11/2026"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{#}{#}\\,SA\\), \\(SN=\\dfrac{#}{#}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "en": "Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…",
+   "vi": "Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=\\dfrac{1}{2}\\,SA\\), \\(SN=\\dfrac{1}{3}\\,SB\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…",
+   "options": [
+    "\\(\\dfrac{5}{6}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{36}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">Tỉ số</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "3bbb6eb9545a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   }
  ]

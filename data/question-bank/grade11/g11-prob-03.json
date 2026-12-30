@@ -9,9 +9,9 @@
    "level": 1,
    "section": "A",
    "type": "mcq",
-   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
-   "en": "A device has 3 independent parts in series with reliabilities 0.9, 0.9, 0.8. P(device works) =…",
-   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9, 0{,}9, 0{,}8. Xác suất thiết bị hoạt động là…",
+   "form": "A device has # parts that work independently with probabilities #, #, #. It works only if all three parts work. P(device works) =…",
+   "en": "A device has 3 parts that work independently with probabilities 0.9, 0.9, 0.8. It works only if all three parts work. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}9; 0{,}9; 0{,}8. Thiết bị chỉ chạy khi cả ba bộ phận đều hoạt động. Xác suất thiết bị chạy là…",
    "options": [
     "<span class=\"txi\"><span class=\"en\">\\(0.998\\)</span><span class=\"vi\">\\(0{,}998\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">\\(0.648\\)</span><span class=\"vi\">\\(0{,}648\\)</span></span>",
@@ -19,10 +19,10 @@
     "<span class=\"txi\"><span class=\"en\">\\(0.81\\)</span><span class=\"vi\">\\(0{,}81\\)</span></span>"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. In series: multiply, \\(0.9\\cdot0.9\\cdot0.8=0.648\\).",
-   "explain_vi": "Đáp án b. Nối tiếp: nhân, \\(0{,}9\\cdot0{,}9\\cdot0{,}8=0{,}648\\).",
+   "explain_en": "Answer: b. All three work: multiply, \\(0.9\\cdot0.9\\cdot0.8=0.648\\).",
+   "explain_vi": "Đáp án b. Cả ba cùng hoạt động nên nhân ba xác suất: \\(0{,}9\\cdot0{,}9\\cdot0{,}8=0{,}648\\).",
    "images": [],
-   "id": "2b18a2dc76b4",
+   "id": "05cad8d149de",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -78,15 +78,15 @@
    "level": 1,
    "section": "B",
    "type": "tf",
-   "form": "A parallel system is less reliable than each of its parts.",
-   "en": "A parallel system is less reliable than each of its parts.",
-   "vi": "Hệ mắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> nhỏ hơn từng bộ phận.",
+   "form": "If \\(A\\), \\(B\\) are independent, \\(P(A)=#\\), \\(P(B)=#\\), then P(at least one happens) \\(=#\\cdot#\\).",
+   "en": "If \\(A\\), \\(B\\) are independent, \\(P(A)=0.8\\), \\(P(B)=0.7\\), then P(at least one happens) \\(=0.8\\cdot0.7\\).",
+   "vi": "Nếu \\(A\\), \\(B\\) độc lập, \\(P(A)=0{,}8\\), \\(P(B)=0{,}7\\) thì xác suất có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> biến cố xảy ra bằng \\(0{,}8\\cdot0{,}7\\).",
    "options": [],
    "answer": "false",
-   "explain_en": "Series multiplies, parallel uses the complement.",
-   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
+   "explain_en": "\"Both\": multiply; \"at least one\": use the complement.",
+   "explain_vi": "\"Cả hai\": nhân; \"<b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b>\": dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
    "images": [],
-   "id": "a732c9680993",
+   "id": "b5770878295c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -114,24 +114,6 @@
    "level": 1,
    "section": "C",
    "type": "short",
-   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
-   "en": "Two backup generators work independently with reliabilities 0.8 and 0.7. The reliability of the pair (at least one works), in percent, is…",
-   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}8 và 0{,}7. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
-   "options": [],
-   "answer": "94",
-   "explain_en": "\\(1-(1-u)(1-v)=1-0.2\\cdot0.3=0.94\\), i.e. 94%.",
-   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}2\\cdot0{,}3=0{,}94\\), tức là 94%.",
-   "images": [],
-   "id": "2b2fe277479f",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 1,
-   "section": "C",
-   "type": "short",
    "form": "Two dice are rolled. P(both show a number at most #) \\(=\\dfrac{a}{#}\\). Find \\(a\\).",
    "en": "Two dice are rolled. P(both show a number at most 4) \\(=\\dfrac{a}{36}\\). Find \\(a\\).",
    "vi": "Gieo hai con xúc xắc. Xác suất cả hai con đều ra số chấm không lớn hơn 4 bằng \\(\\dfrac{a}{36}\\). Tìm \\(a\\).",
@@ -141,6 +123,24 @@
    "explain_vi": "\\(\\dfrac{4}{6}\\cdot\\dfrac{4}{6}=\\dfrac{16}{36}\\).",
    "images": [],
    "id": "e47bbf62628c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Two generators work independently with probabilities # and #. P(at least one works), in percent, is…",
+   "en": "Two generators work independently with probabilities 0.8 and 0.7. P(at least one works), in percent, is…",
+   "vi": "Hai máy phát điện hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}8 và 0{,}7. Xác suất có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy hoạt động bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "94",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.2\\cdot0.3=0.94\\), i.e. 94%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}2\\cdot0{,}3=0{,}94\\), tức là 94%.",
+   "images": [],
+   "id": "c54a160c4406",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -334,9 +334,9 @@
    "level": 2,
    "section": "A",
    "type": "mcq",
-   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
-   "en": "A device has 3 independent parts in series with reliabilities 0.9, 0.8, 0.5. P(device works) =…",
-   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9, 0{,}8, 0{,}5. Xác suất thiết bị hoạt động là…",
+   "form": "A device has # parts that work independently with probabilities #, #, #. It works only if all three parts work. P(device works) =…",
+   "en": "A device has 3 parts that work independently with probabilities 0.9, 0.8, 0.5. It works only if all three parts work. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}9; 0{,}8; 0{,}5. Thiết bị chỉ chạy khi cả ba bộ phận đều hoạt động. Xác suất thiết bị chạy là…",
    "options": [
     "<span class=\"txi\"><span class=\"en\">\\(0.36\\)</span><span class=\"vi\">\\(0{,}36\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">\\(0.99\\)</span><span class=\"vi\">\\(0{,}99\\)</span></span>",
@@ -344,10 +344,10 @@
     "<span class=\"txi\"><span class=\"en\">\\(0.72\\)</span><span class=\"vi\">\\(0{,}72\\)</span></span>"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. In series: multiply, \\(0.9\\cdot0.8\\cdot0.5=0.36\\).",
-   "explain_vi": "Đáp án a. Nối tiếp: nhân, \\(0{,}9\\cdot0{,}8\\cdot0{,}5=0{,}36\\).",
+   "explain_en": "Answer: a. All three work: multiply, \\(0.9\\cdot0.8\\cdot0.5=0.36\\).",
+   "explain_vi": "Đáp án a. Cả ba cùng hoạt động nên nhân ba xác suất: \\(0{,}9\\cdot0{,}8\\cdot0{,}5=0{,}36\\).",
    "images": [],
-   "id": "d65a650bffe4",
+   "id": "ebd9eb43900d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -403,24 +403,6 @@
    "level": 2,
    "section": "B",
    "type": "tf",
-   "form": "A series system is at most as reliable as its weakest part.",
-   "en": "A series system is at most as reliable as its weakest part.",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ nối tiếp không vượt quá <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> của bộ phận kém nhất.",
-   "options": [],
-   "answer": "true",
-   "explain_en": "Series multiplies, parallel uses the complement.",
-   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
-   "images": [],
-   "id": "9a6278543b4b",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "B",
-   "type": "tf",
    "form": "Drawing two balls one after another without replacement from one box gives independent events.",
    "en": "Drawing two balls one after another without replacement from one box gives independent events.",
    "vi": "Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"without replacement\">không hoàn lại</b> hai viên bi từ cùng một hộp thì các biến cố \"lần 1 đỏ\", \"lần 2 đỏ\" độc lập.",
@@ -437,17 +419,17 @@
   },
   {
    "level": 2,
-   "section": "C",
-   "type": "short",
-   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
-   "en": "Two backup generators work independently with reliabilities 0.9 and 0.6. The reliability of the pair (at least one works), in percent, is…",
-   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9 và 0{,}6. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
+   "section": "B",
+   "type": "tf",
+   "form": "If \\(A\\), \\(B\\) are independent, then \\(P(AB)\\le P(A)\\).",
+   "en": "If \\(A\\), \\(B\\) are independent, then \\(P(AB)\\le P(A)\\).",
+   "vi": "Nếu \\(A\\), \\(B\\) độc lập thì \\(P(AB)\\le P(A)\\).",
    "options": [],
-   "answer": "96",
-   "explain_en": "\\(1-(1-u)(1-v)=1-0.1\\cdot0.4=0.96\\), i.e. 96%.",
-   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}1\\cdot0{,}4=0{,}96\\), tức là 96%.",
+   "answer": "true",
+   "explain_en": "\"Both\": multiply; \"at least one\": use the complement.",
+   "explain_vi": "\"Cả hai\": nhân; \"<b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b>\": dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
    "images": [],
-   "id": "d6f688ff8c3e",
+   "id": "37971f048146",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -466,6 +448,24 @@
    "explain_vi": "\\(\\dfrac{5}{6}\\cdot\\dfrac{5}{6}=\\dfrac{25}{36}\\).",
    "images": [],
    "id": "0f3cf13c57e8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Two generators work independently with probabilities # and #. P(at least one works), in percent, is…",
+   "en": "Two generators work independently with probabilities 0.9 and 0.6. P(at least one works), in percent, is…",
+   "vi": "Hai máy phát điện hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}9 và 0{,}6. Xác suất có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy hoạt động bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "96",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.1\\cdot0.4=0.96\\), i.e. 96%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}1\\cdot0{,}4=0{,}96\\), tức là 96%.",
+   "images": [],
+   "id": "3b485a54ae38",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -659,9 +659,9 @@
    "level": 3,
    "section": "A",
    "type": "mcq",
-   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
-   "en": "A device has 3 independent parts in series with reliabilities 0.8, 0.7, 0.5. P(device works) =…",
-   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}8, 0{,}7, 0{,}5. Xác suất thiết bị hoạt động là…",
+   "form": "A device has # parts that work independently with probabilities #, #, #. It works only if all three parts work. P(device works) =…",
+   "en": "A device has 3 parts that work independently with probabilities 0.8, 0.7, 0.5. It works only if all three parts work. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}8; 0{,}7; 0{,}5. Thiết bị chỉ chạy khi cả ba bộ phận đều hoạt động. Xác suất thiết bị chạy là…",
    "options": [
     "<span class=\"txi\"><span class=\"en\">\\(0.28\\)</span><span class=\"vi\">\\(0{,}28\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">\\(0.97\\)</span><span class=\"vi\">\\(0{,}97\\)</span></span>",
@@ -669,10 +669,10 @@
     "<span class=\"txi\"><span class=\"en\">\\(0.56\\)</span><span class=\"vi\">\\(0{,}56\\)</span></span>"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. In series: multiply, \\(0.8\\cdot0.7\\cdot0.5=0.28\\).",
-   "explain_vi": "Đáp án a. Nối tiếp: nhân, \\(0{,}8\\cdot0{,}7\\cdot0{,}5=0{,}28\\).",
+   "explain_en": "Answer: a. All three work: multiply, \\(0.8\\cdot0.7\\cdot0.5=0.28\\).",
+   "explain_vi": "Đáp án a. Cả ba cùng hoạt động nên nhân ba xác suất: \\(0{,}8\\cdot0{,}7\\cdot0{,}5=0{,}28\\).",
    "images": [],
-   "id": "aed8ea6b45b6",
+   "id": "ef183e894d15",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -728,15 +728,15 @@
    "level": 3,
    "section": "B",
    "type": "tf",
-   "form": "Adding a backup in parallel always increases reliability (if the backup works with positive probability).",
-   "en": "Adding a backup in parallel always increases reliability (if the backup works with positive probability).",
-   "vi": "Mắc thêm một bộ phận dự phòng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> (có xác suất hoạt động dương) luôn làm tăng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b>.",
+   "form": "If \\(A\\), \\(B\\) are independent with \\(P(A)=P(B)=#\\), then P(neither happens) \\(=#\\).",
+   "en": "If \\(A\\), \\(B\\) are independent with \\(P(A)=P(B)=0.5\\), then P(neither happens) \\(=0.25\\).",
+   "vi": "Nếu \\(A\\), \\(B\\) độc lập và \\(P(A)=P(B)=0{,}5\\) thì xác suất không biến cố nào xảy ra bằng \\(0{,}25\\).",
    "options": [],
    "answer": "true",
-   "explain_en": "Series multiplies, parallel uses the complement.",
-   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
+   "explain_en": "\"Both\": multiply; \"at least one\": use the complement.",
+   "explain_vi": "\"Cả hai\": nhân; \"<b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b>\": dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
    "images": [],
-   "id": "15b9d898bacd",
+   "id": "c8a3559ad480",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -764,24 +764,6 @@
    "level": 3,
    "section": "C",
    "type": "short",
-   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
-   "en": "Two backup generators work independently with reliabilities 0.5 and 0.5. The reliability of the pair (at least one works), in percent, is…",
-   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}5 và 0{,}5. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
-   "options": [],
-   "answer": "75",
-   "explain_en": "\\(1-(1-u)(1-v)=1-0.5\\cdot0.5=0.75\\), i.e. 75%.",
-   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}5\\cdot0{,}5=0{,}75\\), tức là 75%.",
-   "images": [],
-   "id": "3909ad09d8b9",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 3,
-   "section": "C",
-   "type": "short",
    "form": "Two dice are rolled. P(both show a number at most #) \\(=\\dfrac{a}{#}\\). Find \\(a\\).",
    "en": "Two dice are rolled. P(both show a number at most 2) \\(=\\dfrac{a}{36}\\). Find \\(a\\).",
    "vi": "Gieo hai con xúc xắc. Xác suất cả hai con đều ra số chấm không lớn hơn 2 bằng \\(\\dfrac{a}{36}\\). Tìm \\(a\\).",
@@ -791,6 +773,24 @@
    "explain_vi": "\\(\\dfrac{2}{6}\\cdot\\dfrac{2}{6}=\\dfrac{4}{36}\\).",
    "images": [],
    "id": "793e72c14dea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Two generators work independently with probabilities # and #. P(at least one works), in percent, is…",
+   "en": "Two generators work independently with probabilities 0.5 and 0.5. P(at least one works), in percent, is…",
+   "vi": "Hai máy phát điện hoạt động độc lập, xác suất hoạt động tốt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là 0{,}5 và 0{,}5. Xác suất có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy hoạt động bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "75",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.5\\cdot0.5=0.75\\), i.e. 75%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}5\\cdot0{,}5=0{,}75\\), tức là 75%.",
+   "images": [],
+   "id": "f9d337aa1fd3",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -976,6 +976,183 @@
    "images": [],
    "id": "8c10bd0f5b17",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
+   "en": "A device has 3 independent parts in series with reliabilities 0.9, 0.9, 0.8. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9, 0{,}9, 0{,}8. Xác suất thiết bị hoạt động là…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.998\\)</span><span class=\"vi\">\\(0{,}998\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.648\\)</span><span class=\"vi\">\\(0{,}648\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.8\\)</span><span class=\"vi\">\\(0{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.81\\)</span><span class=\"vi\">\\(0{,}81\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. In series: multiply, \\(0.9\\cdot0.9\\cdot0.8=0.648\\).",
+   "explain_vi": "Đáp án b. Nối tiếp: nhân, \\(0{,}9\\cdot0{,}9\\cdot0{,}8=0{,}648\\).",
+   "images": [],
+   "id": "2b18a2dc76b4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "A parallel system is less reliable than each of its parts.",
+   "en": "A parallel system is less reliable than each of its parts.",
+   "vi": "Hệ mắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> nhỏ hơn từng bộ phận.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "Series multiplies, parallel uses the complement.",
+   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
+   "images": [],
+   "id": "a732c9680993",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
+   "en": "Two backup generators work independently with reliabilities 0.8 and 0.7. The reliability of the pair (at least one works), in percent, is…",
+   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}8 và 0{,}7. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "94",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.2\\cdot0.3=0.94\\), i.e. 94%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}2\\cdot0{,}3=0{,}94\\), tức là 94%.",
+   "images": [],
+   "id": "2b2fe277479f",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
+   "en": "A device has 3 independent parts in series with reliabilities 0.9, 0.8, 0.5. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9, 0{,}8, 0{,}5. Xác suất thiết bị hoạt động là…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.36\\)</span><span class=\"vi\">\\(0{,}36\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.99\\)</span><span class=\"vi\">\\(0{,}99\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.72\\)</span><span class=\"vi\">\\(0{,}72\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. In series: multiply, \\(0.9\\cdot0.8\\cdot0.5=0.36\\).",
+   "explain_vi": "Đáp án a. Nối tiếp: nhân, \\(0{,}9\\cdot0{,}8\\cdot0{,}5=0{,}36\\).",
+   "images": [],
+   "id": "d65a650bffe4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "A series system is at most as reliable as its weakest part.",
+   "en": "A series system is at most as reliable as its weakest part.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ nối tiếp không vượt quá <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> của bộ phận kém nhất.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Series multiplies, parallel uses the complement.",
+   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
+   "images": [],
+   "id": "9a6278543b4b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
+   "en": "Two backup generators work independently with reliabilities 0.9 and 0.6. The reliability of the pair (at least one works), in percent, is…",
+   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}9 và 0{,}6. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "96",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.1\\cdot0.4=0.96\\), i.e. 96%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}1\\cdot0{,}4=0{,}96\\), tức là 96%.",
+   "images": [],
+   "id": "d6f688ff8c3e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A device has # independent parts in series with reliabilities #, #, #. P(device works) =…",
+   "en": "A device has 3 independent parts in series with reliabilities 0.8, 0.7, 0.5. P(device works) =…",
+   "vi": "Một thiết bị gồm 3 bộ phận mắc nối tiếp, hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}8, 0{,}7, 0{,}5. Xác suất thiết bị hoạt động là…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.28\\)</span><span class=\"vi\">\\(0{,}28\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.97\\)</span><span class=\"vi\">\\(0{,}97\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.56\\)</span><span class=\"vi\">\\(0{,}56\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. In series: multiply, \\(0.8\\cdot0.7\\cdot0.5=0.28\\).",
+   "explain_vi": "Đáp án a. Nối tiếp: nhân, \\(0{,}8\\cdot0{,}7\\cdot0{,}5=0{,}28\\).",
+   "images": [],
+   "id": "aed8ea6b45b6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "Adding a backup in parallel always increases reliability (if the backup works with positive probability).",
+   "en": "Adding a backup in parallel always increases reliability (if the backup works with positive probability).",
+   "vi": "Mắc thêm một bộ phận dự phòng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> (có xác suất hoạt động dương) luôn làm tăng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Series multiplies, parallel uses the complement.",
+   "explain_vi": "Nối tiếp: nhân; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>: dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"complementary event\">biến cố đối</b>.",
+   "images": [],
+   "id": "15b9d898bacd",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Two backup generators work independently with reliabilities # and #. The reliability of the pair (at least one works), in percent, is…",
+   "en": "Two backup generators work independently with reliabilities 0.5 and 0.5. The reliability of the pair (at least one works), in percent, is…",
+   "vi": "Hai máy phát điện dự phòng hoạt động độc lập với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">độ tin cậy</b> 0{,}5 và 0{,}5. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"reliability\">Độ tin cậy</b> của hệ (có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> máy chạy) bằng bao nhiêu phần trăm?",
+   "options": [],
+   "answer": "75",
+   "explain_en": "\\(1-(1-u)(1-v)=1-0.5\\cdot0.5=0.75\\), i.e. 75%.",
+   "explain_vi": "\\(1-(1-u)(1-v)=1-0{,}5\\cdot0{,}5=0{,}75\\), tức là 75%.",
+   "images": [],
+   "id": "3909ad09d8b9",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]

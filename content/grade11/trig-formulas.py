@@ -154,7 +154,7 @@ examples += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('Proving an identity', 'Chứ
   (r'Rewrite the numerator and the denominator with the double-angle identities, then cancel.', r'Viết tử và mẫu bằng công thức nhân đôi, rồi rút gọn.'),
   [T(r'\(\sin 2x=2\sin x\cos x\) and \(1+\cos 2x=2\cos^2 x\).', r'\(\sin 2x=2\sin x\cos x\) và \(1+\cos 2x=2\cos^2 x\).'),
    T(r'So the left side is \(\dfrac{2\sin x\cos x}{2\cos^2 x}=\dfrac{\sin x}{\cos x}=\tan x\), which is the right side.', r'Vậy vế trái bằng \(\dfrac{2\sin x\cos x}{2\cos^2 x}=\dfrac{\sin x}{\cos x}=\tan x\), chính là vế phải.')],
-  r'The identity is proved.')
+  T('The identity is proved.', 'Đẳng thức đã được chứng minh.'))
 examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Sum to product', 'Tổng thành tích'),
   T(r'Simplify \(B=\dfrac{\sin x+\sin 3x}{\cos x+\cos 3x}\) (when it is defined).', r'Rút gọn \(B=\dfrac{\sin x+\sin 3x}{\cos x+\cos 3x}\) (khi biểu thức xác định).'),
   (r'Turn the numerator and the denominator into products; the common factor is \(\cos x\).', r'Biến đổi tử và mẫu thành tích; thừa số chung là \(\cos x\).'),

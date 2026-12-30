@@ -134,12 +134,12 @@ theory += GRAPH({'view': [-7, 7, -3, 3], 'pi': True, 'params': [{'name': 'a', 'm
 theory += '<h3>5.4 %s</h3>' % TI('The functions y = tan x and y = cot x', 'Hàm số y = tan x và y = cot x')
 theory += GRAPH({'view': [-5, 5, -6, 6], 'pi': True, 'functions': [{'f': 'tan(x)', 'label': 'y = tan x'}, {'f': '1/tan(x)', 'label': 'y = cot x'}],
                  'asymptotes': [{'type': 'v', 'x': PI / 2}, {'type': 'v', 'x': -PI / 2}, {'type': 'v', 'x': 3 * PI / 2}, {'type': 'v', 'x': -3 * PI / 2}, {'type': 'v', 'x': 0, 'color': '#c2410c'}, {'type': 'v', 'x': PI, 'color': '#c2410c'}, {'type': 'v', 'x': -PI, 'color': '#c2410c'}]},
-                cap=('tan x is cut at π/2 + kπ; cot x is cut at kπ. The dashed lines are vertical asymptotes. Neither graph is joined across them.', 'tan x bị cắt tại π/2 + kπ; cot x bị cắt tại kπ. Các đường nét đứt là tiệm cận đứng; hai đồ thị không nối qua chúng.'),
-                alt=('Graphs of tangent and cotangent with vertical asymptotes', ''), height=360)
+                cap=('tan x is cut at π/2 + kπ; cot x is cut at kπ. The dashed lines pass through the points where the functions are not defined. Neither graph is joined across them.', 'tan x bị cắt tại π/2 + kπ; cot x bị cắt tại kπ. Các đường nét đứt đi qua những điểm mà hàm số không xác định; hai đồ thị không nối qua chúng.'),
+                alt=('Graphs of tangent and cotangent with dashed vertical lines', ''), height=360)
 theory += TABLE([('Property', 'Tính chất'), (r'\(y=\tan x\)', r'\(y=\tan x\)'), (r'\(y=\cot x\)', r'\(y=\cot x\)')], [
   [TI('domain', 'tập xác định'), r'\(\mathbb{R}\setminus\left\{\dfrac{\pi}{2}+k\pi\right\}\)', r'\(\mathbb{R}\setminus\{k\pi\}\)'],
   [TI('range', 'tập giá trị'), r'\(\mathbb{R}\)', r'\(\mathbb{R}\)'], [TI('period', 'chu kì'), r'\(\pi\)', r'\(\pi\)'], [TI('parity', 'tính chẵn lẻ'), TI('odd', 'lẻ'), TI('odd', 'lẻ')],
-  [TI('monotonic on', 'tính đơn điệu'), TI(r'increasing on \(\left(-\dfrac{\pi}{2}+k\pi;\ \dfrac{\pi}{2}+k\pi\right)\)', r'đồng biến trên \(\left(-\dfrac{\pi}{2}+k\pi;\ \dfrac{\pi}{2}+k\pi\right)\)'),
+  [TI('increasing / decreasing', 'đồng biến / nghịch biến'), TI(r'increasing on \(\left(-\dfrac{\pi}{2}+k\pi;\ \dfrac{\pi}{2}+k\pi\right)\)', r'đồng biến trên \(\left(-\dfrac{\pi}{2}+k\pi;\ \dfrac{\pi}{2}+k\pi\right)\)'),
    TI(r'decreasing on \((k\pi;\ \pi+k\pi)\)', r'nghịch biến trên \((k\pi;\ \pi+k\pi)\)')]])
 theory += BOX('yellow', ('Watch out!', 'Lưu ý'),
   T(r'For \(y=\tan(bx)\) the period is \(\dfrac{\pi}{|b|}\), not \(\dfrac{2\pi}{|b|}\). The function \(\tan x\) is increasing on each interval where it is defined, but it is not increasing on the whole domain.',
@@ -157,7 +157,7 @@ examples += EXAMPLE(2, ('Basic', 'Cơ bản'), ('Even, odd or neither', 'Chẵn,
   [T(r'(a) \(f(-x)=(-x)\sin(-x)=(-x)(-\sin x)=x\sin x=f(x)\): even.', r'(a) \(f(-x)=(-x)\sin(-x)=(-x)(-\sin x)=x\sin x=f(x)\): hàm số chẵn.'),
    T(r'(b) \(f(-x)=-\sin x+\cos x\). At \(x=\dfrac{\pi}{4}\): \(f\left(\dfrac{\pi}{4}\right)=\sqrt2\) but \(f\left(-\dfrac{\pi}{4}\right)=0\), which is neither \(\sqrt2\) nor \(-\sqrt2\). So \(f(-x)\ne f(x)\) and \(f(-x)\ne -f(x)\).',
      r'(b) \(f(-x)=-\sin x+\cos x\). Tại \(x=\dfrac{\pi}{4}\): \(f\left(\dfrac{\pi}{4}\right)=\sqrt2\) còn \(f\left(-\dfrac{\pi}{4}\right)=0\), khác cả \(\sqrt2\) lẫn \(-\sqrt2\). Vậy \(f(-x)\ne f(x)\) và \(f(-x)\ne -f(x)\).')],
-  r'(a) even; (b) neither even nor odd.')
+  T('(a) even; (b) neither even nor odd.', '(a) hàm số chẵn; (b) hàm số không chẵn, không lẻ.'))
 examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Maximum and minimum values', 'Giá trị lớn nhất, nhỏ nhất'),
   T(r'Find the maximum and minimum values of \(y=2-3\cos x\) and say for which \(x\) they occur.', r'Tìm giá trị lớn nhất và nhỏ nhất của \(y=2-3\cos x\) và cho biết đạt tại những \(x\) nào.'),
   (r'Start from \(-1\le\cos x\le 1\) and multiply by \(-3\) (the inequality turns around).', r'Xuất phát từ \(-1\le\cos x\le 1\) rồi nhân với \(-3\) (bất đẳng thức đổi chiều).'),
@@ -165,13 +165,12 @@ examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Maximum and minimum va
    T(r'Maximum \(5\) when \(\cos x=-1\), i.e. \(x=\pi+k2\pi\).', r'Giá trị lớn nhất \(5\) khi \(\cos x=-1\), tức \(x=\pi+k2\pi\).'),
    T(r'Minimum \(-1\) when \(\cos x=1\), i.e. \(x=k2\pi\).', r'Giá trị nhỏ nhất \(-1\) khi \(\cos x=1\), tức \(x=k2\pi\).')],
   r'\(\max y=5\), \(\min y=-1\).')
-examples += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('Period of a sum', 'Chu kì của một tổng'),
-  T(r'Show that \(2\pi\) is the period of \(y=\sin 2x+\cos 3x\).', r'Chứng tỏ \(2\pi\) là chu kì của \(y=\sin 2x+\cos 3x\).'),
-  (r'\(\sin 2x\) has period \(\pi\); \(\cos 3x\) has period \(\dfrac{2\pi}{3}\). A common period must be a multiple of both.', r'\(\sin 2x\) có chu kì \(\pi\); \(\cos 3x\) có chu kì \(\dfrac{2\pi}{3}\). Chu kì chung phải là bội của cả hai.'),
-  [T(r'The common multiples of \(\pi\) and \(\dfrac{2\pi}{3}\) are \(2\pi,4\pi,\dots\); the smallest is \(2\pi\) (\(2\pi=2\cdot\pi=3\cdot\dfrac{2\pi}{3}\)).', r'Các bội chung của \(\pi\) và \(\dfrac{2\pi}{3}\) là \(2\pi,4\pi,\dots\); nhỏ nhất là \(2\pi\) (\(2\pi=2\cdot\pi=3\cdot\dfrac{2\pi}{3}\)).'),
-   T(r'Check: \(\sin(2x+4\pi)=\sin 2x\) and \(\cos(3x+6\pi)=\cos 3x\), so \(f(x+2\pi)=f(x)\).', r'Kiểm tra: \(\sin(2x+4\pi)=\sin 2x\) và \(\cos(3x+6\pi)=\cos 3x\) nên \(f(x+2\pi)=f(x)\).'),
-   T(r'A smaller candidate fails: for \(T=\pi\), \(\cos(3x+3\pi)=-\cos 3x\), so \(f(x+\pi)\ne f(x)\).', r'Ứng viên nhỏ hơn không đúng: với \(T=\pi\), \(\cos(3x+3\pi)=-\cos 3x\) nên \(f(x+\pi)\ne f(x)\).')],
-  r'The period is \(2\pi\).')
+examples += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('Showing that a function is periodic', 'Chứng tỏ hàm số tuần hoàn'),
+  T(r'Show that \(y=\sin 2x+\cos 3x\) is a periodic function.', r'Chứng tỏ hàm số \(y=\sin 2x+\cos 3x\) là hàm số tuần hoàn.'),
+  (r'Find a number \(T\ne 0\) with \(x\pm T\in D\) and \(f(x+T)=f(x)\) for every \(x\) in the domain \(D\).', r'Tìm một số \(T\ne 0\) sao cho với mọi \(x\) thuộc tập xác định \(D\) ta có \(x\pm T\in D\) và \(f(x+T)=f(x)\).'),
+  [T(r'The domain is \(D=\mathbb{R}\). Try \(T=2\pi\): \(x\pm 2\pi\in\mathbb{R}\) for every \(x\).', r'Tập xác định \(D=\mathbb{R}\). Chọn \(T=2\pi\): với mọi \(x\in\mathbb{R}\) thì \(x\pm 2\pi\in\mathbb{R}\).'),
+   T(r'\(f(x+2\pi)=\sin(2x+4\pi)+\cos(3x+6\pi)=\sin 2x+\cos 3x=f(x)\).', r'\(f(x+2\pi)=\sin(2x+4\pi)+\cos(3x+6\pi)=\sin 2x+\cos 3x=f(x)\).')],
+  T(r'The function is periodic because \(f(x+2\pi)=f(x)\) for every \(x\).', r'Hàm số tuần hoàn vì \(f(x+2\pi)=f(x)\) với mọi \(x\).'))
 examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Modelling the tide', 'Mô hình hóa thủy triều'),
   T(r'At a harbor the water depth (in meters) \(t\) hours after midnight is \(h(t)=4+1.5\sin\dfrac{\pi t}{6}\). Find the period, the highest and lowest depth, and the times in \([0;12]\) when \(h=4.75\).', r'Ở một bến cảng, độ sâu của nước (mét) sau \(t\) giờ kể từ nửa đêm là \(h(t)=4+1{,}5\sin\dfrac{\pi t}{6}\). Tìm chu kì, độ sâu lớn nhất và nhỏ nhất, và các thời điểm trong \([0;12]\) mà \(h=4{,}75\).') +
   GRAPH({'view': [-0.5, 13, 1, 7], 'functions': [{'f': '4+1.5*sin(pi*x/6)', 'label': 'h(t) = 4 + 1.5 sin(πt/6)'}, {'f': '4.75', 'label': 'h = 4.75', 'color': '#c2410c', 'width': 1.8}], 'mark': {'extrema': [0], 'intersections': [[0, 1]]}, 'xname': 't', 'yname': 'h'},
@@ -181,7 +180,7 @@ examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Modelling the tide', 'Mô h�
    T(r'Highest: \(4+1.5=5.5\) m (at \(t=3\)); lowest: \(4-1.5=2.5\) m (at \(t=9\)).', r'Lớn nhất: \(4+1{,}5=5{,}5\) m (tại \(t=3\)); nhỏ nhất: \(4-1{,}5=2{,}5\) m (tại \(t=9\)).'),
    T(r'\(h=4.75\) means \(\sin\dfrac{\pi t}{6}=0.5\), so \(\dfrac{\pi t}{6}=\dfrac{\pi}{6}\) or \(\dfrac{5\pi}{6}\) (in \([0;2\pi]\)).', r'\(h=4{,}75\) nghĩa là \(\sin\dfrac{\pi t}{6}=0{,}5\), nên \(\dfrac{\pi t}{6}=\dfrac{\pi}{6}\) hoặc \(\dfrac{5\pi}{6}\) (trong \([0;2\pi]\)).'),
    T(r'So \(t=1\) or \(t=5\): the depth is 4.75 m at 1:00 and at 5:00.', r'Vậy \(t=1\) hoặc \(t=5\): độ sâu là 4,75 m lúc 1 giờ và lúc 5 giờ.')],
-  r'Period 12 h; highest 5.5 m, lowest 2.5 m; \(h=4.75\) at \(t=1\) and \(t=5\).')
+  T(r'Period 12 h; highest 5.5 m, lowest 2.5 m; \(h=4.75\) at \(t=1\) and \(t=5\).', r'Chu kì 12 giờ; sâu nhất 5,5 m, nông nhất 2,5 m; \(h=4{,}75\) khi \(t=1\) hoặc \(t=5\).'))
 
 # A1 chu kì; A2 tập xác định / tập giá trị; A3 giá trị lớn nhất; B4 tính chẵn lẻ; B5 tính đơn điệu; C6 giá trị lớn nhất/nhỏ nhất; C7 số nghiệm trên [0; 2π]
 HN = ('Enter a whole number.', 'Nhập một số nguyên.'); HNUM = ('Enter a number.', 'Nhập một số.')
@@ -220,7 +219,7 @@ mistakes = [
  (r'<b>Using formulas.</b> Writing the period of \(y=\sin 2x\) as \(2\pi\cdot 2\). Correct: \(\dfrac{2\pi}{2}=\pi\).', r'<b>Dùng công thức.</b> Viết chu kì của \(y=\sin 2x\) là \(2\pi\cdot 2\). Đúng: \(\dfrac{2\pi}{2}=\pi\).'),
  (r'<b>Extreme values.</b> Forgetting that \(a\) can be negative: for \(y=3-2\sin x\), the maximum comes from \(\sin x=-1\).', r'<b>Giá trị lớn nhất, nhỏ nhất.</b> Quên rằng \(a\) có thể âm: với \(y=3-2\sin x\), giá trị lớn nhất đạt khi \(\sin x=-1\).'),
  (r'<b>Parity.</b> Deciding even or odd without checking that the domain is symmetric, or saying \(\sin x+\cos x\) is even because \(\cos x\) is.', r'<b>Chẵn lẻ.</b> Kết luận chẵn lẻ mà không kiểm tra tập xác định đối xứng, hoặc cho rằng \(\sin x+\cos x\) chẵn vì \(\cos x\) chẵn.'),
- (r'<b>Reading graphs.</b> Joining the branches of \(\tan x\) across its vertical asymptotes, or saying \(\tan x\) is increasing on its whole domain.', r'<b>Đọc đồ thị.</b> Nối các nhánh của \(\tan x\) qua các [[tiệm cận đứng]], hoặc nói \(\tan x\) đồng biến trên cả tập xác định.'),
+ (r'<b>Reading graphs.</b> Joining the branches of \(\tan x\) across the lines \(x=\dfrac{\pi}{2}+k\pi\), or saying \(\tan x\) is increasing on its whole domain.', r'<b>Đọc đồ thị.</b> Nối các nhánh của \(\tan x\) qua các đường thẳng \(x=\dfrac{\pi}{2}+k\pi\), hoặc nói \(\tan x\) đồng biến trên cả tập xác định.'),
 ]
 summary = [
  (r'\(\sin x\) and \(\cos x\): domain \(\mathbb{R}\), range \([-1;1]\), period \(2\pi\); sine is odd, cosine is even.', r'\(\sin x\) và \(\cos x\): tập xác định \(\mathbb{R}\), tập giá trị \([-1;1]\), chu kì \(2\pi\); sin lẻ, cos chẵn.'),

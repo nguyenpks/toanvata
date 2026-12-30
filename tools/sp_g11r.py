@@ -243,7 +243,7 @@ def s9_d_middle(r, lv, ctx):
     o = lambda x, y: tx('\\([%s;\\,%s]\\)' % (ne(x), ne(y)), '\\([%s;\\,%s]\\)' % (nv(x), nv(y)))
     if len({(a, b), (t.edge(0), b), (a, t.median()), (t.median(), b)}) < 4: raise AssertionError
     return dict(en='%s About half of the %s lie in the middle of the data. Between which two values is their %s?' % (sc['intro'][0], sc['ent'][0], sc['var'][0]),
-                vi='%s Khoảng một nửa số %s nằm ở phần giữa của mẫu. %s của họ nằm trong khoảng nào?' % (sc['intro'][1], sc['ent'][1], sc['var'][1].capitalize()),
+                vi='%s Khoảng một nửa số %s nằm ở phần giữa của mẫu. %s của phần này nằm trong khoảng nào?' % (sc['intro'][1], sc['ent'][1], sc['var'][1].capitalize()),
                 opts=[o(a, b), o(t.edge(0), b), o(a, t.median()), o(t.median(), b)],
                 ee='The middle half lies between \\(Q_1=%s\\) and \\(Q_3=%s\\).' % (ne(a), ne(b)), ev='Nửa ở giữa nằm giữa \\(Q_1=%s\\) và \\(Q_3=%s\\).' % (nv(a), nv(b)), fig=TB(sc, t))
 
@@ -401,8 +401,8 @@ def g10_section(r, lv, ctx):
     nside = _section(P, E, [P[c] for c in pts]); good = SHAPE[nside]
     o = [tx(*good)] + [tx(*SHAPE[s]) for s in (3, 4, 5, 2) if s != nside][:3]
     extra = {c: P[c] for c in pts if c not in base}
-    return dict(en='%s The cross-section of the solid by the plane \\((%s)\\) is…' % (q[0], pts), vi='%s Thiết diện của khối cắt bởi mặt phẳng \\((%s)\\) là…' % (q[1], pts), opts=o,
-                ee='The plane meets %d edges of the solid, so the section has %d vertices.' % (nside, nside), ev='Mặt phẳng cắt %d cạnh của khối nên thiết diện có %d đỉnh.' % (nside, nside),
+    return dict(en='%s The segments in which the plane \\((%s)\\) meets the faces form…' % (q[0], pts), vi='%s Các đoạn giao tuyến của mặt phẳng \\((%s)\\) với các mặt của hình tạo thành…' % (q[1], pts), opts=o,
+                ee='The plane meets %d edges of the solid, so the segments form a polygon with %d vertices.' % (nside, nside), ev='Mặt phẳng cắt %d cạnh của hình nên các đoạn giao tuyến tạo thành đa giác có %d đỉnh.' % (nside, nside),
                 fig=fig3(G(base, solid, extra, []), 'Solid with marked points'))
 
 def g10_collinear(r, lv, ctx):
@@ -487,7 +487,7 @@ def g10_line_in(r, lv, ctx):
 def g10_count_planes(r, lv, ctx):
     n = r.choice([5, 6, 7, 8, 9, 10]); c = n * (n - 1) * (n - 2) // 6
     return dict(en='There are %d points in space, no four of them in one plane. How many planes pass through three of them?' % n, vi='Cho %d điểm trong không gian, không có bốn điểm nào đồng phẳng. Có bao nhiêu mặt phẳng đi qua ba trong số các điểm đó?' % n,
-                opts=[str(c), str(n * (n - 1) // 2), str(n * (n - 1) * (n - 2)), str(c + n)], ee='\\(\\mathrm C_{%d}^3=%d\\).' % (n, c), ev='\\(\\mathrm C_{%d}^3=%d\\).' % (n, c))
+                opts=[str(c), str(n * (n - 1) // 2), str(n * (n - 1) * (n - 2)), str(c + n)], ee='\\(C_{%d}^3=%d\\).' % (n, c), ev='\\(C_{%d}^3=%d\\).' % (n, c))
 
 def g10_solid_count(r, lv, ctx):
     sol = r.choice(['pyr', 'prism']); n = r.choice([3, 4, 5, 6, 7, 8]); what = r.choice(['edges', 'faces', 'verts'])
@@ -497,11 +497,11 @@ def g10_solid_count(r, lv, ctx):
                 opts=[str(val)] + [str(v) for v in dict.fromkeys([val + 1, val - 1, 2 * n + 1, n, 3 * n, n + 2, 2 * n]) if v != val][:3], ee='Count the base(s) and the lateral parts: %d.' % val, ev='Đếm phần đáy và phần bên: %d.' % val)
 
 TF10 = [('Three points always lie in exactly one plane.', 'Ba điểm bất kì luôn nằm trong đúng một mặt phẳng.', False, 'Three collinear points lie in infinitely many planes.', 'Ba điểm thẳng hàng nằm trong vô số mặt phẳng.'),
-        ('If two points of a line lie in a plane, every point of the line lies in that plane.', 'Nếu một đường thẳng có hai điểm phân biệt thuộc một mặt phẳng thì mọi điểm của đường thẳng đều thuộc mặt phẳng đó.', True, 'This is a basic property (axiom).', 'Đây là một tính chất thừa nhận.'),
+        ('If two points of a line lie in a plane, every point of the line lies in that plane.', 'Nếu một đường thẳng có hai điểm phân biệt thuộc một mặt phẳng thì mọi điểm của đường thẳng đều thuộc mặt phẳng đó.', True, 'This is a accepted property.', 'Đây là một tính chất thừa nhận.'),
         ('Two different planes can have exactly one common point.', 'Hai mặt phẳng phân biệt có thể có đúng một điểm chung.', False, 'If they share a point, they share a whole line.', 'Nếu có điểm chung thì chúng có chung cả một đường thẳng.'),
         ('A tetrahedron has 4 faces and 6 edges.', 'Tứ diện có 4 mặt và 6 cạnh.', True, '4 triangular faces, 6 edges.', '4 mặt tam giác, 6 cạnh.'),
         ('A line and a point on it determine exactly one plane.', 'Một đường thẳng và một điểm thuộc nó xác định đúng một mặt phẳng.', False, 'The point must be off the line.', 'Điểm phải không thuộc đường thẳng.'),
-        ('There exist four points that do not lie in one plane.', 'Tồn tại bốn điểm không cùng thuộc một mặt phẳng.', True, 'This is a basic property (axiom).', 'Đây là một tính chất thừa nhận.')]
+        ('There exist four points that do not lie in one plane.', 'Tồn tại bốn điểm không cùng thuộc một mặt phẳng.', True, 'This is a accepted property.', 'Đây là một tính chất thừa nhận.')]
 def g10_tf1(r, lv, ctx):
     e = TF10[(lv - 1) * 2 % 6]; return dict(en=e[0], vi=e[1], truth=e[2], ee=e[3], ev=e[4])
 def g10_tf2(r, lv, ctx):
@@ -509,7 +509,7 @@ def g10_tf2(r, lv, ctx):
 def g10_sh_lines(r, lv, ctx):
     n = r.choice([6, 7, 8, 9, 10, 11, 12]); c = n * (n - 1) // 2
     return dict(en='There are %d points in space, no three of them on one line. How many lines pass through two of them?' % n, vi='Cho %d điểm trong không gian, không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong số các điểm đó?' % n, key=key(c),
-                ee='\\(\\mathrm C_{%d}^2=%d\\).' % (n, c), ev='\\(\\mathrm C_{%d}^2=%d\\).' % (n, c))
+                ee='\\(C_{%d}^2=%d\\).' % (n, c), ev='\\(C_{%d}^2=%d\\).' % (n, c))
 def g10_sh_ratio(r, lv, ctx):
     P = dict(PYR); P['O'] = meet(P['A'], P['C'], P['B'], P['D']); P['M'] = lerp(P['S'], P['C'], F(1, 2)); P['G'] = meet(P['A'], P['M'], P['S'], P['O'])
     which = r.choice(['AG/GM', 'SG/GO', 'SO/GO'])
@@ -599,26 +599,30 @@ def p11_concept(r, lv, ctx):
     return dict(en=q[0], vi=q[1], opts=[tx(*good[0])] + [tx(*b[0]) for b in bad], ee='Parallel lines must be coplanar; skew lines are not coplanar.', ev='Hai đường thẳng song song phải đồng phẳng; hai đường thẳng chéo nhau thì không đồng phẳng.')
 
 def p11_quad(r, lv, ctx):
-    k = r.choice(['any', 'eq', 'perp']); P = dict(TET)
+    k = r.choice(['any', 'eq', 'trap']); P = dict(TET); tk = (F(1, 2), F(1, 2))
     if k == 'eq':   # AC = BD
         P = {'A': (0, 0, 4), 'B': (-2, -2, 0), 'C': (3, -1, 0), 'D': (1, 2, 1)}
         AC2 = dot(vsub(P['C'], P['A']), vsub(P['C'], P['A'])); BD2 = dot(vsub(P['D'], P['B']), vsub(P['D'], P['B'])); assert AC2 == BD2 and dot(vsub(P['C'], P['A']), vsub(P['D'], P['B'])) != 0
         cond = ('\\(AC=BD\\)', '\\(AC=BD\\)'); good = ('a rhombus', 'hình thoi')
-    elif k == 'perp':
-        P = {'A': (0, 0, 4), 'B': (-3, 0, 0), 'C': (1, 2, 0), 'D': (2, -2, F(1, 4))}
-        assert dot(vsub(P['C'], P['A']), vsub(P['D'], P['B'])) == 0
-        cond = ('\\(AC\\perp BD\\)', '\\(AC\\perp BD\\)'); good = ('a rectangle', 'hình chữ nhật')
+    elif k == 'trap':
+        t1, t2 = r.choice([(F(1, 3), F(1, 2)), (F(1, 2), F(1, 3)), (F(1, 4), F(1, 2)), (F(2, 3), F(1, 3))]); tk = (t1, t2)
+        cond = None; good = ('a trapezoid that is not a parallelogram', 'hình thang không phải hình bình hành')
     else:
         cond = None; good = ('a parallelogram', 'hình bình hành')
-    for a, b, n_ in (('A', 'B', 'M'), ('B', 'C', 'N'), ('C', 'D', 'P'), ('D', 'A', 'Q')): P[n_] = lerp(P[a], P[b], F(1, 2))
-    MN, NP = vsub(P['N'], P['M']), vsub(P['P'], P['N']); assert parallel(MN, vsub(P['Q'], P['P'])) and parallel(NP, vsub(P['M'], P['Q']))
+    for a, b, n_, u in (('A', 'B', 'M', tk[0]), ('C', 'B', 'N', tk[1]), ('C', 'D', 'P', tk[1]), ('A', 'D', 'Q', tk[0])): P[n_] = lerp(P[a], P[b], u)
+    MN, NP = vsub(P['N'], P['M']), vsub(P['P'], P['N']); assert parallel(NP, vsub(P['M'], P['Q'])) and parallel(MN, vsub(P['Q'], P['P'])) == (k != 'trap')
     if k == 'eq': assert dot(MN, MN) == dot(NP, NP)
-    if k == 'perp': assert dot(MN, NP) == 0
     shapes = [('a parallelogram', 'hình bình hành'), ('a rhombus', 'hình thoi'), ('a rectangle', 'hình chữ nhật'), ('a trapezoid that is not a parallelogram', 'hình thang không phải hình bình hành')]
     if k == 'any': shapes[3] = ('a square', 'hình vuông')
     o = [tx(*good)] + [tx(*x) for x in shapes if x != good][:3]
     c_ = (' with %s' % cond[0], ' có %s' % cond[1]) if cond else ('', '')
     base = {k_: v for k_, v in P.items() if k_ in 'ABCD'}
+    if k == 'trap':
+        T1, T2 = '\\dfrac{%d}{%d}' % (tk[0].numerator, tk[0].denominator), '\\dfrac{%d}{%d}' % (tk[1].numerator, tk[1].denominator)
+        return dict(en='In the tetrahedron \\(ABCD\\), \\(M, N, P, Q\\) lie on \\(AB, BC, CD, DA\\) with \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=%s\\) and \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=%s\\). The quadrilateral \\(MNPQ\\) is…' % (T1, T2),
+                    vi='Cho tứ diện \\(ABCD\\); các điểm \\(M, N, P, Q\\) lần lượt thuộc \\(AB, BC, CD, DA\\) sao cho \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=%s\\), \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=%s\\). Tứ giác \\(MNPQ\\) là…' % (T1, T2), opts=o,
+                    ee='Thales: \\(MQ\\parallel BD\\), \\(MQ=%s\\,BD\\); \\(NP\\parallel BD\\), \\(NP=%s\\,BD\\). So \\(MQ\\parallel NP\\) but \\(MQ\\ne NP\\).' % (T1, T2), ev='Theo định lí Thalès: \\(MQ\\parallel BD\\), \\(MQ=%s\\,BD\\); \\(NP\\parallel BD\\), \\(NP=%s\\,BD\\). Vậy \\(MQ\\parallel NP\\) nhưng \\(MQ\\ne NP\\).' % (T1, T2),
+                    fig=fig3(G(base, 'ABCD', {c: P[c] for c in 'MNPQ'}, [('M', 'N', {'color': HL, 'width': 2.4}), ('N', 'P', {'color': HL, 'width': 2.4}), ('P', 'Q', {'color': HL, 'width': 2.4}), ('Q', 'M', {'color': HL, 'width': 2.4})]), 'Tetrahedron with MNPQ'))
     return dict(en='In the tetrahedron \\(ABCD\\)%s, \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…' % c_[0],
                 vi='Cho tứ diện \\(ABCD\\)%s; \\(M, N, P, Q\\) lần lượt là trung điểm của \\(AB, BC, CD, DA\\). Tứ giác \\(MNPQ\\) là…' % c_[1],
                 opts=o, ee='\\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).', ev='\\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).',
@@ -685,15 +689,16 @@ def p11_sh_centroid(r, lv, ctx):
     return dict(en='In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=%d\\), find \\(GH\\).' % cd, vi='Cho tứ diện \\(ABCD\\), \\(G\\) và \\(H\\) lần lượt là trọng tâm các tam giác \\(ABC\\) và \\(ABD\\). Biết \\(CD=%d\\), tính \\(GH\\).' % cd, key=key(F(cd, 3)),
                 ee='With \\(I\\) the midpoint of \\(AB\\): \\(\\dfrac{IG}{IC}=\\dfrac{IH}{ID}=\\dfrac13\\), so \\(GH\\parallel CD\\), \\(GH=\\dfrac{CD}3=%d\\).' % (cd // 3), ev='Gọi \\(I\\) là trung điểm \\(AB\\): \\(\\dfrac{IG}{IC}=\\dfrac{IH}{ID}=\\dfrac13\\) nên \\(GH\\parallel CD\\), \\(GH=\\dfrac{CD}3=%d\\).' % (cd // 3),
                 fig=fig3(G(TET, 'ABCD', {'G': P['G'], 'H': P['H']}, [('G', 'H', {'color': HL, 'width': 2.6})]), 'Tetrahedron with G, H'))
-def p11_sh_area(r, lv, ctx):
-    p, q = r.choice([(6, 8), (10, 12), (12, 16), (8, 10), (6, 14), (10, 16), (8, 12), (14, 16)])
-    P = {'A': (0, 0, 4), 'B': (-3, 0, 0), 'C': (1, 2, 0), 'D': (2, -2, F(1, 4))}
-    assert dot(vsub(P['C'], P['A']), vsub(P['D'], P['B'])) == 0
-    for u, v, n_ in (('A', 'B', 'M'), ('B', 'C', 'N'), ('C', 'D', 'P'), ('D', 'A', 'Q')): P[n_] = lerp(P[u], P[v], F(1, 2))
-    return dict(en='In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=%d\\), \\(BD=%d\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).' % (p, q),
-                vi='Cho tứ diện \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=%d\\), \\(BD=%d\\); \\(M, N, P, Q\\) là trung điểm của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).' % (p, q), key=key(F(p * q, 4)),
-                ee='\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(%s\\).' % ne(F(p * q, 4)), ev='\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(%s\\).' % nv(F(p * q, 4)),
-                fig=fig3(G({k_: P[k_] for k_ in 'ABCD'}, 'ABCD', {c: P[c] for c in 'MNPQ'}, [('M', 'N'), ('N', 'P'), ('P', 'Q'), ('Q', 'M')]), 'Tetrahedron'))
+def p11_sh_area(r, lv, ctx):   # đáy hình thang: đường trung bình của hình thang và của tam giác
+    a, b = r.choice([(12, 8), (10, 6), (14, 10), (16, 8), (18, 10), (20, 12), (15, 9), (22, 14)])
+    P = {'A': (F(-3), F(-2), F(0)), 'B': (F(3), F(-2), F(0)), 'C': (F(2), F(2), F(0)), 'D': (F(-2), F(2), F(0)), 'S': (F(0), F(0), F(4))}
+    P['E'] = lerp(P['A'], P['D'], F(1, 2)); P['F'] = lerp(P['B'], P['C'], F(1, 2)); P['M'] = lerp(P['S'], P['E'], F(1, 2)); P['N'] = lerp(P['S'], P['F'], F(1, 2))
+    assert parallel(vsub(P['N'], P['M']), vsub(P['B'], P['A'])) and (a + b) % 4 == 0
+    v = F(a + b, 4)
+    return dict(en='The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=%d\\), \\(CD=%d\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).' % (a, b),
+                vi='Cho hình chóp \\(S.ABCD\\) có đáy là hình thang với \\(AB\\parallel CD\\), \\(AB=%d\\), \\(CD=%d\\). Gọi \\(E, F\\) lần lượt là trung điểm của \\(AD, BC\\); \\(M, N\\) lần lượt là trung điểm của \\(SE, SF\\). Tính \\(MN\\).' % (a, b), key=key(v),
+                ee='\\(EF=\\dfrac{AB+CD}2=%d\\) (midline of the trapezoid); \\(MN=\\dfrac{EF}2=%d\\).' % ((a + b) // 2, v), ev='\\(EF=\\dfrac{AB+CD}2=%d\\) (đường trung bình của hình thang); \\(MN=\\dfrac{EF}2=%d\\).' % ((a + b) // 2, v),
+                fig=fig3(G({k_: P[k_] for k_ in 'SABCD'}, 'SABCD', {c: P[c] for c in 'EFMN'}, [('E', 'F'), ('S', 'E'), ('S', 'F'), ('M', 'N', {'color': HL, 'width': 2.6})]), 'Pyramid with a trapezoid base'))
 
 L11 = dict(A=[p11_count, p11_midlen, p11_perim], B=[p11_tf1, p11_tf2], C=[p11_sh_centroid, p11_sh_area],
            D=[p11_rel, p11_parallel_to, p11_gt_par, p11_thales, p11_concept, p11_quad, p11_trap, p11_through])

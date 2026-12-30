@@ -59,16 +59,16 @@
    "en": "Which sequence is an arithmetic progression?",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sequence\">Dãy số</b> nào dưới đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
    "options": [
-    "\\(2,\\ 4,\\ 8,\\ 16\\)",
-    "\\(1,\\ 4,\\ 9,\\ 16\\)",
-    "\\(3,\\ 7,\\ 11,\\ 15\\)",
-    "\\(1,\\ 2,\\ 4,\\ 7\\)"
+    "\\(2;\\ 4;\\ 8;\\ 16\\)",
+    "\\(1;\\ 4;\\ 9;\\ 16\\)",
+    "\\(3;\\ 7;\\ 11;\\ 15\\)",
+    "\\(1;\\ 2;\\ 4;\\ 7\\)"
    ],
    "answer": "c",
    "explain_en": "Answer: c. The differences of neighboring terms are equal.",
    "explain_vi": "Đáp án c. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
    "images": [],
-   "id": "5c0858bdbf2a",
+   "id": "d473ab73b5bb",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -78,15 +78,15 @@
    "level": 1,
    "section": "B",
    "type": "tf",
-   "form": "In the sequence \\(#,\\ #,\\ #\\), the middle term is the average of the other two.",
-   "en": "In the sequence \\(4,\\ 7,\\ 10\\), the middle term is the average of the other two.",
-   "vi": "Trong dãy \\(4,\\ 7,\\ 10\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "form": "In the sequence \\(#;\\ #;\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(4;\\ 7;\\ 10\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(4;\\ 7;\\ 10\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
    "options": [],
    "answer": "true",
    "explain_en": "Check whether \\(2\\cdot7=4+10\\).",
    "explain_vi": "Kiểm tra \\(2\\cdot7=4+10\\) có đúng không.",
    "images": [],
-   "id": "e81e82d27e55",
+   "id": "bed9d8b9d944",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -96,15 +96,15 @@
    "level": 1,
    "section": "B",
    "type": "tf",
-   "form": "The sequence \\(#,#,\\dots\\) is an arithmetic progression.",
-   "en": "The sequence \\(1,3,5,7,\\dots\\) is an arithmetic progression.",
-   "vi": "Dãy \\(1,3,5,7,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
+   "form": "The sequence \\(#;\\ #;\\ #;\\ #;\\ \\dots\\) is an arithmetic progression.",
+   "en": "The sequence \\(1;\\ 3;\\ 5;\\ 7;\\ \\dots\\) is an arithmetic progression.",
+   "vi": "Dãy \\(1;\\ 3;\\ 5;\\ 7;\\ \\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
    "options": [],
    "answer": "true",
    "explain_en": "It has \\(d=2\\).",
    "explain_vi": "Dãy có \\(d=2\\).",
    "images": [],
-   "id": "157c889395d1",
+   "id": "38dc81b24536",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -114,15 +114,15 @@
    "level": 1,
    "section": "C",
    "type": "short",
-   "form": "How many terms are there in \\(#,\\ #,\\dots,\\ #\\)?",
-   "en": "How many terms are there in \\(4,\\ 7,\\dots,\\ 100\\)?",
-   "vi": "Dãy \\(4,\\ 7,\\dots,\\ 100\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms are there in \\(#;\\ #;\\ \\dots;\\ #\\)?",
+   "en": "How many terms are there in \\(4;\\ 7;\\ \\dots;\\ 100\\)?",
+   "vi": "Dãy \\(4;\\ 7;\\ \\dots;\\ 100\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [],
    "answer": "33",
    "explain_en": "\\(n=\\dfrac{100-4}{3}+1=33\\).",
    "explain_vi": "\\(n=\\dfrac{100-4}{3}+1=33\\).",
    "images": [],
-   "id": "4ae624974199",
+   "id": "ff1a4d0173c1",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -265,9 +265,9 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "For which \\(x\\) are \\(#,\\ x,\\ -#\\) three consecutive terms of an arithmetic progression?",
-   "en": "For which \\(x\\) are \\(1,\\ x,\\ -5\\) three consecutive terms of an arithmetic progression?",
-   "vi": "Với giá trị nào của \\(x\\) thì \\(1,\\ x,\\ -5\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "form": "For which \\(x\\) are \\(#;\\ x;\\ -#\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(1;\\ x;\\ -5\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(1;\\ x;\\ -5\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
    "options": [
     "\\(-3\\)",
     "\\(-2\\)",
@@ -278,7 +278,7 @@
    "explain_en": "Answer: b. The middle term is the average: \\(x=\\dfrac{1-5}{2}=-2\\).",
    "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{1-5}{2}=-2\\).",
    "images": [],
-   "id": "3f54fb2cb366",
+   "id": "93e3ccb5c03e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -288,9 +288,9 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "How many terms does the arithmetic progression \\(-#,\\ #,\\ #,\\dots,\\ #\\) have?",
-   "en": "How many terms does the arithmetic progression \\(-4,\\ 1,\\ 6,\\dots,\\ 171\\) have?",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(-4,\\ 1,\\ 6,\\dots,\\ 171\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms does the arithmetic progression \\(-#;\\ #;\\ #;\\ \\dots;\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(-4;\\ 1;\\ 6;\\ \\dots;\\ 171\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(-4;\\ 1;\\ 6;\\ \\dots;\\ 171\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [
     "\\(38\\)",
     "\\(37\\)",
@@ -301,7 +301,7 @@
    "explain_en": "Answer: c. \\(171=-4+(n-1)\\cdot5\\Rightarrow n=36\\).",
    "explain_vi": "Đáp án c. \\(171=-4+(n-1)\\cdot5\\Rightarrow n=36\\).",
    "images": [],
-   "id": "d6e2b6fb77ad",
+   "id": "188a5962cf5d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -384,16 +384,16 @@
    "en": "Which list of numbers is the start of an arithmetic progression?",
    "vi": "Danh sách số nào là những <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
    "options": [
-    "\\(1,\\ 3,\\ 9,\\ 27\\)",
-    "\\(10,\\ 8,\\ 6,\\ 4\\)",
-    "\\(2,\\ 3,\\ 5,\\ 8\\)",
-    "\\(1,\\ 1,\\ 2,\\ 3\\)"
+    "\\(1;\\ 3;\\ 9;\\ 27\\)",
+    "\\(10;\\ 8;\\ 6;\\ 4\\)",
+    "\\(2;\\ 3;\\ 5;\\ 8\\)",
+    "\\(1;\\ 1;\\ 2;\\ 3\\)"
    ],
    "answer": "b",
    "explain_en": "Answer: b. The differences of neighboring terms are equal.",
    "explain_vi": "Đáp án b. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
    "images": [],
-   "id": "7be667f553bf",
+   "id": "b76a97905ed4",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -403,15 +403,15 @@
    "level": 2,
    "section": "B",
    "type": "tf",
-   "form": "In the sequence \\(#,\\ #,\\ #\\), the middle term is the average of the other two.",
-   "en": "In the sequence \\(5,\\ 9,\\ 15\\), the middle term is the average of the other two.",
-   "vi": "Trong dãy \\(5,\\ 9,\\ 15\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "form": "In the sequence \\(#;\\ #;\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(5;\\ 9;\\ 15\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(5;\\ 9;\\ 15\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
    "options": [],
    "answer": "false",
    "explain_en": "Check whether \\(2\\cdot9=5+15\\).",
    "explain_vi": "Kiểm tra \\(2\\cdot9=5+15\\) có đúng không.",
    "images": [],
-   "id": "3da63e88d2e2",
+   "id": "24dc817d9962",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -421,15 +421,15 @@
    "level": 2,
    "section": "B",
    "type": "tf",
-   "form": "The sequence \\(#,#,\\dots\\) is an arithmetic progression.",
-   "en": "The sequence \\(2,4,8,16,\\dots\\) is an arithmetic progression.",
-   "vi": "Dãy \\(2,4,8,16,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
+   "form": "The sequence \\(#;\\ #;\\ #;\\ #;\\ \\dots\\) is an arithmetic progression.",
+   "en": "The sequence \\(2;\\ 4;\\ 8;\\ 16;\\ \\dots\\) is an arithmetic progression.",
+   "vi": "Dãy \\(2;\\ 4;\\ 8;\\ 16;\\ \\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
    "options": [],
    "answer": "false",
-   "explain_en": "The differences are \\(2,4,8\\): not constant.",
-   "explain_vi": "Các hiệu là \\(2,4,8\\): không đổi.",
+   "explain_en": "The differences are \\(2;\\ 4;\\ 8\\): not constant.",
+   "explain_vi": "Các hiệu là \\(2;\\ 4;\\ 8\\): không đổi.",
    "images": [],
-   "id": "9aed978f110c",
+   "id": "15996509a3c9",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -439,15 +439,15 @@
    "level": 2,
    "section": "C",
    "type": "short",
-   "form": "How many terms are there in \\(#,\\ #,\\dots,\\ #\\)?",
-   "en": "How many terms are there in \\(5,\\ 8,\\dots,\\ 89\\)?",
-   "vi": "Dãy \\(5,\\ 8,\\dots,\\ 89\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms are there in \\(#;\\ #;\\ \\dots;\\ #\\)?",
+   "en": "How many terms are there in \\(5;\\ 8;\\ \\dots;\\ 89\\)?",
+   "vi": "Dãy \\(5;\\ 8;\\ \\dots;\\ 89\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [],
    "answer": "29",
    "explain_en": "\\(n=\\dfrac{89-5}{3}+1=29\\).",
    "explain_vi": "\\(n=\\dfrac{89-5}{3}+1=29\\).",
    "images": [],
-   "id": "1126ccc23da3",
+   "id": "836501929f4c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -590,9 +590,9 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic progression?",
-   "en": "For which \\(x\\) are \\(5,\\ x,\\ 17\\) three consecutive terms of an arithmetic progression?",
-   "vi": "Với giá trị nào của \\(x\\) thì \\(5,\\ x,\\ 17\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "form": "For which \\(x\\) are \\(#;\\ x;\\ #\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(5;\\ x;\\ 17\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(5;\\ x;\\ 17\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
    "options": [
     "\\(12\\)",
     "\\(85\\)",
@@ -603,7 +603,7 @@
    "explain_en": "Answer: d. The middle term is the average: \\(x=\\dfrac{5+17}{2}=11\\).",
    "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{5+17}{2}=11\\).",
    "images": [],
-   "id": "da8b19d3d012",
+   "id": "c97642219de2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -613,9 +613,9 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "How many terms does the arithmetic progression \\(#,\\ #,\\ #,\\dots,\\ #\\) have?",
-   "en": "How many terms does the arithmetic progression \\(8,\\ 13,\\ 18,\\dots,\\ 113\\) have?",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(8,\\ 13,\\ 18,\\dots,\\ 113\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms does the arithmetic progression \\(#;\\ #;\\ #;\\ \\dots;\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(8;\\ 13;\\ 18;\\ \\dots;\\ 113\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(8;\\ 13;\\ 18;\\ \\dots;\\ 113\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [
     "\\(21\\)",
     "\\(23\\)",
@@ -626,7 +626,7 @@
    "explain_en": "Answer: c. \\(113=8+(n-1)\\cdot5\\Rightarrow n=22\\).",
    "explain_vi": "Đáp án c. \\(113=8+(n-1)\\cdot5\\Rightarrow n=22\\).",
    "images": [],
-   "id": "4007fca4eb28",
+   "id": "794ba066f6f6",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -686,16 +686,16 @@
    "en": "Choose the arithmetic progression.",
    "vi": "Hãy chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
    "options": [
-    "\\(1,\\ 2,\\ 4,\\ 8\\)",
-    "\\(9,\\ 5,\\ 1,\\ -3\\)",
-    "\\(3,\\ 6,\\ 12,\\ 24\\)",
-    "\\(1,\\ 4,\\ 9,\\ 16\\)"
+    "\\(1;\\ 2;\\ 4;\\ 8\\)",
+    "\\(9;\\ 5;\\ 1;\\ -3\\)",
+    "\\(3;\\ 6;\\ 12;\\ 24\\)",
+    "\\(1;\\ 4;\\ 9;\\ 16\\)"
    ],
    "answer": "b",
    "explain_en": "Answer: b. The differences of neighboring terms are equal.",
    "explain_vi": "Đáp án b. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
    "images": [],
-   "id": "d36d0ddd088c",
+   "id": "4644310bed85",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -746,15 +746,15 @@
    "level": 3,
    "section": "B",
    "type": "tf",
-   "form": "In the sequence \\(-#,\\ #,\\ #\\), the middle term is the average of the other two.",
-   "en": "In the sequence \\(-2,\\ 3,\\ 8\\), the middle term is the average of the other two.",
-   "vi": "Trong dãy \\(-2,\\ 3,\\ 8\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "form": "In the sequence \\(-#;\\ #;\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(-2;\\ 3;\\ 8\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(-2;\\ 3;\\ 8\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
    "options": [],
    "answer": "true",
    "explain_en": "Check whether \\(2\\cdot3=-2+8\\).",
    "explain_vi": "Kiểm tra \\(2\\cdot3=-2+8\\) có đúng không.",
    "images": [],
-   "id": "b111a2f1baae",
+   "id": "caff54ad4515",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -764,15 +764,15 @@
    "level": 3,
    "section": "C",
    "type": "short",
-   "form": "How many terms are there in \\(-#,\\ -#,\\dots,\\ #\\)?",
-   "en": "How many terms are there in \\(-10,\\ -7,\\dots,\\ 50\\)?",
-   "vi": "Dãy \\(-10,\\ -7,\\dots,\\ 50\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms are there in \\(-#;\\ -#;\\ \\dots;\\ #\\)?",
+   "en": "How many terms are there in \\(-10;\\ -7;\\ \\dots;\\ 50\\)?",
+   "vi": "Dãy \\(-10;\\ -7;\\ \\dots;\\ 50\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [],
    "answer": "21",
    "explain_en": "\\(n=\\dfrac{50+10}{3}+1=21\\).",
    "explain_vi": "\\(n=\\dfrac{50+10}{3}+1=21\\).",
    "images": [],
-   "id": "08268ab8ed62",
+   "id": "378b83383351",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -915,9 +915,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic progression?",
-   "en": "For which \\(x\\) are \\(4,\\ x,\\ 8\\) three consecutive terms of an arithmetic progression?",
-   "vi": "Với giá trị nào của \\(x\\) thì \\(4,\\ x,\\ 8\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "form": "For which \\(x\\) are \\(#;\\ x;\\ #\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(4;\\ x;\\ 8\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(4;\\ x;\\ 8\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
    "options": [
     "\\(7\\)",
     "\\(5\\)",
@@ -928,7 +928,7 @@
    "explain_en": "Answer: d. The middle term is the average: \\(x=\\dfrac{4+8}{2}=6\\).",
    "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{4+8}{2}=6\\).",
    "images": [],
-   "id": "f7cc3f241643",
+   "id": "a92448af7266",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -938,9 +938,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "How many terms does the arithmetic progression \\(#,\\ #,\\ #,\\dots,\\ #\\) have?",
-   "en": "How many terms does the arithmetic progression \\(6,\\ 11,\\ 16,\\dots,\\ 81\\) have?",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(6,\\ 11,\\ 16,\\dots,\\ 81\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "form": "How many terms does the arithmetic progression \\(#;\\ #;\\ #;\\ \\dots;\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(6;\\ 11;\\ 16;\\ \\dots;\\ 81\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(6;\\ 11;\\ 16;\\ \\dots;\\ 81\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
    "options": [
     "\\(15\\)",
     "\\(16\\)",
@@ -951,7 +951,7 @@
    "explain_en": "Answer: b. \\(81=6+(n-1)\\cdot5\\Rightarrow n=16\\).",
    "explain_vi": "Đáp án b. \\(81=6+(n-1)\\cdot5\\Rightarrow n=16\\).",
    "images": [],
-   "id": "f671f1bf91bd",
+   "id": "50f2215699e0",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1007,6 +1007,29 @@
    "level": 1,
    "section": "A",
    "type": "mcq",
+   "form": "Which sequence is an arithmetic progression?",
+   "en": "Which sequence is an arithmetic progression?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sequence\">Dãy số</b> nào dưới đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "options": [
+    "\\(2,\\ 4,\\ 8,\\ 16\\)",
+    "\\(1,\\ 4,\\ 9,\\ 16\\)",
+    "\\(3,\\ 7,\\ 11,\\ 15\\)",
+    "\\(1,\\ 2,\\ 4,\\ 7\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The differences of neighboring terms are equal.",
+   "explain_vi": "Đáp án c. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
+   "images": [],
+   "id": "5c0858bdbf2a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
    "form": "Which sequence is an arithmetic sequence?",
    "en": "Which sequence is an arithmetic sequence?",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sequence\">Dãy số</b> nào dưới đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>?",
@@ -1030,6 +1053,42 @@
    "level": 1,
    "section": "B",
    "type": "tf",
+   "form": "In the sequence \\(#,\\ #,\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(4,\\ 7,\\ 10\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(4,\\ 7,\\ 10\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Check whether \\(2\\cdot7=4+10\\).",
+   "explain_vi": "Kiểm tra \\(2\\cdot7=4+10\\) có đúng không.",
+   "images": [],
+   "id": "e81e82d27e55",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The sequence \\(#,#,\\dots\\) is an arithmetic progression.",
+   "en": "The sequence \\(1,3,5,7,\\dots\\) is an arithmetic progression.",
+   "vi": "Dãy \\(1,3,5,7,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "It has \\(d=2\\).",
+   "explain_vi": "Dãy có \\(d=2\\).",
+   "images": [],
+   "id": "157c889395d1",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
    "form": "The sequence \\(#,#,\\dots\\) is an arithmetic sequence.",
    "en": "The sequence \\(1,3,5,7,\\dots\\) is an arithmetic sequence.",
    "vi": "Dãy \\(1,3,5,7,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>.",
@@ -1039,6 +1098,24 @@
    "explain_vi": "Dãy có \\(d=2\\).",
    "images": [],
    "id": "63065461c799",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "How many terms are there in \\(#,\\ #,\\dots,\\ #\\)?",
+   "en": "How many terms are there in \\(4,\\ 7,\\dots,\\ 100\\)?",
+   "vi": "Dãy \\(4,\\ 7,\\dots,\\ 100\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [],
+   "answer": "33",
+   "explain_en": "\\(n=\\dfrac{100-4}{3}+1=33\\).",
+   "explain_vi": "\\(n=\\dfrac{100-4}{3}+1=33\\).",
+   "images": [],
+   "id": "4ae624974199",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"
@@ -1158,6 +1235,29 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
+   "form": "For which \\(x\\) are \\(#,\\ x,\\ -#\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(1,\\ x,\\ -5\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(1,\\ x,\\ -5\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "options": [
+    "\\(-3\\)",
+    "\\(-2\\)",
+    "\\(-1\\)",
+    "\\(-5\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The middle term is the average: \\(x=\\dfrac{1-5}{2}=-2\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{1-5}{2}=-2\\).",
+   "images": [],
+   "id": "3f54fb2cb366",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
    "form": "For which \\(x\\) are \\(#,\\ x,\\ -#\\) three consecutive terms of an arithmetic sequence?",
    "en": "For which \\(x\\) are \\(1,\\ x,\\ -5\\) three consecutive terms of an arithmetic sequence?",
    "vi": "Với giá trị nào của \\(x\\) thì \\(1,\\ x,\\ -5\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>?",
@@ -1172,6 +1272,29 @@
    "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{1-5}{2}=-2\\).",
    "images": [],
    "id": "3e745971b459",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "How many terms does the arithmetic progression \\(-#,\\ #,\\ #,\\dots,\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(-4,\\ 1,\\ 6,\\dots,\\ 171\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(-4,\\ 1,\\ 6,\\dots,\\ 171\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [
+    "\\(38\\)",
+    "\\(37\\)",
+    "\\(36\\)",
+    "\\(35\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(171=-4+(n-1)\\cdot5\\Rightarrow n=36\\).",
+   "explain_vi": "Đáp án c. \\(171=-4+(n-1)\\cdot5\\Rightarrow n=36\\).",
+   "images": [],
+   "id": "d6e2b6fb77ad",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"
@@ -1250,6 +1373,29 @@
    "level": 2,
    "section": "A",
    "type": "mcq",
+   "form": "Which list of numbers is the start of an arithmetic progression?",
+   "en": "Which list of numbers is the start of an arithmetic progression?",
+   "vi": "Danh sách số nào là những <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "options": [
+    "\\(1,\\ 3,\\ 9,\\ 27\\)",
+    "\\(10,\\ 8,\\ 6,\\ 4\\)",
+    "\\(2,\\ 3,\\ 5,\\ 8\\)",
+    "\\(1,\\ 1,\\ 2,\\ 3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The differences of neighboring terms are equal.",
+   "explain_vi": "Đáp án b. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
+   "images": [],
+   "id": "7be667f553bf",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
    "form": "Which list of numbers is the start of an arithmetic sequence?",
    "en": "Which list of numbers is the start of an arithmetic sequence?",
    "vi": "Danh sách số nào là những <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> đầu của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>?",
@@ -1273,6 +1419,42 @@
    "level": 2,
    "section": "B",
    "type": "tf",
+   "form": "In the sequence \\(#,\\ #,\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(5,\\ 9,\\ 15\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(5,\\ 9,\\ 15\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "Check whether \\(2\\cdot9=5+15\\).",
+   "explain_vi": "Kiểm tra \\(2\\cdot9=5+15\\) có đúng không.",
+   "images": [],
+   "id": "3da63e88d2e2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The sequence \\(#,#,\\dots\\) is an arithmetic progression.",
+   "en": "The sequence \\(2,4,8,16,\\dots\\) is an arithmetic progression.",
+   "vi": "Dãy \\(2,4,8,16,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "The differences are \\(2,4,8\\): not constant.",
+   "explain_vi": "Các hiệu là \\(2,4,8\\): không đổi.",
+   "images": [],
+   "id": "9aed978f110c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
    "form": "The sequence \\(#,#,\\dots\\) is an arithmetic sequence.",
    "en": "The sequence \\(2,4,8,16,\\dots\\) is an arithmetic sequence.",
    "vi": "Dãy \\(2,4,8,16,\\dots\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>.",
@@ -1282,6 +1464,24 @@
    "explain_vi": "Các hiệu là \\(2,4,8\\): không đổi.",
    "images": [],
    "id": "5cb1a787c4f8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "How many terms are there in \\(#,\\ #,\\dots,\\ #\\)?",
+   "en": "How many terms are there in \\(5,\\ 8,\\dots,\\ 89\\)?",
+   "vi": "Dãy \\(5,\\ 8,\\dots,\\ 89\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [],
+   "answer": "29",
+   "explain_en": "\\(n=\\dfrac{89-5}{3}+1=29\\).",
+   "explain_vi": "\\(n=\\dfrac{89-5}{3}+1=29\\).",
+   "images": [],
+   "id": "1126ccc23da3",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"
@@ -1401,6 +1601,29 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
+   "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(5,\\ x,\\ 17\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(5,\\ x,\\ 17\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "options": [
+    "\\(12\\)",
+    "\\(85\\)",
+    "\\(10\\)",
+    "\\(11\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The middle term is the average: \\(x=\\dfrac{5+17}{2}=11\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{5+17}{2}=11\\).",
+   "images": [],
+   "id": "da8b19d3d012",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
    "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic sequence?",
    "en": "For which \\(x\\) are \\(5,\\ x,\\ 17\\) three consecutive terms of an arithmetic sequence?",
    "vi": "Với giá trị nào của \\(x\\) thì \\(5,\\ x,\\ 17\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>?",
@@ -1415,6 +1638,29 @@
    "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{5+17}{2}=11\\).",
    "images": [],
    "id": "c06ea2444223",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "How many terms does the arithmetic progression \\(#,\\ #,\\ #,\\dots,\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(8,\\ 13,\\ 18,\\dots,\\ 113\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(8,\\ 13,\\ 18,\\dots,\\ 113\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [
+    "\\(21\\)",
+    "\\(23\\)",
+    "\\(22\\)",
+    "\\(24\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(113=8+(n-1)\\cdot5\\Rightarrow n=22\\).",
+   "explain_vi": "Đáp án c. \\(113=8+(n-1)\\cdot5\\Rightarrow n=22\\).",
+   "images": [],
+   "id": "4007fca4eb28",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"
@@ -1493,6 +1739,29 @@
    "level": 3,
    "section": "A",
    "type": "mcq",
+   "form": "Choose the arithmetic progression.",
+   "en": "Choose the arithmetic progression.",
+   "vi": "Hãy chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>.",
+   "options": [
+    "\\(1,\\ 2,\\ 4,\\ 8\\)",
+    "\\(9,\\ 5,\\ 1,\\ -3\\)",
+    "\\(3,\\ 6,\\ 12,\\ 24\\)",
+    "\\(1,\\ 4,\\ 9,\\ 16\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The differences of neighboring terms are equal.",
+   "explain_vi": "Đáp án b. Hiệu hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> kề nhau luôn bằng nhau.",
+   "images": [],
+   "id": "d36d0ddd088c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
    "form": "Choose the arithmetic sequence.",
    "en": "Choose the arithmetic sequence.",
    "vi": "Hãy chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>.",
@@ -1525,6 +1794,42 @@
    "explain_vi": "Hiệu phụ thuộc \\(n\\) nên không phải <b class=\"mbl-term\" tabindex=\"0\" data-en=\"constant\">hằng số</b>.",
    "images": [],
    "id": "b2e5982a30cd",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "In the sequence \\(-#,\\ #,\\ #\\), the middle term is the average of the other two.",
+   "en": "In the sequence \\(-2,\\ 3,\\ 8\\), the middle term is the average of the other two.",
+   "vi": "Trong dãy \\(-2,\\ 3,\\ 8\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> giữa là trung bình cộng của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> còn lại.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Check whether \\(2\\cdot3=-2+8\\).",
+   "explain_vi": "Kiểm tra \\(2\\cdot3=-2+8\\) có đúng không.",
+   "images": [],
+   "id": "b111a2f1baae",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "How many terms are there in \\(-#,\\ -#,\\dots,\\ #\\)?",
+   "en": "How many terms are there in \\(-10,\\ -7,\\dots,\\ 50\\)?",
+   "vi": "Dãy \\(-10,\\ -7,\\dots,\\ 50\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [],
+   "answer": "21",
+   "explain_en": "\\(n=\\dfrac{50+10}{3}+1=21\\).",
+   "explain_vi": "\\(n=\\dfrac{50+10}{3}+1=21\\).",
+   "images": [],
+   "id": "08268ab8ed62",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"
@@ -1644,6 +1949,29 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
+   "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic progression?",
+   "en": "For which \\(x\\) are \\(4,\\ x,\\ 8\\) three consecutive terms of an arithmetic progression?",
+   "vi": "Với giá trị nào của \\(x\\) thì \\(4,\\ x,\\ 8\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">cấp số cộng</b>?",
+   "options": [
+    "\\(7\\)",
+    "\\(5\\)",
+    "\\(32\\)",
+    "\\(6\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The middle term is the average: \\(x=\\dfrac{4+8}{2}=6\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{4+8}{2}=6\\).",
+   "images": [],
+   "id": "f7cc3f241643",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
    "form": "For which \\(x\\) are \\(#,\\ x,\\ #\\) three consecutive terms of an arithmetic sequence?",
    "en": "For which \\(x\\) are \\(4,\\ x,\\ 8\\) three consecutive terms of an arithmetic sequence?",
    "vi": "Với giá trị nào của \\(x\\) thì \\(4,\\ x,\\ 8\\) là ba <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> liên tiếp của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic sequence\">cấp số cộng</b>?",
@@ -1658,6 +1986,29 @@
    "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> giữa là trung bình cộng: \\(x=\\dfrac{4+8}{2}=6\\).",
    "images": [],
    "id": "bb723a67df8a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "How many terms does the arithmetic progression \\(#,\\ #,\\ #,\\dots,\\ #\\) have?",
+   "en": "How many terms does the arithmetic progression \\(6,\\ 11,\\ 16,\\dots,\\ 81\\) have?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"arithmetic progression (arithmetic sequence)\">Cấp số cộng</b> \\(6,\\ 11,\\ 16,\\dots,\\ 81\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>?",
+   "options": [
+    "\\(15\\)",
+    "\\(16\\)",
+    "\\(17\\)",
+    "\\(18\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(81=6+(n-1)\\cdot5\\Rightarrow n=16\\).",
+   "explain_vi": "Đáp án b. \\(81=6+(n-1)\\cdot5\\Rightarrow n=16\\).",
+   "images": [],
+   "id": "f671f1bf91bd",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"

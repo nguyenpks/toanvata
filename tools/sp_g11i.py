@@ -59,7 +59,7 @@ def v_roof(r, lv):
     rise, half, sl = r.choice(TRIP); w = 2 * half
     return dict(en='A gable roof covers a house %d m wide; the ridge is %d m above the eaves. If \\(\\varphi\\) is the angle between a roof plane and the horizontal ceiling, then \\(\\cos\\varphi=\\)…' % (w, rise), vi='Mái nhà hai mái che một ngôi nhà rộng %d m; nóc mái cao hơn mép mái %d m. Gọi \\(\\varphi\\) là góc giữa một mặt mái và mặt trần nằm ngang. Khi đó \\(\\cos\\varphi=\\)…' % (w, rise),
       opts=pick_opts(r, fr(F(half, sl)), [fr(F(rise, sl)), fr(F(half, rise)), fr(F(rise, half)), fr(F(w, sl + w))]), ans=0,
-      ee='Take the cross-section perpendicular to the ridge: half-width %d m, height %d m, roof slope %d m; \\(\\cos\\varphi=\\dfrac{%d}{%d}\\).' % (half, rise, sl, half, sl), ev='Xét mặt cắt vuông góc với nóc: nửa bề rộng %d m, chiều cao %d m, mái dài %d m; \\(\\cos\\varphi=\\dfrac{%d}{%d}\\).' % (half, rise, sl, half, sl))
+      ee='Cut the roof by a plane perpendicular to the ridge: half-width %d m, height %d m, roof slope %d m; \\(\\cos\\varphi=\\dfrac{%d}{%d}\\).' % (half, rise, sl, half, sl), ev='Xét mặt cắt vuông góc với nóc: nửa bề rộng %d m, chiều cao %d m, mái dài %d m; \\(\\cos\\varphi=\\dfrac{%d}{%d}\\).' % (half, rise, sl, half, sl))
 
 
 M25S11 = [v_sqdih, v_reg4, v_reg3, v_which, v_apothem, v_cube, v_roof, v_sqdih]
@@ -170,11 +170,14 @@ def t_tet(r, lv):
       ee='The base is an equilateral triangle of area \\(\\frac{a^2\\sqrt3}4\\) and the height is \\(\\frac{a\\sqrt6}3\\): \\(V=\\dfrac{a^3\\sqrt2}{12}=%s\\).' % V, ev='Đáy là tam giác đều diện tích \\(\\frac{a^2\\sqrt3}4\\), chiều cao \\(\\frac{a\\sqrt6}3\\): \\(V=\\dfrac{a^3\\sqrt2}{12}=%s\\).' % V)
 
 
-def t_ratio(r, lv):
-    p, q = r.choice([(1, 2), (1, 3), (2, 3), (1, 4), (3, 4)]), r.choice([(1, 2), (1, 3), (2, 3), (1, 4)])
-    k = F(p[0], p[1]) * F(q[0], q[1])
-    return dict(en='Tetrahedron \\(S.ABC\\): \\(M\\in SA\\), \\(N\\in SB\\) with \\(SM=%s\\,SA\\), \\(SN=%s\\,SB\\). Then \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}=\\)…' % (fr(F(*p)), fr(F(*q))), vi='Cho khối chóp \\(S.ABC\\); \\(M\\in SA\\), \\(N\\in SB\\) với \\(SM=%s\\,SA\\), \\(SN=%s\\,SB\\). Tỉ số \\(\\dfrac{V_{S.MNC}}{V_{S.ABC}}\\) bằng…' % (fr(F(*p)), fr(F(*q))),
-      opts=pick_opts(r, fr(k), [fr(F(*p) + F(*q)), fr(k * k), fr(1 - k), fr(F(*p))]), ans=0, ee='Volume ratio \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=%s\\).' % fr(k), ev='Tỉ số thể tích \\(=\\dfrac{SM}{SA}\\cdot\\dfrac{SN}{SB}\\cdot\\dfrac{SC}{SC}=%s\\).' % fr(k))
+def t_ratio(r, lv):   # hình chóp đáy vuông, SA vuông góc đáy, biết góc giữa SB (hoặc SD) và đáy
+    a = r.choice([2, 3, 4, 6]); e = r.choice(['SB', 'SD']); d = r.choice([30, 45, 60])
+    n, s, dn = {30: (a ** 3, 3, 9), 45: (a ** 3, 1, 3), 60: (a ** 3, 3, 3)}[d]
+    P = lambda k, t, m: fr(F(k, m)) if t == 1 else rq(k, m, t)
+    V = P(n, s, dn); edge = 'AB' if e == 'SB' else 'AD'
+    return dict(en='The pyramid \\(S.ABCD\\) has a square base of side %d, \\(SA\\perp(ABCD)\\) and the angle between \\(%s\\) and the base is \\(%d^\\circ\\). Its volume is…' % (a, e, d), vi='Hình chóp \\(S.ABCD\\) có đáy là hình vuông cạnh %d, \\(SA\\perp(ABCD)\\), góc giữa \\(%s\\) và mặt đáy bằng \\(%d^\\circ\\). Thể tích khối chóp là…' % (a, e, d),
+      opts=pick_opts(r, V, [P(3 * n, s, dn), P(n, s, 2 * dn), P(2 * n, s, dn), P(n, s, 4 * dn)]), ans=0,
+      ee='\\(SA=%s\\tan%d^\\circ\\), so \\(V=\\frac13\\cdot%d\\cdot SA=%s\\).' % (edge, d, a * a, V), ev='\\(SA=%s\\cdot\\tan%d^\\circ\\) nên \\(V=\\frac13\\cdot%d\\cdot SA=%s\\).' % (edge, d, a * a, V))
 
 
 def t_tank(r, lv):

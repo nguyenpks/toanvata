@@ -70,7 +70,7 @@ meta = dict(level=('Intermediate', 'Trung bình'), time=('about 60 minutes', 'kh
             before=('functions, their graphs and inequalities', 'hàm số, đồ thị và bất đẳng thức'))
 goals = [
  ('say what a sequence is and find its terms;', 'nêu được [[dãy số]] là gì và tìm các [[số hạng]] của nó;'),
- ('give a sequence by a formula, a description or a recursive formula;', 'cho dãy số bằng công thức, bằng mô tả hoặc bằng [[công thức truy hồi]];'),
+ ('give a sequence by listing its terms, by a formula, a description or a recursive formula;', 'cho dãy số bằng cách liệt kê các số hạng, bằng công thức, bằng mô tả hoặc bằng [[công thức truy hồi]];'),
  ('decide whether a sequence is increasing or decreasing;', 'xét được dãy số tăng hay giảm;'),
  ('decide whether a sequence is bounded.', 'xét được dãy số có bị chặn hay không.'),
 ]
@@ -104,15 +104,16 @@ theory = '<h3>5.1 %s</h3>' % TI('What is a sequence?', 'Dãy số là gì?')
 theory += T('A <b>sequence</b> is a list of numbers in a fixed order. We write \\(u_1,u_2,u_3,\\dots\\) or \\((u_n)\\); \\(u_1\\) is the first term and \\(u_n\\) is the n-th term. A sequence with a last term is a <b>finite sequence</b>; if it never ends it is an <b>infinite sequence</b>.',
             '[[Dãy số]] là một danh sách các số theo thứ tự cố định. Ta viết \\(u_1,u_2,u_3,\\dots\\) hay \\((u_n)\\); \\(u_1\\) là số hạng đầu, \\(u_n\\) là [[số hạng]] thứ n. Dãy có số hạng cuối là [[dãy số hữu hạn]]; dãy không kết thúc là [[dãy số vô hạn]].')
 theory += BOX('blue', ('Definition', 'Định nghĩa'),
-  T('A sequence is a function whose domain is the positive integers: \\(n\\mapsto u_n\\). Example: \\(u_n=2n+1\\) gives \\(3,5,7,9,\\dots\\)', 'Dãy số là hàm số xác định trên tập các số nguyên dương: \\(n\\mapsto u_n\\). Ví dụ \\(u_n=2n+1\\) cho \\(3,5,7,9,\\dots\\)'))
+  T('A sequence is a function whose domain is the positive integers: \\(n\\mapsto u_n\\). Example: \\(u_n=2n+1\\) gives \\(3;\\ 5;\\ 7;\\ 9;\\ \\dots\\)', 'Dãy số là hàm số xác định trên tập các số nguyên dương: \\(n\\mapsto u_n\\). Ví dụ \\(u_n=2n+1\\) cho \\(3;\\ 5;\\ 7;\\ 9;\\ \\dots\\)'))
 
 theory += '<h3>5.2 %s</h3>' % TI('Ways to give a sequence', 'Các cách cho một dãy số')
-theory += BOX('blue', ('Three ways', 'Ba cách cho dãy số'),
-  T('<b>1. By a formula</b> for the general term: \\(u_n=\\dfrac{n}{n+1}\\).', '<b>1. Bằng công thức</b> của [[số hạng tổng quát]]: \\(u_n=\\dfrac{n}{n+1}\\).'),
-  T('<b>2. By a description:</b> \\(u_n\\) is the n-th prime number: \\(2,3,5,7,11,\\dots\\)', '<b>2. Bằng mô tả:</b> \\(u_n\\) là số nguyên tố thứ n: \\(2,3,5,7,11,\\dots\\)'),
-  T('<b>3. By a recursive formula:</b> give the first term and the rule to get the next one. Example: \\(u_1=1,\\ u_{n+1}=u_n+2\\) gives \\(1,3,5,7,\\dots\\)', '<b>3. Bằng công thức truy hồi:</b> cho số hạng đầu và quy tắc suy ra số hạng sau. Ví dụ \\(u_1=1,\\ u_{n+1}=u_n+2\\) cho \\(1,3,5,7,\\dots\\)'))
+theory += BOX('blue', ('Four ways', 'Bốn cách cho dãy số'),
+  T('<b>1. By listing the terms</b> (for a finite sequence with few terms): \\(2;\\ 4;\\ 8;\\ 16;\\ 32\\).', '<b>1. Bằng cách liệt kê các số hạng</b> (với dãy số hữu hạn có ít số hạng): \\(2;\\ 4;\\ 8;\\ 16;\\ 32\\).'),
+  T('<b>2. By a formula</b> for the general term: \\(u_n=\\dfrac{n}{n+1}\\).', '<b>2. Bằng công thức</b> của [[số hạng tổng quát]]: \\(u_n=\\dfrac{n}{n+1}\\).'),
+  T('<b>3. By a description:</b> \\(u_n\\) is the n-th prime number: \\(2;\\ 3;\\ 5;\\ 7;\\ 11;\\ \\dots\\)', '<b>3. Bằng mô tả:</b> \\(u_n\\) là số nguyên tố thứ n: \\(2;\\ 3;\\ 5;\\ 7;\\ 11;\\ \\dots\\)'),
+  T('<b>4. By a recursive formula:</b> give the first term and the rule to get the next one. Example: \\(u_1=1,\\ u_{n+1}=u_n+2\\) gives \\(1;\\ 3;\\ 5;\\ 7;\\ \\dots\\)', '<b>4. Bằng công thức truy hồi:</b> cho số hạng đầu và quy tắc suy ra số hạng sau. Ví dụ \\(u_1=1,\\ u_{n+1}=u_n+2\\) cho \\(1;\\ 3;\\ 5;\\ 7;\\ \\dots\\)'))
 theory += BOX('mint', ('The Fibonacci sequence', 'Dãy Fibonacci'),
-  T('\\(u_1=1,\\ u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Each term is the sum of the two before it: \\(1,1,2,3,5,8,13,\\dots\\)', '\\(u_1=1,\\ u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Mỗi số hạng bằng tổng hai số hạng đứng trước: \\(1,1,2,3,5,8,13,\\dots\\)'))
+  T('\\(u_1=1,\\ u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Each term is the sum of the two before it: \\(1;\\ 1;\\ 2;\\ 3;\\ 5;\\ 8;\\ 13;\\ \\dots\\)', '\\(u_1=1,\\ u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Mỗi số hạng bằng tổng hai số hạng đứng trước: \\(1;\\ 1;\\ 2;\\ 3;\\ 5;\\ 8;\\ 13;\\ \\dots\\)'))
 theory += T('We can draw a sequence as points \\((n;u_n)\\) in the plane. For \\(u_n=\\dfrac{2n+1}{n+1}\\) the points rise and stay below the line \\(y=2\\).', 'Ta có thể vẽ dãy số bằng các điểm \\((n;u_n)\\) trên mặt phẳng. Với \\(u_n=\\dfrac{2n+1}{n+1}\\) các điểm đi lên và luôn nằm dưới đường \\(y=2\\).')
 theory += GRAPH({'view': [-0.8, 13.5, -0.3, 2.6], 'functions': [], 'guides': [{'type': 'h', 'y': 2}],
                  'points': [{'x': n, 'y': float(y), 'label': ''} for n, y in PTS]},
@@ -120,7 +121,7 @@ theory += GRAPH({'view': [-0.8, 13.5, -0.3, 2.6], 'functions': [], 'guides': [{'
                 alt=('Points of a sequence rising towards the line y = 2', ''), height=300)
 
 theory += '<h3>5.3 %s</h3>' % TI('Increasing and decreasing sequences', 'Dãy số tăng, dãy số giảm')
-theory += BOX('blue', ('Monotonic sequences', 'Dãy số đơn điệu'),
+theory += BOX('blue', ('Increasing and decreasing', 'Dãy số tăng, dãy số giảm'),
   T('\\((u_n)\\) is an <b>increasing sequence</b> if \\(u_{n+1}>u_n\\) for every n.', '\\((u_n)\\) là [[dãy số tăng]] nếu \\(u_{n+1}>u_n\\) với mọi n.'),
   T('\\((u_n)\\) is a <b>decreasing sequence</b> if \\(u_{n+1}<u_n\\) for every n.', '\\((u_n)\\) là [[dãy số giảm]] nếu \\(u_{n+1}<u_n\\) với mọi n.'),
   T('Method: find the sign of \\(u_{n+1}-u_n\\). A sequence can be neither, for example \\(u_n=(-1)^n\\).', 'Cách làm: xét dấu của \\(u_{n+1}-u_n\\). Có dãy không tăng cũng không giảm, ví dụ \\(u_n=(-1)^n\\).'))
@@ -138,19 +139,19 @@ examples = EXAMPLE(1, ('Basic', 'Cơ bản'), ('First terms from a formula', 'C�
   ('Replace n by 1, 2, 3, 4, 5.', 'Thay n lần lượt bằng 1, 2, 3, 4, 5.'),
   [T('\\(u_1=\\dfrac33=1,\\ u_2=\\dfrac54,\\ u_3=\\dfrac75\\).', '\\(u_1=\\dfrac33=1,\\ u_2=\\dfrac54,\\ u_3=\\dfrac75\\).'),
    T('\\(u_4=\\dfrac96=\\dfrac32,\\ u_5=\\dfrac{11}{7}\\).', '\\(u_4=\\dfrac96=\\dfrac32,\\ u_5=\\dfrac{11}{7}\\).')],
-  '\\(1,\\ \\dfrac54,\\ \\dfrac75,\\ \\dfrac32,\\ \\dfrac{11}{7}\\).')
+  '\\(1;\\ \\dfrac54;\\ \\dfrac75;\\ \\dfrac32;\\ \\dfrac{11}{7}\\).')
 examples += EXAMPLE(2, ('Basic', 'Cơ bản'), ('A recursive sequence', 'Dãy số cho bằng truy hồi'),
   T('A sequence has \\(u_1=2\\) and \\(u_{n+1}=3u_n-1\\). Find \\(u_2,u_3,u_4\\).', 'Dãy số có \\(u_1=2\\) và \\(u_{n+1}=3u_n-1\\). Tìm \\(u_2,u_3,u_4\\).'),
   ('Use each term to get the next one.', 'Dùng mỗi số hạng để tính số hạng kế tiếp.'),
   [T('\\(u_2=3\\cdot2-1=5\\).', '\\(u_2=3\\cdot2-1=5\\).'), T('\\(u_3=3\\cdot5-1=14\\).', '\\(u_3=3\\cdot5-1=14\\).'), T('\\(u_4=3\\cdot14-1=41\\).', '\\(u_4=3\\cdot14-1=41\\).')],
   '\\(u_2=5,\\ u_3=14,\\ u_4=41\\).')
 examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Increasing or decreasing?', 'Tăng hay giảm?'),
-  T('Decide whether each sequence is increasing, decreasing or neither: (a) \\(u_n=\\dfrac{n}{n+1}\\); (b) \\(u_n=\\dfrac1n\\); (c) \\(u_n=(-1)^n\\).', 'Xét mỗi dãy số tăng, giảm hay không đơn điệu: (a) \\(u_n=\\dfrac{n}{n+1}\\); (b) \\(u_n=\\dfrac1n\\); (c) \\(u_n=(-1)^n\\).'),
+  T('Decide whether each sequence is increasing, decreasing or neither: (a) \\(u_n=\\dfrac{n}{n+1}\\); (b) \\(u_n=\\dfrac1n\\); (c) \\(u_n=(-1)^n\\).', 'Xét mỗi dãy số tăng, giảm hay không tăng cũng không giảm: (a) \\(u_n=\\dfrac{n}{n+1}\\); (b) \\(u_n=\\dfrac1n\\); (c) \\(u_n=(-1)^n\\).'),
   ('Find the sign of \\(u_{n+1}-u_n\\).', 'Xét dấu của \\(u_{n+1}-u_n\\).'),
   [T('(a) \\(\\dfrac{n+1}{n+2}-\\dfrac{n}{n+1}=\\dfrac{1}{(n+1)(n+2)}>0\\): increasing.', '(a) \\(\\dfrac{n+1}{n+2}-\\dfrac{n}{n+1}=\\dfrac{1}{(n+1)(n+2)}>0\\): dãy tăng.'),
    T('(b) \\(\\dfrac{1}{n+1}-\\dfrac1n=\\dfrac{-1}{n(n+1)}<0\\): decreasing.', '(b) \\(\\dfrac{1}{n+1}-\\dfrac1n=\\dfrac{-1}{n(n+1)}<0\\): dãy giảm.'),
-   T('(c) The terms are \\(-1,1,-1,1,\\dots\\): neither.', '(c) Các số hạng là \\(-1,1,-1,1,\\dots\\): không tăng, không giảm.')],
-  'Tăng / giảm / không đơn điệu.' if False else T('(a) increasing; (b) decreasing; (c) neither.', '(a) tăng; (b) giảm; (c) không đơn điệu.'))
+   T('(c) The terms are \\(-1;\\ 1;\\ -1;\\ 1;\\ \\dots\\): neither.', '(c) Các số hạng là \\(-1;\\ 1;\\ -1;\\ 1;\\ \\dots\\): không tăng, không giảm.')],
+  'Tăng / giảm / không tăng, không giảm.' if False else T('(a) increasing; (b) decreasing; (c) neither.', '(a) tăng; (b) giảm; (c) không tăng, không giảm.'))
 examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Bounded or not?', 'Bị chặn hay không?'),
   T('Is the sequence bounded? (a) \\(u_n=\\dfrac{2n+1}{n+1}\\); (b) \\(u_n=n^2\\).', 'Dãy số có bị chặn không? (a) \\(u_n=\\dfrac{2n+1}{n+1}\\); (b) \\(u_n=n^2\\).'),
   ('Rewrite the formula to see its range of values.', 'Biến đổi công thức để thấy khoảng giá trị.'),
@@ -169,27 +170,27 @@ examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Seats in a theatre', 'Số g
 HN = ('Enter a whole number.', 'Nhập một số nguyên.')
 Q1 = [
   [MCQ(1, ('A sequence has \\(u_n=3n-2\\). What is \\(u_4\\)?', 'Dãy số có \\(u_n=3n-2\\). Tính \\(u_4\\).'), ['7', '10', '12', '14'], 'b', ('Answer: b. \\(3\\cdot4-2=10\\).', 'Đáp án b. \\(3\\cdot4-2=10\\).')),
-   MCQ(2, ('\\(u_1=2,\\ u_{n+1}=u_n+3\\). What is \\(u_4\\)?', '\\(u_1=2,\\ u_{n+1}=u_n+3\\). Tính \\(u_4\\).'), ['8', '9', '11', '14'], 'c', ('Answer: c. \\(2,5,8,11\\).', 'Đáp án c. \\(2,5,8,11\\).')),
-   MCQ(3, ('Which describes \\(u_n=n+3\\)?', 'Dãy \\(u_n=n+3\\) là dãy nào?'), ['increasing', 'decreasing', 'neither', 'constant'], 'a', ('Answer: a. \\(u_{n+1}-u_n=1>0\\).', 'Đáp án a. \\(u_{n+1}-u_n=1>0\\).'))],
+   MCQ(2, ('\\(u_1=2,\\ u_{n+1}=u_n+3\\). What is \\(u_4\\)?', '\\(u_1=2,\\ u_{n+1}=u_n+3\\). Tính \\(u_4\\).'), ['8', '9', '11', '14'], 'c', ('Answer: c. \\(2;\\ 5;\\ 8;\\ 11\\).', 'Đáp án c. \\(2;\\ 5;\\ 8;\\ 11\\).')),
+   MCQ(3, ('Which describes \\(u_n=n+3\\)?', 'Dãy \\(u_n=n+3\\) là dãy nào?'), [TI('increasing', 'dãy số tăng'), TI('decreasing', 'dãy số giảm'), TI('neither', 'không tăng, không giảm'), TI('constant', 'dãy số không đổi')], 'a', ('Answer: a. \\(u_{n+1}-u_n=1>0\\).', 'Đáp án a. \\(u_{n+1}-u_n=1>0\\).'))],
   [TF(4, ('The sequence \\(u_n=2n-1\\) is increasing.', 'Dãy số \\(u_n=2n-1\\) là dãy tăng.'), 'true', ('True: \\(u_{n+1}-u_n=2>0\\).', 'Đúng: \\(u_{n+1}-u_n=2>0\\).')),
    TF(5, ('The sequence \\(u_n=n^2\\) is bounded above.', 'Dãy số \\(u_n=n^2\\) bị chặn trên.'), 'false', ('False: \\(n^2\\) grows without limit.', 'Sai: \\(n^2\\) lớn tùy ý.'))],
-  [SHORT(6, ('\\(u_1=1,\\ u_{n+1}=u_n+4\\). Find \\(u_5\\).', '\\(u_1=1,\\ u_{n+1}=u_n+4\\). Tìm \\(u_5\\).'), '17', 'number', HN, ('Answer: 17: \\(1,5,9,13,17\\).', 'Đáp số: 17: \\(1,5,9,13,17\\).')),
+  [SHORT(6, ('\\(u_1=1,\\ u_{n+1}=u_n+4\\). Find \\(u_5\\).', '\\(u_1=1,\\ u_{n+1}=u_n+4\\). Tìm \\(u_5\\).'), '17', 'number', HN, ('Answer: 17: \\(1;\\ 5;\\ 9;\\ 13;\\ 17\\).', 'Đáp số: 17: \\(1;\\ 5;\\ 9;\\ 13;\\ 17\\).')),
    SHORT(7, ('For \\(u_n=3n-2\\), which n gives \\(u_n=25\\)?', 'Với \\(u_n=3n-2\\), n bằng bao nhiêu để \\(u_n=25\\)?'), '9', 'number', HN, ('Answer: 9: \\(3n-2=25\\Rightarrow n=9\\).', 'Đáp số: 9: \\(3n-2=25\\Rightarrow n=9\\).'))]]
 Q2 = [
   [MCQ(1, ('A sequence has \\(u_n=n^2+1\\). What is \\(u_5\\)?', 'Dãy số có \\(u_n=n^2+1\\). Tính \\(u_5\\).'), ['10', '25', '26', '36'], 'c', ('Answer: c. \\(25+1=26\\).', 'Đáp án c. \\(25+1=26\\).')),
-   MCQ(2, ('\\(u_1=1,\\ u_{n+1}=2u_n+1\\). What is \\(u_4\\)?', '\\(u_1=1,\\ u_{n+1}=2u_n+1\\). Tính \\(u_4\\).'), ['7', '9', '15', '31'], 'c', ('Answer: c. \\(1,3,7,15\\).', 'Đáp án c. \\(1,3,7,15\\).')),
-   MCQ(3, ('Which describes \\(u_n=\\dfrac1n\\)?', 'Dãy \\(u_n=\\dfrac1n\\) là dãy nào?'), ['increasing', 'decreasing', 'neither', 'constant'], 'b', ('Answer: b. \\(u_{n+1}-u_n=-\\dfrac{1}{n(n+1)}<0\\).', 'Đáp án b. \\(u_{n+1}-u_n=-\\dfrac{1}{n(n+1)}<0\\).'))],
+   MCQ(2, ('\\(u_1=1,\\ u_{n+1}=2u_n+1\\). What is \\(u_4\\)?', '\\(u_1=1,\\ u_{n+1}=2u_n+1\\). Tính \\(u_4\\).'), ['7', '9', '15', '31'], 'c', ('Answer: c. \\(1;\\ 3;\\ 7;\\ 15\\).', 'Đáp án c. \\(1;\\ 3;\\ 7;\\ 15\\).')),
+   MCQ(3, ('Which describes \\(u_n=\\dfrac1n\\)?', 'Dãy \\(u_n=\\dfrac1n\\) là dãy nào?'), [TI('increasing', 'dãy số tăng'), TI('decreasing', 'dãy số giảm'), TI('neither', 'không tăng, không giảm'), TI('constant', 'dãy số không đổi')], 'b', ('Answer: b. \\(u_{n+1}-u_n=-\\dfrac{1}{n(n+1)}<0\\).', 'Đáp án b. \\(u_{n+1}-u_n=-\\dfrac{1}{n(n+1)}<0\\).'))],
   [TF(4, ('The sequence \\(u_n=\\dfrac{n}{n+1}\\) is decreasing.', 'Dãy số \\(u_n=\\dfrac{n}{n+1}\\) là dãy giảm.'), 'false', ('False: it is increasing, \\(u_{n+1}-u_n=\\dfrac{1}{(n+1)(n+2)}>0\\).', 'Sai: nó là dãy tăng, \\(u_{n+1}-u_n=\\dfrac{1}{(n+1)(n+2)}>0\\).')),
    TF(5, ('The sequence \\(u_n=\\dfrac1n\\) is bounded.', 'Dãy số \\(u_n=\\dfrac1n\\) bị chặn.'), 'true', ('True: \\(0<u_n\\le1\\).', 'Đúng: \\(0<u_n\\le1\\).'))],
-  [SHORT(6, ('\\(u_1=3,\\ u_{n+1}=2u_n\\). Find \\(u_4\\).', '\\(u_1=3,\\ u_{n+1}=2u_n\\). Tìm \\(u_4\\).'), '24', 'number', HN, ('Answer: 24: \\(3,6,12,24\\).', 'Đáp số: 24: \\(3,6,12,24\\).')),
+  [SHORT(6, ('\\(u_1=3,\\ u_{n+1}=2u_n\\). Find \\(u_4\\).', '\\(u_1=3,\\ u_{n+1}=2u_n\\). Tìm \\(u_4\\).'), '24', 'number', HN, ('Answer: 24: \\(3;\\ 6;\\ 12;\\ 24\\).', 'Đáp số: 24: \\(3;\\ 6;\\ 12;\\ 24\\).')),
    SHORT(7, ('For \\(u_n=2n+5\\), which n gives \\(u_n=31\\)?', 'Với \\(u_n=2n+5\\), n bằng bao nhiêu để \\(u_n=31\\)?'), '13', 'number', HN, ('Answer: 13: \\(2n+5=31\\Rightarrow n=13\\).', 'Đáp số: 13: \\(2n+5=31\\Rightarrow n=13\\).'))]]
 Q3 = [
   [MCQ(1, ('A sequence has \\(u_n=2^n-1\\). What is \\(u_5\\)?', 'Dãy số có \\(u_n=2^n-1\\). Tính \\(u_5\\).'), ['9', '15', '31', '63'], 'c', ('Answer: c. \\(32-1=31\\).', 'Đáp án c. \\(32-1=31\\).')),
-   MCQ(2, ('\\(u_1=2,\\ u_{n+1}=3u_n-1\\). What is \\(u_4\\)?', '\\(u_1=2,\\ u_{n+1}=3u_n-1\\). Tính \\(u_4\\).'), ['14', '27', '41', '122'], 'c', ('Answer: c. \\(2,5,14,41\\).', 'Đáp án c. \\(2,5,14,41\\).')),
-   MCQ(3, ('Which describes \\(u_n=(-1)^n\\)?', 'Dãy \\(u_n=(-1)^n\\) là dãy nào?'), ['increasing', 'decreasing', 'neither increasing nor decreasing', 'constant'], 'c', ('Answer: c. The terms are \\(-1,1,-1,1,\\dots\\)', 'Đáp án c. Các số hạng là \\(-1,1,-1,1,\\dots\\)'))],
+   MCQ(2, ('\\(u_1=2,\\ u_{n+1}=3u_n-1\\). What is \\(u_4\\)?', '\\(u_1=2,\\ u_{n+1}=3u_n-1\\). Tính \\(u_4\\).'), ['14', '27', '41', '122'], 'c', ('Answer: c. \\(2;\\ 5;\\ 14;\\ 41\\).', 'Đáp án c. \\(2;\\ 5;\\ 14;\\ 41\\).')),
+   MCQ(3, ('Which describes \\(u_n=(-1)^n\\)?', 'Dãy \\(u_n=(-1)^n\\) là dãy nào?'), [TI('increasing', 'dãy số tăng'), TI('decreasing', 'dãy số giảm'), TI('neither increasing nor decreasing', 'không tăng, không giảm'), TI('constant', 'dãy số không đổi')], 'c', ('Answer: c. The terms are \\(-1;\\ 1;\\ -1;\\ 1;\\ \\dots\\)', 'Đáp án c. Các số hạng là \\(-1;\\ 1;\\ -1;\\ 1;\\ \\dots\\)'))],
   [TF(4, ('The sequence \\(u_n=(-1)^n\\) is bounded.', 'Dãy số \\(u_n=(-1)^n\\) bị chặn.'), 'true', ('True: \\(-1\\le u_n\\le1\\).', 'Đúng: \\(-1\\le u_n\\le1\\).')),
    TF(5, ('The sequence \\(u_n=-n\\) is bounded above.', 'Dãy số \\(u_n=-n\\) bị chặn trên.'), 'true', ('True: \\(u_n\\le-1\\) for every n.', 'Đúng: \\(u_n\\le-1\\) với mọi n.'))],
-  [SHORT(6, ('Fibonacci: \\(u_1=u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Find \\(u_7\\).', 'Dãy Fibonacci: \\(u_1=u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Tìm \\(u_7\\).'), '13', 'number', HN, ('Answer: 13: \\(1,1,2,3,5,8,13\\).', 'Đáp số: 13: \\(1,1,2,3,5,8,13\\).')),
+  [SHORT(6, ('Fibonacci: \\(u_1=u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Find \\(u_7\\).', 'Dãy Fibonacci: \\(u_1=u_2=1,\\ u_{n+2}=u_{n+1}+u_n\\). Tìm \\(u_7\\).'), '13', 'number', HN, ('Answer: 13: \\(1;\\ 1;\\ 2;\\ 3;\\ 5;\\ 8;\\ 13\\).', 'Đáp số: 13: \\(1;\\ 1;\\ 2;\\ 3;\\ 5;\\ 8;\\ 13\\).')),
    SHORT(7, ('For \\(u_n=n^2-1\\), which positive n gives \\(u_n=80\\)?', 'Với \\(u_n=n^2-1\\), số nguyên dương n nào cho \\(u_n=80\\)?'), '9', 'number', HN, ('Answer: 9: \\(n^2=81\\).', 'Đáp số: 9: \\(n^2=81\\).'))]]
 practice = LEVEL_PRACTICE([('A. Multiple Choice', 'A. Trắc nghiệm'), ('B. True or False', 'B. Đúng hoặc sai'), ('C. Short Answer', 'C. Trả lời ngắn')], {1: Q1, 2: Q2, 3: Q3})
 import sp_g11r as RR, sp_g11r2 as R2

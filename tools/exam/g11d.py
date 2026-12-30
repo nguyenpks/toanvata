@@ -38,6 +38,12 @@ def L(x):
     return x if isinstance(x, str) else num(x)
 
 
+def mau(roots):
+    """tích các nhân tử (x − x0), viết x thay cho (x) và đặt lên đầu"""
+    s = ['(x%+d)' % -x for x in roots if x]
+    return ('x' if 0 in roots else '') + (s[0][1:-1] if len(roots) == 1 and s else ''.join(s))
+
+
 def dfr(a, b):
     return '\\dfrac{%s}{%s}' % (a, b)
 
@@ -153,15 +159,15 @@ def _b15():
         if c + d == 0:
             raise ValueError
         B = tv(r, Lv, F(b, d))
-        Kv = F(b * c - a * d, c * c)
+        Kv = F(b * c - a * d, c)
         Cc = tv(r, Kv, -Kv)
-        Dv = 'u_n%s%s' % ('\\gt' if Kv / F(c) > 0 else '\\lt', num(Lv))
+        Dv = 'u_n%s%s' % ('\\gt' if Kv * c > 0 else '\\lt', num(Lv))
         D = TF(r)
         return tf('Cho dãy số \\(u_n=%s\\).' % dfr(poly([a, b], 'n'), poly([c, d], 'n')),
                   [('\\(u_1=%s\\).' % num(A[0]), A[1], 'NB'), ('\\(\\lim u_n=%s\\).' % num(B[0]), B[1], 'NB'),
-                   ('\\(\\lim n\\left(u_n-%s\\right)=%s\\).' % (num(Lv) if Lv >= 0 else '(%s)' % num(Lv), num(Cc[0])), Cc[1], 'TH'),
-                   ('Với \\(n\\) đủ lớn, \\(u_n%s%s\\).' % (('\\gt' if (Kv / F(c) > 0) == D else '\\lt'), num(Lv)), D, 'VD')],
-                  '\\(\\lim u_n=%s\\); \\(u_n-%s=\\dfrac{%s}{%s}\\), nhân với \\(n\\) rồi lấy giới hạn được \\(%s\\).' % (num(Lv), num(Lv) if Lv >= 0 else '(%s)' % num(Lv), num(F(b * c - a * d, c)), poly([c, d], 'n'), num(Kv)))
+                   ('\\(u_n=%s%s\\cdot\\dfrac{1}{%s}\\) với mọi \\(n\\ge 1\\).' % (num(Lv), ('+' if Cc[0] > 0 else '') + num(Cc[0]), poly([c, d], 'n')), Cc[1], 'TH'),
+                   ('Với \\(n\\) đủ lớn, \\(u_n%s%s\\).' % (('\\gt' if (Kv * c > 0) == D else '\\lt'), num(Lv)), D, 'VD')],
+                  'Chia tử cho mẫu: \\(u_n=%s%s\\cdot\\dfrac{1}{%s}\\); \\(\\lim\\dfrac{1}{%s}=0\\) nên \\(\\lim u_n=%s\\).' % (num(Lv), ('+' if Kv > 0 else '') + num(Kv), poly([c, d], 'n'), poly([c, d], 'n'), num(Lv)))
 
     def ii2(r):
         u1 = r.randint(1, 12)
@@ -510,7 +516,7 @@ def _b17():
 
     def i10(r):    # số điểm gián đoạn
         roots = sorted(r.sample(range(-5, 6), r.randint(1, 3)))
-        den = '(' + ')('.join('x%+d' % (-x) if x else 'x' for x in roots) + ')'
+        den = mau(roots)
         n = len(roots)
         return mcq(r, 'Hàm số \\(y=\\dfrac{x^2+1}{%s}\\) có bao nhiêu điểm gián đoạn?' % den, m(str(n)), [m(str(x)) for x in (0, 1, 2, 3, 4) if x != n][:3], 'Hàm số gián đoạn tại các nghiệm của mẫu: ' + ', '.join('\\(x=%d\\)' % x for x in roots) + '.', 'TH')
 
@@ -607,7 +613,7 @@ def _b17():
         roots = sorted(r.sample(range(-6, 7), r.randint(2, 4)))
         num_r = pick(r, roots + [99])
         n = len([x for x in roots if x != num_r]) + (1 if num_r in roots else 0)
-        den = '(' + ')('.join('x%+d' % (-x) if x else 'x' for x in roots) + ')'
+        den = mau(roots)
         return short('Hàm số \\(y=\\dfrac{x^2+%d}{%s}\\) có bao nhiêu điểm gián đoạn?' % (r.randint(1, 9), den), len(roots),
                      'Gián đoạn tại các nghiệm của mẫu: ' + ', '.join('\\(%d\\)' % x for x in roots) + '.', 'TH')
 

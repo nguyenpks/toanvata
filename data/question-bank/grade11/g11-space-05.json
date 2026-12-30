@@ -120,26 +120,6 @@
    "level": 1,
    "section": "C",
    "type": "short",
-   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
-   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=12\\), \\(BD=16\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=12\\), \\(BD=16\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "options": [],
-   "answer": "48",
-   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(48\\).",
-   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(48\\).",
-   "images": [
-    "img/fig3d/dd7043c11c57498f.svg"
-   ],
-   "id": "8efeb948731d",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 1,
-   "section": "C",
-   "type": "short",
    "form": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=#\\), find \\(GH\\).",
    "en": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=12\\), find \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\), \\(G\\) và \\(H\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"centroid\">trọng tâm</b> các tam giác \\(ABC\\) và \\(ABD\\). Biết \\(CD=12\\), tính \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
@@ -158,6 +138,26 @@
   },
   {
    "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=#\\), \\(CD=#\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).",
+   "en": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=14\\), \\(CD=10\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b> với \\(AB\\parallel CD\\), \\(AB=14\\), \\(CD=10\\). Gọi \\(E, F\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AD, BC\\); \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SE, SF\\). Tính \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "6",
+   "explain_en": "\\(EF=\\dfrac{AB+CD}2=12\\) (midline of the trapezoid); \\(MN=\\dfrac{EF}2=6\\).",
+   "explain_vi": "\\(EF=\\dfrac{AB+CD}2=12\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"midline\">đường trung bình</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b>); \\(MN=\\dfrac{EF}2=6\\).",
+   "images": [
+    "img/fig3d/32d9b6b1514f6e8d.svg"
+   ],
+   "id": "2802a8e28db7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
    "section": "D",
    "type": "mcq",
    "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(D'\\) parallel to \\(AD\\) is…",
@@ -165,7 +165,7 @@
    "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(D'\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(AD\\) là…<img src=\"../../../img/fig3d/a391a5956ba9dac5.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
     "\\(D'D\\)",
-    "\\(D'C'\\)",
+    "\\(D'B'\\)",
     "\\(D'C\\)",
     "\\(D'A'\\)"
    ],
@@ -175,7 +175,7 @@
    "images": [
     "img/fig3d/a391a5956ba9dac5.svg"
    ],
-   "id": "bc2ca13858ca",
+   "id": "fb7dcc2bfd40",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -235,22 +235,22 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "In the tetrahedron \\(ABCD\\) with \\(AC\\perp BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…",
-   "en": "In the tetrahedron \\(ABCD\\) with \\(AC\\perp BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/0400e2e2f00630ce.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\); \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/0400e2e2f00630ce.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "In the tetrahedron \\(ABCD\\), \\(M, N, P, Q\\) lie on \\(AB, BC, CD, DA\\) with \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{#}{#}\\) and \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{#}{#}\\). The quadrilateral \\(MNPQ\\) is…",
+   "en": "In the tetrahedron \\(ABCD\\), \\(M, N, P, Q\\) lie on \\(AB, BC, CD, DA\\) with \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{2}{3}\\) and \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{1}{3}\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/7f2dd1229da5fefb.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\); các điểm \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> thuộc \\(AB, BC, CD, DA\\) sao cho \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{2}{3}\\), \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{1}{3}\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/7f2dd1229da5fefb.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
     "<span class=\"txi\"><span class=\"en\">a rhombus</span><span class=\"vi\">hình thoi</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>",
     "<span class=\"txi\"><span class=\"en\">a rectangle</span><span class=\"vi\">hình chữ nhật</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>"
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
-   "explain_vi": "Đáp án c. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Thales: \\(MQ\\parallel BD\\), \\(MQ=\\dfrac{2}{3}\\,BD\\); \\(NP\\parallel BD\\), \\(NP=\\dfrac{1}{3}\\,BD\\). So \\(MQ\\parallel NP\\) but \\(MQ\\ne NP\\).",
+   "explain_vi": "Đáp án b. Theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Thales' theorem\">định lí Thalès</b>: \\(MQ\\parallel BD\\), \\(MQ=\\dfrac{2}{3}\\,BD\\); \\(NP\\parallel BD\\), \\(NP=\\dfrac{1}{3}\\,BD\\). Vậy \\(MQ\\parallel NP\\) nhưng \\(MQ\\ne NP\\).",
    "images": [
-    "img/fig3d/0400e2e2f00630ce.svg"
+    "img/fig3d/7f2dd1229da5fefb.svg"
    ],
-   "id": "120d1113c8c3",
+   "id": "ad3984705815",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -310,22 +310,22 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…",
-   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SA, SB\\). Tứ giác \\(MNCD\\) là…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SC, SD\\). Tứ giác \\(MNAB\\) là…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(DC=2MN\\)</span><span class=\"vi\">hình thang có \\(DC=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2BA\\)</span><span class=\"vi\">hình thang có \\(MN=2BA\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2DC\\)</span><span class=\"vi\">hình thang có \\(MN=2DC\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(BA=2MN\\)</span><span class=\"vi\">hình thang có \\(BA=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(MN\\parallel AB\\parallel DC\\) and \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
-   "explain_vi": "Đáp án b. \\(MN\\parallel AB\\parallel DC\\) và \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MN\\parallel CD\\parallel BA\\) and \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
+   "explain_vi": "Đáp án c. \\(MN\\parallel CD\\parallel BA\\) và \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
    "images": [
-    "img/fig3d/9ac9e2c26f503df1.svg"
+    "img/fig3d/fef6af7c97eda883.svg"
    ],
-   "id": "6a197de2c66b",
+   "id": "fa90349348e2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -469,26 +469,6 @@
    "level": 2,
    "section": "C",
    "type": "short",
-   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
-   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=14\\), \\(BD=16\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=14\\), \\(BD=16\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "options": [],
-   "answer": "56",
-   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(56\\).",
-   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(56\\).",
-   "images": [
-    "img/fig3d/dd7043c11c57498f.svg"
-   ],
-   "id": "902fe2fd6ca9",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "C",
-   "type": "short",
    "form": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=#\\), find \\(GH\\).",
    "en": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=18\\), find \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\), \\(G\\) và \\(H\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"centroid\">trọng tâm</b> các tam giác \\(ABC\\) và \\(ABD\\). Biết \\(CD=18\\), tính \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
@@ -507,24 +487,44 @@
   },
   {
    "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=#\\), \\(CD=#\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).",
+   "en": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=22\\), \\(CD=14\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b> với \\(AB\\parallel CD\\), \\(AB=22\\), \\(CD=14\\). Gọi \\(E, F\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AD, BC\\); \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SE, SF\\). Tính \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "9",
+   "explain_en": "\\(EF=\\dfrac{AB+CD}2=18\\) (midline of the trapezoid); \\(MN=\\dfrac{EF}2=9\\).",
+   "explain_vi": "\\(EF=\\dfrac{AB+CD}2=18\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"midline\">đường trung bình</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b>); \\(MN=\\dfrac{EF}2=9\\).",
+   "images": [
+    "img/fig3d/32d9b6b1514f6e8d.svg"
+   ],
+   "id": "c89ac290dee9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(BB'\\) is…",
-   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(BB'\\) is…<img src=\"../../../img/fig3d/a72bbca16d4d1b72.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(A\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(BB'\\) là…<img src=\"../../../img/fig3d/a72bbca16d4d1b72.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(C'\\) parallel to \\(AB\\) is…",
+   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(C'\\) parallel to \\(AB\\) is…<img src=\"../../../img/fig3d/336b4f907be36bd3.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(C'\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(AB\\) là…<img src=\"../../../img/fig3d/336b4f907be36bd3.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
-    "\\(AD\\)",
-    "\\(AA'\\)",
-    "\\(AD'\\)",
-    "\\(AC\\)"
+    "\\(C'A\\)",
+    "\\(C'B\\)",
+    "\\(C'D'\\)",
+    "\\(C'C\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(AA'\\parallel BB'\\) (the cube has parallel equal edges / faces are squares).",
-   "explain_vi": "Đáp án b. \\(AA'\\parallel BB'\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\(C'D'\\parallel AB\\) (the cube has parallel equal edges / faces are squares).",
+   "explain_vi": "Đáp án c. \\(C'D'\\parallel AB\\).",
    "images": [
-    "img/fig3d/a72bbca16d4d1b72.svg"
+    "img/fig3d/336b4f907be36bd3.svg"
    ],
-   "id": "fcdb3b63fb78",
+   "id": "209413913d7f",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -659,22 +659,22 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…",
-   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SC, SD\\). Tứ giác \\(MNAB\\) là…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SA, SB\\). Tứ giác \\(MNCD\\) là…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2BA\\)</span><span class=\"vi\">hình thang có \\(MN=2BA\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
     "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(BA=2MN\\)</span><span class=\"vi\">hình thang có \\(BA=2MN\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(DC=2MN\\)</span><span class=\"vi\">hình thang có \\(DC=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2DC\\)</span><span class=\"vi\">hình thang có \\(MN=2DC\\)</span></span>"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\(MN\\parallel CD\\parallel BA\\) and \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
-   "explain_vi": "Đáp án d. \\(MN\\parallel CD\\parallel BA\\) và \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MN\\parallel AB\\parallel DC\\) and \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
+   "explain_vi": "Đáp án c. \\(MN\\parallel AB\\parallel DC\\) và \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
    "images": [
-    "img/fig3d/fef6af7c97eda883.svg"
+    "img/fig3d/9ac9e2c26f503df1.svg"
    ],
-   "id": "b61695fc940b",
+   "id": "a9716ae007ad",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -818,26 +818,6 @@
    "level": 3,
    "section": "C",
    "type": "short",
-   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
-   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=10\\), \\(BD=12\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=10\\), \\(BD=12\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "options": [],
-   "answer": "30",
-   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(30\\).",
-   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(30\\).",
-   "images": [
-    "img/fig3d/dd7043c11c57498f.svg"
-   ],
-   "id": "710fa4c885a6",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 3,
-   "section": "C",
-   "type": "short",
    "form": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=#\\), find \\(GH\\).",
    "en": "In the tetrahedron \\(ABCD\\), \\(G\\) and \\(H\\) are the centroids of triangles \\(ABC\\) and \\(ABD\\). Given \\(CD=15\\), find \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\), \\(G\\) và \\(H\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"centroid\">trọng tâm</b> các tam giác \\(ABC\\) và \\(ABD\\). Biết \\(CD=15\\), tính \\(GH\\).<img src=\"../../../img/fig3d/25a9b303cac2cba3.svg\" alt=\"Tetrahedron with G, H\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
@@ -856,24 +836,44 @@
   },
   {
    "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=#\\), \\(CD=#\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).",
+   "en": "The pyramid \\(S.ABCD\\) has a trapezoid base with \\(AB\\parallel CD\\), \\(AB=10\\), \\(CD=6\\). \\(E, F\\) are the midpoints of \\(AD, BC\\); \\(M, N\\) are the midpoints of \\(SE, SF\\). Find \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b> với \\(AB\\parallel CD\\), \\(AB=10\\), \\(CD=6\\). Gọi \\(E, F\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AD, BC\\); \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SE, SF\\). Tính \\(MN\\).<img src=\"../../../img/fig3d/32d9b6b1514f6e8d.svg\" alt=\"Pyramid with a trapezoid base\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "4",
+   "explain_en": "\\(EF=\\dfrac{AB+CD}2=8\\) (midline of the trapezoid); \\(MN=\\dfrac{EF}2=4\\).",
+   "explain_vi": "\\(EF=\\dfrac{AB+CD}2=8\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"midline\">đường trung bình</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"trapezoid\">hình thang</b>); \\(MN=\\dfrac{EF}2=4\\).",
+   "images": [
+    "img/fig3d/32d9b6b1514f6e8d.svg"
+   ],
+   "id": "12a0cf5433af",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(CC'\\) is…",
-   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(CC'\\) is…<img src=\"../../../img/fig3d/b75ec47df2b853c8.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(A\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(CC'\\) là…<img src=\"../../../img/fig3d/b75ec47df2b853c8.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A'\\) parallel to \\(BC\\) is…",
+   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A'\\) parallel to \\(BC\\) is…<img src=\"../../../img/fig3d/a0de484aee29b5d6.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(A'\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(BC\\) là…<img src=\"../../../img/fig3d/a0de484aee29b5d6.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
-    "\\(AD'\\)",
-    "\\(AD\\)",
-    "\\(AA'\\)",
-    "\\(AC\\)"
+    "\\(A'C\\)",
+    "\\(A'D'\\)",
+    "\\(A'B\\)",
+    "\\(A'B'\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. \\(AA'\\parallel CC'\\) (the cube has parallel equal edges / faces are squares).",
-   "explain_vi": "Đáp án c. \\(AA'\\parallel CC'\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. \\(A'D'\\parallel BC\\) (the cube has parallel equal edges / faces are squares).",
+   "explain_vi": "Đáp án b. \\(A'D'\\parallel BC\\).",
    "images": [
-    "img/fig3d/b75ec47df2b853c8.svg"
+    "img/fig3d/a0de484aee29b5d6.svg"
    ],
-   "id": "c86b9be8e1dc",
+   "id": "40bc1fd24028",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -933,22 +933,22 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "In the tetrahedron \\(ABCD\\) with \\(AC=BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…",
-   "en": "In the tetrahedron \\(ABCD\\) with \\(AC=BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/86cd909ca1fd66cf.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC=BD\\); \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/86cd909ca1fd66cf.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "In the tetrahedron \\(ABCD\\), \\(M, N, P, Q\\) lie on \\(AB, BC, CD, DA\\) with \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{#}{#}\\) and \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{#}{#}\\). The quadrilateral \\(MNPQ\\) is…",
+   "en": "In the tetrahedron \\(ABCD\\), \\(M, N, P, Q\\) lie on \\(AB, BC, CD, DA\\) with \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{1}{3}\\) and \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{1}{2}\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/e2fc0a5e2ed8c56f.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\); các điểm \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> thuộc \\(AB, BC, CD, DA\\) sao cho \\(\\dfrac{AM}{AB}=\\dfrac{AQ}{AD}=\\dfrac{1}{3}\\), \\(\\dfrac{CN}{CB}=\\dfrac{CP}{CD}=\\dfrac{1}{2}\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/e2fc0a5e2ed8c56f.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>",
     "<span class=\"txi\"><span class=\"en\">a rectangle</span><span class=\"vi\">hình chữ nhật</span></span>",
     "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a rhombus</span><span class=\"vi\">hình thoi</span></span>"
+    "<span class=\"txi\"><span class=\"en\">a rhombus</span><span class=\"vi\">hình thoi</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>"
    ],
    "answer": "d",
-   "explain_en": "Answer: d. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
-   "explain_vi": "Đáp án d. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "explain_en": "Answer: d. Thales: \\(MQ\\parallel BD\\), \\(MQ=\\dfrac{1}{3}\\,BD\\); \\(NP\\parallel BD\\), \\(NP=\\dfrac{1}{2}\\,BD\\). So \\(MQ\\parallel NP\\) but \\(MQ\\ne NP\\).",
+   "explain_vi": "Đáp án d. Theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Thales' theorem\">định lí Thalès</b>: \\(MQ\\parallel BD\\), \\(MQ=\\dfrac{1}{3}\\,BD\\); \\(NP\\parallel BD\\), \\(NP=\\dfrac{1}{2}\\,BD\\). Vậy \\(MQ\\parallel NP\\) nhưng \\(MQ\\ne NP\\).",
    "images": [
-    "img/fig3d/86cd909ca1fd66cf.svg"
+    "img/fig3d/e2fc0a5e2ed8c56f.svg"
    ],
-   "id": "898744523407",
+   "id": "6c6bf18bec79",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -983,22 +983,22 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SB, SC\\). The quadrilateral \\(MNDA\\) is…",
-   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SB, SC\\). The quadrilateral \\(MNDA\\) is…<img src=\"../../../img/fig3d/b986c177caa8cfc0.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
-   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SB, SC\\). Tứ giác \\(MNDA\\) là…<img src=\"../../../img/fig3d/b986c177caa8cfc0.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SD\\). The quadrilateral \\(MNCB\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SD\\). The quadrilateral \\(MNCB\\) is…<img src=\"../../../img/fig3d/a35e5549eafc85da.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SA, SD\\). Tứ giác \\(MNCB\\) là…<img src=\"../../../img/fig3d/a35e5549eafc85da.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
    "options": [
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2BC\\)</span><span class=\"vi\">hình thang có \\(MN=2BC\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
-    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(AD=2MN\\)</span><span class=\"vi\">hình thang có \\(AD=2MN\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2AD\\)</span><span class=\"vi\">hình thang có \\(MN=2AD\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(BC=2MN\\)</span><span class=\"vi\">hình thang có \\(BC=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(MN\\parallel BC\\parallel AD\\) and \\(MN=\\dfrac12BC=\\dfrac12AD\\).",
-   "explain_vi": "Đáp án c. \\(MN\\parallel BC\\parallel AD\\) và \\(MN=\\dfrac12BC=\\dfrac12AD\\).",
+   "explain_en": "Answer: c. \\(MN\\parallel AD\\parallel BC\\) and \\(MN=\\dfrac12AD=\\dfrac12BC\\).",
+   "explain_vi": "Đáp án c. \\(MN\\parallel AD\\parallel BC\\) và \\(MN=\\dfrac12AD=\\dfrac12BC\\).",
    "images": [
-    "img/fig3d/b986c177caa8cfc0.svg"
+    "img/fig3d/a35e5549eafc85da.svg"
    ],
-   "id": "681b3c788055",
+   "id": "114c6d5c6060",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1195,6 +1195,26 @@
   },
   {
    "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
+   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=12\\), \\(BD=16\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=12\\), \\(BD=16\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "48",
+   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(48\\).",
+   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(48\\).",
+   "images": [
+    "img/fig3d/dd7043c11c57498f.svg"
+   ],
+   "id": "8efeb948731d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
    "section": "D",
    "type": "mcq",
    "form": "How many pairs of edges of a rectangular box ABCD.A′B′C′D′ are parallel?",
@@ -1237,6 +1257,31 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(D'\\) parallel to \\(AD\\) is…",
+   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(D'\\) parallel to \\(AD\\) is…<img src=\"../../../img/fig3d/a391a5956ba9dac5.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(D'\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(AD\\) là…<img src=\"../../../img/fig3d/a391a5956ba9dac5.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "\\(D'D\\)",
+    "\\(D'C'\\)",
+    "\\(D'C\\)",
+    "\\(D'A'\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(D'A'\\parallel AD\\) (the cube has parallel equal edges / faces are squares).",
+   "explain_vi": "Đáp án d. \\(D'A'\\parallel AD\\).",
+   "images": [
+    "img/fig3d/a391a5956ba9dac5.svg"
+   ],
+   "id": "bc2ca13858ca",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1378,6 +1423,56 @@
    ]
   },
   {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the tetrahedron \\(ABCD\\) with \\(AC\\perp BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…",
+   "en": "In the tetrahedron \\(ABCD\\) with \\(AC\\perp BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/0400e2e2f00630ce.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\); \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/0400e2e2f00630ce.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a rhombus</span><span class=\"vi\">hình thoi</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a rectangle</span><span class=\"vi\">hình chữ nhật</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "explain_vi": "Đáp án c. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "images": [
+    "img/fig3d/0400e2e2f00630ce.svg"
+   ],
+   "id": "120d1113c8c3",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SA, SB\\). The quadrilateral \\(MNCD\\) is…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SA, SB\\). Tứ giác \\(MNCD\\) là…<img src=\"../../../img/fig3d/9ac9e2c26f503df1.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(DC=2MN\\)</span><span class=\"vi\">hình thang có \\(DC=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2DC\\)</span><span class=\"vi\">hình thang có \\(MN=2DC\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(MN\\parallel AB\\parallel DC\\) and \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
+   "explain_vi": "Đáp án b. \\(MN\\parallel AB\\parallel DC\\) và \\(MN=\\dfrac12AB=\\dfrac12DC\\).",
+   "images": [
+    "img/fig3d/9ac9e2c26f503df1.svg"
+   ],
+   "id": "6a197de2c66b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 2,
    "section": "A",
    "type": "mcq",
@@ -1502,6 +1597,26 @@
   },
   {
    "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
+   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=14\\), \\(BD=16\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=14\\), \\(BD=16\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "56",
+   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(56\\).",
+   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(56\\).",
+   "images": [
+    "img/fig3d/dd7043c11c57498f.svg"
+   ],
+   "id": "902fe2fd6ca9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
    "section": "D",
    "type": "mcq",
    "form": "How many pairs of edges of the pyramid S.ABCD with a square base are intersecting?",
@@ -1544,6 +1659,31 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(BB'\\) is…",
+   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(BB'\\) is…<img src=\"../../../img/fig3d/a72bbca16d4d1b72.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(A\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(BB'\\) là…<img src=\"../../../img/fig3d/a72bbca16d4d1b72.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "\\(AD\\)",
+    "\\(AA'\\)",
+    "\\(AD'\\)",
+    "\\(AC\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(AA'\\parallel BB'\\) (the cube has parallel equal edges / faces are squares).",
+   "explain_vi": "Đáp án b. \\(AA'\\parallel BB'\\).",
+   "images": [
+    "img/fig3d/a72bbca16d4d1b72.svg"
+   ],
+   "id": "fcdb3b63fb78",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1685,6 +1825,31 @@
    ]
   },
   {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SC, SD\\). The quadrilateral \\(MNAB\\) is…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SC, SD\\). Tứ giác \\(MNAB\\) là…<img src=\"../../../img/fig3d/fef6af7c97eda883.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2BA\\)</span><span class=\"vi\">hình thang có \\(MN=2BA\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(BA=2MN\\)</span><span class=\"vi\">hình thang có \\(BA=2MN\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(MN\\parallel CD\\parallel BA\\) and \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
+   "explain_vi": "Đáp án d. \\(MN\\parallel CD\\parallel BA\\) và \\(MN=\\dfrac12CD=\\dfrac12BA\\).",
+   "images": [
+    "img/fig3d/fef6af7c97eda883.svg"
+   ],
+   "id": "b61695fc940b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 3,
    "section": "A",
    "type": "mcq",
@@ -1804,6 +1969,26 @@
   },
   {
    "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=#\\), \\(BD=#\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).",
+   "en": "In the tetrahedron \\(ABCD\\), \\(AC\\perp BD\\), \\(AC=10\\), \\(BD=12\\); \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). Find the area of \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC\\perp BD\\), \\(AC=10\\), \\(BD=12\\); \\(M, N, P, Q\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tính diện tích tứ giác \\(MNPQ\\).<img src=\"../../../img/fig3d/dd7043c11c57498f.svg\" alt=\"Tetrahedron\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [],
+   "answer": "30",
+   "explain_en": "\\(MNPQ\\) is a rectangle with sides \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): area \\(30\\).",
+   "explain_vi": "\\(MNPQ\\) là hình chữ nhật có hai cạnh \\(\\dfrac{AC}2\\), \\(\\dfrac{BD}2\\): diện tích \\(30\\).",
+   "images": [
+    "img/fig3d/dd7043c11c57498f.svg"
+   ],
+   "id": "710fa4c885a6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
    "section": "D",
    "type": "mcq",
    "form": "How many pairs of edges of a cube are intersecting?",
@@ -1846,6 +2031,31 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(CC'\\) is…",
+   "en": "In the cube \\(ABCD.A'B'C'D'\\), the line through \\(A\\) parallel to \\(CC'\\) is…<img src=\"../../../img/fig3d/b75ec47df2b853c8.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> qua \\(A\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với \\(CC'\\) là…<img src=\"../../../img/fig3d/b75ec47df2b853c8.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "\\(AD'\\)",
+    "\\(AD\\)",
+    "\\(AA'\\)",
+    "\\(AC\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(AA'\\parallel CC'\\) (the cube has parallel equal edges / faces are squares).",
+   "explain_vi": "Đáp án c. \\(AA'\\parallel CC'\\).",
+   "images": [
+    "img/fig3d/b75ec47df2b853c8.svg"
+   ],
+   "id": "c86b9be8e1dc",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1984,6 +2194,56 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the tetrahedron \\(ABCD\\) with \\(AC=BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…",
+   "en": "In the tetrahedron \\(ABCD\\) with \\(AC=BD\\), \\(M, N, P, Q\\) are the midpoints of \\(AB, BC, CD, DA\\). The quadrilateral \\(MNPQ\\) is…<img src=\"../../../img/fig3d/86cd909ca1fd66cf.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tetrahedron\">tứ diện</b> \\(ABCD\\) có \\(AC=BD\\); \\(M, N, P, Q\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(AB, BC, CD, DA\\). Tứ giác \\(MNPQ\\) là…<img src=\"../../../img/fig3d/86cd909ca1fd66cf.svg\" alt=\"Tetrahedron with MNPQ\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a trapezoid that is not a parallelogram</span><span class=\"vi\">hình thang không phải hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a rectangle</span><span class=\"vi\">hình chữ nhật</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a rhombus</span><span class=\"vi\">hình thoi</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "explain_vi": "Đáp án d. \\(MN\\parallel PQ\\parallel AC\\), \\(MN=PQ=\\dfrac12AC\\); \\(NP\\parallel MQ\\parallel BD\\), \\(NP=MQ=\\dfrac12BD\\).",
+   "images": [
+    "img/fig3d/86cd909ca1fd66cf.svg"
+   ],
+   "id": "898744523407",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SB, SC\\). The quadrilateral \\(MNDA\\) is…",
+   "en": "The pyramid \\(S.ABCD\\) has a parallelogram base; \\(M, N\\) are the midpoints of \\(SB, SC\\). The quadrilateral \\(MNDA\\) is…<img src=\"../../../img/fig3d/b986c177caa8cfc0.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pyramid\">hình chóp</b> \\(S.ABCD\\) có đáy là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallelogram\">hình bình hành</b>; \\(M, N\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"midpoint\">trung điểm</b> của \\(SB, SC\\). Tứ giác \\(MNDA\\) là…<img src=\"../../../img/fig3d/b986c177caa8cfc0.svg\" alt=\"Pyramid\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,300px);height:auto\">",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a parallelogram</span><span class=\"vi\">hình bình hành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">not a plane figure</span><span class=\"vi\">không phải là hình phẳng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(AD=2MN\\)</span><span class=\"vi\">hình thang có \\(AD=2MN\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a trapezoid with \\(MN=2AD\\)</span><span class=\"vi\">hình thang có \\(MN=2AD\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MN\\parallel BC\\parallel AD\\) and \\(MN=\\dfrac12BC=\\dfrac12AD\\).",
+   "explain_vi": "Đáp án c. \\(MN\\parallel BC\\parallel AD\\) và \\(MN=\\dfrac12BC=\\dfrac12AD\\).",
+   "images": [
+    "img/fig3d/b986c177caa8cfc0.svg"
+   ],
+   "id": "681b3c788055",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   }
  ]

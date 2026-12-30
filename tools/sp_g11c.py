@@ -49,11 +49,11 @@ M11G = [pr_count, pr_mid, pr_perim, pr_area, pr_count, pr_mid, pr_area, pr_perim
 def sc_planes(r, lv):
     n = r.choice([4, 5, 6, 7, 8, 9, 10, 11, 12]); c = n * (n - 1) * (n - 2) // 6
     return dict(en='There are %d points in space, no four of them in one plane. How many planes pass through three of them?' % n, vi='Cho %d điểm trong không gian, không có bốn điểm nào đồng phẳng. Có bao nhiêu mặt phẳng đi qua ba trong số các điểm đó?' % n,
-      opts=pick_opts(r, str(c), [str(n * (n - 1) // 2), str(c * 2), str(n * (n - 1) * (n - 2)), str(c + n)], fill=lambda k: str(c + 2 * k)), ans=0, ee='Choose 3 points out of %d: \\(\\binom{%d}{3}=%d\\).' % (n, n, c), ev='Chọn 3 điểm trong %d điểm: \\(\\binom{%d}{3}=%d\\).' % (n, n, c))
+      opts=pick_opts(r, str(c), [str(n * (n - 1) // 2), str(c * 2), str(n * (n - 1) * (n - 2)), str(c + n)], fill=lambda k: str(c + 2 * k)), ans=0, ee='Choose 3 points out of %d: \\(C_{%d}^3=%d\\).' % (n, n, c), ev='Chọn 3 điểm trong %d điểm: \\(C_{%d}^3=%d\\).' % (n, n, c))
 def sc_lines(r, lv):
     n = r.choice([4, 5, 6, 7, 8, 9, 10, 11, 12]); c = n * (n - 1) // 2
     return dict(en='There are %d points, no three on a line. How many lines pass through two of them?' % n, vi='Cho %d điểm, không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong số các điểm đó?' % n,
-      opts=pick_opts(r, str(c), [str(n * (n - 1)), str(c + n), str(c - 1), str(n)], fill=lambda k: str(c + 2 * k)), ans=0, ee='\\(\\binom{%d}{2}=%d\\).' % (n, c), ev='\\(\\binom{%d}{2}=%d\\).' % (n, c))
+      opts=pick_opts(r, str(c), [str(n * (n - 1)), str(c + n), str(c - 1), str(n)], fill=lambda k: str(c + 2 * k)), ans=0, ee='\\(C_{%d}^2=%d\\).' % (n, c), ev='\\(C_{%d}^2=%d\\).' % (n, c))
 def sc_pyr(r, lv):
     n = r.choice([3, 4, 5, 6, 7, 8]); kind = r.choice(['faces', 'edges', 'verts'])
     ans = {'faces': n + 1, 'edges': 2 * n, 'verts': n + 1}[kind]

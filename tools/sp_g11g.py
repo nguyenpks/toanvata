@@ -174,12 +174,12 @@ def in_log(r, lv):
     return dict(en='Solve \\(%s\\lt%d\\).' % (lg(a, '(%s)' % inside), c), vi='Giải bất phương trình \\(%s\\lt%d\\).' % (lg(a, '(%s)' % inside), c),
       opts=pick_opts(r, ok, w), ans=0,
       ee='Domain \\(x\\gt%d\\); \\(%d=%s\\).' % (lo, c, lg(a, frn(T))), ev='Điều kiện \\(x\\gt%d\\); \\(%d=%s\\); cơ số %s 1.' % (lo, c, lg(a, frn(T)), 'lớn hơn' if a > 1 else 'nhỏ hơn'))
-def eq_sub(r, lv):
-    a = r.choice([2, 3]); i, j = r.sample([0, 1, 2], 2); u, v = a ** i, a ** j
-    e = '%d^x-%d\\cdot%d^x+%d=0' % (a * a, u + v, a, u * v)
-    return dict(en='The sum of the solutions of \\(%s\\) is…' % e, vi='Tổng các nghiệm của phương trình \\(%s\\) là…' % e,
-      opts=pick_opts(r, str(i + j), [str(u + v), str(u * v), str(i * j) if i * j != i + j else str(i + j + 2), str(i + j + 1)]), ans=0,
-      ee='\\(t=%d^x\\gt0\\): \\(t^2-%dt+%d=0\\Rightarrow t=%d,\\ t=%d\\Rightarrow x=%d,\\ x=%d\\).' % (a, u + v, u * v, u, v, i, j), ev='Đặt \\(t=%d^x\\gt0\\): \\(t^2-%dt+%d=0\\Rightarrow t=%d,\\ t=%d\\Rightarrow x=%d,\\ x=%d\\).' % (a, u + v, u * v, u, v, i, j))
+def eq_sub(r, lv):   # log_a(x^2 - k) = log_a(mx): đối chiếu điều kiện (YCCĐ chỉ yêu cầu dạng đơn giản)
+    a = r.choice([2, 3, 5]); u, v = sorted(r.sample(range(1, 8), 2), reverse=True); k, m = u * v, u - v
+    e = '\\log_{%d}(x^2-%d)=\\log_{%d}%s' % (a, k, a, 'x' if m == 1 else '(%dx)' % m)
+    return dict(en='The solution of \\(%s\\) is…' % e, vi='Nghiệm của phương trình \\(%s\\) là…' % e,
+      opts=pick_opts(r, 'x=%d' % u, ['x=-%d' % v, 'x=%d,\\ x=-%d' % (u, v), 'x=%d' % (u + 1), 'x=%d' % k]), ans=0,
+      ee='Conditions \\(x\\gt0\\), \\(x^2-%d\\gt0\\); \\(x^2-%d=%sx\\iff x=%d\\) or \\(x=-%d\\) (rejected).' % (k, k, '' if m == 1 else m, u, v), ev='Điều kiện \\(x\\gt0\\), \\(x^2-%d\\gt0\\); \\(x^2-%d=%sx\\iff x=%d\\) hoặc \\(x=-%d\\) (loại).' % (k, k, '' if m == 1 else m, u, v))
 def eq_time(r, lv):
     rate = r.choice([5, 6, 7, 8, 10, 12]); k = r.choice([2, 3])
     n = 0; v = F(1)

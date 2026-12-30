@@ -473,7 +473,7 @@ EXP_FACTS = [
     ('Hàm số \\(y=\\log_a x\\) \\((0\\lt a\\ne 1)\\) có tập xác định là \\((0;+\\infty)\\)', 'Hàm số \\(y=\\log_a x\\) \\((0\\lt a\\ne 1)\\) có tập xác định là \\(\\mathbb R\\)'),
     ('Hàm số \\(y=a^x\\) đồng biến trên \\(\\mathbb R\\) khi \\(a\\gt 1\\)', 'Hàm số \\(y=a^x\\) đồng biến trên \\(\\mathbb R\\) khi \\(0\\lt a\\lt 1\\)'),
     ('Hàm số \\(y=\\log_a x\\) nghịch biến trên \\((0;+\\infty)\\) khi \\(0\\lt a\\lt 1\\)', 'Hàm số \\(y=\\log_a x\\) nghịch biến trên \\((0;+\\infty)\\) khi \\(a\\gt 1\\)'),
-    ('Đồ thị hai hàm số \\(y=a^x\\) và \\(y=\\log_a x\\) đối xứng nhau qua đường thẳng \\(y=x\\)', 'Đồ thị hai hàm số \\(y=a^x\\) và \\(y=\\log_a x\\) đối xứng nhau qua trục hoành'),
+    ('Đồ thị hàm số \\(y=\\log_a x\\) nằm bên phải trục tung', 'Đồ thị hàm số \\(y=\\log_a x\\) nằm phía trên trục hoành'),
 ]
 INC = ['2', '3', '\\sqrt{3}', '\\pi', 'e', '\\dfrac{3}{2}', '\\dfrac{\\pi}{3}', '\\dfrac{e}{2}']
 DEC = ['\\dfrac{1}{2}', '0{,}7', '\\dfrac{2}{3}', '\\dfrac{1}{e}', '\\dfrac{\\sqrt{2}}{2}', '\\dfrac{\\pi}{4}', '\\dfrac{e}{3}', '0{,}5']
@@ -519,11 +519,10 @@ def _b20():
         return mcq(r, 'Điểm nào sau đây thuộc đồ thị hàm số \\(y=\\log_{%d} x\\)?' % a, m('(%d;%d)' % (y, x)), [m(p) for p in ('(%d;%d)' % (x, y), '(%d;%d)' % (y, x + 1), '(0;1)')],
                    '\\(\\log_{%d} %d=%d\\).' % (a, y, x), 'NB')
 
-    def i6(r):     # tập xác định lũy thừa không nguyên
-        c = nz(r, -6, 6)
-        e = pick(r, ['\\sqrt{2}', '\\frac{1}{3}', '\\pi', '-\\frac{2}{5}', '\\sqrt{3}'])
-        return mcq(r, 'Tập xác định của hàm số \\(y=(x%+d)^{%s}\\) là' % (-c, e), m('(%d;+\\infty)' % c), [m(x) for x in ('\\mathbb R', '[%d;+\\infty)' % c, '\\mathbb R\\setminus\\{%d\\}' % c)],
-                   'Lũy thừa với số mũ không nguyên xác định khi cơ số dương: \\(x%+d\\gt 0\\).' % (-c), 'NB')
+    def i6(r):     # tập giá trị của a^x + c
+        a = pick(r, ['2', '3', '5', '\\left(\\dfrac12\\right)', '\\left(\\dfrac13\\right)', '\\pi', 'e', '\\left(0{,}7\\right)']); c = nz(r, -6, 6)
+        return mcq(r, 'Tập giá trị của hàm số \\(y=%s^x%+d\\) là' % (a, c), m('(%d;+\\infty)' % c), [m(x) for x in ('(0;+\\infty)', '\\mathbb R', '[%d;+\\infty)' % c)],
+                   '\\(%s^x\\) nhận mọi giá trị dương nên \\(y=%s^x%+d\\) nhận mọi giá trị lớn hơn \\(%d\\).' % (a, a, c, c), 'NB')
 
     def i7(r):
         return pool_mcq(r, EXP_FACTS, 'NB', 'Tính chất của hàm số mũ và lôgarit.', 'Cho số thực \\(a\\) với \\(0\\lt a\\ne 1\\).')
@@ -606,9 +605,9 @@ def _b20():
         return pool_tf(r, 'Cho số thực \\(a\\) với \\(0\\lt a\\ne 1\\).', [
             ('Đồ thị hàm số \\(y=a^x\\) nằm phía trên trục hoành', 'Đồ thị hàm số \\(y=a^x\\) cắt trục hoành', 'NB'),
             ('Đồ thị hàm số \\(y=\\log_a x\\) nằm bên phải trục tung', 'Đồ thị hàm số \\(y=\\log_a x\\) nằm phía trên trục hoành', 'NB'),
-            ('Đồ thị \\(y=a^x\\) và \\(y=\\log_a x\\) đối xứng nhau qua đường thẳng \\(y=x\\)', 'Đồ thị \\(y=a^x\\) và \\(y=\\log_a x\\) đối xứng nhau qua gốc tọa độ', 'TH'),
-            ('Đồ thị \\(y=a^x\\) và \\(y=\\left(\\dfrac1a\\right)^x\\) đối xứng nhau qua trục tung', 'Đồ thị \\(y=a^x\\) và \\(y=\\left(\\dfrac1a\\right)^x\\) đối xứng nhau qua trục hoành', 'VD')],
-            '\\(a^x\\gt 0\\) với mọi \\(x\\); \\(\\log_a x\\) chỉ xác định khi \\(x\\gt 0\\); \\(\\left(\\frac1a\\right)^x=a^{-x}\\).')
+            ('Hai hàm số \\(y=a^x\\) và \\(y=\\log_a x\\) cùng đồng biến hoặc cùng nghịch biến trên tập xác định của chúng', 'Trong hai hàm số \\(y=a^x\\) và \\(y=\\log_a x\\) luôn có một hàm số đồng biến và một hàm số nghịch biến trên tập xác định', 'TH'),
+            ('Nếu hàm số \\(y=a^x\\) đồng biến trên \\(\\mathbb R\\) thì hàm số \\(y=\\left(\\dfrac1a\\right)^x\\) nghịch biến trên \\(\\mathbb R\\)', 'Nếu hàm số \\(y=a^x\\) đồng biến trên \\(\\mathbb R\\) thì hàm số \\(y=\\left(\\dfrac1a\\right)^x\\) cũng đồng biến trên \\(\\mathbb R\\)', 'VD')],
+            '\\(a^x\\gt 0\\) với mọi \\(x\\); \\(\\log_a x\\) chỉ xác định khi \\(x\\gt 0\\); cả hai hàm số đồng biến khi \\(a\\gt 1\\), nghịch biến khi \\(0\\lt a\\lt 1\\); \\(a\\gt 1\\) thì \\(0\\lt\\dfrac1a\\lt 1\\).')
 
     def iii1(r):
         p, q = sorted(r.sample(range(-8, 10), 2))
@@ -708,11 +707,12 @@ def _b21():
         return mcq(r, 'Tổng các nghiệm của phương trình \\(%d^{%s}=%d^{%s}\\) bằng' % (a, poly([1, 0, k]), a, poly([p + q, -p * q + k])), m(str(p + q)), [m(str(x)) for x in (p * q, -(p + q), p + q + 1, p * q - 1) if x != p + q][:3],
                    'Đưa về \\(%s=0\\), tổng hai nghiệm bằng \\(%d\\).' % (poly([1, -(p + q), p * q]), p + q), 'NB') if p + q not in (p * q,) else (_ for _ in ()).throw(ValueError())
 
-    def i9(r):     # 4^x - b 2^x + c = 0
-        a = pick(r, [2, 3]); u, v = r.sample([1, 2, 3, 4], 2)
-        t1, t2 = a ** u, a ** v
-        return mcq(r, 'Tổng các nghiệm của phương trình \\(%d^x-%d\\cdot %d^x+%d=0\\) bằng' % (a * a, t1 + t2, a, t1 * t2), m(str(u + v)), [m(str(x)) for x in (t1 + t2, u * v, u + v + 1, t1 * t2) if x != u + v][:3],
-                   'Đặt \\(t=%d^x\\gt 0\\): \\(t^2-%dt+%d=0\\Leftrightarrow t=%d\\) hoặc \\(t=%d\\), nên \\(x=%d\\) hoặc \\(x=%d\\).' % (a, t1 + t2, t1 * t2, t1, t2, u, v), 'TH')
+    def i9(r):     # log_a(x^2 - k) = log_a(mx)
+        a = pick(r, [2, 3, 5, 7]); u, v = sorted(r.sample(range(1, 9), 2), reverse=True)
+        k, mm = u * v, u - v
+        mx = '%sx' % ('' if mm == 1 else mm)
+        return mcq(r, 'Nghiệm của phương trình \\(\\log_{%d}(x^2-%d)=\\log_{%d}%s\\) là' % (a, k, a, mx if mm == 1 else '(%s)' % mx), m('x=%d' % u), [m(t) for t in ('x=-%d' % v, 'x=%d\\text{ hoặc }x=-%d' % (u, v), 'x=%d' % (u + 1))],
+                   'Điều kiện \\(x\\gt 0\\) và \\(x^2-%d\\gt 0\\); \\(x^2-%d=%s\\Leftrightarrow x=%d\\) (nhận) hoặc \\(x=-%d\\) (loại).' % (k, k, mx, u, v), 'TH')
 
     def i10(r):    # log_2 x + log_2(x - k) = m
         b, k, x0, val, mm = log_eq(r)
@@ -734,15 +734,16 @@ def _b21():
         return mcq(r, 'Bất phương trình \\(%d^{%s}\\le 1\\) có bao nhiêu nghiệm nguyên?' % (a, poly([1, -(p + q), p * q])), m(str(n_)), [m(str(x)) for x in (n_ - 1, n_ + 1, n_ - 2 if n_ > 2 else n_ + 2)],
                    '\\(%s\\le 0\\Leftrightarrow %d\\le x\\le %d\\).' % (poly([1, -(p + q), p * q]), p, q), 'TH')
 
-    def ii1(r):
-        a = pick(r, [2, 3]); u, v = r.sample([0, 1, 2, 3], 2)
-        t1, t2 = a ** u, a ** v
-        return pool_tf(r, 'Cho phương trình \\(%d^x-%d\\cdot %d^x+%d=0\\) (1).' % (a * a, t1 + t2, a, t1 * t2), [
-            ('Đặt \\(t=%d^x\\) \\((t\\gt 0)\\), phương trình (1) trở thành \\(t^2-%dt+%d=0\\)' % (a, t1 + t2, t1 * t2), 'Đặt \\(t=%d^x\\) \\((t\\gt 0)\\), phương trình (1) trở thành \\(t^2-%dt+%d=0\\)' % (a, t1 * t2, t1 + t2), 'NB'),
-            ('Phương trình (1) có hai nghiệm phân biệt', 'Phương trình (1) có đúng một nghiệm', 'NB'),
-            ('Tổng các nghiệm của (1) bằng \\(%d\\)' % (u + v), 'Tổng các nghiệm của (1) bằng \\(%d\\)' % (t1 + t2), 'TH'),
-            ('Tích các nghiệm của (1) bằng \\(%d\\)' % (u * v), 'Tích các nghiệm của (1) bằng \\(%d\\)' % (t1 * t2 if t1 * t2 != u * v else u * v + 1), 'VD')],
-            '\\(t=%d\\) hoặc \\(t=%d\\) nên \\(x=%d\\) hoặc \\(x=%d\\).' % (t1, t2, u, v))
+    def ii1(r):    # a^{x^2 - sx + p + c} = a^c
+        a = pick(r, [2, 3]); u, v = r.sample(range(-3, 6), 2); c = r.randint(1, 3)
+        s, p = u + v, u * v
+        f = poly([1, -s, p + c])
+        return pool_tf(r, 'Cho phương trình \\(%d^{%s}=%d\\) (1).' % (a, f, a ** c), [
+            ('Phương trình (1) tương đương với \\(%s=%d\\)' % (f, c), 'Phương trình (1) tương đương với \\(%s=%d\\)' % (f, a ** c if a ** c != c else c + 1), 'NB'),
+            ('\\(x=%d\\) là một nghiệm của (1)' % u, '\\(x=%d\\) là một nghiệm của (1)' % next(t for t in range(u + 1, u + 4) if t != v), 'NB'),
+            ('Tổng các nghiệm của (1) bằng \\(%d\\)' % s, 'Tổng các nghiệm của (1) bằng \\(%d\\)' % (-s if s else 1), 'TH'),
+            ('Tích các nghiệm của (1) bằng \\(%d\\)' % p, 'Tích các nghiệm của (1) bằng \\(%d\\)' % (p + c), 'VD')],
+            '\\(%d=%d^{%d}\\) nên (1) tương đương với \\(%s=0\\), có hai nghiệm \\(x=%d\\) và \\(x=%d\\).' % (a ** c, a, c, poly([1, -s, p]), u, v))
 
     def ii2(r):
         b, k, x0, val, mm = log_eq(r)
@@ -778,10 +779,13 @@ def _b21():
         a = pick(r, [2, 3, 5]); k = nz(r, -5, 5); mm = r.randint(1, 4)
         return short('Tìm nghiệm của phương trình \\(%d^{x%+d}=%d\\).' % (a, k, a ** mm), mm - k, '\\(x%+d=%d\\).' % (k, mm), 'TH')
 
-    def iii2(r):
-        a = pick(r, [2, 3]); u, v = r.sample([0, 1, 2, 3], 2)
-        t1, t2 = a ** u, a ** v
-        return short('Tính tổng các nghiệm của phương trình \\(%d^x-%d\\cdot %d^x+%d=0\\).' % (a * a, t1 + t2, a, t1 * t2), u + v, 'Nghiệm \\(x=%d\\), \\(x=%d\\).' % (u, v), 'TH')
+    def iii2(r):   # đưa về cùng cơ số
+        a = pick(r, [2, 3]); p, q = r.sample([1, 2, 3], 2); b, d = nz(r, -5, 5), nz(r, -5, 5)
+        x0 = F(q * d - p * b, p - q)
+        if x0.denominator != 1 or abs(x0) > 20:
+            raise ValueError
+        return short('Tìm nghiệm của phương trình \\(%d^{x%+d}=%d^{x%+d}\\).' % (a ** p, b, a ** q, d), int(x0),
+                     'Đưa về cơ số \\(%d\\): \\(%s=%s\\Leftrightarrow x=%d\\).' % (a, poly([p, p * b]), poly([q, q * d]), x0), 'TH')
 
     def iii3(r):
         a = pick(r, [2, 3]); k = r.randint(1, 4); c = r.randint(-3, 3)

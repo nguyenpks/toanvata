@@ -12,11 +12,17 @@ SETS.update(g12.LESSONS)   # g12b, g12c… tự đăng kí vào g12.LESSONS qua 
 
 
 MATH = re.compile(r'\\\((.*?)\\\)', re.S)
+NUM = r'(?:\\dfrac\{[^{}]*\}\{[^{}]*\}|\d+(?:\{,\}\d+)?)'
+def tidy(t):
+    """1n → n, 1\\sin x → \\sin x, \\sqrt[2]{a} → \\sqrt{a}, a+-b → a+(-b), a\\cdot-b → a\\cdot(-b)"""
+    t = re.sub(r'(?<![\d,}._c^])1(?=(?:n|x|t|\\sin|\\cos|\\sqrt)(?![a-z]))', '', t).replace('\\sqrt[2]{', '\\sqrt{')
+    t = re.sub(r'(?<==)\(x\)(?=\+)', 'x', t)
+    return re.sub(r'(\+|(?<!\{)-|\\cdot)\s*(-' + NUM + r'(?:[nxt](?:\^\{?\d\}?)?)?)', r'\1(\2)', t)
 def clean(x):
     """Trong công thức \\( \\): đổi < > thành \\lt \\gt để không bị trình duyệt hiểu nhầm là thẻ HTML."""
     if isinstance(x, str):
         x = re.sub(r'\(([xt])[+-]0\)', r'\1', x)          # (x+0) → x
-        return MATH.sub(lambda mm: '\\(' + mm.group(1).replace('<', '\\lt ').replace('>', '\\gt ') + '\\)', x)
+        return MATH.sub(lambda mm: '\\(' + tidy(mm.group(1).replace('<', '\\lt ').replace('>', '\\gt ')) + '\\)', x)
     if isinstance(x, list):
         return [clean(y) for y in x]
     if isinstance(x, dict):

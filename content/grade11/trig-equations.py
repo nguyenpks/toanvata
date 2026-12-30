@@ -17,7 +17,7 @@ ensure_vocab([
  ('g11-basic-trig-eq', 'basic trigonometric equation', 'phương trình lượng giác cơ bản', CV, 'This is a basic trigonometric equation.', r'\(\cos x=m\)'),
  ('g11-general-solution', 'general solution', 'họ nghiệm', CV, 'Write the general solution.', r'\(x=\alpha+k2\pi\)'),
  ('g11-solution', 'solution', 'nghiệm', CV, 'Find all solutions in the interval.', ''),
- ('g11-arcsine', 'arcsine', 'arcsin', CV, 'The arcsine of 1/2 is pi/6.', r'\(\arcsin m\)'),
+ ('g11-approx-sol', 'approximate solution', 'nghiệm gần đúng', CV, 'Use a calculator to find an approximate solution.', r'\(x\approx 0.3\)'),
  ('g11-interval', 'interval', 'khoảng', CV, 'List the solutions in the interval.', ''),
  ('g11-no-solution', 'no solution', 'vô nghiệm', CV, 'The equation has no solution.', ''),
  ('g11-integer-k', 'integer k', 'số nguyên k', CV, 'Here k is any integer.', r'\(k\in\mathbb{Z}\)'),
@@ -89,7 +89,7 @@ vocab = [
  (r'<b>basic trigonometric equation</b> – one of \(\sin x=m\), \(\cos x=m\), \(\tan x=m\), \(\cot x=m\).', r'[[Phương trình lượng giác cơ bản]] – một trong các phương trình \(\sin x=m\), \(\cos x=m\), \(\tan x=m\), \(\cot x=m\).'),
  (r'<b>general solution</b> – a formula with \(k\in\mathbb{Z}\) that gives all the solutions.', r'[[Họ nghiệm]] – công thức có \(k\in\mathbb{Z}\) cho tất cả các nghiệm.'),
  ('<b>solution</b> – a value of the unknown that makes the equation true.', '[[Nghiệm]] – giá trị của ẩn làm cho phương trình đúng.'),
- (r'<b>arcsine</b> – \(\arcsin m\) is the angle in \(\left[-\dfrac{\pi}{2};\dfrac{\pi}{2}\right]\) whose sine is \(m\).', r'[[arcsin]] – \(\arcsin m\) là góc thuộc \(\left[-\dfrac{\pi}{2};\dfrac{\pi}{2}\right]\) có sin bằng \(m\).'),
+ (r'<b>approximate solution</b> – a solution rounded from the calculator, used when \(m\) is not a special value.', r'[[nghiệm gần đúng]] – nghiệm làm tròn từ máy tính cầm tay, dùng khi \(m\) không phải giá trị đặc biệt.'),
  ('<b>interval</b> – all numbers between two endpoints.', '[[Khoảng]] – tập các số nằm giữa hai đầu mút.'),
  ('<b>no solution</b> – no value of x makes the equation true.', '[[Vô nghiệm]] – không có giá trị x nào làm phương trình đúng.'),
  (r'<b>integer k</b> – \(k\in\mathbb{Z}\): \(\dots,-2,-1,0,1,2,\dots\)', r'[[Số nguyên k]] – \(k\in\mathbb{Z}\): \(\dots,-2,-1,0,1,2,\dots\)'),
@@ -116,8 +116,9 @@ theory += GRAPH({'view': [-0.6, 6.9, -1.9, 1.9], 'pi': True, 'params': [{'name':
                 alt=('Sine curve and a horizontal line y = m', ''), height=340)
 theory += BOX('blue', ('Solving sin x = m', 'Giải sin x = m'),
   T(r'If \(|m|>1\): no solution (because \(-1\le\sin x\le 1\)).', r'Nếu \(|m|>1\): [[vô nghiệm]] (vì \(-1\le\sin x\le 1\)).'),
-  T(r'If \(|m|\le 1\): let \(\alpha\) be an angle with \(\sin\alpha=m\) (for example \(\alpha=\arcsin m\)). Then', r'Nếu \(|m|\le 1\): gọi \(\alpha\) là góc có \(\sin\alpha=m\) (chẳng hạn \(\alpha=\arcsin m\)). Khi đó'),
-  M(r'\sin x=\sin\alpha\iff\begin{cases}x=\alpha+k2\pi\\ x=\pi-\alpha+k2\pi\end{cases}\qquad(k\in\mathbb{Z})'),
+  T(r'If \(|m|\le 1\): let \(\alpha\) be an angle with \(\sin\alpha=m\) (we usually take \(-\dfrac{\pi}{2}\le\alpha\le\dfrac{\pi}{2}\)). Then', r'Nếu \(|m|\le 1\): gọi \(\alpha\) là góc có \(\sin\alpha=m\) (thường lấy \(-\dfrac{\pi}{2}\le\alpha\le\dfrac{\pi}{2}\)). Khi đó (dấu ngoặc vuông nghĩa là “hoặc”)'),
+  M(r'\sin x=\sin\alpha\iff\left[\begin{array}{l}x=\alpha+k2\pi\\ x=\pi-\alpha+k2\pi\end{array}\right.'),
+  T(r'Here \(k\) is any integer (\(k\in\mathbb{Z}\)).', r'Trong đó \(k\) là số nguyên tùy ý (\(k\in\mathbb{Z}\)).'),
   T(r'In degrees: \(x=\alpha^\circ+k360^\circ\) or \(x=180^\circ-\alpha^\circ+k360^\circ\).', r'Theo độ: \(x=\alpha^\circ+k360^\circ\) hoặc \(x=180^\circ-\alpha^\circ+k360^\circ\).'),
   T(r'Special cases: \(\sin x=0\iff x=k\pi\); \(\sin x=1\iff x=\dfrac{\pi}{2}+k2\pi\); \(\sin x=-1\iff x=-\dfrac{\pi}{2}+k2\pi\).', r'Trường hợp đặc biệt: \(\sin x=0\iff x=k\pi\); \(\sin x=1\iff x=\dfrac{\pi}{2}+k2\pi\); \(\sin x=-1\iff x=-\dfrac{\pi}{2}+k2\pi\).'))
 
@@ -134,14 +135,14 @@ theory += GRAPH({'view': [-1.7, 4.9, -5, 5], 'pi': True, 'params': [{'name': 'm'
                 cap=('For every real m the line meets each branch of tan x exactly once, so tan x = m always has solutions, spaced π apart.', 'Với mọi số thực m, đường thẳng cắt mỗi nhánh của tan x đúng một lần nên tan x = m luôn có nghiệm, cách nhau π.'),
                 alt=('Tangent curve and a horizontal line y = m', ''), height=340)
 theory += BOX('blue', ('Solving tan x = m and cot x = m', 'Giải tan x = m và cot x = m'),
-  T(r'The equation \(\tan x=m\) has solutions for every real \(m\). Let \(\tan\alpha=m\) (for example \(\alpha=\arctan m\)). Then', r'Phương trình \(\tan x=m\) có nghiệm với mọi số thực \(m\). Gọi \(\alpha\) là góc có \(\tan\alpha=m\) (chẳng hạn \(\alpha=\arctan m\)). Khi đó'),
+  T(r'The equation \(\tan x=m\) has solutions for every real \(m\). Let \(\tan\alpha=m\) (we usually take \(-\dfrac{\pi}{2}\lt\alpha\lt\dfrac{\pi}{2}\)). Then', r'Phương trình \(\tan x=m\) có nghiệm với mọi số thực \(m\). Gọi \(\alpha\) là góc có \(\tan\alpha=m\) (thường lấy \(-\dfrac{\pi}{2}\lt\alpha\lt\dfrac{\pi}{2}\)). Khi đó'),
   M(r'\tan x=\tan\alpha\iff x=\alpha+k\pi\qquad(k\in\mathbb{Z})'),
   T(r'The equation \(\cot x=m\) also has solutions for every real \(m\): with \(\cot\alpha=m\),', r'Phương trình \(\cot x=m\) cũng có nghiệm với mọi số thực \(m\): với \(\cot\alpha=m\),'),
   M(r'\cot x=\cot\alpha\iff x=\alpha+k\pi\qquad(k\in\mathbb{Z})'),
   T(r'Remember the conditions: \(\tan x\) needs \(\cos x\ne 0\) and \(\cot x\) needs \(\sin x\ne 0\).', r'Nhớ điều kiện: \(\tan x\) cần \(\cos x\ne 0\), \(\cot x\) cần \(\sin x\ne 0\).'))
 theory += BOX('mint', ('When m is not a special value', 'Khi m không phải giá trị đặc biệt'),
-  T(r'Use a calculator in radian mode. For example \(\sin x=0.3\): \(\alpha=\arcsin 0.3\approx 0.3047\), so \(x\approx 0.3047+k2\pi\) or \(x\approx\pi-0.3047\approx 2.8369+k2\pi\). In degrees, \(\alpha\approx 17.46^\circ\).',
-    r'Dùng máy tính ở chế độ radian. Ví dụ \(\sin x=0{,}3\): \(\alpha=\arcsin 0{,}3\approx 0{,}3047\), nên \(x\approx 0{,}3047+k2\pi\) hoặc \(x\approx\pi-0{,}3047\approx 2{,}8369+k2\pi\). Theo độ, \(\alpha\approx 17{,}46^\circ\).'))
+  T(r'Use a calculator in radian mode. For example \(\sin x=0.3\): the calculator (keys SHIFT, sin) gives \(\alpha\approx 0.3047\), so \(x\approx 0.3047+k2\pi\) or \(x\approx\pi-0.3047\approx 2.8369+k2\pi\). In degrees, \(\alpha\approx 17.46^\circ\).',
+    r'Dùng máy tính ở chế độ radian. Ví dụ \(\sin x=0{,}3\): bấm máy (phím SHIFT rồi sin) được \(\alpha\approx 0{,}3047\), nên \(x\approx 0{,}3047+k2\pi\) hoặc \(x\approx\pi-0{,}3047\approx 2{,}8369+k2\pi\). Theo độ, \(\alpha\approx 17{,}46^\circ\).'))
 theory += BOX('yellow', ('Watch out!', 'Lưu ý'),
   T(r'Do not mix units: write \(k2\pi\) with radians and \(k360^\circ\) with degrees in the same answer. For \(\cos x=\cos\alpha\) write \(\pm\alpha\) (two families); for \(\tan x=\tan\alpha\) the period is \(\pi\), not \(2\pi\).',
     r'Không trộn đơn vị: dùng \(k2\pi\) với radian, \(k360^\circ\) với độ trong cùng một đáp án. Với \(\cos x=\cos\alpha\) viết \(\pm\alpha\) (hai họ nghiệm); với \(\tan x=\tan\alpha\) chu kì là \(\pi\), không phải \(2\pi\).'))
@@ -151,7 +152,7 @@ examples = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Solve sin x = 1/2', 'Giải sin 
   (r'Find an angle \(\alpha\) with \(\sin\alpha=\dfrac12\), then use the two families.', r'Tìm góc \(\alpha\) có \(\sin\alpha=\dfrac12\), rồi dùng hai họ nghiệm.'),
   [T(r'\(\dfrac12=\sin\dfrac{\pi}{6}\), so \(\sin x=\sin\dfrac{\pi}{6}\).', r'\(\dfrac12=\sin\dfrac{\pi}{6}\) nên \(\sin x=\sin\dfrac{\pi}{6}\).'),
    T(r'\(x=\dfrac{\pi}{6}+k2\pi\) or \(x=\pi-\dfrac{\pi}{6}+k2\pi=\dfrac{5\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).', r'\(x=\dfrac{\pi}{6}+k2\pi\) hoặc \(x=\pi-\dfrac{\pi}{6}+k2\pi=\dfrac{5\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).')],
-  r'\(x=\dfrac{\pi}{6}+k2\pi\) or \(x=\dfrac{5\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).')
+  T(r'\(x=\dfrac{\pi}{6}+k2\pi\) or \(x=\dfrac{5\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).', r'\(x=\dfrac{\pi}{6}+k2\pi\) hoặc \(x=\dfrac{5\pi}{6}+k2\pi\), \(k\in\mathbb{Z}\).'))
 examples += EXAMPLE(2, ('Basic', 'Cơ bản'), ('Solve cos x = −√2/2', 'Giải cos x = −√2/2'),
   T(r'Solve \(\cos x=-\dfrac{\sqrt2}{2}\).', r'Giải phương trình \(\cos x=-\dfrac{\sqrt2}{2}\).'),
   (r'Use \(\cos\dfrac{3\pi}{4}=-\dfrac{\sqrt2}{2}\) and the formula \(x=\pm\alpha+k2\pi\).', r'Dùng \(\cos\dfrac{3\pi}{4}=-\dfrac{\sqrt2}{2}\) và công thức \(x=\pm\alpha+k2\pi\).'),
@@ -181,7 +182,7 @@ examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Using a formula first', 'Dù
    T(r'\(\cos 2x=0\iff 2x=\dfrac{\pi}{2}+k\pi\iff x=\dfrac{\pi}{4}+\dfrac{k\pi}{2}\).', r'\(\cos 2x=0\iff 2x=\dfrac{\pi}{2}+k\pi\iff x=\dfrac{\pi}{4}+\dfrac{k\pi}{2}\).'),
    T(r'\(\cos x=0\iff x=\dfrac{\pi}{2}+k\pi\).', r'\(\cos x=0\iff x=\dfrac{\pi}{2}+k\pi\).'),
    T(r'These two families are different: the first never gives \(\dfrac{\pi}{2}\), so we keep both.', r'Hai họ nghiệm này khác nhau: họ thứ nhất không bao giờ cho \(\dfrac{\pi}{2}\), nên giữ cả hai.')],
-  r'\(x=\dfrac{\pi}{4}+\dfrac{k\pi}{2}\) or \(x=\dfrac{\pi}{2}+k\pi\), \(k\in\mathbb{Z}\).')
+  T(r'\(x=\dfrac{\pi}{4}+\dfrac{k\pi}{2}\) or \(x=\dfrac{\pi}{2}+k\pi\), \(k\in\mathbb{Z}\).', r'\(x=\dfrac{\pi}{4}+\dfrac{k\pi}{2}\) hoặc \(x=\dfrac{\pi}{2}+k\pi\), \(k\in\mathbb{Z}\).'))
 
 # A1 họ nghiệm; A2 phương trình vô nghiệm / nghiệm đặc biệt; A3 nghiệm đặc biệt; B4 số nghiệm; B5 công thức; C6 nghiệm nhỏ nhất (độ); C7 số nghiệm trong [0; 2π]
 HN = ('Enter a whole number.', 'Nhập một số nguyên.')
@@ -246,4 +247,4 @@ lesson(id=LID, title_en='Basic Trigonometric Equations', title_vi='Phương trì
        description='Solve sin x = m, cos x = m, tan x = m and cot x = m; general solutions and solutions in an interval.', level='Intermediate', minutes=65,
        description_vi='Bài 4 – Giải phương trình sin x = m, cos x = m, tan x = m, cot x = m; họ nghiệm và nghiệm trong một khoảng.',
        tags_vi=['phương trình lượng giác', 'họ nghiệm', 'nghiệm trong khoảng', 'sin x = m', 'cos x = m', 'tan x = m'],
-       prerequisites=['g11-trigf-02'], tags=['trigonometric equation', 'general solution', 'basic equation', 'arcsin', 'interval'], order=35)
+       prerequisites=['g11-trigf-02'], tags=['trigonometric equation', 'general solution', 'basic equation', 'approximate solution', 'interval'], order=35)

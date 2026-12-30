@@ -45,7 +45,17 @@ def ctx_pyr(r):
         ('VD', 'Mặt phẳng \\((%s%s%s)\\) song song với mặt phẳng \\((ABCD)\\)' % (M, N, P), 'Mặt phẳng \\((%s%s%s)\\) cắt mặt phẳng \\((ABCD)\\)' % (M, N, P)),
         ('VD', 'Đường thẳng \\(O%s\\) song song với mặt phẳng \\((SCD)\\)' % M, 'Đường thẳng \\(O%s\\) cắt mặt phẳng \\((SCD)\\)' % M),
         ('VD', 'Mặt phẳng \\((O%s%s)\\) song song với mặt phẳng \\((SCD)\\)' % (M, N), 'Mặt phẳng \\((O%s%s)\\) song song với mặt phẳng \\((SAB)\\)' % (M, N)),
-        ('VD', 'Mặt phẳng \\((%s%s%s)\\) cắt \\(SD\\) tại trung điểm của \\(SD\\)' % (M, N, P), 'Mặt phẳng \\((%s%s%s)\\) song song với \\(SD\\)' % (M, N, P)),
+        ('VD', 'Mặt phẳng \\((%s%s%s)\\) cắt đoạn thẳng \\(SD\\) tại trung điểm của \\(SD\\)' % (M, N, P), 'Mặt phẳng \\((%s%s%s)\\) đi qua điểm \\(D\\)' % (M, N, P)),
+        ('NB', 'Đường thẳng \\(%s%s\\) nằm trong mặt phẳng \\((SAB)\\)' % (M, N), 'Đường thẳng \\(%s%s\\) nằm trong mặt phẳng \\((SBC)\\)' % (M, N)),
+        ('NB', 'Giao tuyến của hai mặt phẳng \\((SAB)\\) và \\((SBC)\\) là đường thẳng \\(SB\\)', 'Giao tuyến của hai mặt phẳng \\((SAB)\\) và \\((SBC)\\) là đường thẳng \\(AC\\)'),
+        ('NB', 'Điểm \\(O\\) thuộc mặt phẳng \\((SBD)\\)', 'Điểm \\(O\\) thuộc mặt phẳng \\((SAB)\\)'),
+        ('TH', 'Giao tuyến của \\((%sBD)\\) và \\((SAC)\\) là đường thẳng \\(%sO\\)' % (M, M), 'Giao tuyến của \\((%sBD)\\) và \\((SAC)\\) là đường thẳng \\(SO\\)' % M),
+        ('TH', 'Đường thẳng \\(%s%s\\) cắt \\(SO\\) tại trung điểm của \\(SO\\)' % (M, P), 'Đường thẳng \\(%s%s\\) cắt \\(SO\\) tại trọng tâm tam giác \\(SAC\\)' % (M, P)),
+        ('TH', 'Giao điểm của đường thẳng \\(A%s\\) và mặt phẳng \\((SBD)\\) là trọng tâm tam giác \\(SAC\\)' % P, 'Giao điểm của đường thẳng \\(A%s\\) và mặt phẳng \\((SBD)\\) là điểm \\(O\\)' % P),
+        ('VD', 'Đường thẳng \\(D%s\\) cắt mặt phẳng \\((SAC)\\) tại trọng tâm tam giác \\(SAC\\)' % N, 'Đường thẳng \\(D%s\\) cắt mặt phẳng \\((SAC)\\) tại trung điểm của \\(SO\\)' % N),
+        ('VD', 'Ba đường thẳng \\(A%s, C%s, SO\\) cùng đi qua một điểm' % (P, M), 'Ba đường thẳng \\(A%s, C%s, SO\\) không cùng đi qua một điểm' % (P, M)),
+        ('VD', 'Giao tuyến của \\((%sCD)\\) và \\((SAB)\\) là đường thẳng đi qua \\(%s\\) và song song với \\(AB\\)' % (M, M), 'Giao tuyến của \\((%sCD)\\) và \\((SAB)\\) là đường thẳng \\(%sB\\)' % (M, M)),
+        ('VD', 'Gọi \\(T\\) là trung điểm của \\(SD\\); tứ giác \\(%s%s%sT\\) là hình bình hành' % (M, N, P), 'Gọi \\(T\\) là trung điểm của \\(SD\\); hai đường thẳng \\(%s%s\\) và \\(%sT\\) chéo nhau' % (M, N, P)),
     ]
     return intro, f
 
@@ -67,7 +77,13 @@ def ctx_tet(r):
         ('VD', '\\(G_1G_2\\parallel CD\\)', '\\(G_1G_2\\parallel AB\\)'),
         ('VD', '\\(G_1G_2=\\dfrac13 CD\\)', '\\(G_1G_2=\\dfrac12 CD\\)'),
         ('VD', 'Đường thẳng \\(G_1G_2\\) song song với mặt phẳng \\((BCD)\\)', 'Đường thẳng \\(G_1G_2\\) cắt mặt phẳng \\((BCD)\\)'),
-        ('VD', 'Mặt phẳng đi qua \\(%s\\), song song với \\(BC\\) và \\(AD\\) cắt tứ diện theo thiết diện là hình bình hành' % M, 'Mặt phẳng đi qua \\(%s\\), song song với \\(BC\\) và \\(AD\\) cắt tứ diện theo thiết diện là tam giác' % M),
+        ('VD', 'Mặt phẳng đi qua \\(%s\\), song song với \\(BC\\) và \\(AD\\) cắt các mặt của tứ diện theo bốn giao tuyến tạo thành hình bình hành' % M, 'Mặt phẳng đi qua \\(%s\\), song song với \\(BC\\) và \\(AD\\) chỉ cắt ba mặt của tứ diện' % M),
+        ('NB', 'Điểm \\(%s\\) thuộc mặt phẳng \\((ABD)\\)' % M, 'Điểm \\(%s\\) thuộc mặt phẳng \\((BCD)\\)' % M),
+        ('NB', 'Hai đường thẳng \\(AB\\) và \\(CD\\) không cùng nằm trong một mặt phẳng', 'Hai đường thẳng \\(AB\\) và \\(CD\\) cùng nằm trong một mặt phẳng'),
+        ('TH', 'Giao tuyến của \\((%sCD)\\) và \\((ABC)\\) là đường thẳng \\(%sC\\)' % (M, M), 'Giao tuyến của \\((%sCD)\\) và \\((ABC)\\) là đường thẳng \\(CD\\)' % M),
+        ('VD', 'Giao tuyến của \\((%sCD)\\) và \\((%sBD)\\) là đường thẳng \\(DG_1\\)' % (M, N), 'Giao tuyến của \\((%sCD)\\) và \\((%sBD)\\) là đường thẳng \\(%s%s\\)' % (M, N, M, N)),
+        ('VD', 'Đường thẳng \\(G_1G_2\\) nằm trong mặt phẳng \\((%sCD)\\)' % M, 'Đường thẳng \\(G_1G_2\\) nằm trong mặt phẳng \\((ABC)\\)'),
+        ('VD', 'Hai đường thẳng \\(CG_2\\) và \\(DG_1\\) cắt nhau', 'Hai đường thẳng \\(CG_2\\) và \\(DG_1\\) không có điểm chung'),
     ]
     return intro, f
 
@@ -84,8 +100,17 @@ def ctx_prism(r):
         ('TH', 'Hai đường thẳng \\(AB\'\\) và \\(A\'B\\) cắt nhau tại trung điểm của mỗi đường', 'Hai đường thẳng \\(AB\'\\) và \\(A\'B\\) chéo nhau'),
         ('VD', 'Đường thẳng \\(A\'B\\) cắt mặt phẳng \\((ACC\'A\')\\)', 'Đường thẳng \\(A\'B\\) song song với mặt phẳng \\((ACC\'A\')\\)'),
         ('VD', 'Gọi \\(G, G\'\\) là trọng tâm hai đáy \\(ABC, A\'B\'C\'\\); khi đó \\(GG\'\\parallel AA\'\\)', 'Gọi \\(G, G\'\\) là trọng tâm hai đáy \\(ABC, A\'B\'C\'\\); khi đó \\(GG\'\\) cắt \\(AA\'\\)'),
+        ('NB', '\\(BC\\parallel B\'C\'\\)', '\\(BC\\) và \\(B\'C\'\\) chéo nhau'),
+        ('NB', '\\(AB\\) và \\(CC\'\\) chéo nhau', '\\(AB\\) và \\(CC\'\\) cắt nhau'),
+        ('TH', 'Giao tuyến của \\((A\'BC)\\) và \\((A\'B\'C\')\\) là đường thẳng đi qua \\(A\'\\) và song song với \\(BC\\)', 'Giao tuyến của \\((A\'BC)\\) và \\((A\'B\'C\')\\) là đường thẳng \\(B\'C\'\\)'),
+        ('VD', 'Giao tuyến của \\((AB\'C\')\\) và \\((A\'BC)\\) song song với \\(BC\\)', 'Giao tuyến của \\((AB\'C\')\\) và \\((A\'BC)\\) song song với \\(AA\'\\)'),
     ]
     return intro, f
+
+
+def ctx_box12(r):
+    _, f = ctx_box(r)
+    return 'Cho hình hộp chữ nhật \\(ABCD.A\'B\'C\'D\'\\).', [tuple(s.replace('hình hộp đều là hình bình hành', 'hình hộp chữ nhật đều là hình chữ nhật').replace('hình hộp đều là hình vuông', 'hình hộp chữ nhật luôn là hình vuông').replace('Hình hộp có', 'Hình hộp chữ nhật có') for s in x) for x in f]
 
 
 def ctx_box(r):
@@ -100,8 +125,30 @@ def ctx_box(r):
         ('TH', 'Tứ giác \\(ACC\'A\'\\) là hình bình hành', 'Tứ giác \\(ACC\'A\'\\) là hình thang không phải hình bình hành'),
         ('VD', 'Mặt phẳng \\((A\'BD)\\) song song với mặt phẳng \\((CB\'D\')\\)', 'Mặt phẳng \\((A\'BD)\\) song song với mặt phẳng \\((A\'B\'C\'D\')\\)'),
         ('VD', 'Đường thẳng \\(BD\\) song song với mặt phẳng \\((CB\'D\')\\)', 'Đường thẳng \\(BD\\) cắt mặt phẳng \\((CB\'D\')\\)'),
+        ('NB', 'Đường thẳng \\(AB\\) song song với mặt phẳng \\((A\'B\'C\'D\')\\)', 'Đường thẳng \\(AB\\) cắt mặt phẳng \\((A\'B\'C\'D\')\\)'),
+        ('NB', 'Đường thẳng \\(AA\'\\) song song với mặt phẳng \\((BCC\'B\')\\)', 'Đường thẳng \\(AA\'\\) nằm trong mặt phẳng \\((BCC\'B\')\\)'),
+        ('VD', 'Đường thẳng \\(A\'B\\) song song với mặt phẳng \\((CDD\'C\')\\)', 'Đường thẳng \\(A\'B\\) cắt mặt phẳng \\((CDD\'C\')\\)'),
     ]
     return intro, f
+
+
+def need(t):
+    """bài đầu tiên (10–13) mà học sinh đủ kiến thức để xét mệnh đề t"""
+    if t.startswith('Hai mặt phẳng') and ('song song' in t or 'cắt nhau' in t) or (t.startswith('Mặt phẳng') and 'song song với mặt phẳng' in t):
+        return 13
+    if ('song song với' in t and ('mặt phẳng' in t or t.startswith('Mặt phẳng'))) or ('Đường thẳng' in t and 'cắt mặt phẳng \\((ABCD)' in t):
+        return 11 if t.startswith('Giao tuyến') else 12
+    if 'parallel' in t or 'chéo nhau' in t or 'song song' in t or 'hình bình hành' in t:
+        return 11
+    return 10
+
+
+def at(b, ctx):
+    """kho mệnh đề của bối cảnh ctx, chỉ giữ mệnh đề không vượt quá nội dung Bài b"""
+    def g(r):
+        intro, f = ctx(r)
+        return intro, [x for x in f if max(need(x[1]), need(x[2])) <= b]
+    return g
 
 
 def pick_lv(r, f, lv):
@@ -183,7 +230,7 @@ def _b10():
                    [m(x) for x in r.sample([y for y in ['SA', 'SB', 'SC', 'SD', 'AB', 'BC', 'AC', 'BD'] if y != f[2]], 3)], 'Hai mặt phẳng có hai điểm chung là hai đầu mút của \\(%s\\).' % f[2], 'NB')
 
     def i6(r):     # điểm thuộc mặt phẳng
-        return mcq_fact(r, ctx_pyr, 'NB', True)
+        return mcq_fact(r, at(10, ctx_pyr), 'NB', True)
 
     def i7(r):     # tứ diện
         n = pick(r, [('cạnh', 6), ('mặt', 4), ('đỉnh', 4)])
@@ -202,7 +249,7 @@ def _b10():
                    '\\(A%s\\subset(SAC)\\), \\((SAC)\\cap(SBD)=SO\\); giao điểm cần tìm là \\(A%s\\cap SO\\) (chính là trọng tâm tam giác \\(SAC\\)).' % (M, M), 'TH')
 
     def i10(r):
-        return mcq_fact(r, ctx_pyr, 'TH')
+        return mcq_fact(r, at(10, ctx_pyr), 'TH')
 
     def i11(r):    # số mặt phẳng: đỉnh và các điểm đồng phẳng
         n = r.randint(4, 8)
@@ -216,10 +263,10 @@ def _b10():
                    [m(num(x)) for x in (F(2, 3), F(1, 3), F(1, 2), F(2), F(3, 2)) if x != k[0]][:3], '\\(G\\) thuộc \\(SM\\) và \\(SG=\\dfrac23 SM\\).', 'TH')
 
     def ii1(r):
-        return tf_fact(r, ctx_pyr)
+        return tf_fact(r, at(10, ctx_pyr))
 
     def ii2(r):
-        return tf_fact(r, ctx_tet)
+        return tf_fact(r, at(10, ctx_tet))
 
     def ii3(r):    # đếm
         n = r.randint(4, 9)
@@ -319,10 +366,10 @@ def _b11():
                    'Xét xem hai đường thẳng có cùng nằm trong một mặt phẳng hay không.', 'NB')
 
     def i4(r):
-        return mcq_fact(r, ctx_pyr, 'NB')
+        return mcq_fact(r, at(11, ctx_pyr), 'NB')
 
     def i5(r):
-        return mcq_fact(r, ctx_tet, 'NB')
+        return mcq_fact(r, at(11, ctx_tet), 'NB')
 
     def i6(r):     # đường trung bình
         a = r.randint(2, 30) * 2
@@ -337,10 +384,10 @@ def _b11():
                    'đường thẳng đi qua \\(S\\) và song song với \\(%s\\)' % k[2], wr, 'Hai mặt phẳng chứa hai đường thẳng song song \\(%s\\) và \\(%s\\) nên giao tuyến đi qua \\(S\\) và song song với chúng.' % (k[2], 'CD' if k[2] == 'AB' else 'BC'), 'NB')
 
     def i8(r):
-        return mcq_fact(r, ctx_prism, 'NB')
+        return mcq_fact(r, at(11, ctx_prism), 'NB')
 
     def i9(r):
-        return mcq_fact(r, ctx_pyr, 'TH')
+        return mcq_fact(r, at(11, ctx_pyr), 'TH')
 
     def i10(r):    # G1G2
         a = r.randint(2, 20) * 3
@@ -348,7 +395,7 @@ def _b11():
                    [m(num(x)) for x in (F(a, 2), F(2 * a, 3), F(a, 4), a)], 'Gọi \\(M\\) là trung điểm \\(AB\\): \\(\\dfrac{MG_1}{MC}=\\dfrac{MG_2}{MD}=\\dfrac13\\) nên \\(G_1G_2\\parallel CD\\) và \\(G_1G_2=\\dfrac13 CD=%d\\).' % (a // 3), 'TH')
 
     def i11(r):
-        return mcq_fact(r, ctx_tet, 'TH')
+        return mcq_fact(r, at(11, ctx_tet), 'TH')
 
     def i12(r):    # hình thang đáy, giao tuyến
         return mcq(r, 'Cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình thang với \\(AD\\parallel BC\\). Giao tuyến của hai mặt phẳng \\((SAD)\\) và \\((SBC)\\) là',
@@ -356,10 +403,10 @@ def _b11():
                    '\\(AD\\parallel BC\\), \\(AD\\subset(SAD)\\), \\(BC\\subset(SBC)\\) nên giao tuyến qua \\(S\\) và song song với \\(AD\\).', 'TH')
 
     def ii1(r):
-        return tf_fact(r, ctx_pyr)
+        return tf_fact(r, at(11, ctx_pyr))
 
     def ii2(r):
-        return tf_fact(r, ctx_tet)
+        return tf_fact(r, at(11, ctx_tet))
 
     def ii3(r):    # độ dài
         a, b = r.randint(2, 15) * 6, r.randint(2, 15) * 6
@@ -375,7 +422,7 @@ def _b11():
                   '\\(MN\\parallel AB\\parallel QP\\), \\(MN=QP=\\dfrac{AB}{2}=%d\\); \\(NP\\parallel CD\\parallel MQ\\), \\(NP=MQ=\\dfrac{CD}{2}=%d\\); chu vi \\(=%d\\).' % (a // 2, b // 2, a + b))
 
     def ii4(r):
-        return tf_fact(r, ctx_prism)
+        return tf_fact(r, at(11, ctx_prism))
 
     def iii1(r):
         a = r.randint(3, 40) * 2
@@ -402,11 +449,14 @@ def _b11():
         return sa('Cho tứ diện \\(ABCD\\) có \\(CD=%d\\). Trên \\(AC, AD\\) lấy \\(M, N\\) sao cho \\(\\dfrac{AM}{AC}=\\dfrac{AN}{AD}=\\dfrac{%d}{%d}\\). Tính \\(MN\\).' % (a, p, p + q), v,
                   'Theo định lí Thalès đảo \\(MN\\parallel CD\\), \\(MN=\\dfrac{%d}{%d}CD=%s\\).' % (p, p + q, num(v)), 'VD')
 
-    def iii6(r):   # chu vi thiết diện qua trọng tâm
-        a, b, c = r.randint(3, 12) * 3, r.randint(3, 12) * 3, r.randint(3, 12) * 3
-        v = F(2, 3) * (a + b + c)
-        return sa('Cho hình chóp \\(S.ABC\\) có \\(AB=%d\\), \\(BC=%d\\), \\(CA=%d\\). Gọi \\(G\\) là trọng tâm tam giác \\(SAB\\)... Mặt phẳng qua \\(G\\) và song song với \\((ABC)\\) cắt \\(SA, SB, SC\\) tại \\(A_1, B_1, C_1\\). Tính chu vi tam giác \\(A_1B_1C_1\\).'.replace('... ', '. ') % (a, b, c), v,
-                  'Mặt phẳng qua \\(G\\) song song đáy cắt \\(SA\\) tại \\(A_1\\) với \\(\\dfrac{SA_1}{SA}=\\dfrac{SG}{SM}=\\dfrac23\\) (\\(M\\) là trung điểm \\(AB\\)); tam giác \\(A_1B_1C_1\\) có các cạnh bằng \\(\\dfrac23\\) cạnh tương ứng; chu vi \\(=%s\\).' % num(v), 'VD')
+    def iii6(r):   # ba đoạn thẳng song song với ba cạnh đáy
+        k = pick(r, [F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(2, 5), F(3, 5)])
+        a, b, c = [r.randint(1, 5) * k.denominator for _ in range(3)]
+        if a + b <= c or b + c <= a or c + a <= b:
+            raise ValueError
+        v = k * (a + b + c)
+        return sa('Cho hình chóp \\(S.ABC\\) có \\(AB=%d\\), \\(BC=%d\\), \\(CA=%d\\). Trên các cạnh \\(SA, SB, SC\\) lần lượt lấy các điểm \\(M, N, P\\) sao cho \\(\\dfrac{SM}{SA}=\\dfrac{SN}{SB}=\\dfrac{SP}{SC}=%s\\). Tính chu vi tam giác \\(MNP\\).' % (a, b, c, num(k)), v,
+                  'Theo định lí Thalès đảo \\(MN\\parallel AB\\), \\(NP\\parallel BC\\), \\(PM\\parallel CA\\) và mỗi cạnh của tam giác \\(MNP\\) bằng \\(%s\\) cạnh tương ứng; chu vi \\(=%s\\cdot %d=%s\\).' % (num(k), num(k), a + b + c, num(v)), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -453,10 +503,10 @@ def _b12():
                    [m(x) for x in r.sample(['(SAC)', '(ABCD)', '(SBD)'], 3)], '\\(O%s\\) là đường trung bình của tam giác \\(SAC\\) nên \\(O%s\\parallel %s\\).' % (M, M, e[1]), 'NB')
 
     def i5(r):
-        return mcq_fact(r, ctx_pyr, 'NB')
+        return mcq_fact(r, at(12, ctx_pyr), 'NB')
 
     def i6(r):
-        return mcq_fact(r, ctx_tet, 'NB')
+        return mcq_fact(r, at(12, ctx_tet), 'NB')
 
     def i7(r):     # vị trí tương đối số điểm chung
         k = pick(r, [('không có điểm chung', 'song song với \\((P)\\)'), ('có đúng một điểm chung', 'cắt \\((P)\\)'), ('có vô số điểm chung', 'nằm trong \\((P)\\)')])
@@ -464,18 +514,18 @@ def _b12():
                    'Vị trí tương đối của đường thẳng và mặt phẳng theo số điểm chung.', 'NB')
 
     def i8(r):
-        return mcq_fact(r, ctx_box, 'NB')
+        return mcq_fact(r, at(12, ctx_box12), 'NB')
 
     def i9(r):
-        return mcq_fact(r, ctx_pyr, 'TH')
+        return mcq_fact(r, at(12, ctx_pyr), 'TH')
 
-    def i10(r):    # thiết diện qua trung điểm song song với hai cạnh: hình gì
-        return mcq(r, 'Cho tứ diện \\(ABCD\\); \\(M\\) là trung điểm \\(AB\\). Mặt phẳng \\((\\alpha)\\) đi qua \\(M\\) và song song với hai đường thẳng \\(AC, BD\\). Thiết diện của tứ diện cắt bởi \\((\\alpha)\\) là',
+    def i10(r):    # các giao tuyến tạo thành hình gì
+        return mcq(r, 'Cho tứ diện \\(ABCD\\); \\(M\\) là trung điểm \\(AB\\). Mặt phẳng \\((\\alpha)\\) đi qua \\(M\\) và song song với hai đường thẳng \\(AC, BD\\). Các giao tuyến của \\((\\alpha)\\) với các mặt của tứ diện tạo thành',
                    'hình bình hành', ['tam giác', 'hình thang không phải hình bình hành', 'ngũ giác'],
-                   '\\((\\alpha)\\) cắt bốn cạnh \\(AB, BC, CD, DA\\) tại các trung điểm; các cạnh thiết diện lần lượt song song với \\(AC\\) hoặc \\(BD\\) nên thiết diện là hình bình hành.', 'TH')
+                   '\\((\\alpha)\\) cắt bốn cạnh \\(AB, BC, CD, DA\\) tại các trung điểm; các giao tuyến lần lượt song song với \\(AC\\) hoặc \\(BD\\) nên tạo thành hình bình hành.', 'TH')
 
     def i11(r):
-        return mcq_fact(r, ctx_tet, 'TH')
+        return mcq_fact(r, at(12, ctx_tet), 'TH')
 
     def i12(r):    # giao tuyến khi biết song song
         M = pick(r, ['M', 'E', 'I'])
@@ -484,15 +534,15 @@ def _b12():
                    '\\(CD\\parallel AB\\subset(SAB)\\) nên \\(CD\\parallel(SAB)\\); giao tuyến đi qua \\(%s\\) và song song với \\(CD\\) (cũng là song song với \\(AB\\)).' % M, 'TH')
 
     def ii1(r):
-        return tf_fact(r, ctx_pyr)
+        return tf_fact(r, at(12, ctx_pyr))
 
     def ii2(r):
-        return tf_fact(r, ctx_tet)
+        return tf_fact(r, at(12, ctx_tet))
 
     def ii3(r):
-        return tf_fact(r, ctx_box)
+        return tf_fact(r, at(12, ctx_box12))
 
-    def ii4(r):    # thiết diện tứ diện
+    def ii4(r):    # mặt phẳng song song với hai cạnh đối của tứ diện
         k = pick(r, [F(1, 2), F(1, 3), F(2, 3), F(1, 4), F(3, 4)])
         a, b = r.randint(2, 10) * 12, r.randint(2, 10) * 12
         s1, s2 = k * b, (1 - k) * a   # MN ∥ BD (qua M trên AB): MN = AM/AB·BD... dùng: M ∈ AB, AM/AB = k
@@ -503,14 +553,14 @@ def _b12():
         per = 2 * (k * b + (1 - k) * a)
         D = tv_pair(r, per, k * b + (1 - k) * a)
         return tf('Cho tứ diện \\(ABCD\\) có \\(AC=%d\\), \\(BD=%d\\). Điểm \\(M\\) thuộc cạnh \\(AB\\) sao cho \\(\\dfrac{AM}{AB}=%s\\). Mặt phẳng \\((\\alpha)\\) đi qua \\(M\\), song song với \\(AC\\) và \\(BD\\), cắt \\(AD, BC, CD\\) lần lượt tại \\(Q, N, P\\).' % (a, b, num(k)),
-                  [('Thiết diện \\(MNPQ\\) là %s.' % ('hình bình hành' if A else 'tam giác'), A, 'NB'), ('\\(MQ=%s\\).' % num(B[0]), B[1], 'NB'),
-                   ('\\(MN=%s\\).' % num(Cc[0]), Cc[1], 'TH'), ('Chu vi thiết diện bằng \\(%s\\).' % num(D[0]), D[1], 'VD')],
+                  [('Tứ giác \\(MNPQ\\) là %s.' % ('hình bình hành' if A else 'hình thang không phải hình bình hành'), A, 'NB'), ('\\(MQ=%s\\).' % num(B[0]), B[1], 'NB'),
+                   ('\\(MN=%s\\).' % num(Cc[0]), Cc[1], 'TH'), ('Chu vi tứ giác \\(MNPQ\\) bằng \\(%s\\).' % num(D[0]), D[1], 'VD')],
                   '\\(MQ\\parallel BD\\), \\(\\dfrac{MQ}{BD}=\\dfrac{AM}{AB}=%s\\); \\(MN\\parallel AC\\), \\(\\dfrac{MN}{AC}=\\dfrac{BM}{BA}=%s\\); chu vi \\(=2(MQ+MN)=%s\\).' % (num(k), num(1 - k), num(per)))
 
-    def iii1(r):   # chu vi thiết diện trung điểm
+    def iii1(r):   # mặt phẳng qua trung điểm
         a, b = r.randint(2, 30) * 2, r.randint(2, 30) * 2
-        return short('Cho tứ diện \\(ABCD\\) có \\(AC=%d\\), \\(BD=%d\\). Mặt phẳng đi qua trung điểm \\(M\\) của \\(AB\\), song song với \\(AC\\) và \\(BD\\) cắt tứ diện theo một thiết diện. Tính chu vi thiết diện đó.' % (a, b), a + b,
-                     'Thiết diện là hình bình hành có các cạnh \\(\\dfrac{AC}{2}\\) và \\(\\dfrac{BD}{2}\\); chu vi \\(=AC+BD=%d\\).' % (a + b), 'TH')
+        return short('Cho tứ diện \\(ABCD\\) có \\(AC=%d\\), \\(BD=%d\\). Mặt phẳng đi qua trung điểm \\(M\\) của \\(AB\\), song song với \\(AC\\) và \\(BD\\), cắt \\(BC, CD, DA\\) lần lượt tại \\(N, P, Q\\). Tính chu vi tứ giác \\(MNPQ\\).' % (a, b), a + b,
+                     '\\(MNPQ\\) là hình bình hành có các cạnh \\(\\dfrac{AC}{2}\\) và \\(\\dfrac{BD}{2}\\); chu vi \\(=AC+BD=%d\\).' % (a + b), 'TH')
 
     def iii2(r):
         k = pick(r, [F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(2, 5), F(3, 5)])
@@ -519,29 +569,29 @@ def _b12():
         return sa('Cho tứ diện \\(ABCD\\) có \\(BD=%d\\). Điểm \\(M\\) thuộc \\(AB\\) với \\(\\dfrac{AM}{AB}=%s\\). Mặt phẳng qua \\(M\\) song song với \\(BD\\) và \\(AC\\) cắt \\(AD\\) tại \\(Q\\). Tính \\(MQ\\).' % (b, num(k)), v,
                   '\\(MQ\\parallel BD\\) nên \\(MQ=%s\\cdot BD=%s\\).' % (num(k), num(v)), 'TH')
 
-    def iii3(r):   # hình chóp: mặt phẳng qua trung điểm song song đáy
+    def iii3(r):   # hình chóp: mặt phẳng qua trung điểm, song song với AB và AD
         a, b = r.randint(2, 20) * 2, r.randint(2, 20) * 2
-        return short('Cho hình chóp \\(S.ABCD\\) có đáy là hình chữ nhật với \\(AB=%d\\), \\(AD=%d\\). Mặt phẳng đi qua trung điểm của \\(SA\\) và song song với \\((ABCD)\\) cắt hình chóp theo thiết diện. Tính chu vi thiết diện.' % (a, b), a + b,
-                     'Thiết diện là hình chữ nhật có kích thước \\(\\dfrac{AB}{2}, \\dfrac{AD}{2}\\); chu vi \\(=AB+AD=%d\\).' % (a + b), 'TH')
+        return short('Cho hình chóp \\(S.ABCD\\) có đáy là hình chữ nhật với \\(AB=%d\\), \\(AD=%d\\). Mặt phẳng đi qua trung điểm \\(M\\) của \\(SA\\), song song với \\(AB\\) và \\(AD\\), cắt \\(SB, SC, SD\\) lần lượt tại \\(N, P, Q\\). Tính chu vi tứ giác \\(MNPQ\\).' % (a, b), a + b,
+                     '\\(MN\\parallel AB\\), \\(MQ\\parallel AD\\) nên \\(MNPQ\\) là hình chữ nhật có kích thước \\(\\dfrac{AB}{2}, \\dfrac{AD}{2}\\); chu vi \\(=AB+AD=%d\\).' % (a + b), 'TH')
 
     def iii4(r):
         a = r.randint(4, 40) * 2
         return short('Cho hình chóp \\(S.ABCD\\) có đáy là hình bình hành, \\(AD=%d\\). Gọi \\(M\\) là trung điểm \\(SA\\); mặt phẳng \\((MBC)\\) cắt \\(SD\\) tại \\(N\\). Tính \\(MN\\).' % a, a // 2,
                      '\\(BC\\parallel AD\\) nên giao tuyến \\(MN\\) của \\((MBC)\\) và \\((SAD)\\) song song với \\(AD\\); \\(N\\) là trung điểm \\(SD\\), \\(MN=\\dfrac{AD}{2}=%d\\).' % (a // 2), 'TH')
 
-    def iii5(r):   # tỉ lệ thiết diện chóp
+    def iii5(r):   # diện tích hình chữ nhật MNPQ
         k = pick(r, [F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(2, 5)])
         a, b = r.randint(2, 15) * 10, r.randint(2, 15) * 10
         v = k * k * a * b
-        return sa('Cho hình chóp \\(S.ABCD\\) có đáy là hình chữ nhật, \\(AB=%d\\), \\(AD=%d\\). Điểm \\(M\\) thuộc \\(SA\\) với \\(\\dfrac{SM}{SA}=%s\\). Mặt phẳng qua \\(M\\) song song với \\((ABCD)\\) cắt hình chóp theo thiết diện. Tính diện tích thiết diện.' % (a, b, num(k)), v,
-                  'Thiết diện là hình chữ nhật có các cạnh bằng \\(%s\\) lần cạnh đáy; diện tích \\(=\\left(%s\\right)^2\\cdot %d\\cdot %d=%s\\).' % (num(k), num(k), a, b, num(v)), 'VD')
+        return sa('Cho hình chóp \\(S.ABCD\\) có đáy là hình chữ nhật, \\(AB=%d\\), \\(AD=%d\\). Điểm \\(M\\) thuộc \\(SA\\) với \\(\\dfrac{SM}{SA}=%s\\). Mặt phẳng qua \\(M\\), song song với \\(AB\\) và \\(AD\\), cắt \\(SB, SC, SD\\) lần lượt tại \\(N, P, Q\\). Tính diện tích tứ giác \\(MNPQ\\).' % (a, b, num(k)), v,
+                  '\\(MNPQ\\) là hình chữ nhật có các cạnh bằng \\(%s\\) lần cạnh đáy; diện tích \\(=\\left(%s\\right)^2\\cdot %d\\cdot %d=%s\\).' % (num(k), num(k), a, b, num(v)), 'VD')
 
     def iii6(r):
         k = pick(r, [F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(2, 5), F(3, 5)])
         a, b = r.randint(2, 10) * 20, r.randint(2, 10) * 20
         per = 2 * (k * b + (1 - k) * a)
-        return sa('Cho tứ diện \\(ABCD\\) có \\(AC=%d\\), \\(BD=%d\\). Điểm \\(M\\) thuộc cạnh \\(AB\\) với \\(\\dfrac{AM}{AB}=%s\\). Mặt phẳng qua \\(M\\) song song với \\(AC\\) và \\(BD\\) cắt tứ diện theo thiết diện. Tính chu vi thiết diện.' % (a, b, num(k)), per,
-                  'Thiết diện là hình bình hành có cạnh \\(%s\\cdot BD\\) và \\(%s\\cdot AC\\); chu vi \\(=%s\\).' % (num(k), num(1 - k), num(per)), 'VD')
+        return sa('Cho tứ diện \\(ABCD\\) có \\(AC=%d\\), \\(BD=%d\\). Điểm \\(M\\) thuộc cạnh \\(AB\\) với \\(\\dfrac{AM}{AB}=%s\\). Mặt phẳng qua \\(M\\) song song với \\(AC\\) và \\(BD\\), cắt \\(BC, CD, DA\\) lần lượt tại \\(N, P, Q\\). Tính chu vi tứ giác \\(MNPQ\\).' % (a, b, num(k)), per,
+                  '\\(MNPQ\\) là hình bình hành có cạnh \\(%s\\cdot BD\\) và \\(%s\\cdot AC\\); chu vi \\(=%s\\).' % (num(k), num(1 - k), num(per)), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -582,10 +632,10 @@ def _b13():
         return pp_q(r)
 
     def i3(r):
-        return mcq_fact(r, ctx_box, 'NB')
+        return mcq_fact(r, at(13, ctx_box), 'NB')
 
     def i4(r):
-        return mcq_fact(r, ctx_prism, 'NB')
+        return mcq_fact(r, at(13, ctx_prism), 'NB')
 
     def i5(r):     # đếm lăng trụ
         n = r.randint(3, 10)
@@ -611,10 +661,10 @@ def _b13():
         return mcq(r, 'Hình hộp có bao nhiêu %s?' % k[0], m(str(k[1])), [m(str(x)) for x in (4, 6, 8, 12, 10) if x != k[1]][:3], 'Hình hộp có 8 đỉnh, 12 cạnh, 6 mặt và 4 đường chéo.', 'NB')
 
     def i9(r):
-        return mcq_fact(r, ctx_box, 'TH')
+        return mcq_fact(r, at(13, ctx_box), 'TH')
 
     def i10(r):
-        return mcq_fact(r, ctx_pyr, 'VD')
+        return mcq_fact(r, at(13, ctx_pyr), 'VD')
 
     def i11(r):    # Thalès ngược
         a, b = r.randint(2, 15), r.randint(2, 15)
@@ -629,13 +679,13 @@ def _b13():
                    m('(ABCD)'), [m(x) for x in ('(SAB)', '(SCD)', '(SAD)')], '\\(%s%s\\parallel AB\\), \\(%s%s\\parallel BC\\) (hai đường cắt nhau) nên \\((%s%s%s)\\parallel(ABCD)\\).' % (M, N, N, P, M, N, P), 'TH')
 
     def ii1(r):
-        return tf_fact(r, ctx_box)
+        return tf_fact(r, at(13, ctx_box))
 
     def ii2(r):
-        return tf_fact(r, ctx_prism)
+        return tf_fact(r, at(13, ctx_prism))
 
     def ii3(r):
-        return tf_fact(r, ctx_pyr)
+        return tf_fact(r, at(13, ctx_pyr))
 
     def ii4(r):    # Thalès
         a, b = r.randint(2, 10), r.randint(2, 10)
@@ -670,7 +720,7 @@ def _b13():
         a = r.randint(3, 40) * 2
         return short('Cho hình hộp \\(ABCD.A\'B\'C\'D\'\\) có \\(AC\'=%d\\). Gọi \\(O\\) là giao điểm của \\(AC\'\\) và \\(A\'C\\). Tính \\(AO\\).' % a, a // 2, 'Các đường chéo hình hộp cắt nhau tại trung điểm mỗi đường: \\(AO=\\dfrac{AC\'}{2}=%d\\).' % (a // 2), 'TH')
 
-    def iii5(r):   # thiết diện song song đáy hình chóp tam giác
+    def iii5(r):   # mặt phẳng song song với đáy hình chóp tam giác
         k = pick(r, [F(1, 3), F(2, 3), F(1, 4), F(3, 4), F(2, 5), F(3, 5)])
         a, b, c = r.randint(3, 15) * 5, r.randint(3, 15) * 5, r.randint(3, 15) * 5
         if a + b <= c or b + c <= a or a + c <= b:

@@ -594,9 +594,9 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "\\(\\lim\\dfrac{#n+\\cos n}{#n}=\\)…",
-   "en": "\\(\\lim\\dfrac{3n+\\cos n}{1n}=\\)…",
-   "vi": "\\(\\lim\\dfrac{3n+\\cos n}{1n}=\\)…",
+   "form": "\\(\\lim\\dfrac{#n+\\cos n}{n}=\\)…",
+   "en": "\\(\\lim\\dfrac{3n+\\cos n}{n}=\\)…",
+   "vi": "\\(\\lim\\dfrac{3n+\\cos n}{n}=\\)…",
    "options": [
     "\\(4\\)",
     "\\(1\\)",
@@ -607,7 +607,7 @@
    "explain_en": "Answer: d. \\(|\\sin n|,\\ |\\cos n|,\\ |(-1)^n|\\le1\\), so these terms divided by \\(n\\) tend to \\(0\\); the limit is \\(3\\).",
    "explain_vi": "Đáp án d. \\(|\\sin n|,\\ |\\cos n|,\\ |(-1)^n|\\le1\\) nên khi chia cho \\(n\\) chúng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"approach (tend to)\">dần tới</b> \\(0\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"limit\">giới hạn</b> bằng \\(3\\).",
    "images": [],
-   "id": "54d65d90c258",
+   "id": "2229f4489e0d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -944,9 +944,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "\\(\\lim\\dfrac{#n^#-#n}{#n^#-#}=\\)…",
-   "en": "\\(\\lim\\dfrac{3n^3-5n}{1n^2-7}=\\)…",
-   "vi": "\\(\\lim\\dfrac{3n^3-5n}{1n^2-7}=\\)…",
+   "form": "\\(\\lim\\dfrac{#n^#-#n}{n^#-#}=\\)…",
+   "en": "\\(\\lim\\dfrac{3n^3-5n}{n^2-7}=\\)…",
+   "vi": "\\(\\lim\\dfrac{3n^3-5n}{n^2-7}=\\)…",
    "options": [
     "\\(+\\infty\\)",
     "\\(3\\)",
@@ -957,7 +957,7 @@
    "explain_en": "Answer: a. Factor out the highest power of \\(n\\); the sign of the leading coefficient \\(3\\) gives \\(+\\infty\\).",
    "explain_vi": "Đáp án a. Đặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> bậc cao nhất của \\(n\\) làm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>; dấu của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(3\\) cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"outcome\">kết quả</b> \\(+\\infty\\).",
    "images": [],
-   "id": "00f86060d0dd",
+   "id": "2edb293b87c2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1281,6 +1281,29 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
+   "form": "\\(\\lim\\dfrac{#n+\\cos n}{#n}=\\)…",
+   "en": "\\(\\lim\\dfrac{3n+\\cos n}{1n}=\\)…",
+   "vi": "\\(\\lim\\dfrac{3n+\\cos n}{1n}=\\)…",
+   "options": [
+    "\\(4\\)",
+    "\\(1\\)",
+    "\\(+\\infty\\)",
+    "\\(3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(|\\sin n|,\\ |\\cos n|,\\ |(-1)^n|\\le1\\), so these terms divided by \\(n\\) tend to \\(0\\); the limit is \\(3\\).",
+   "explain_vi": "Đáp án d. \\(|\\sin n|,\\ |\\cos n|,\\ |(-1)^n|\\le1\\) nên khi chia cho \\(n\\) chúng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"approach (tend to)\">dần tới</b> \\(0\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"limit\">giới hạn</b> bằng \\(3\\).",
+   "images": [],
+   "id": "54d65d90c258",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
    "form": "\\(\\lim\\limits_{n\\to+\\infty}\\dfrac{-#^n+#\\cdot#^n}{-#\\cdot#^n+#}=\\)…",
    "en": "\\(\\lim\\limits_{n\\to+\\infty}\\dfrac{-5^n+2\\cdot2^n}{-2\\cdot5^n+5}=\\)…",
    "vi": "\\(\\lim\\limits_{n\\to+\\infty}\\dfrac{-5^n+2\\cdot2^n}{-2\\cdot5^n+5}=\\)…",
@@ -1478,6 +1501,29 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(\\lim\\dfrac{#n^#-#n}{#n^#-#}=\\)…",
+   "en": "\\(\\lim\\dfrac{3n^3-5n}{1n^2-7}=\\)…",
+   "vi": "\\(\\lim\\dfrac{3n^3-5n}{1n^2-7}=\\)…",
+   "options": [
+    "\\(+\\infty\\)",
+    "\\(3\\)",
+    "\\(-\\infty\\)",
+    "\\(0\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factor out the highest power of \\(n\\); the sign of the leading coefficient \\(3\\) gives \\(+\\infty\\).",
+   "explain_vi": "Đáp án a. Đặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> bậc cao nhất của \\(n\\) làm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>; dấu của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(3\\) cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"outcome\">kết quả</b> \\(+\\infty\\).",
+   "images": [],
+   "id": "00f86060d0dd",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {

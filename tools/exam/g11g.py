@@ -170,7 +170,7 @@ def _b28():
         return sa('Hai xạ thủ độc lập bắn mỗi người một viên với xác suất trúng \\(%s\\) và \\(%s\\). Tính xác suất có đúng một người bắn trúng.' % (dc(a), dc(b)), a * (1 - b) + (1 - a) * b, '\\(%s\\cdot %s+%s\\cdot %s\\).' % (dc(a), dc(1 - b), dc(1 - a), dc(b)), 'TH')
 
     def iii5(r):
-        p = pick(r, [F(k, 10) for k in range(5, 10)]); n_ = r.randint(2, 5)
+        p = pick(r, [F(k, 10) for k in range(1, 10)]); n_ = r.randint(2, 3)
         return sa('Một xạ thủ bắn \\(%d\\) viên độc lập, mỗi viên trúng với xác suất \\(%s\\). Tính xác suất có ít nhất một viên trúng.' % (n_, dc(p)), 1 - (1 - p) ** n_, '\\(1-(1-%s)^{%d}\\).' % (dc(p), n_), 'VD')
 
     def iii6(r):
@@ -369,11 +369,12 @@ def _b30():
         return mcq(r, 'Cho \\(A, B\\) độc lập, \\(P(A)=%s\\), \\(P(B)=%s\\). Tính \\(P(AB)\\).' % (dc(a), dc(b)), m(dc(a * b)), [m(dc(x)) for x in sorted({a + b, a + b - a * b, 1 - a * b, (1 - a) * (1 - b)} - {a * b}) if x <= 2][:3],
                    '\\(P(AB)=P(A)P(B)\\).', 'NB')
 
-    def i3(r):     # đồng xu n lần
-        n_ = r.randint(2, 5)
-        v = F(1, 2 ** n_)
-        return mcq(r, 'Gieo một đồng xu cân đối \\(%d\\) lần liên tiếp. Xác suất để cả \\(%d\\) lần đều xuất hiện mặt ngửa là' % (n_, n_), m(num(v)), [m(num(x)) for x in (F(1, 2 * n_), F(1, n_), F(n_, 2 ** n_), 1 - v)],
-                   'Các lần gieo độc lập: \\(\\left(\\dfrac12\\right)^{%d}\\).' % n_, 'NB')
+    def i3(r):     # đồng xu và xúc xắc
+        f = pick(r, ['ngửa', 'sấp'])
+        t, k = pick(r, [('ra mặt 6 chấm', 1), ('ra mặt 1 chấm', 1), ('ra số chấm lớn hơn 4', 2), ('ra số chấm chia hết cho 3', 2), ('ra số chấm là số chẵn', 3), ('ra số chấm là số nguyên tố', 3), ('ra số chấm không vượt quá 4', 4), ('ra số chấm lớn hơn 1', 5)])
+        v = F(k, 12)
+        return mcq(r, 'Gieo đồng thời một đồng xu và một con xúc xắc cân đối. Xác suất để đồng xu xuất hiện mặt %s và con xúc xắc %s là' % (f, t), m(num(v)), [m(num(x)) for x in (F(k, 6), F(1, 2) + F(k, 6), F(k, 8), F(k, 36))],
+                   'Hai biến cố độc lập: \\(\\dfrac12\\cdot %s=%s\\).' % (num(F(k, 6)), num(v)), 'NB')
 
     def i4(r):     # P(A) từ P(AB)
         a = pick(r, [F(1, 2), F(2, 5), F(1, 4), F(3, 5), F(4, 5)]); b = pick(r, [F(1, 2), F(1, 3), F(2, 3), F(3, 4)])
@@ -462,8 +463,8 @@ def _b30():
         return sa('Hai máy độc lập, xác suất hoạt động tốt là \\(%s\\) và \\(%s\\). Tính xác suất cả hai máy hoạt động tốt.' % (dc(a), dc(b)), a * b, '\\(%s\\cdot %s\\).' % (dc(a), dc(b)), 'TH')
 
     def iii2(r):
-        n_ = r.randint(2, 6)
-        if TF(r):
+        n_ = r.randint(2, 3)
+        if r.random() < .1:
             return sa('Gieo một đồng xu cân đối \\(%d\\) lần. Tính xác suất để có ít nhất một lần xuất hiện mặt sấp.' % n_, 1 - F(1, 2 ** n_), '\\(1-\\left(\\dfrac12\\right)^{%d}\\).' % n_, 'TH')
         k = r.randint(1, 6)
         return sa('Gieo một con xúc xắc cân đối \\(%d\\) lần. Tính xác suất để có ít nhất một lần xuất hiện mặt %d chấm.' % (n_, k), 1 - F(5, 6) ** n_, '\\(1-\\left(\\dfrac56\\right)^{%d}\\).' % n_, 'TH')
@@ -477,17 +478,17 @@ def _b30():
         x, y = r.randint(1, 8), r.randint(1, 8); n_ = x + y
         return sa('Hộp có \\(%d\\) bi đỏ, \\(%d\\) bi xanh. Lấy có hoàn lại hai lần, mỗi lần một viên. Tính xác suất hai lần đều lấy được bi đỏ.' % (x, y), F(x * x, n_ * n_), '\\(\\left(\\dfrac{%d}{%d}\\right)^2\\).' % (x, n_), 'TH')
 
-    def iii5(r):
-        p = pick(r, [F(k, 10) for k in range(5, 10)]); goal = pick(r, [F(9, 10), F(95, 100), F(99, 100)])
-        n_ = next(n for n in range(1, 100) if 1 - (1 - p) ** n >= goal)
-        return short('Mỗi viên đạn bắn trúng mục tiêu với xác suất \\(%s\\), các lần bắn độc lập. Cần bắn ít nhất bao nhiêu viên để xác suất có ít nhất một viên trúng không nhỏ hơn \\(%s\\)?' % (dc(p), dc(goal)), n_,
-                     'Cần \\(1-%s^n\\ge %s\\Leftrightarrow %s^n\\le %s\\), được \\(n\\ge %d\\).' % (dc(1 - p), dc(goal), dc(1 - p), dc(1 - goal), n_), 'VD')
+    def iii5(r):   # tìm xác suất thành phần
+        p, q = pick(r, pp()), pick(r, pp())
+        s = 1 - (1 - p) * (1 - q)
+        return sa('Hai xạ thủ bắn độc lập, mỗi người một viên. Xác suất xạ thủ thứ nhất bắn trúng là \\(%s\\), xác suất có ít nhất một người bắn trúng là \\(%s\\). Tính xác suất xạ thủ thứ hai bắn trúng.' % (dc(p), dc(s)), q,
+                  'Gọi xác suất cần tìm là \\(x\\): \\((1-%s)(1-x)=1-%s\\) nên \\(1-x=%s\\), \\(x=%s\\).' % (dc(p), dc(s), dc(1 - q), dc(q)), 'VD')
 
-    def iii6(r):
-        n_ = r.randint(2, 5); k = r.randint(1, n_ - 1) if n_ > 1 else 1
-        v = math.comb(n_, k) * F(1, 4) ** k * F(3, 4) ** (n_ - k)
-        return sa('Học sinh chọn ngẫu nhiên đáp án cho \\(%d\\) câu trắc nghiệm, mỗi câu có 4 phương án, chỉ 1 phương án đúng. Tính xác suất học sinh trả lời đúng đúng \\(%d\\) câu.' % (n_, k), v,
-                  'Chọn \\(%d\\) câu đúng: \\(C_{%d}^{%d}\\) cách; mỗi cách có xác suất \\(\\left(\\dfrac14\\right)^{%d}\\left(\\dfrac34\\right)^{%d}\\).' % (k, n_, k, k, n_ - k), 'VD')
+    def iii6(r):   # sơ đồ cây hai, ba lần thử
+        n_, k = pick(r, [(2, 1), (3, 1), (3, 2)]); p = pick(r, pp())
+        v = math.comb(n_, k) * p ** k * (1 - p) ** (n_ - k)
+        return sa('Một xạ thủ bắn \\(%d\\) viên độc lập, mỗi viên trúng với xác suất \\(%s\\). Tính xác suất để có đúng \\(%d\\) viên trúng.' % (n_, dc(p), k), v,
+                  'Vẽ sơ đồ hình cây: có \\(%d\\) nhánh gồm đúng \\(%d\\) viên trúng, mỗi nhánh có xác suất \\(%s\\).' % (math.comb(n_, k), k, '\\cdot '.join([dc(p)] * k + [dc(1 - p)] * (n_ - k))), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -534,10 +535,11 @@ def _b31():
         return mcq(r, 'Một chất điểm chuyển động có phương trình \\(s(t)=%s\\) (\\(s\\) tính bằng mét, \\(t\\) tính bằng giây). Vận tốc tức thời tại \\(t=%d\\) giây là' % (poly([a, b, 0], 't'), t0), m('%d\\text{ m/s}' % v),
                    [m('%d\\text{ m/s}' % x) for x in sorted({a * t0 * t0 + b * t0, 2 * a, a * t0 + b, v + a} - {v})][:3], '\\(v(t)=s\'(t)=%s\\).' % poly([2 * a, b], 't'), 'NB')
 
-    def i4(r):     # đạo hàm x^n đơn giản
-        n_ = r.randint(2, 6); x0 = r.randint(-2, 3)
-        v = n_ * x0 ** (n_ - 1)
-        return mcq(r, 'Cho \\(f(x)=x^{%d}\\). Giá trị \\(f\'(%d)\\) bằng' % (n_, x0), m(str(v)), [m(str(x)) for x in sorted({x0 ** n_, n_ * x0 ** n_, (n_ - 1) * x0 ** (n_ - 1), v + 1} - {v})][:3], '\\(f\'(x)=%dx^{%d}\\).' % (n_, n_ - 1), 'NB')
+    def i4(r):     # đạo hàm của ax^2, ax^3 theo định nghĩa
+        n_ = pick(r, [2, 3]); a = nz(r, -4, 4); x0 = r.randint(-3, 3)
+        f = poly([a] + [0] * n_); v = a * n_ * x0 ** (n_ - 1)
+        return mcq(r, 'Cho \\(f(x)=%s\\). Giá trị \\(f\'(%d)\\) bằng' % (f, x0), m(str(v)), [m(str(x)) for x in sorted({a * x0 ** n_, n_ * a * x0 ** n_, a * x0 ** (n_ - 1), v + 1, -v, v - 2} - {v})][:3],
+                   '\\(f\'(x)=%s\\).' % poly([a * n_] + [0] * (n_ - 1)), 'NB')
 
     def i5(r):     # tiếp tuyến dạng
         good = '\\(y=f\'(x_0)(x-x_0)+f(x_0)\\)'
@@ -556,7 +558,7 @@ def _b31():
 
     def i8(r):     # đạo hàm hằng / bậc nhất
         a, b = nz(r, -9, 9), r.randint(-9, 9)
-        return mcq(r, 'Đạo hàm của hàm số \\(y=%s\\) là' % poly([a, b]), m("y'=%d" % a), [m(x) for x in ("y'=%d" % b if b != a else "y'=0", "y'=%s" % poly([a, b]), "y'=%dx" % a)], '\\((ax+b)\'=a\\).', 'NB')
+        return mcq(r, 'Đạo hàm của hàm số \\(y=%s\\) là' % poly([a, b]), m("y'=%d" % a), [m(x) for x in ("y'=%d" % b if b != a else "y'=0", "y'=%s" % poly([a, b]), "y'=%s" % poly([a, 0]), "y'=%d" % -a)], '\\((ax+b)\'=a\\).', 'NB')
 
     def i9(r):     # phương trình tiếp tuyến
         a, b, c = nz(r, -3, 3), r.randint(-5, 5), r.randint(-5, 5); x0 = r.randint(-2, 2)
@@ -637,8 +639,8 @@ def _b31():
         return short('Chất điểm chuyển động theo phương trình \\(s(t)=%s\\) (mét, giây). Tính vận tốc (m/s) tại thời điểm \\(t=%d\\).' % (poly([a, b, 0], 't'), t0), 2 * a * t0 + b, '\\(v=s\'(t)\\).', 'TH')
 
     def iii3(r):
-        n_ = r.randint(2, 5); x0 = r.randint(-3, 3)
-        return short('Cho \\(f(x)=x^{%d}\\). Tính \\(f\'(%d)\\).' % (n_, x0), n_ * x0 ** (n_ - 1), '\\(f\'(x)=%dx^{%d}\\).' % (n_, n_ - 1), 'TH')
+        a = nz(r, -3, 3); c = r.randint(-5, 5); x0 = r.randint(-3, 3)
+        return short('Cho \\(f(x)=%s\\). Tính \\(f\'(%d)\\).' % (poly([a, 0, 0, c]), x0), 3 * a * x0 * x0, '\\(f\'(x)=%s\\).' % poly([3 * a, 0, 0]), 'TH')
 
     def iii4(r):
         a, b, c = nz(r, -3, 3), r.randint(-5, 5), r.randint(-5, 5); x0 = r.randint(-3, 3)
@@ -913,8 +915,8 @@ def _b33():
             ("\\(f'(x)=%s\\)" % poly(d1), "\\(f'(x)=%s\\)" % poly(d2), 'NB'),
             ("\\(f''(x)=%s\\)" % poly(d2), "\\(f''(x)=%s\\)" % poly([3 * c[0], c[1]]), 'NB'),
             ("\\(f''(%d)=%d\\)" % (x0, peval(d2, x0)), "\\(f''(%d)=%d\\)" % (x0, peval(d1, x0)) if peval(d1, x0) != peval(d2, x0) else "\\(f''(%d)=%d\\)" % (x0, peval(d2, x0) + 1), 'TH'),
-            ("\\(f'''(x)=%d\\)" % (6 * c[0]), "\\(f'''(x)=%d\\)" % (3 * c[0]), 'VD')],
-            "\\(f'=%s\\), \\(f''=%s\\), \\(f'''=%d\\)." % (poly(d1), poly(d2), 6 * c[0]))
+            ('Phương trình \\(f\'\'(x)=0\\) có nghiệm \\(x=%s\\)' % num(F(-c[1], 3 * c[0])), 'Phương trình \\(f\'\'(x)=0\\) có nghiệm \\(x=%s\\)' % num(F(-c[1], 3 * c[0]) + 1), 'VD')],
+            "\\(f'=%s\\), \\(f''=%s\\), \\(f''(x)=0\\Leftrightarrow x=%s\\)." % (poly(d1), poly(d2), num(F(-c[1], 3 * c[0]))))
 
     def ii2(r):
         a, b, c = r.randint(1, 3), r.randint(-6, 0), r.randint(1, 9); t0 = r.randint(1, 4)

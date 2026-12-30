@@ -464,21 +464,17 @@ def b3_ferris(r, lv, ctx):
                 ee='\\(\\dfrac{2\\pi\\cdot%d}{%d}=%s\\), \\(\\cos%s=%s\\), so \\(h=%d\\) m.' % (t, T, pit(F(2 * t, T)), pit(F(2 * t, T)), tex_num(math.cos(2 * math.pi * t / T)), good),
                 ev='\\(\\dfrac{2\\pi\\cdot%d}{%d}=%s\\), \\(\\cos%s=%s\\) nên \\(h=%d\\) m.' % (t, T, pit(F(2 * t, T)), pit(F(2 * t, T)), tex_num(math.cos(2 * math.pi * t / T)), good))
 
-def b3_shift(r, lv, ctx):
-    base = r.choice(['\\sin x', '\\cos x', '\\tan x']); kind = r.choice(['L', 'R', 'U', 'D'])
-    if kind in 'LR':
-        p = r.choice([F(1, 6), F(1, 4), F(1, 3), F(1, 2), F(2, 3)]); sp = pit(p)
-        new = base.replace('x', '\\left(x%s%s\\right)' % ('+' if kind == 'L' else '-', sp))
-        amt_e = amt_v = '\\(%s\\)' % sp
-    else:
-        p = r.choice([1, 2, 3]); new = 'y=%s%s%d' % (base, '+' if kind == 'U' else '-', p); amt_e = '\\(%d\\) units' % p; amt_v = '\\(%d\\) đơn vị' % p
-    if kind in 'LR': new = 'y=' + new
-    names = {'L': ('to the left by %s', 'sang trái %s'), 'R': ('to the right by %s', 'sang phải %s'), 'U': ('upward by %s', 'lên trên %s'), 'D': ('downward by %s', 'xuống dưới %s')}
-    order = [kind] + [k for k in 'LRUD' if k != kind]
-    opts = [tx('Translate %s' % (names[k][0] % amt_e), 'Tịnh tiến %s' % (names[k][1] % amt_v)) for k in order]
-    return dict(en='The graph of \\(%s\\) is obtained from the graph of \\(y=%s\\) by which translation?' % (new, base), vi='Đồ thị hàm số \\(%s\\) nhận được từ đồ thị hàm số \\(y=%s\\) bằng phép tịnh tiến nào?' % (new, base),
-                opts=opts, ee='\\(y=f(x+a)\\) moves the graph left by \\(a\\) \\((a\\gt0)\\), \\(y=f(x-a)\\) right; \\(y=f(x)\\pm b\\) moves it up/down.',
-                ev='\\(y=f(x+a)\\) dời đồ thị sang trái \\(a\\) \\((a\\gt0)\\), \\(y=f(x-a)\\) sang phải; \\(y=f(x)\\pm b\\) dời lên/xuống.')
+def b3_shift(r, lv, ctx):   # tập giá trị của y = a + b sin(u): không dùng phép tịnh tiến đồ thị (chuyên đề)
+    fn = r.choice(['\\sin', '\\cos']); b = r.choice([1, 2, 3, 4, 5]) * r.choice([1, -1]); a = r.choice([-4, -3, -2, -1, 1, 2, 3, 4, 5])
+    u = r.choice(['x', '2x', '3x', '\\left(x+%s\\right)' % pit(r.choice([F(1, 6), F(1, 4), F(1, 3)])), '\\left(x-%s\\right)' % pit(r.choice([F(1, 6), F(1, 4), F(1, 3)]))])
+    sb = {1: '+', -1: '-'}.get(b, '%+d' % b); lo, hi = a - abs(b), a + abs(b); I = lambda x, y: '[%d;\\,%d]' % (x, y)
+    f_ = '%d%s%s %s' % (a, sb, fn, u)
+    vals = [a + b * getattr(math, fn[1:])(k / 50) for k in range(0, 400)]; assert abs(min(vals) - lo) < 0.01 and abs(max(vals) - hi) < 0.01
+    o = [I(lo, hi)] + [x for x in (I(-abs(b), abs(b)), I(a - 1, a + 1), I(-hi, -lo), I(lo - 1, hi + 1), I(min(a, b), max(a, b))) if x != I(lo, hi)]
+    o = list(dict.fromkeys(o))[:4]
+    if len(o) < 4: raise AssertionError
+    return dict(en='What is the range of the function \\(y=%s\\)?' % f_, vi='Tập giá trị của hàm số \\(y=%s\\) là' % f_, opts=o,
+                ee='\\(-1\\le%s %s\\le1\\), so \\(%d\\le y\\le%d\\).' % (fn, u, lo, hi), ev='Vì \\(-1\\le%s %s\\le1\\) nên \\(%d\\le y\\le%d\\).' % (fn, u, lo, hi))
 
 D3 = [b3_inc_fig, b3_period_fig, b3_which_fig, b3_inter_fig, b3_tide_fig, b3_compare, b3_ferris, b3_shift]
 
@@ -806,7 +802,8 @@ def b15_root(r, lv, ctx):
     a = r.choice([2, 3, 4]); c = r.choice([1, 2, 3, 5]); b = r.choice([1, 3, 5, -2]); d = r.choice([1, 2, -3, 4])
     good = F(a, c)
     n = 10 ** 7; assert abs(math.sqrt(a * a * n * n + b * n) / (c * n + d) - float(good)) < 1e-5
-    return dict(en='\\(\\lim\\dfrac{\\sqrt{%dn^2%+dn}}{%s}=\\)…' % (a * a, b, ('%dn' % c if c != 1 else 'n') + '%+d' % d), vi='\\(\\lim\\dfrac{\\sqrt{%dn^2%+dn}}{%s}=\\)…' % (a * a, b, ('%dn' % c if c != 1 else 'n') + '%+d' % d),
+    sb = {1: '+', -1: '-'}.get(b, '%+d' % b)
+    return dict(en='\\(\\lim\\dfrac{\\sqrt{%dn^2%sn}}{%s}=\\)…' % (a * a, sb, ('%dn' % c if c != 1 else 'n') + '%+d' % d), vi='\\(\\lim\\dfrac{\\sqrt{%dn^2%sn}}{%s}=\\)…' % (a * a, sb, ('%dn' % c if c != 1 else 'n') + '%+d' % d),
                 opts=fo(good, [F(a * a, c), F(a, c * c), F(b, d), 0, good + 1]),
                 ee='Divide by \\(n\\): \\(\\dfrac{\\sqrt{%d+\\frac{%d}{n}}}{%d+\\frac{%d}{n}}\\to\\dfrac{%d}{%d}=%s\\).' % (a * a, b, c, d, a, c, frt(good)),
                 ev='Chia tử và mẫu cho \\(n\\): \\(\\dfrac{\\sqrt{%d+\\frac{%d}{n}}}{%d+\\frac{%d}{n}}\\to\\dfrac{%d}{%d}=%s\\).' % (a * a, b, c, d, a, c, frt(good)))
@@ -817,7 +814,7 @@ def b15_inf(r, lv, ctx):
     if kind == 'poly':
         t = '%sn^3%+dn^2%+d' % ({1: '', -1: '-'}.get(a, str(a)), b, c); f = lambda n: a * n ** 3 + b * n ** 2 + c
     else:
-        e = r.choice([1, 2, 3]); t = '\\dfrac{%sn^3%+dn}{%dn^2%+d}' % ({1: '', -1: '-'}.get(a, str(a)), b, e, c); f = lambda n: F(a * n ** 3 + b * n, e * n * n + c)
+        e = r.choice([1, 2, 3]); t = '\\dfrac{%sn^3%+dn}{%sn^2%+d}' % ({1: '', -1: '-'}.get(a, str(a)), b, '' if e == 1 else e, c); f = lambda n: F(a * n ** 3 + b * n, e * n * n + c)
     good = '+\\infty' if a > 0 else '-\\infty'; assert (f(10 ** 6) > 10 ** 5) == (a > 0) and abs(f(10 ** 6)) > 10 ** 5
     return dict(en='\\(\\lim\\left(%s\\right)=\\)…' % t if kind == 'poly' else '\\(\\lim%s=\\)…' % t, vi='\\(\\lim\\left(%s\\right)=\\)…' % t if kind == 'poly' else '\\(\\lim%s=\\)…' % t,
                 opts=[good, '-\\infty' if a > 0 else '+\\infty', str(a), '0'],
@@ -846,7 +843,7 @@ def b15_fig(r, lv, ctx):
 
 def b15_squeeze(r, lv, ctx):
     a = r.choice([1, 2, 3, 5]); b = r.choice([1, 2, 4])
-    forms = [('\\dfrac{\\sin n}{n}', F(0)), ('\\dfrac{(-1)^n}{n+%d}' % b, F(0)), ('\\dfrac{%dn+\\cos n}{%dn}' % (a, b), F(a, b)), ('\\dfrac{%dn+(-1)^n}{%dn+1}' % (a, b), F(a, b))]
+    forms = [('\\dfrac{\\sin n}{n}', F(0)), ('\\dfrac{(-1)^n}{n+%d}' % b, F(0)), ('\\dfrac{%sn+\\cos n}{%sn}' % (a if a != 1 else '', b if b != 1 else ''), F(a, b)), ('\\dfrac{%sn+(-1)^n}{%sn+1}' % (a if a != 1 else '', b if b != 1 else ''), F(a, b))]
     t, good = r.choice(forms)
     return dict(en='\\(\\lim%s=\\)…' % t, vi='\\(\\lim%s=\\)…' % t, opts=fo(good, [1, F(a + 1, b), '+\\infty', 0, F(a, b + 1), 2]),
                 ee='\\(|\\sin n|,\\ |\\cos n|,\\ |(-1)^n|\\le1\\), so these terms divided by \\(n\\) tend to \\(0\\); the limit is \\(%s\\).' % frt(good),
@@ -903,8 +900,8 @@ def b16_asym_fig(r, lv, ctx):
     xs = [c + (1e-6 if side == '+' else -1e-6)]; assert (f(xs[0]) > 0) == (good == '+\\infty')
     img = G.graph_svg([(lambda x: f(x) if abs(x - c) > 0.12 else None, G.GREEN)], (c - 5, c + 5), (a - 6, a + 6), G.int_ticks(c - 4, c + 4, 2 if c % 2 == 0 else 1) if False else G.int_ticks(c - 4, c + 4),
                       G.int_ticks(a - 5, a + 5, 2), hlines=[(a, None)], vlines=[(c, None)], W=6.5, H=5)
-    return dict(en='The figure shows the graph of \\(y=\\dfrac{%s%+d}{x%+d}\\) and its asymptotes (dashed). Find \\(\\lim\\limits_{x\\to%s^{%s}}y\\).' % (cx(a, 'x', True), b, -c, ('(%d)' % c) if c < 0 else c, side),
-                vi='Hình vẽ là đồ thị hàm số \\(y=\\dfrac{%s%+d}{x%+d}\\) và các tiệm cận (nét đứt). Tìm \\(\\lim\\limits_{x\\to%s^{%s}}y\\).' % (cx(a, 'x', True), b, -c, ('(%d)' % c) if c < 0 else c, side),
+    return dict(en='The figure shows the graph of \\(y=\\dfrac{%s%+d}{x%+d}\\) (the dashed lines help you read the figure). Find \\(\\lim\\limits_{x\\to%s^{%s}}y\\).' % (cx(a, 'x', True), b, -c, ('(%d)' % c) if c < 0 else c, side),
+                vi='Hình vẽ là đồ thị hàm số \\(y=\\dfrac{%s%+d}{x%+d}\\) (các đường nét đứt giúp đọc hình). Tìm \\(\\lim\\limits_{x\\to%s^{%s}}y\\).' % (cx(a, 'x', True), b, -c, ('(%d)' % c) if c < 0 else c, side),
                 opts=[good, '-\\infty' if good == '+\\infty' else '+\\infty', str(a), str(c) if c != a else '0'],
                 ee='Near \\(x=%d\\) the numerator tends to \\(%d\\) and the denominator to \\(0\\) with sign %s; the graph goes %s along the dashed line \\(x=%d\\).' % (c, k, '+' if side == '+' else '−', 'up' if good == '+\\infty' else 'down', c),
                 ev='Gần \\(x=%d\\), tử dần tới \\(%d\\), mẫu dần tới \\(0\\) và mang dấu %s; đồ thị đi %s dọc theo đường nét đứt \\(x=%d\\).' % (c, k, '+' if side == '+' else '−', 'lên' if good == '+\\infty' else 'xuống', c))
@@ -1154,7 +1151,7 @@ def s8_raw(r, lv, ctx):
         if cnt[g] != cntR[g]: break
     else: raise AssertionError
     r.shuffle(vals); good = cnt[g]
-    data = ';\\ '.join(map(str, vals)); groups = ',\\ '.join('[%d;\\,%d)' % (t.edge(i), t.edge(i + 1)) for i in range(k))
+    data = ';\\ '.join(map(str, vals)); groups = ';\\ '.join('[%d;\\,%d)' % (t.edge(i), t.edge(i + 1)) for i in range(k))
     return dict(en='The %s values (%s) of %d %s were recorded: \\(%s\\). The data are put into the groups \\(%s\\). What is the frequency of the group %s?' % (sc['var'][0], sc['unit'], len(vals), sc['ent'][0], data, groups, G8(t, g)),
                 vi='Ghi lại %s (%s) của %d %s: \\(%s\\). Chia số liệu vào các nhóm \\(%s\\). Tần số của nhóm %s là bao nhiêu?' % (sc['var'][1], sc['uv'], len(vals), sc['ent'][1], data, groups, G8(t, g, 'vi')),
                 opts=nopts(r, good, [cntR[g], good + 1, good - 1]), ee='Count the values \\(v\\) with \\(%d\\le v\\lt %d\\) (the value %d belongs to the group starting at %d): \\(%d\\).' % (t.edge(g), t.edge(g + 1), t.edge(i0), t.edge(i0), good),
@@ -1164,8 +1161,8 @@ def s8_ngroups(r, lv, ctx):
     sc = take(ctx); h = r.choice(sc['h']); a = r.choice(sc['u0']); lo = a + r.randrange(0, h); hi = lo + r.randint(3 * h, 6 * h) + r.randrange(1, h)
     k = (hi - a) // h + 1
     E = [a + i * h for i in range(k + 1)]; assert E[0] <= lo and E[-2] <= hi < E[-1]
-    return dict(en='The smallest %s of some %s is %d %s and the largest is %d %s. The data are grouped as \\([%d;\\,%d),\\ [%d;\\,%d),\\dots\\) (all groups of width %d). How many groups are needed?' % (sc['var'][0], sc['ent'][0], lo, sc['unit'], hi, sc['unit'], a, a + h, a + h, a + 2 * h, h),
-                vi='%s nhỏ nhất của một số %s là %d %s, lớn nhất là %d %s. Ghép nhóm số liệu thành \\([%d;\\,%d),\\ [%d;\\,%d),\\dots\\) (các nhóm cùng độ rộng %d). Cần bao nhiêu nhóm?' % (sc['var'][1][0].upper() + sc['var'][1][1:], sc['ent'][1], lo, sc['uv'], hi, sc['uv'], a, a + h, a + h, a + 2 * h, h),
+    return dict(en='The smallest %s of some %s is %d %s and the largest is %d %s. The data are grouped as \\([%d;\\,%d);\\ [%d;\\,%d),\\dots\\) (all groups of width %d). How many groups are needed?' % (sc['var'][0], sc['ent'][0], lo, sc['unit'], hi, sc['unit'], a, a + h, a + h, a + 2 * h, h),
+                vi='%s nhỏ nhất của một số %s là %d %s, lớn nhất là %d %s. Ghép nhóm số liệu thành \\([%d;\\,%d);\\ [%d;\\,%d),\\dots\\) (các nhóm cùng độ dài %d). Cần bao nhiêu nhóm?' % (sc['var'][1][0].upper() + sc['var'][1][1:], sc['ent'][1], lo, sc['uv'], hi, sc['uv'], a, a + h, a + h, a + 2 * h, h),
                 opts=nopts(r, k, [k - 1, k + 1, (hi - lo) // h]),
                 ee='The groups start at %d; the last group must contain %d: \\([%d;\\,%d)\\). That is \\(%d\\) groups.' % (a, hi, E[-2], E[-1], k), ev='Các nhóm bắt đầu từ %d; nhóm cuối phải chứa %d: \\([%d;\\,%d)\\). Vậy cần \\(%d\\) nhóm.' % (a, hi, E[-2], E[-1], k))
 
@@ -1196,7 +1193,7 @@ def s8_hist_rel(r, lv, ctx):
                 fig=HIST(sc, t), ee='\\(\\dfrac{%d}{%d}\\cdot100\\%%=%s\\%%\\).' % (t.fs[i], t.n, ne(p)), ev='\\(\\dfrac{%d}{%d}\\cdot100\\%%=%s\\%%\\).' % (t.fs[i], t.n, nv(p)))
 
 ERRS = {'overlap': ('The value %d belongs to two groups.', 'Giá trị %d thuộc hai nhóm.'), 'gap': ('Values between %d and %d belong to no group.', 'Các giá trị nằm giữa %d và %d không thuộc nhóm nào.'),
-        'width': ('The groups do not all have the same width.', 'Các nhóm không cùng độ rộng.'), 'few': ('There are too few groups.', 'Số nhóm quá ít.')}
+        'width': ('The groups do not all have the same width.', 'Các nhóm không cùng độ dài.'), 'few': ('There are too few groups.', 'Số nhóm quá ít.')}
 def s8_error(r, lv, ctx):
     sc = take(ctx); h = r.choice(sc['h']); a = r.choice(sc['u0']); typ = r.choice(['overlap', 'gap', 'width'])
     if typ == 'overlap': G_ = ['[%d;\\,%d]' % (a + i * h, a + (i + 1) * h) for i in range(4)]; v = (a + h,)
@@ -1211,7 +1208,7 @@ def s8_error(r, lv, ctx):
         if tp == 'gap': return s % (a + h - 1, a + h)
         return s
     order = [typ] + [x for x in ERRS if x != typ]
-    return dict(en='A student grouped the %s of some %s as \\(%s\\). What is wrong with this grouping?' % (sc['var'][0], sc['ent'][0], ',\\ '.join(G_)), vi='Một bạn ghép nhóm %s của một số %s thành \\(%s\\). Cách ghép nhóm này sai ở đâu?' % (sc['var'][1], sc['ent'][1], ',\\ '.join(G_)),
+    return dict(en='A student grouped the %s of some %s as \\(%s\\). What is wrong with this grouping?' % (sc['var'][0], sc['ent'][0], ';\\ '.join(G_)), vi='Một bạn ghép nhóm %s của một số %s thành \\(%s\\). Cách ghép nhóm này sai ở đâu?' % (sc['var'][1], sc['ent'][1], ';\\ '.join(G_)),
                 opts=[tx(S(x, 'en'), S(x, 'vi')) for x in order],
                 ee={'overlap': 'The closed groups share their ends, e.g. %d is in two groups.' % (a + h), 'gap': 'For example, a value of %s is in no group.' % ne(F(2 * (a + h) - 1, 2)), 'width': 'The third group is twice as wide as the others.'}[typ],
                 ev={'overlap': 'Các nhóm đóng có chung đầu mút, chẳng hạn %d thuộc hai nhóm.' % (a + h), 'gap': 'Chẳng hạn giá trị %s không thuộc nhóm nào.' % nv(F(2 * (a + h) - 1, 2)), 'width': 'Nhóm thứ ba rộng gấp đôi các nhóm còn lại.'}[typ])
@@ -1220,7 +1217,7 @@ def s8_merge(r, lv, ctx):
     sc = take(ctx); t = mkt(r, sc, kk=4); j = r.choice([0, 1]); i = 2 * j; good = t.fs[i] + t.fs[i + 1]
     ng = '\\([%s;\\,%s)\\)'
     return dict(en='%s The data are grouped again with groups twice as wide, starting at %s. What is the frequency of the new group %s?' % (sc['intro'][0], ne(t.edge(0)), ng % (ne(t.edge(i)), ne(t.edge(i + 2)))),
-                vi='%s Ghép nhóm lại với độ rộng gấp đôi, bắt đầu từ %s. Tần số của nhóm mới %s là bao nhiêu?' % (sc['intro'][1], nv(t.edge(0)), ng % (nv(t.edge(i)), nv(t.edge(i + 2)))),
+                vi='%s Ghép nhóm lại với độ dài gấp đôi, bắt đầu từ %s. Tần số của nhóm mới %s là bao nhiêu?' % (sc['intro'][1], nv(t.edge(0)), ng % (nv(t.edge(i)), nv(t.edge(i + 2)))),
                 opts=nopts(r, good, [t.fs[i], t.fs[i + 1], good + t.fs[i + 2] if i + 2 < t.k else good + 2, t.fs[1] + t.fs[2]]), fig=TB(sc, t),
                 ee='The new group joins %s and %s: \\(%d+%d=%d\\).' % (G8(t, i), G8(t, i + 1), t.fs[i], t.fs[i + 1], good), ev='Nhóm mới gộp %s và %s: \\(%d+%d=%d\\).' % (G8(t, i, 'vi'), G8(t, i + 1, 'vi'), t.fs[i], t.fs[i + 1], good))
 

@@ -152,7 +152,7 @@
    "type": "mcq",
    "form": "A bank recorded how long its customers waited before being served. The data are grouped again with groups twice as wide, starting at #. What is the frequency of the new group \\([#;\\,#)\\)?Waiting (min)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)TotalCustomers\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\)",
    "en": "A bank recorded how long its customers waited before being served. The data are grouped again with groups twice as wide, starting at 0. What is the frequency of the new group \\([10;\\,20)\\)?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Waiting (min)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Total</td></tr><tr><th scope=\"row\">Customers</th><td>\\(11\\)</td><td>\\(6\\)</td><td>\\(7\\)</td><td>\\(8\\)</td><td class=\"mbl-freq-tot\">\\(n=32\\)</td></tr></tbody></table></div>",
-   "vi": "Một ngân hàng ghi lại thời gian khách hàng chờ đến lượt phục vụ. Ghép nhóm lại với độ rộng gấp đôi, bắt đầu từ 0. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([10;\\,20)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian chờ (phút)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số khách hàng</th><td>\\(11\\)</td><td>\\(6\\)</td><td>\\(7\\)</td><td>\\(8\\)</td><td class=\"mbl-freq-tot\">\\(n=32\\)</td></tr></tbody></table></div>",
+   "vi": "Một ngân hàng ghi lại thời gian khách hàng chờ đến lượt phục vụ. Ghép nhóm lại với độ dài gấp đôi, bắt đầu từ 0. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([10;\\,20)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian chờ (phút)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số khách hàng</th><td>\\(11\\)</td><td>\\(6\\)</td><td>\\(7\\)</td><td>\\(8\\)</td><td class=\"mbl-freq-tot\">\\(n=32\\)</td></tr></tbody></table></div>",
    "options": [
     "\\(17\\)",
     "\\(8\\)",
@@ -222,20 +222,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "A student grouped the score of some students as \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is wrong with this grouping?",
-   "en": "A student grouped the score of some students as \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,40),\\ [40;\\,45)\\). What is wrong with this grouping?",
-   "vi": "Một bạn ghép nhóm điểm số của một số học sinh thành \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,40),\\ [40;\\,45)\\). Cách ghép nhóm này sai ở đâu?",
+   "form": "A student grouped the score of some students as \\([#;\\,#);\\ [#;\\,#);\\ [#;\\,#);\\ [#;\\,#)\\). What is wrong with this grouping?",
+   "en": "A student grouped the score of some students as \\([20;\\,25);\\ [25;\\,30);\\ [30;\\,40);\\ [40;\\,45)\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm điểm số của một số học sinh thành \\([20;\\,25);\\ [25;\\,30);\\ [30;\\,40);\\ [40;\\,45)\\). Cách ghép nhóm này sai ở đâu?",
    "options": [
     "<span class=\"txi\"><span class=\"en\">Values between 24 and 25 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 24 và 25 không thuộc nhóm nào.</span></span>",
     "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>",
     "<span class=\"txi\"><span class=\"en\">The value 25 belongs to two groups.</span><span class=\"vi\">Giá trị 25 thuộc hai nhóm.</span></span>",
-    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ rộng.</span></span>"
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>"
    ],
    "answer": "d",
    "explain_en": "Answer: d. The third group is twice as wide as the others.",
    "explain_vi": "Đáp án d. Nhóm thứ ba rộng gấp đôi các nhóm còn lại.",
    "images": [],
-   "id": "315fd6762d03",
+   "id": "69bad33c07f7",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -271,9 +271,9 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The mass values (g) of # eggs were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
-   "en": "The mass values (g) of 7 eggs were recorded: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). The data are put into the groups \\([45;\\,50),\\ [50;\\,55),\\ [55;\\,60)\\). What is the frequency of the group \\([45;\\,50)\\)?",
-   "vi": "Ghi lại khối lượng (g) của 7 quả trứng: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). Chia số liệu vào các nhóm \\([45;\\,50),\\ [50;\\,55),\\ [55;\\,60)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([45;\\,50)\\) là bao nhiêu?",
+   "form": "The mass values (g) of # eggs were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#);\\ [#;\\,#);\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The mass values (g) of 7 eggs were recorded: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). The data are put into the groups \\([45;\\,50);\\ [50;\\,55);\\ [55;\\,60)\\). What is the frequency of the group \\([45;\\,50)\\)?",
+   "vi": "Ghi lại khối lượng (g) của 7 quả trứng: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). Chia số liệu vào các nhóm \\([45;\\,50);\\ [50;\\,55);\\ [55;\\,60)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([45;\\,50)\\) là bao nhiêu?",
    "options": [
     "\\(3\\)",
     "\\(5\\)",
@@ -284,7 +284,7 @@
    "explain_en": "Answer: c. Count the values \\(v\\) with \\(45\\le v\\lt 50\\) (the value 50 belongs to the group starting at 50): \\(2\\).",
    "explain_vi": "Đáp án c. Đếm các giá trị \\(v\\) với \\(45\\le v\\lt 50\\) (giá trị 50 thuộc nhóm bắt đầu từ 50): \\(2\\).",
    "images": [],
-   "id": "5e3ac1fa65c0",
+   "id": "5cc9d3835452",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -294,9 +294,9 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The smallest monthly income of some workers is # million VND and the largest is # million VND. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
-   "en": "The smallest monthly income of some workers is 11 million VND and the largest is 24 million VND. The data are grouped as \\([10;\\,12),\\ [12;\\,14),\\dots\\) (all groups of width 2). How many groups are needed?",
-   "vi": "Thu nhập hằng tháng nhỏ nhất của một số công nhân là 11 triệu đồng, lớn nhất là 24 triệu đồng. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,12),\\ [12;\\,14),\\dots\\) (các nhóm cùng độ rộng 2). Cần bao nhiêu nhóm?",
+   "form": "The smallest monthly income of some workers is # million VND and the largest is # million VND. The data are grouped as \\([#;\\,#);\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest monthly income of some workers is 11 million VND and the largest is 24 million VND. The data are grouped as \\([10;\\,12);\\ [12;\\,14),\\dots\\) (all groups of width 2). How many groups are needed?",
+   "vi": "Thu nhập hằng tháng nhỏ nhất của một số công nhân là 11 triệu đồng, lớn nhất là 24 triệu đồng. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,12);\\ [12;\\,14),\\dots\\) (các nhóm cùng độ dài 2). Cần bao nhiêu nhóm?",
    "options": [
     "\\(6\\)",
     "\\(8\\)",
@@ -307,7 +307,7 @@
    "explain_en": "Answer: b. The groups start at 10; the last group must contain 24: \\([24;\\,26)\\). That is \\(8\\) groups.",
    "explain_vi": "Đáp án b. Các nhóm bắt đầu từ 10; nhóm cuối phải chứa 24: \\([24;\\,26)\\). Vậy cần \\(8\\) nhóm.",
    "images": [],
-   "id": "5ee7445fd747",
+   "id": "08d0f13fcbd6",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -483,7 +483,7 @@
    "type": "mcq",
    "form": "A school surveyed how long its students need to travel from home to school. The data are grouped again with groups twice as wide, starting at #. What is the frequency of the new group \\([#;\\,#)\\)?Time (min)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)TotalStudents\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\)",
    "en": "A school surveyed how long its students need to travel from home to school. The data are grouped again with groups twice as wide, starting at 0. What is the frequency of the new group \\([10;\\,20)\\)?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Time (min)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Total</td></tr><tr><th scope=\"row\">Students</th><td>\\(8\\)</td><td>\\(16\\)</td><td>\\(14\\)</td><td>\\(12\\)</td><td class=\"mbl-freq-tot\">\\(n=50\\)</td></tr></tbody></table></div>",
-   "vi": "Nhà trường khảo sát thời gian đi từ nhà đến trường của học sinh. Ghép nhóm lại với độ rộng gấp đôi, bắt đầu từ 0. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([10;\\,20)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian (phút)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh</th><td>\\(8\\)</td><td>\\(16\\)</td><td>\\(14\\)</td><td>\\(12\\)</td><td class=\"mbl-freq-tot\">\\(n=50\\)</td></tr></tbody></table></div>",
+   "vi": "Nhà trường khảo sát thời gian đi từ nhà đến trường của học sinh. Ghép nhóm lại với độ dài gấp đôi, bắt đầu từ 0. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([10;\\,20)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian (phút)</th><td>\\([0;\\,5)\\)</td><td>\\([5;\\,10)\\)</td><td>\\([10;\\,15)\\)</td><td>\\([15;\\,20)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh</th><td>\\(8\\)</td><td>\\(16\\)</td><td>\\(14\\)</td><td>\\(12\\)</td><td class=\"mbl-freq-tot\">\\(n=50\\)</td></tr></tbody></table></div>",
    "options": [
     "\\(28\\)",
     "\\(12\\)",
@@ -504,20 +504,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "A student grouped the waiting time of some customers as \\([#;\\,#],\\ [#;\\,#],\\ [#;\\,#],\\ [#;\\,#]\\). What is wrong with this grouping?",
-   "en": "A student grouped the waiting time of some customers as \\([10;\\,15],\\ [15;\\,20],\\ [20;\\,25],\\ [25;\\,30]\\). What is wrong with this grouping?",
-   "vi": "Một bạn ghép nhóm thời gian chờ của một số khách hàng thành \\([10;\\,15],\\ [15;\\,20],\\ [20;\\,25],\\ [25;\\,30]\\). Cách ghép nhóm này sai ở đâu?",
+   "form": "A student grouped the waiting time of some customers as \\([#;\\,#];\\ [#;\\,#];\\ [#;\\,#];\\ [#;\\,#]\\). What is wrong with this grouping?",
+   "en": "A student grouped the waiting time of some customers as \\([10;\\,15];\\ [15;\\,20];\\ [20;\\,25];\\ [25;\\,30]\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm thời gian chờ của một số khách hàng thành \\([10;\\,15];\\ [15;\\,20];\\ [20;\\,25];\\ [25;\\,30]\\). Cách ghép nhóm này sai ở đâu?",
    "options": [
     "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>",
     "<span class=\"txi\"><span class=\"en\">Values between 14 and 15 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 14 và 15 không thuộc nhóm nào.</span></span>",
-    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ rộng.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>",
     "<span class=\"txi\"><span class=\"en\">The value 15 belongs to two groups.</span><span class=\"vi\">Giá trị 15 thuộc hai nhóm.</span></span>"
    ],
    "answer": "d",
    "explain_en": "Answer: d. The closed groups share their ends, e.g. 15 is in two groups.",
    "explain_vi": "Đáp án d. Các nhóm đóng có chung <b class=\"mbl-term\" tabindex=\"0\" data-en=\"endpoint\">đầu mút</b>, chẳng hạn 15 thuộc hai nhóm.",
    "images": [],
-   "id": "e3fa945c5ed5",
+   "id": "d546c3078c9a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -602,9 +602,9 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The score values (points) of # students were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
-   "en": "The score values (points) of 9 students were recorded: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). The data are put into the groups \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,35)\\). What is the frequency of the group \\([30;\\,35)\\)?",
-   "vi": "Ghi lại điểm số (điểm) của 9 học sinh: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). Chia số liệu vào các nhóm \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,35)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([30;\\,35)\\) là bao nhiêu?",
+   "form": "The score values (points) of # students were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#);\\ [#;\\,#);\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The score values (points) of 9 students were recorded: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). The data are put into the groups \\([20;\\,25);\\ [25;\\,30);\\ [30;\\,35)\\). What is the frequency of the group \\([30;\\,35)\\)?",
+   "vi": "Ghi lại điểm số (điểm) của 9 học sinh: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). Chia số liệu vào các nhóm \\([20;\\,25);\\ [25;\\,30);\\ [30;\\,35)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([30;\\,35)\\) là bao nhiêu?",
    "options": [
     "\\(3\\)",
     "\\(2\\)",
@@ -615,7 +615,7 @@
    "explain_en": "Answer: a. Count the values \\(v\\) with \\(30\\le v\\lt 35\\) (the value 30 belongs to the group starting at 30): \\(3\\).",
    "explain_vi": "Đáp án a. Đếm các giá trị \\(v\\) với \\(30\\le v\\lt 35\\) (giá trị 30 thuộc nhóm bắt đầu từ 30): \\(3\\).",
    "images": [],
-   "id": "922ef3112523",
+   "id": "6fc1e80a0a7e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -625,9 +625,9 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The smallest age of some employees is # years and the largest is # years. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
-   "en": "The smallest age of some employees is 32 years and the largest is 63 years. The data are grouped as \\([30;\\,35),\\ [35;\\,40),\\dots\\) (all groups of width 5). How many groups are needed?",
-   "vi": "Tuổi nhỏ nhất của một số nhân viên là 32 tuổi, lớn nhất là 63 tuổi. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([30;\\,35),\\ [35;\\,40),\\dots\\) (các nhóm cùng độ rộng 5). Cần bao nhiêu nhóm?",
+   "form": "The smallest age of some employees is # years and the largest is # years. The data are grouped as \\([#;\\,#);\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest age of some employees is 32 years and the largest is 63 years. The data are grouped as \\([30;\\,35);\\ [35;\\,40),\\dots\\) (all groups of width 5). How many groups are needed?",
+   "vi": "Tuổi nhỏ nhất của một số nhân viên là 32 tuổi, lớn nhất là 63 tuổi. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([30;\\,35);\\ [35;\\,40),\\dots\\) (các nhóm cùng độ dài 5). Cần bao nhiêu nhóm?",
    "options": [
     "\\(6\\)",
     "\\(7\\)",
@@ -638,7 +638,7 @@
    "explain_en": "Answer: b. The groups start at 30; the last group must contain 63: \\([60;\\,65)\\). That is \\(7\\) groups.",
    "explain_vi": "Đáp án b. Các nhóm bắt đầu từ 30; nhóm cuối phải chứa 63: \\([60;\\,65)\\). Vậy cần \\(7\\) nhóm.",
    "images": [],
-   "id": "5f9278fb595e",
+   "id": "8ccee0e37042",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -814,7 +814,7 @@
    "type": "mcq",
    "form": "A factory tested the lifetime of a sample of light bulbs. The data are grouped again with groups twice as wide, starting at #. What is the frequency of the new group \\([#;\\,#)\\)?Lifetime (h)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)TotalBulbs\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\)",
    "en": "A factory tested the lifetime of a sample of light bulbs. The data are grouped again with groups twice as wide, starting at 1200. What is the frequency of the new group \\([1600;\\,2000)\\)?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Lifetime (h)</th><td>\\([1200;\\,1400)\\)</td><td>\\([1400;\\,1600)\\)</td><td>\\([1600;\\,1800)\\)</td><td>\\([1800;\\,2000)\\)</td><td class=\"mbl-freq-tot\">Total</td></tr><tr><th scope=\"row\">Bulbs</th><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(4\\)</td><td>\\(9\\)</td><td class=\"mbl-freq-tot\">\\(n=20\\)</td></tr></tbody></table></div>",
-   "vi": "Một nhà máy kiểm tra tuổi thọ của một mẫu bóng đèn. Ghép nhóm lại với độ rộng gấp đôi, bắt đầu từ 1200. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([1600;\\,2000)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Tuổi thọ (giờ)</th><td>\\([1200;\\,1400)\\)</td><td>\\([1400;\\,1600)\\)</td><td>\\([1600;\\,1800)\\)</td><td>\\([1800;\\,2000)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số bóng đèn</th><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(4\\)</td><td>\\(9\\)</td><td class=\"mbl-freq-tot\">\\(n=20\\)</td></tr></tbody></table></div>",
+   "vi": "Một nhà máy kiểm tra tuổi thọ của một mẫu bóng đèn. Ghép nhóm lại với độ dài gấp đôi, bắt đầu từ 1200. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm mới \\([1600;\\,2000)\\) là bao nhiêu?<div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Tuổi thọ (giờ)</th><td>\\([1200;\\,1400)\\)</td><td>\\([1400;\\,1600)\\)</td><td>\\([1600;\\,1800)\\)</td><td>\\([1800;\\,2000)\\)</td><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số bóng đèn</th><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(4\\)</td><td>\\(9\\)</td><td class=\"mbl-freq-tot\">\\(n=20\\)</td></tr></tbody></table></div>",
    "options": [
     "\\(15\\)",
     "\\(13\\)",
@@ -884,12 +884,12 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "A student grouped the age of some employees as \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is wrong with this grouping?",
-   "en": "A student grouped the age of some employees as \\([25;\\,35),\\ [35;\\,45),\\ [45;\\,65),\\ [65;\\,75)\\). What is wrong with this grouping?",
-   "vi": "Một bạn ghép nhóm tuổi của một số nhân viên thành \\([25;\\,35),\\ [35;\\,45),\\ [45;\\,65),\\ [65;\\,75)\\). Cách ghép nhóm này sai ở đâu?",
+   "form": "A student grouped the age of some employees as \\([#;\\,#);\\ [#;\\,#);\\ [#;\\,#);\\ [#;\\,#)\\). What is wrong with this grouping?",
+   "en": "A student grouped the age of some employees as \\([25;\\,35);\\ [35;\\,45);\\ [45;\\,65);\\ [65;\\,75)\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm tuổi của một số nhân viên thành \\([25;\\,35);\\ [35;\\,45);\\ [45;\\,65);\\ [65;\\,75)\\). Cách ghép nhóm này sai ở đâu?",
    "options": [
     "<span class=\"txi\"><span class=\"en\">The value 35 belongs to two groups.</span><span class=\"vi\">Giá trị 35 thuộc hai nhóm.</span></span>",
-    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ rộng.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>",
     "<span class=\"txi\"><span class=\"en\">Values between 34 and 35 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 34 và 35 không thuộc nhóm nào.</span></span>",
     "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>"
    ],
@@ -897,7 +897,7 @@
    "explain_en": "Answer: b. The third group is twice as wide as the others.",
    "explain_vi": "Đáp án b. Nhóm thứ ba rộng gấp đôi các nhóm còn lại.",
    "images": [],
-   "id": "f0d76bbd8e81",
+   "id": "159052319695",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -933,9 +933,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The smallest score of some students is # points and the largest is # points. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
-   "en": "The smallest score of some students is 12 points and the largest is 33 points. The data are grouped as \\([10;\\,15),\\ [15;\\,20),\\dots\\) (all groups of width 5). How many groups are needed?",
-   "vi": "Điểm số nhỏ nhất của một số học sinh là 12 điểm, lớn nhất là 33 điểm. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,15),\\ [15;\\,20),\\dots\\) (các nhóm cùng độ rộng 5). Cần bao nhiêu nhóm?",
+   "form": "The smallest score of some students is # points and the largest is # points. The data are grouped as \\([#;\\,#);\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest score of some students is 12 points and the largest is 33 points. The data are grouped as \\([10;\\,15);\\ [15;\\,20),\\dots\\) (all groups of width 5). How many groups are needed?",
+   "vi": "Điểm số nhỏ nhất của một số học sinh là 12 điểm, lớn nhất là 33 điểm. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,15);\\ [15;\\,20),\\dots\\) (các nhóm cùng độ dài 5). Cần bao nhiêu nhóm?",
    "options": [
     "\\(4\\)",
     "\\(7\\)",
@@ -946,7 +946,7 @@
    "explain_en": "Answer: c. The groups start at 10; the last group must contain 33: \\([30;\\,35)\\). That is \\(5\\) groups.",
    "explain_vi": "Đáp án c. Các nhóm bắt đầu từ 10; nhóm cuối phải chứa 33: \\([30;\\,35)\\). Vậy cần \\(5\\) nhóm.",
    "images": [],
-   "id": "8502e54939e8",
+   "id": "3110963f0ed9",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -979,9 +979,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The waiting time values (minutes) of # customers were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
-   "en": "The waiting time values (minutes) of 10 customers were recorded: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). The data are put into the groups \\([0;\\,5),\\ [5;\\,10),\\ [10;\\,15)\\). What is the frequency of the group \\([5;\\,10)\\)?",
-   "vi": "Ghi lại thời gian chờ (phút) của 10 khách hàng: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). Chia số liệu vào các nhóm \\([0;\\,5),\\ [5;\\,10),\\ [10;\\,15)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([5;\\,10)\\) là bao nhiêu?",
+   "form": "The waiting time values (minutes) of # customers were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#);\\ [#;\\,#);\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The waiting time values (minutes) of 10 customers were recorded: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). The data are put into the groups \\([0;\\,5);\\ [5;\\,10);\\ [10;\\,15)\\). What is the frequency of the group \\([5;\\,10)\\)?",
+   "vi": "Ghi lại thời gian chờ (phút) của 10 khách hàng: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). Chia số liệu vào các nhóm \\([0;\\,5);\\ [5;\\,10);\\ [10;\\,15)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([5;\\,10)\\) là bao nhiêu?",
    "options": [
     "\\(5\\)",
     "\\(4\\)",
@@ -992,7 +992,7 @@
    "explain_en": "Answer: d. Count the values \\(v\\) with \\(5\\le v\\lt 10\\) (the value 10 belongs to the group starting at 10): \\(3\\).",
    "explain_vi": "Đáp án d. Đếm các giá trị \\(v\\) với \\(5\\le v\\lt 10\\) (giá trị 10 thuộc nhóm bắt đầu từ 10): \\(3\\).",
    "images": [],
-   "id": "6994bb116f56",
+   "id": "321a462506ec",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1258,6 +1258,29 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
+   "form": "A student grouped the score of some students as \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is wrong with this grouping?",
+   "en": "A student grouped the score of some students as \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,40),\\ [40;\\,45)\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm điểm số của một số học sinh thành \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,40),\\ [40;\\,45)\\). Cách ghép nhóm này sai ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Values between 24 and 25 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 24 và 25 không thuộc nhóm nào.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The value 25 belongs to two groups.</span><span class=\"vi\">Giá trị 25 thuộc hai nhóm.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The third group is twice as wide as the others.",
+   "explain_vi": "Đáp án d. Nhóm thứ ba rộng gấp đôi các nhóm còn lại.",
+   "images": [],
+   "id": "315fd6762d03",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
    "form": "A teacher recorded the scores of a test marked out of # points. Điểm / Score\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)CộngSố học sinh / Students\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\) Most students fall into which group of score?",
    "en": "A teacher recorded the scores of a test marked out of 50 points. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Điểm / Score</th><th scope=\"col\">\\([10;\\,15)\\)</th><th scope=\"col\">\\([15;\\,20)\\)</th><th scope=\"col\">\\([20;\\,25)\\)</th><th scope=\"col\">\\([25;\\,30)\\)</th><th scope=\"col\">\\([30;\\,35)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Students</th><td>\\(9\\)</td><td>\\(17\\)</td><td>\\(7\\)</td><td>\\(6\\)</td><td>\\(9\\)</td><td class=\"mbl-freq-tot\">\\(n=48\\)</td></tr></tbody></table></div> Most students fall into which group of score?",
    "vi": "Giáo viên ghi lại điểm một bài kiểm tra chấm theo thang 50 điểm. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Điểm / Score</th><th scope=\"col\">\\([10;\\,15)\\)</th><th scope=\"col\">\\([15;\\,20)\\)</th><th scope=\"col\">\\([20;\\,25)\\)</th><th scope=\"col\">\\([25;\\,30)\\)</th><th scope=\"col\">\\([30;\\,35)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Students</th><td>\\(9\\)</td><td>\\(17\\)</td><td>\\(7\\)</td><td>\\(6\\)</td><td>\\(9\\)</td><td class=\"mbl-freq-tot\">\\(n=48\\)</td></tr></tbody></table></div> Phần lớn học sinh thuộc nhóm điểm số nào?",
@@ -1298,6 +1321,52 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The mass values (g) of # eggs were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The mass values (g) of 7 eggs were recorded: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). The data are put into the groups \\([45;\\,50),\\ [50;\\,55),\\ [55;\\,60)\\). What is the frequency of the group \\([45;\\,50)\\)?",
+   "vi": "Ghi lại khối lượng (g) của 7 quả trứng: \\(55;\\ 50;\\ 49;\\ 49;\\ 50;\\ 55;\\ 50\\). Chia số liệu vào các nhóm \\([45;\\,50),\\ [50;\\,55),\\ [55;\\,60)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([45;\\,50)\\) là bao nhiêu?",
+   "options": [
+    "\\(3\\)",
+    "\\(5\\)",
+    "\\(2\\)",
+    "\\(1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Count the values \\(v\\) with \\(45\\le v\\lt 50\\) (the value 50 belongs to the group starting at 50): \\(2\\).",
+   "explain_vi": "Đáp án c. Đếm các giá trị \\(v\\) với \\(45\\le v\\lt 50\\) (giá trị 50 thuộc nhóm bắt đầu từ 50): \\(2\\).",
+   "images": [],
+   "id": "5e3ac1fa65c0",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The smallest monthly income of some workers is # million VND and the largest is # million VND. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest monthly income of some workers is 11 million VND and the largest is 24 million VND. The data are grouped as \\([10;\\,12),\\ [12;\\,14),\\dots\\) (all groups of width 2). How many groups are needed?",
+   "vi": "Thu nhập hằng tháng nhỏ nhất của một số công nhân là 11 triệu đồng, lớn nhất là 24 triệu đồng. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,12),\\ [12;\\,14),\\dots\\) (các nhóm cùng độ dài 2). Cần bao nhiêu nhóm?",
+   "options": [
+    "\\(6\\)",
+    "\\(8\\)",
+    "\\(9\\)",
+    "\\(7\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The groups start at 10; the last group must contain 24: \\([24;\\,26)\\). That is \\(8\\) groups.",
+   "explain_vi": "Đáp án b. Các nhóm bắt đầu từ 10; nhóm cuối phải chứa 24: \\([24;\\,26)\\). Vậy cần \\(8\\) nhóm.",
+   "images": [],
+   "id": "5ee7445fd747",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1491,6 +1560,29 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
+   "form": "A student grouped the waiting time of some customers as \\([#;\\,#],\\ [#;\\,#],\\ [#;\\,#],\\ [#;\\,#]\\). What is wrong with this grouping?",
+   "en": "A student grouped the waiting time of some customers as \\([10;\\,15],\\ [15;\\,20],\\ [20;\\,25],\\ [25;\\,30]\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm thời gian chờ của một số khách hàng thành \\([10;\\,15],\\ [15;\\,20],\\ [20;\\,25],\\ [25;\\,30]\\). Cách ghép nhóm này sai ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Values between 14 and 15 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 14 và 15 không thuộc nhóm nào.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The value 15 belongs to two groups.</span><span class=\"vi\">Giá trị 15 thuộc hai nhóm.</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The closed groups share their ends, e.g. 15 is in two groups.",
+   "explain_vi": "Đáp án d. Các nhóm đóng có chung <b class=\"mbl-term\" tabindex=\"0\" data-en=\"endpoint\">đầu mút</b>, chẳng hạn 15 thuộc hai nhóm.",
+   "images": [],
+   "id": "e3fa945c5ed5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
    "form": "A survey asked teenagers how long they use a phone each day. Thời gian (phút) / Time (min)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)CộngSố học sinh / Teenagers\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\) How many teenagers use a phone for at least # minutes a day?",
    "en": "A survey asked teenagers how long they use a phone each day. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian (phút) / Time (min)</th><th scope=\"col\">\\([0;\\,30)\\)</th><th scope=\"col\">\\([30;\\,60)\\)</th><th scope=\"col\">\\([60;\\,90)\\)</th><th scope=\"col\">\\([90;\\,120)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Teenagers</th><td>\\(8\\)</td><td>\\(6\\)</td><td>\\(6\\)</td><td>\\(5\\)</td><td class=\"mbl-freq-tot\">\\(n=25\\)</td></tr></tbody></table></div> How many teenagers use a phone for at least 60 minutes a day?",
    "vi": "Khảo sát thời gian dùng điện thoại mỗi ngày của học sinh. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Thời gian (phút) / Time (min)</th><th scope=\"col\">\\([0;\\,30)\\)</th><th scope=\"col\">\\([30;\\,60)\\)</th><th scope=\"col\">\\([60;\\,90)\\)</th><th scope=\"col\">\\([90;\\,120)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Teenagers</th><td>\\(8\\)</td><td>\\(6\\)</td><td>\\(6\\)</td><td>\\(5\\)</td><td class=\"mbl-freq-tot\">\\(n=25\\)</td></tr></tbody></table></div> Có bao nhiêu học sinh dùng điện thoại từ 60 phút mỗi ngày trở lên?",
@@ -1646,6 +1738,52 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The score values (points) of # students were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The score values (points) of 9 students were recorded: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). The data are put into the groups \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,35)\\). What is the frequency of the group \\([30;\\,35)\\)?",
+   "vi": "Ghi lại điểm số (điểm) của 9 học sinh: \\(26;\\ 30;\\ 25;\\ 29;\\ 29;\\ 31;\\ 31;\\ 23;\\ 22\\). Chia số liệu vào các nhóm \\([20;\\,25),\\ [25;\\,30),\\ [30;\\,35)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([30;\\,35)\\) là bao nhiêu?",
+   "options": [
+    "\\(3\\)",
+    "\\(2\\)",
+    "\\(5\\)",
+    "\\(4\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Count the values \\(v\\) with \\(30\\le v\\lt 35\\) (the value 30 belongs to the group starting at 30): \\(3\\).",
+   "explain_vi": "Đáp án a. Đếm các giá trị \\(v\\) với \\(30\\le v\\lt 35\\) (giá trị 30 thuộc nhóm bắt đầu từ 30): \\(3\\).",
+   "images": [],
+   "id": "922ef3112523",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The smallest age of some employees is # years and the largest is # years. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest age of some employees is 32 years and the largest is 63 years. The data are grouped as \\([30;\\,35),\\ [35;\\,40),\\dots\\) (all groups of width 5). How many groups are needed?",
+   "vi": "Tuổi nhỏ nhất của một số nhân viên là 32 tuổi, lớn nhất là 63 tuổi. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([30;\\,35),\\ [35;\\,40),\\dots\\) (các nhóm cùng độ dài 5). Cần bao nhiêu nhóm?",
+   "options": [
+    "\\(6\\)",
+    "\\(7\\)",
+    "\\(8\\)",
+    "\\(9\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The groups start at 30; the last group must contain 63: \\([60;\\,65)\\). That is \\(7\\) groups.",
+   "explain_vi": "Đáp án b. Các nhóm bắt đầu từ 30; nhóm cuối phải chứa 63: \\([60;\\,65)\\). Vậy cần \\(7\\) nhóm.",
+   "images": [],
+   "id": "5f9278fb595e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1862,6 +2000,29 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
+   "form": "A student grouped the age of some employees as \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is wrong with this grouping?",
+   "en": "A student grouped the age of some employees as \\([25;\\,35),\\ [35;\\,45),\\ [45;\\,65),\\ [65;\\,75)\\). What is wrong with this grouping?",
+   "vi": "Một bạn ghép nhóm tuổi của một số nhân viên thành \\([25;\\,35),\\ [35;\\,45),\\ [45;\\,65),\\ [65;\\,75)\\). Cách ghép nhóm này sai ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">The value 35 belongs to two groups.</span><span class=\"vi\">Giá trị 35 thuộc hai nhóm.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">The groups do not all have the same width.</span><span class=\"vi\">Các nhóm không cùng độ dài.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Values between 34 and 35 belong to no group.</span><span class=\"vi\">Các giá trị nằm giữa 34 và 35 không thuộc nhóm nào.</span></span>",
+    "<span class=\"txi\"><span class=\"en\">There are too few groups.</span><span class=\"vi\">Số nhóm quá ít.</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The third group is twice as wide as the others.",
+   "explain_vi": "Đáp án b. Nhóm thứ ba rộng gấp đôi các nhóm còn lại.",
+   "images": [],
+   "id": "f0d76bbd8e81",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
    "form": "A teacher recorded the scores of a test marked out of # points. Điểm / Score\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)\\([#;\\,#)\\)CộngSố học sinh / Students\\(#\\)\\(#\\)\\(#\\)\\(#\\)\\(n=#\\) How many students scored at least # points?",
    "en": "A teacher recorded the scores of a test marked out of 50 points. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Điểm / Score</th><th scope=\"col\">\\([20;\\,25)\\)</th><th scope=\"col\">\\([25;\\,30)\\)</th><th scope=\"col\">\\([30;\\,35)\\)</th><th scope=\"col\">\\([35;\\,40)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Students</th><td>\\(10\\)</td><td>\\(9\\)</td><td>\\(14\\)</td><td>\\(17\\)</td><td class=\"mbl-freq-tot\">\\(n=50\\)</td></tr></tbody></table></div> How many students scored at least 35 points?",
    "vi": "Giáo viên ghi lại điểm một bài kiểm tra chấm theo thang 50 điểm. <div class=\"mbl-tablewrap mbl-freqwrap\"><table class=\"mbl-table mbl-freq\"><tbody><tr><th scope=\"row\">Điểm / Score</th><th scope=\"col\">\\([20;\\,25)\\)</th><th scope=\"col\">\\([25;\\,30)\\)</th><th scope=\"col\">\\([30;\\,35)\\)</th><th scope=\"col\">\\([35;\\,40)\\)</th><td class=\"mbl-freq-tot\">Cộng</td></tr><tr><th scope=\"row\">Số học sinh / Students</th><td>\\(10\\)</td><td>\\(9\\)</td><td>\\(14\\)</td><td>\\(17\\)</td><td class=\"mbl-freq-tot\">\\(n=50\\)</td></tr></tbody></table></div> Có bao nhiêu học sinh đạt từ 35 điểm trở lên?",
@@ -1971,6 +2132,52 @@
    "status": "đã thay ra",
    "sources": [
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The smallest score of some students is # points and the largest is # points. The data are grouped as \\([#;\\,#),\\ [#;\\,#),\\dots\\) (all groups of width #). How many groups are needed?",
+   "en": "The smallest score of some students is 12 points and the largest is 33 points. The data are grouped as \\([10;\\,15),\\ [15;\\,20),\\dots\\) (all groups of width 5). How many groups are needed?",
+   "vi": "Điểm số nhỏ nhất của một số học sinh là 12 điểm, lớn nhất là 33 điểm. Ghép <b class=\"mbl-term\" tabindex=\"0\" data-en=\"class interval (group)\">nhóm số liệu</b> thành \\([10;\\,15),\\ [15;\\,20),\\dots\\) (các nhóm cùng độ dài 5). Cần bao nhiêu nhóm?",
+   "options": [
+    "\\(4\\)",
+    "\\(7\\)",
+    "\\(5\\)",
+    "\\(6\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The groups start at 10; the last group must contain 33: \\([30;\\,35)\\). That is \\(5\\) groups.",
+   "explain_vi": "Đáp án c. Các nhóm bắt đầu từ 10; nhóm cuối phải chứa 33: \\([30;\\,35)\\). Vậy cần \\(5\\) nhóm.",
+   "images": [],
+   "id": "8502e54939e8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The waiting time values (minutes) of # customers were recorded: \\(#;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #;\\ #\\). The data are put into the groups \\([#;\\,#),\\ [#;\\,#),\\ [#;\\,#)\\). What is the frequency of the group \\([#;\\,#)\\)?",
+   "en": "The waiting time values (minutes) of 10 customers were recorded: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). The data are put into the groups \\([0;\\,5),\\ [5;\\,10),\\ [10;\\,15)\\). What is the frequency of the group \\([5;\\,10)\\)?",
+   "vi": "Ghi lại thời gian chờ (phút) của 10 khách hàng: \\(7;\\ 1;\\ 3;\\ 2;\\ 10;\\ 14;\\ 6;\\ 7;\\ 13;\\ 1\\). Chia số liệu vào các nhóm \\([0;\\,5),\\ [5;\\,10),\\ [10;\\,15)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"frequency\">Tần số</b> của nhóm \\([5;\\,10)\\) là bao nhiêu?",
+   "options": [
+    "\\(5\\)",
+    "\\(4\\)",
+    "\\(2\\)",
+    "\\(3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Count the values \\(v\\) with \\(5\\le v\\lt 10\\) (the value 10 belongs to the group starting at 10): \\(3\\).",
+   "explain_vi": "Đáp án d. Đếm các giá trị \\(v\\) với \\(5\\le v\\lt 10\\) (giá trị 10 thuộc nhóm bắt đầu từ 10): \\(3\\).",
+   "images": [],
+   "id": "6994bb116f56",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   }
  ]

@@ -20,11 +20,11 @@ def ap_sum(r, lv):
       opts=pick_opts(r, str(S), [str(S + n), str(S - n), str(n * (u1 + (n - 1) * d)), str(S + d)], fill=lambda k: str(S + 7 + k)), ans=0, ee='\\(S_n=\\dfrac{n[2u_1+(n-1)d]}{2}=\\dfrac{%d\\cdot%d}{2}=%d\\).' % (n, 2 * u1 + (n - 1) * d, S), ev='\\(S_n=\\dfrac{n[2u_1+(n-1)d]}{2}=\\dfrac{%d\\cdot%d}{2}=%d\\).' % (n, 2 * u1 + (n - 1) * d, S))
 def ap_count(r, lv):
     u1 = r.randint(-5, 9); d = r.choice([2, 3, 4, 5, 6]); n = r.randint(12, 40); last = u1 + (n - 1) * d
-    return dict(en='How many terms does the arithmetic progression \\(%d,\\ %d,\\ %d,\\dots,\\ %d\\) have?' % (u1, u1 + d, u1 + 2 * d, last), vi='Cấp số cộng \\(%d,\\ %d,\\ %d,\\dots,\\ %d\\) có bao nhiêu số hạng?' % (u1, u1 + d, u1 + 2 * d, last),
+    return dict(en='How many terms does the arithmetic progression \\(%d;\\ %d;\\ %d;\\ \\dots;\\ %d\\) have?' % (u1, u1 + d, u1 + 2 * d, last), vi='Cấp số cộng \\(%d;\\ %d;\\ %d;\\ \\dots;\\ %d\\) có bao nhiêu số hạng?' % (u1, u1 + d, u1 + 2 * d, last),
       opts=pick_opts(r, str(n), [str(n + 1), str(n - 1), str(n + 2), str(2 * n)], fill=lambda k: str(n + 3 + k)), ans=0, ee='\\(%d=%d+(n-1)\\cdot%d\\Rightarrow n=%d\\).' % (last, u1, d, n), ev='\\(%d=%d+(n-1)\\cdot%d\\Rightarrow n=%d\\).' % (last, u1, d, n))
 def ap_mid(r, lv):
     a = r.randint(-9, 9); d = r.choice([-4, -3, 2, 3, 5, 6]); b = a + 2 * d; x = a + d
-    return dict(en='For which \\(x\\) are \\(%d,\\ x,\\ %d\\) three consecutive terms of an arithmetic progression?' % (a, b), vi='Với giá trị nào của \\(x\\) thì \\(%d,\\ x,\\ %d\\) là ba số hạng liên tiếp của một cấp số cộng?' % (a, b),
+    return dict(en='For which \\(x\\) are \\(%d;\\ x;\\ %d\\) three consecutive terms of an arithmetic progression?' % (a, b), vi='Với giá trị nào của \\(x\\) thì \\(%d;\\ x;\\ %d\\) là ba số hạng liên tiếp của một cấp số cộng?' % (a, b),
       opts=pick_opts(r, str(x), [str(x + 1), str(x - 1), str(a * b), str(b - a)], fill=lambda k: str(x + 4 + k)), ans=0, ee='The middle term is the average: \\(x=\\dfrac{%d+%d}{2}=%d\\).' % (a, b, x), ev='Số hạng giữa là trung bình cộng: \\(x=\\dfrac{%d+%d}{2}=%d\\).' % (a, b, x))
 def ap_seats(r, lv):
     f = r.randint(10, 20); d = r.choice([2, 3, 4]); n = r.randint(8, 15); S = n * (2 * f + (n - 1) * d) // 2
@@ -52,7 +52,7 @@ def gp_sum(r, lv):
       opts=pick_opts(r, str(S), [str(S + u1), str(S - u1), str(u1 * q ** n), str(u1 * (q ** n + 1) // (q + 1) if q != -1 else S + 2)], fill=lambda k: str(S + 7 * k)), ans=0, ee='\\(S_n=u_1\\dfrac{q^n-1}{q-1}=%d\\cdot\\dfrac{(%d)^{%d}-1}{%d-1}=%d\\).' % (u1, q, n, q, S), ev='\\(S_n=u_1\\dfrac{q^n-1}{q-1}=%d\\cdot\\dfrac{(%d)^{%d}-1}{%d-1}=%d\\).' % (u1, q, n, q, S))
 def gp_mid(r, lv):
     q = r.choice([2, 3, 4, 5]); a = r.choice([1, 2, 3, 4]); x = a * q; b = a * q * q
-    return dict(en='For which positive \\(x\\) are \\(%d,\\ x,\\ %d\\) three consecutive terms of a geometric progression?' % (a, b), vi='Với \\(x\\gt0\\) nào thì \\(%d,\\ x,\\ %d\\) là ba số hạng liên tiếp của một cấp số nhân?' % (a, b),
+    return dict(en='For which positive \\(x\\) are \\(%d;\\ x;\\ %d\\) three consecutive terms of a geometric progression?' % (a, b), vi='Với \\(x\\gt0\\) nào thì \\(%d;\\ x;\\ %d\\) là ba số hạng liên tiếp của một cấp số nhân?' % (a, b),
       opts=pick_opts(r, str(x), [str(x + 1), str(x - 1), str((a + b) // 2 if (a + b) % 2 == 0 else x + 2), str(a * b)], fill=lambda k: str(x + 3 + k)), ans=0, ee='\\(x^2=%d\\cdot%d=%d\\), so \\(x=%d\\).' % (a, b, a * b, x), ev='\\(x^2=%d\\cdot%d=%d\\) nên \\(x=%d\\).' % (a, b, a * b, x))
 def gp_money(r, lv):
     P = r.choice([100, 200, 300, 400, 500, 600]); rate = r.choice([10, 20, 5]); n = 2
@@ -62,7 +62,7 @@ def gp_money(r, lv):
       opts=pick_opts(r, str(A), [str(P + n * P * rate // 100), str(A + 1), str(A - 1), str(P * rate)], fill=lambda k: str(A + 5 * k)), ans=0, ee='\\(A=P(1+r)^n=%d\\cdot%s^{%d}=%d\\).' % (P, '(%g)' % (1 + rate / 100), n, A), ev='\\(A=P(1+r)^n=%d\\cdot%s^{%d}=%d\\).' % (P, ('(%g)' % (1 + rate / 100)).replace('.', '{,}'), n, A))
 def gp_count(r, lv):
     u1 = r.choice([1, 2, 3]); q = r.choice([2, 3]); n = r.randint(5, 9) if q == 2 else r.randint(4, 6); last = u1 * q ** (n - 1)
-    return dict(en='How many terms does the geometric progression \\(%d,\\ %d,\\ %d,\\dots,\\ %d\\) have?' % (u1, u1 * q, u1 * q * q, last), vi='Cấp số nhân \\(%d,\\ %d,\\ %d,\\dots,\\ %d\\) có bao nhiêu số hạng?' % (u1, u1 * q, u1 * q * q, last),
+    return dict(en='How many terms does the geometric progression \\(%d;\\ %d;\\ %d;\\ \\dots;\\ %d\\) have?' % (u1, u1 * q, u1 * q * q, last), vi='Cấp số nhân \\(%d;\\ %d;\\ %d;\\ \\dots;\\ %d\\) có bao nhiêu số hạng?' % (u1, u1 * q, u1 * q * q, last),
       opts=pick_opts(r, str(n), [str(n + 1), str(n - 1), str(n + 2), str(2 * n)], fill=lambda k: str(n + 3 + k)), ans=0, ee='\\(%d\\cdot%d^{n-1}=%d\\Rightarrow n=%d\\).' % (u1, q, last, n), ev='\\(%d\\cdot%d^{n-1}=%d\\Rightarrow n=%d\\).' % (u1, q, last, n))
 B7 = [gp_term, gp_q, gp_sum, gp_mid, gp_money, gp_count, gp_term, gp_sum]
 

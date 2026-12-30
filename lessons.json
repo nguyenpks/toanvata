@@ -942,27 +942,6 @@
     "no": 1
   },
   {
-    "id": "g10-sets-02",
-    "grade": 10,
-    "category": "Tập hợp và khoảng",
-    "title": "Đếm bằng biểu đồ Venn",
-    "description": "Đếm số phần tử của hai tập hợp bằng biểu đồ Venn và công thức tính số phần tử của hợp.",
-    "level": "Intermediate",
-    "estimatedMinutes": 50,
-    "prerequisites": [
-      "g10-sets-01"
-    ],
-    "path": "lessons/grade10/sets-and-intervals/counting-with-venn-diagrams.html",
-    "tags": [
-      "biểu đồ Venn",
-      "đếm",
-      "hợp",
-      "giao"
-    ],
-    "locked": true,
-    "lockNote": "Đã gộp vào Bài 2 (g10-sets-01)"
-  },
-  {
     "id": "g10-sets-01",
     "grade": 10,
     "category": "Mệnh đề và tập hợp",
@@ -985,25 +964,6 @@
       "biểu đồ Ven"
     ],
     "no": 2
-  },
-  {
-    "id": "g10-algebra-01",
-    "grade": 10,
-    "category": "Biểu thức đại số",
-    "title": "Làm quen với đại số",
-    "description": "Đọc, viết và rút gọn biểu thức đại số, kèm cách nói bằng tiếng Anh.",
-    "level": "Beginner",
-    "estimatedMinutes": 45,
-    "prerequisites": [],
-    "path": "lessons/grade10/algebra/introduction.html",
-    "tags": [
-      "đại số",
-      "biểu thức",
-      "hạng tử đồng dạng",
-      "từ vựng"
-    ],
-    "locked": true,
-    "lockNote": "Không thuộc danh mục Toán 10 KNTT (nội dung đại số lớp 8–9)"
   },
   {
     "id": "g10-ineq2-01",
@@ -1500,6 +1460,68 @@
     "no": 27
   },
   {
+    "id": "g10-sets-02",
+    "grade": 10,
+    "category": "Tập hợp và khoảng",
+    "title": "Đếm bằng biểu đồ Venn",
+    "description": "Đếm số phần tử của hai tập hợp bằng biểu đồ Venn và công thức tính số phần tử của hợp.",
+    "level": "Intermediate",
+    "estimatedMinutes": 50,
+    "prerequisites": [
+      "g10-sets-01"
+    ],
+    "path": "lessons/grade10/sets-and-intervals/counting-with-venn-diagrams.html",
+    "tags": [
+      "biểu đồ Venn",
+      "đếm",
+      "hợp",
+      "giao"
+    ],
+    "locked": true,
+    "lockNote": "Đã gộp vào Bài 2 (g10-sets-01)"
+  },
+  {
+    "id": "g10-algebra-01",
+    "grade": 10,
+    "category": "Biểu thức đại số",
+    "title": "Làm quen với đại số",
+    "description": "Đọc, viết và rút gọn biểu thức đại số, kèm cách nói bằng tiếng Anh.",
+    "level": "Beginner",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade10/algebra/introduction.html",
+    "tags": [
+      "đại số",
+      "biểu thức",
+      "hạng tử đồng dạng",
+      "từ vựng"
+    ],
+    "locked": true,
+    "lockNote": "Không thuộc danh mục Toán 10 KNTT (nội dung đại số lớp 8–9)"
+  },
+  {
+    "id": "g11-functions-01",
+    "grade": 11,
+    "category": "Hàm số và đồ thị",
+    "title": "Đồ thị hàm số",
+    "description": "Đọc và vẽ đồ thị hàm số: tập xác định, giao điểm với trục, đồng biến – nghịch biến, tiệm cận.",
+    "level": "Intermediate",
+    "estimatedMinutes": 50,
+    "prerequisites": [],
+    "path": "lessons/grade11/functions-and-graphs/graphs-of-functions.html",
+    "tags": [
+      "hàm số",
+      "đồ thị",
+      "tập xác định",
+      "giao điểm",
+      "đồng biến",
+      "nghịch biến",
+      "tiệm cận"
+    ],
+    "locked": true,
+    "lockNote": "Không thuộc danh mục Toán 11 KNTT"
+  },
+  {
     "id": "g11-trigf-01",
     "grade": 11,
     "category": "Hàm số lượng giác",
@@ -1573,6 +1595,28 @@
     "no": 3
   },
   {
+    "id": "g11-limits-02",
+    "grade": 11,
+    "category": "Giới hạn",
+    "title": "Giới hạn của hàm số",
+    "description": "Giới hạn của hàm số: giới hạn một bên, phân tích nhân tử, giới hạn tại vô cực và tiệm cận.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [
+      "g11-functions-01"
+    ],
+    "path": "lessons/grade11/limits/limits-of-functions.html",
+    "tags": [
+      "giới hạn",
+      "giới hạn một bên",
+      "vô cực",
+      "tiệm cận",
+      "dạng 0/0"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 16 (g11-limits-04)"
+  },
+  {
     "id": "g11-trige-01",
     "grade": 11,
     "category": "Phương trình lượng giác",
@@ -1593,6 +1637,28 @@
       "tan x = m"
     ],
     "no": 4
+  },
+  {
+    "id": "g11-derivatives-01",
+    "grade": 11,
+    "category": "Đạo hàm",
+    "title": "Đạo hàm: định nghĩa và tiếp tuyến",
+    "description": "Đạo hàm là giới hạn của tỉ số biến thiên và là hệ số góc của tiếp tuyến.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [
+      "g11-limits-02"
+    ],
+    "path": "lessons/grade11/derivatives/derivative-definition.html",
+    "tags": [
+      "đạo hàm",
+      "tiếp tuyến",
+      "hệ số góc",
+      "định nghĩa",
+      "cát tuyến"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 31 (g11-deriv-01)"
   },
   {
     "id": "g11-sequences-01",
@@ -1657,11 +1723,32 @@
     "no": 7
   },
   {
+    "id": "g11-space-02",
+    "grade": 11,
+    "category": "Đường thẳng và mặt phẳng trong không gian",
+    "title": "Đường thẳng và mặt phẳng song song",
+    "description": "Hai đường thẳng song song, đường thẳng song song với mặt phẳng và hai mặt phẳng song song, kèm hình vẽ không gian.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [],
+    "path": "lessons/grade11/lines-and-planes-in-space/parallel-lines-and-planes.html",
+    "tags": [
+      "song song",
+      "chéo nhau",
+      "mặt phẳng",
+      "hình chóp",
+      "hình lập phương",
+      "đường trung bình"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 12 (g11-space-06) và Bài 13 (g11-space-07)"
+  },
+  {
     "id": "g11-stats-01",
     "grade": 11,
     "category": "Các số đặc trưng của mẫu số liệu ghép nhóm",
     "title": "Mẫu số liệu ghép nhóm",
-    "description": "Bài 8 – Mẫu số liệu ghép nhóm: nhóm, tần số, tần suất, tần số tích lũy, giá trị đại diện, biểu đồ cột.",
+    "description": "Bài 8 – Mẫu số liệu ghép nhóm: nhóm, tần số, tần số tương đối, tần số tích lũy, giá trị đại diện, biểu đồ cột.",
     "level": "Beginner",
     "estimatedMinutes": 50,
     "prerequisites": [],
@@ -1669,7 +1756,7 @@
     "tags": [
       "số liệu ghép nhóm",
       "tần số",
-      "tần suất",
+      "tần số tương đối",
       "giá trị đại diện"
     ],
     "no": 8
@@ -1679,7 +1766,7 @@
     "grade": 11,
     "category": "Các số đặc trưng của mẫu số liệu ghép nhóm",
     "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
-    "description": "Bài 9 – Số trung bình, trung vị, mốt của mẫu số liệu ghép nhóm và so sánh hai mẫu số liệu.",
+    "description": "Bài 9 – Số trung bình, trung vị, tứ phân vị, mốt của mẫu số liệu ghép nhóm và so sánh hai mẫu số liệu.",
     "level": "Intermediate",
     "estimatedMinutes": 55,
     "prerequisites": [
@@ -1689,6 +1776,7 @@
     "tags": [
       "số trung bình",
       "trung vị",
+      "tứ phân vị",
       "mốt",
       "số liệu ghép nhóm"
     ],
@@ -1699,7 +1787,7 @@
     "grade": 11,
     "category": "Quan hệ song song trong không gian",
     "title": "Đường thẳng và mặt phẳng trong không gian",
-    "description": "Bài 10 – Điểm, đường thẳng, mặt phẳng trong không gian; giao tuyến; hình chóp, tứ diện; thiết diện đơn giản.",
+    "description": "Bài 10 – Điểm, đường thẳng, mặt phẳng trong không gian; giao tuyến; hình chóp, tứ diện.",
     "level": "Beginner",
     "estimatedMinutes": 55,
     "prerequisites": [],
@@ -1736,7 +1824,7 @@
     "grade": 11,
     "category": "Quan hệ song song trong không gian",
     "title": "Đường thẳng và mặt phẳng song song",
-    "description": "Bài 12 – Vị trí tương đối, điều kiện và tính chất của đường thẳng song song với mặt phẳng; thiết diện.",
+    "description": "Bài 12 – Vị trí tương đối, điều kiện và tính chất của đường thẳng song song với mặt phẳng; tìm giao tuyến.",
     "level": "Intermediate",
     "estimatedMinutes": 70,
     "prerequisites": [
@@ -1745,7 +1833,6 @@
     "path": "lessons/grade11/lines-and-planes-in-space/line-parallel-plane.html",
     "tags": [
       "đường thẳng song song mặt phẳng",
-      "thiết diện",
       "giao tuyến"
     ],
     "no": 12
@@ -1896,7 +1983,7 @@
     "grade": 11,
     "category": "Hàm số mũ và hàm số lôgarit",
     "title": "Hàm số mũ và hàm số lôgarit",
-    "description": "Bài 20 – Hàm số mũ và hàm số lôgarit: tập xác định, tính đơn điệu, đồ thị, so sánh, mô hình tăng trưởng.",
+    "description": "Bài 20 – Hàm số mũ và hàm số lôgarit: tập xác định, tính đồng biến, nghịch biến, đồ thị, so sánh, mô hình tăng trưởng.",
     "level": "Intermediate",
     "estimatedMinutes": 70,
     "prerequisites": [
@@ -1916,7 +2003,7 @@
     "grade": 11,
     "category": "Hàm số mũ và hàm số lôgarit",
     "title": "Phương trình, bất phương trình mũ và lôgarit",
-    "description": "Bài 21 – Phương trình, bất phương trình mũ và lôgarit cơ bản; đưa về cùng cơ số, đặt ẩn phụ; bài toán thực tế.",
+    "description": "Bài 21 – Phương trình, bất phương trình mũ và lôgarit cơ bản; đưa về cùng cơ số; bài toán thực tế.",
     "level": "Intermediate",
     "estimatedMinutes": 75,
     "prerequisites": [
@@ -2031,7 +2118,7 @@
     "grade": 11,
     "category": "Quan hệ vuông góc trong không gian",
     "title": "Thể tích khối chóp, khối lăng trụ",
-    "description": "Bài 27 – Thể tích khối chóp, khối chóp cụt đều, khối lăng trụ, khối hộp, khối lập phương; tỉ số thể tích; sức chứa.",
+    "description": "Bài 27 – Thể tích khối chóp, khối chóp cụt đều, khối lăng trụ, khối hộp, khối lập phương; chia khối để tính thể tích; sức chứa.",
     "level": "Intermediate",
     "estimatedMinutes": 70,
     "prerequisites": [
@@ -2070,7 +2157,7 @@
     "grade": 11,
     "category": "Các quy tắc tính xác suất",
     "title": "Công thức cộng xác suất",
-    "description": "Bài 29 – Công thức cộng xác suất cho hai biến cố bất kì và hai biến cố xung khắc; biểu đồ Venn, số liệu khảo sát; bài toán \"ít nhất một\", \"đúng một\".",
+    "description": "Bài 29 – Công thức cộng xác suất cho hai biến cố bất kì và hai biến cố xung khắc; biểu đồ Ven, số liệu khảo sát; bài toán \"ít nhất một\", \"đúng một\".",
     "level": "Intermediate",
     "estimatedMinutes": 60,
     "prerequisites": [
@@ -2079,7 +2166,7 @@
     "path": "lessons/grade11/probability-rules/addition-rule.html",
     "tags": [
       "công thức cộng",
-      "biểu đồ Venn",
+      "biểu đồ Ven",
       "xung khắc"
     ],
     "no": 29
@@ -2089,7 +2176,7 @@
     "grade": 11,
     "category": "Các quy tắc tính xác suất",
     "title": "Công thức nhân xác suất",
-    "description": "Bài 30 – Công thức nhân xác suất cho hai biến cố độc lập; sơ đồ cây; phép thử lặp; độ tin cậy của hệ nối tiếp, song song.",
+    "description": "Bài 30 – Công thức nhân xác suất cho hai biến cố độc lập; sơ đồ hình cây; lặp lại phép thử; bài toán thực tế.",
     "level": "Intermediate",
     "estimatedMinutes": 60,
     "prerequisites": [
@@ -2098,8 +2185,8 @@
     "path": "lessons/grade11/probability-rules/multiplication-rule.html",
     "tags": [
       "công thức nhân",
-      "sơ đồ cây",
-      "độ tin cậy"
+      "sơ đồ hình cây",
+      "biến cố độc lập"
     ],
     "no": 30
   },
@@ -2146,7 +2233,7 @@
     "grade": 11,
     "category": "Đạo hàm",
     "title": "Đạo hàm cấp hai",
-    "description": "Bài 33 – Đạo hàm cấp hai, đạo hàm cấp cao; ý nghĩa cơ học (gia tốc tức thời); chuyển động nhanh dần, chậm dần; dao động.",
+    "description": "Bài 33 – Đạo hàm cấp hai; ý nghĩa cơ học (gia tốc tức thời); chuyển động nhanh dần, chậm dần; dao động.",
     "level": "Intermediate",
     "estimatedMinutes": 60,
     "prerequisites": [
@@ -2204,93 +2291,6 @@
     ],
     "locked": true,
     "lockNote": "Đã soạn lại thành Bài 22–27 (g11-perp-01 … g11-perp-06)"
-  },
-  {
-    "id": "g11-functions-01",
-    "grade": 11,
-    "category": "Hàm số và đồ thị",
-    "title": "Đồ thị hàm số",
-    "description": "Đọc và vẽ đồ thị hàm số: tập xác định, giao điểm với trục, đồng biến – nghịch biến, tiệm cận.",
-    "level": "Intermediate",
-    "estimatedMinutes": 50,
-    "prerequisites": [],
-    "path": "lessons/grade11/functions-and-graphs/graphs-of-functions.html",
-    "tags": [
-      "hàm số",
-      "đồ thị",
-      "tập xác định",
-      "giao điểm",
-      "đồng biến",
-      "nghịch biến",
-      "tiệm cận"
-    ],
-    "locked": true,
-    "lockNote": "Không thuộc danh mục Toán 11 KNTT"
-  },
-  {
-    "id": "g11-limits-02",
-    "grade": 11,
-    "category": "Giới hạn",
-    "title": "Giới hạn của hàm số",
-    "description": "Giới hạn của hàm số: giới hạn một bên, phân tích nhân tử, giới hạn tại vô cực và tiệm cận.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [
-      "g11-functions-01"
-    ],
-    "path": "lessons/grade11/limits/limits-of-functions.html",
-    "tags": [
-      "giới hạn",
-      "giới hạn một bên",
-      "vô cực",
-      "tiệm cận",
-      "dạng 0/0"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 16 (g11-limits-04)"
-  },
-  {
-    "id": "g11-derivatives-01",
-    "grade": 11,
-    "category": "Đạo hàm",
-    "title": "Đạo hàm: định nghĩa và tiếp tuyến",
-    "description": "Đạo hàm là giới hạn của tỉ số biến thiên và là hệ số góc của tiếp tuyến.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [
-      "g11-limits-02"
-    ],
-    "path": "lessons/grade11/derivatives/derivative-definition.html",
-    "tags": [
-      "đạo hàm",
-      "tiếp tuyến",
-      "hệ số góc",
-      "định nghĩa",
-      "cát tuyến"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 31 (g11-deriv-01)"
-  },
-  {
-    "id": "g11-space-02",
-    "grade": 11,
-    "category": "Đường thẳng và mặt phẳng trong không gian",
-    "title": "Đường thẳng và mặt phẳng song song",
-    "description": "Hai đường thẳng song song, đường thẳng song song với mặt phẳng và hai mặt phẳng song song, kèm hình vẽ không gian.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [],
-    "path": "lessons/grade11/lines-and-planes-in-space/parallel-lines-and-planes.html",
-    "tags": [
-      "song song",
-      "chéo nhau",
-      "mặt phẳng",
-      "hình chóp",
-      "hình lập phương",
-      "đường trung bình"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 12 (g11-space-06) và Bài 13 (g11-space-07)"
   },
   {
     "id": "g12-mono-01",

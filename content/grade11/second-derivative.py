@@ -10,20 +10,19 @@ CV = 'Đạo hàm cấp hai'
 vocab = defs(CV, [
  ('secder', 'second derivative', 'đạo hàm cấp hai', 'the derivative of \\(f′\\), written \\(f″\\) or \\(y″\\).', 'đạo hàm của \\(f′\\), kí hiệu \\(f″\\) hay \\(y″\\).', 'The second derivative of x³ is 6x.', '\\(f″\\)'),
  ('instacc', 'instantaneous acceleration', 'gia tốc tức thời', '\\(a(t)=v′(t)=s″(t)\\).', '\\(a(t)=v′(t)=s″(t)\\).', 'The instantaneous acceleration at t = 2 s is 0.', '\\(s″(t)\\)'),
- ('higherder', 'higher-order derivative', 'đạo hàm cấp cao', 'the derivative of order \\(n\\): \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).', 'đạo hàm cấp \\(n\\): \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).', 'The fourth derivative of sin x is sin x.', '\\(f^{(n)}\\)')])
+ ('speedchg', 'speeding up / slowing down', 'chuyển động nhanh dần / chậm dần', '\\(v\\) and \\(a\\) have the same sign / opposite signs.', '\\(v\\) và \\(a\\) cùng dấu / trái dấu.', 'The car is slowing down.', '')])
 goals = [('define and compute the second derivative \\(f″\\);', 'hiểu và tính được [[đạo hàm cấp hai]] \\(f″\\);'),
          ('interpret \\(s″(t)\\) as instantaneous acceleration;', 'hiểu \\(s″(t)\\) là [[gia tốc tức thời]] của chuyển động;'),
-         ('solve motion problems: when the velocity or acceleration is zero, speeding up or slowing down;', 'giải bài toán chuyển động: khi nào vận tốc, gia tốc bằng 0; vật nhanh dần hay chậm dần;'),
-         ('compute some higher-order derivatives.', 'tính một số [[đạo hàm cấp cao]] đơn giản.')]
+         ('solve motion problems: when the velocity or acceleration is zero, speeding up or slowing down;', 'giải bài toán chuyển động: khi nào vận tốc, gia tốc bằng 0; vật nhanh dần hay chậm dần;')]
 phrases = [('<b>Differentiate twice.</b>', 'Lấy đạo hàm hai lần.'), ('<b>Acceleration is the derivative of velocity.</b>', 'Gia tốc là đạo hàm của vận tốc.'),
            ('<b>The object stops when the velocity is zero.</b>', 'Vật dừng lại khi vận tốc bằng 0.'), ('<b>The car is slowing down.</b>', 'Xe đang chuyển động chậm dần.'), ('<b>The second derivative of sine is minus sine.</b>', 'Đạo hàm cấp hai của sin là trừ sin.')]
 review = T('From Lesson 31–32: \\(v(t)=s′(t)\\); \\((x^n)′=nx^{n-1}\\), \\((\\sin u)′=u′\\cos u\\), \\((e^u)′=u′e^u\\), \\((\\ln u)′=\\frac{u′}{u}\\), product and quotient rules.',
            'Từ Bài 31–32: \\(v(t)=s′(t)\\); \\((x^n)′=nx^{n-1}\\), \\((\\sin u)′=u′\\cos u\\), \\((e^u)′=u′e^u\\), \\((\\ln u)′=\\frac{u′}{u}\\), quy tắc tích, thương.')
 
 theory = '<h3>33.1 %s</h3>' % TI('Definition', 'Định nghĩa')
-theory += BOX('mint', ('Second derivative', 'Đạo hàm cấp hai'), T('If \\(y=f(x)\\) has a derivative \\(y′=f′(x)\\) on \\((a;b)\\) and \\(f′\\) also has a derivative there, then \\((f′)′\\) is the <b>second derivative</b>: \\(y″=f″(x)=(f′(x))′\\). Similarly \\(f‴=(f″)′\\), \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).',
-  'Giả sử \\(y=f(x)\\) có đạo hàm \\(y′=f′(x)\\) trên \\((a;b)\\) và \\(f′\\) cũng có đạo hàm trên khoảng đó. Khi đó \\((f′)′\\) gọi là [[đạo hàm cấp hai]] của \\(f\\): \\(y″=f″(x)=(f′(x))′\\). Tương tự \\(f‴=(f″)′\\), [[đạo hàm cấp cao]] cấp \\(n\\): \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).'))
-theory += BOX('blue', ('Examples', 'Ví dụ nhanh'), UL([T('\\(y=x^4\\): \\(y′=4x^3\\), \\(y″=12x^2\\), \\(y‴=24x\\), \\(y^{(4)}=24\\), \\(y^{(5)}=0\\).', '\\(y=x^4\\): \\(y′=4x^3\\), \\(y″=12x^2\\), \\(y‴=24x\\), \\(y^{(4)}=24\\), \\(y^{(5)}=0\\).'),
+theory += BOX('mint', ('Second derivative', 'Đạo hàm cấp hai'), T('If \\(y=f(x)\\) has a derivative \\(y′=f′(x)\\) on \\((a;b)\\) and \\(f′\\) also has a derivative there, then \\((f′)′\\) is the <b>second derivative</b>: \\(y″=f″(x)=(f′(x))′\\).',
+  'Giả sử \\(y=f(x)\\) có đạo hàm \\(y′=f′(x)\\) trên \\((a;b)\\) và \\(f′\\) cũng có đạo hàm trên khoảng đó. Khi đó \\((f′)′\\) gọi là [[đạo hàm cấp hai]] của \\(f\\): \\(y″=f″(x)=(f′(x))′\\).'))
+theory += BOX('blue', ('Examples', 'Ví dụ nhanh'), UL([T('\\(y=x^4\\): \\(y′=4x^3\\), \\(y″=12x^2\\).', '\\(y=x^4\\): \\(y′=4x^3\\), \\(y″=12x^2\\).'),
   T('\\(y=\\sin x\\): \\(y′=\\cos x\\), \\(y″=-\\sin x\\) (so \\(y″+y=0\\)).', '\\(y=\\sin x\\): \\(y′=\\cos x\\), \\(y″=-\\sin x\\) (nên \\(y″+y=0\\)).'), T('\\(y=e^{kx}\\): \\(y″=k^2e^{kx}\\); \\(y=\\ln x\\): \\(y″=-\\dfrac1{x^2}\\).', '\\(y=e^{kx}\\): \\(y″=k^2e^{kx}\\); \\(y=\\ln x\\): \\(y″=-\\dfrac1{x^2}\\).')]))
 theory += '<h3>33.2 %s</h3>' % TI('Mechanical meaning', 'Ý nghĩa cơ học')
 theory += BOX('mint', ('Acceleration', 'Gia tốc tức thời'), T('For a motion \\(s=s(t)\\): velocity \\(v(t)=s′(t)\\), acceleration \\(a(t)=v′(t)=s″(t)\\). If \\(v\\) and \\(a\\) have the same sign the object speeds up; opposite signs: it slows down.',
@@ -71,8 +70,8 @@ def lvl(P):
     u, w = P['brake']
     s6 = sh(6, 'After braking a car travels \\(s(t)=%dt-%s t^2\\) (m). How many meters does it travel before stopping?' % (u, fr(F(w, 2))), 'Sau khi phanh, ô tô đi được \\(s(t)=%dt-%s\\,t^2\\) (m). Ô tô đi thêm bao nhiêu mét thì dừng hẳn?' % (u, fr(F(w, 2))),
             int(F(u * u, 2 * w)), '\\(v=%d-%dt=0\\Rightarrow t=%s\\); substitute into \\(s(t)\\): \\(s=%s\\) m.' % (u, w, fr(F(u, w)), fr(F(u * u, 2 * w))), '\\(v=%d-%dt=0\\Rightarrow t=%s\\); thay vào \\(s(t)\\): \\(s=%s\\) m.' % (u, w, fr(F(u, w)), fr(F(u * u, 2 * w))))
-    n, x7 = P['high']
-    s7 = sh(7, '\\(f(x)=x^%d\\). Find \\(f‴(%d)\\).' % (n, x7), 'Cho \\(f(x)=x^%d\\). Tính đạo hàm cấp ba \\(f‴(%d)\\).' % (n, x7), n * (n - 1) * (n - 2) * x7 ** (n - 3), 'Differentiate three times: \\(f‴(x)=%d\\cdot%d\\cdot%d\\,x^{%d}\\), \\(f‴(%d)=%d\\).' % (n, n - 1, n - 2, n - 3, x7, n * (n - 1) * (n - 2) * x7 ** (n - 3)), 'Đạo hàm ba lần: \\(f‴(x)=%d\\cdot%d\\cdot%d\\,x^{%d}\\), \\(f‴(%d)=%d\\).' % (n, n - 1, n - 2, n - 3, x7, n * (n - 1) * (n - 2) * x7 ** (n - 3)))
+    n, x7 = P['high']; v7 = n * (n - 1) * x7 ** (n - 2)
+    s7 = sh(7, 'Let \\(f(x)=x^%d\\). Find \\(f″(%d)\\).' % (n, x7), 'Cho \\(f(x)=x^%d\\). Tính \\(f″(%d)\\).' % (n, x7), v7, 'Differentiate twice: \\(f′(x)=%dx^{%d}\\), \\(f″(x)=%dx^{%d}\\), so \\(f″(%d)=%d\\).' % (n, n - 1, n * (n - 1), n - 2, x7, v7), 'Lấy đạo hàm hai lần: \\(f′(x)=%dx^{%d}\\), \\(f″(x)=%dx^{%d}\\) nên \\(f″(%d)=%d\\).' % (n, n - 1, n * (n - 1), n - 2, x7, v7))
     return [[o1, o2, o3], [t4, t5], [s6, s7]]
 
 
@@ -83,7 +82,7 @@ PP = [dict(poly=(1, -3, 2, 2), trig=('sin', 2), mot=(6, 5, 3),
            t4=(('The second derivative of a quadratic function is a constant.', 'Đạo hàm cấp hai của hàm số bậc hai là một hằng số.'), True),
            t5=(('If \\(v\\gt0\\) and \\(a\\lt0\\), the object is speeding up.', 'Nếu \\(v\\gt0\\) và \\(a\\lt0\\) thì vật chuyển động nhanh dần.'), False), brake=(30, 6), high=(5, 1)),
       dict(poly=(-1, 4, 3, 1), trig=('sin', 3), mot=(3, 7, 4),
-           t4=(('\\((x^5)^{(5)}=120\\).', 'Đạo hàm cấp năm của \\(x^5\\) bằng 120.'), True),
+           t4=(('The function \\(y=e^{2x}\\) satisfies \\(y″=4y\\).', 'Hàm số \\(y=e^{2x}\\) thỏa mãn \\(y″=4y\\).'), True),
            t5=(('\\(\\left(\\ln x\\right)″=\\dfrac1{x^2}\\) for \\(x\\gt0\\).', '\\(\\left(\\ln x\\right)″=\\dfrac1{x^2}\\) với \\(x\\gt0\\).'), False), brake=(24, 8), high=(4, 3))]
 practice = three(lvl, PP)
 practice = with_self(practice, S.M33S11, start=8)
@@ -91,10 +90,10 @@ mistakes = [('<b>Taking \\(f″=(f)^2\\) or \\(f′\\cdot f′\\).</b> \\(f″\\
             ('<b>Confusing velocity and acceleration.</b> \\(v=s′\\), \\(a=s″\\).', '<b>Nhầm vận tốc với gia tốc.</b> \\(v=s′\\), \\(a=s″\\).'),
             ('<b>"\\(a=0\\) so the object stops".</b> The object stops when \\(v=0\\).', '<b>"\\(a=0\\) nên vật dừng".</b> Vật dừng khi \\(v=0\\).'),
             ('<b>Losing the factor \\(k\\) twice.</b> \\((\\sin kx)″=-k^2\\sin kx\\).', '<b>Quên nhân \\(k\\) ở lần lấy đạo hàm thứ hai.</b> \\((\\sin kx)″=-k^2\\sin kx\\).')]
-summary = [('\\(f″=(f′)′\\); \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).', '\\(f″=(f′)′\\); \\(f^{(n)}=\\left(f^{(n-1)}\\right)′\\).'), ('\\(a(t)=v′(t)=s″(t)\\); same signs: speeding up, opposite signs: slowing down.', '\\(a(t)=v′(t)=s″(t)\\); \\(v\\), \\(a\\) cùng dấu: nhanh dần; trái dấu: chậm dần.'),
+summary = [('\\(f″=(f′)′\\): differentiate twice.', '\\(f″=(f′)′\\): lấy đạo hàm hai lần liên tiếp.'), ('\\(a(t)=v′(t)=s″(t)\\); same signs: speeding up, opposite signs: slowing down.', '\\(a(t)=v′(t)=s″(t)\\); \\(v\\), \\(a\\) cùng dấu: nhanh dần; trái dấu: chậm dần.'),
            ('\\((\\sin kx)″=-k^2\\sin kx\\), \\((e^{kx})″=k^2e^{kx}\\), \\((\\ln x)″=-\\frac1{x^2}\\).', '\\((\\sin kx)″=-k^2\\sin kx\\), \\((e^{kx})″=k^2e^{kx}\\), \\((\\ln x)″=-\\frac1{x^2}\\).'), ('Key words: second derivative, acceleration, speeding up, slowing down.', 'Từ cần nhớ (chạm vào để xem tiếng Anh): <b class="mbl-term" tabindex="0" data-en="second derivative">đạo hàm cấp hai</b>; <b class="mbl-term" tabindex="0" data-en="acceleration">gia tốc</b>; <b class="mbl-term" tabindex="0" data-en="speeding up">chuyển động nhanh dần</b>; <b class="mbl-term" tabindex="0" data-en="slowing down">chuyển động chậm dần</b>.')]
-checks = [('I can compute second derivatives.', 'Em tính được đạo hàm cấp hai.'), ('I can find the acceleration of a motion.', 'Em tính được gia tốc tức thời.'), ('I can tell when an object speeds up or slows down.', 'Em xác định được khi nào vật nhanh dần, chậm dần.'), ('I can compute simple higher derivatives.', 'Em tính được đạo hàm cấp cao đơn giản.')]
+checks = [('I can compute second derivatives.', 'Em tính được đạo hàm cấp hai.'), ('I can find the acceleration of a motion.', 'Em tính được gia tốc tức thời.'), ('I can tell when an object speeds up or slows down.', 'Em xác định được khi nào vật nhanh dần, chậm dần.'), ('I can explain why \\(a=0\\) does not mean the object is at rest.', 'Em giải thích được vì sao \\(a=0\\) không có nghĩa là vật đứng yên.')]
 LL('g11-deriv-03', 'The Second Derivative', CV, ('Derivatives', 'Đạo hàm'), 'derivatives', 'second-derivative', 340, 'Intermediate', 60, ('rules of differentiation', 'các quy tắc tính đạo hàm'),
-   'The second derivative and higher derivatives, acceleration, speeding up and slowing down, oscillations.', 'Bài 33 – Đạo hàm cấp hai, đạo hàm cấp cao; ý nghĩa cơ học (gia tốc tức thời); chuyển động nhanh dần, chậm dần; dao động.',
+   'The second derivative, acceleration, speeding up and slowing down, oscillations.', 'Bài 33 – Đạo hàm cấp hai; ý nghĩa cơ học (gia tốc tức thời); chuyển động nhanh dần, chậm dần; dao động.',
    ['second derivative', 'acceleration', 'motion'], ['đạo hàm cấp hai', 'gia tốc', 'chuyển động'],
    goals, vocab, phrases, review, theory, examples, practice, mistakes, summary, checks, prerequisites=['g11-deriv-02'])

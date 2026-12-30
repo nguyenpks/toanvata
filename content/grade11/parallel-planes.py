@@ -72,7 +72,7 @@ examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Thales between floors'
   T('\\(B′C′=7.5\\) m, \\(A′C′=12\\) m.', '\\(B′C′=7{,}5\\) m, \\(A′C′=12\\) m.'))
 assert F(5) * F(9, 2) / 3 == F(15, 2)
 examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('A lampshade', 'Chao đèn'), T('A lampshade is a frustum of a square pyramid. The bottom square has side 30 cm, the top square 12 cm. Extended, the lateral edges meet at the apex \\(S\\), and each edge of the whole pyramid is 50 cm. Find the length of a lateral edge of the lampshade.', 'Một chao đèn có dạng hình chóp cụt tứ giác đều: đáy lớn là hình vuông cạnh 30 cm, đáy nhỏ cạnh 12 cm. Kéo dài các cạnh bên cắt nhau tại đỉnh \\(S\\); mỗi cạnh bên của hình chóp đầy đủ dài 50 cm. Tính độ dài cạnh bên của chao đèn.'),
-  T('The top base is cut by a plane parallel to the bottom base: use Thales in a lateral face.', 'Đáy nhỏ là thiết diện song song với đáy lớn: dùng Thalès trong một mặt bên.'),
+  T('The top base is cut by a plane parallel to the bottom base: use Thales in a lateral face.', 'Mặt phẳng chứa đáy nhỏ song song với mặt phẳng chứa đáy lớn: dùng Thalès trong một mặt bên.'),
   [T('In face \\(SAB\\): \\(A′B′\\parallel AB\\), so \\(\\dfrac{SA′}{SA}=\\dfrac{A′B′}{AB}=\\dfrac{12}{30}=\\dfrac25\\).', 'Trong mặt \\(SAB\\): \\(A′B′\\parallel AB\\) nên \\(\\dfrac{SA′}{SA}=\\dfrac{A′B′}{AB}=\\dfrac{12}{30}=\\dfrac25\\).'), T('\\(SA′=\\dfrac25\\cdot50=20\\) cm, so \\(AA′=50-20\\).', '\\(SA′=\\dfrac25\\cdot50=20\\) cm nên \\(AA′=50-20\\).')],
   T('Each lateral edge of the lampshade is 30 cm.', 'Mỗi cạnh bên của chao đèn dài 30 cm.'))
 assert F(12, 30) * 50 == 20
@@ -108,8 +108,8 @@ def lvl(P):
     s6 = sh(6, 'Three parallel planes cut line \\(d\\) at \\(A,B,C\\) and line \\(d′\\) at \\(A′,B′,C′\\). \\(AB=%d\\), \\(BC=%d\\), \\(A′B′=%d\\). Find \\(A′C′\\).' % (a6, b6, c6), 'Ba mặt phẳng song song cắt đường thẳng \\(d\\) tại \\(A,B,C\\) và cắt \\(d′\\) tại \\(A′,B′,C′\\). \\(AB=%d\\), \\(BC=%d\\), \\(A′B′=%d\\). Tính \\(A′C′\\).' % (a6, b6, c6), x6.numerator,
             '\\(\\dfrac{A′C′}{AC}=\\dfrac{A′B′}{AB}\\Rightarrow A′C′=\\dfrac{%d\\cdot%d}{%d}=%d\\).' % (c6, a6 + b6, a6, x6), '\\(\\dfrac{A′C′}{AC}=\\dfrac{A′B′}{AB}\\Rightarrow A′C′=\\dfrac{%d\\cdot%d}{%d}=%d\\).' % (c6, a6 + b6, a6, x6))
     (p7, q7), per = P['sec']; v7 = F(p7, q7) * per; assert v7.denominator == 1
-    s7 = sh(7, 'A plane parallel to the base of the pyramid \\(S.ABC\\) cuts \\(SA\\) at \\(A′\\) with \\(\\dfrac{SA′}{SA}=\\dfrac{%d}{%d}\\). The perimeter of triangle \\(ABC\\) is %d. Find the perimeter of the cross-section \\(A′B′C′\\).' % (p7, q7, per),
-            'Mặt phẳng song song với đáy của hình chóp \\(S.ABC\\) cắt \\(SA\\) tại \\(A′\\) với \\(\\dfrac{SA′}{SA}=\\dfrac{%d}{%d}\\). Chu vi tam giác \\(ABC\\) bằng %d. Tính chu vi thiết diện \\(A′B′C′\\).' % (p7, q7, per), v7.numerator,
+    s7 = sh(7, 'A plane parallel to the base of the pyramid \\(S.ABC\\) cuts \\(SA\\) at \\(A′\\) with \\(\\dfrac{SA′}{SA}=\\dfrac{%d}{%d}\\). The perimeter of triangle \\(ABC\\) is %d. The plane meets \\(SB\\), \\(SC\\) at \\(B′\\), \\(C′\\). Find the perimeter of triangle \\(A′B′C′\\).' % (p7, q7, per),
+            'Mặt phẳng song song với đáy của hình chóp \\(S.ABC\\) cắt \\(SA, SB, SC\\) lần lượt tại \\(A′, B′, C′\\) với \\(\\dfrac{SA′}{SA}=\\dfrac{%d}{%d}\\). Chu vi tam giác \\(ABC\\) bằng %d. Tính chu vi tam giác \\(A′B′C′\\).' % (p7, q7, per), v7.numerator,
             'Each side of \\(A′B′C′\\) is \\(\\dfrac{%d}{%d}\\) of the matching side: \\(%d\\).' % (p7, q7, v7), 'Mỗi cạnh của \\(A′B′C′\\) bằng \\(\\dfrac{%d}{%d}\\) cạnh tương ứng: \\(%d\\).' % (p7, q7, v7))
     return [[o1, o2, o3], [t4, t5], [s6, s7]]
 PP = [dict(th=(2, 3, 4), pr=(6, 'faces'), fr=(20, 8, 40), t4=0, t5=0, th2=(2, 4, 3), sec=((1, 2), 36)),
