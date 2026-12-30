@@ -166,16 +166,16 @@ def n_const(r, lv):
     ok = C(4, 2) * c ** 2
     return dict(en='The constant term in \\(\\left(x%s\\dfrac{%d}{x}\\right)^4\\) is…' % ('+' if c > 0 else '-', abs(c)), vi='Số hạng không chứa \\(x\\) trong khai triển \\(\\left(x%s\\dfrac{%d}{x}\\right)^4\\) là…' % ('+' if c > 0 else '-', abs(c)),
       opts=pick_opts(r, str(ok), nums([C(4, 2) * abs(c), c ** 2, 4 * c ** 2, C(4, 1) * c ** 3, ok + 6])), ans=0,
-      ee='General term \\(C_4^kx^{4-k}\\left(\\frac{%d}{x}\\right)^k=C_4^k(%d)^kx^{4-2k}\\); it has no \\(x\\) when \\(k=2\\): \\(C_4^2\\cdot(%d)^2=%d\\).' % (c, c, c, ok), ev='Số hạng tổng quát \\(C_4^kx^{4-k}\\left(\\frac{%d}{x}\\right)^k=C_4^k(%d)^kx^{4-2k}\\); không chứa \\(x\\) khi \\(k=2\\): \\(C_4^2\\cdot(%d)^2=%d\\).' % (c, c, c, ok))
+      ee='In the expansion of \\((a+b)^4\\) only the term \\(6a^2b^2\\) has no \\(x\\): \\(6x^2\\cdot\\left(\\frac{%d}{x}\\right)^2=6\\cdot(%d)^2=%d\\).' % (c, c, ok), ev='Trong khai triển \\((a+b)^4\\), chỉ số hạng \\(6a^2b^2\\) không chứa \\(x\\): \\(6x^2\\cdot\\left(\\frac{%d}{x}\\right)^2=6\\cdot(%d)^2=%d\\).' % (c, c, ok))
 
 
-def n_sum(r, lv):
-    n = r.choice([4, 5]); a, b = r.choice([1, 2, 3, -1, -2]), r.choice([1, 2, 3, -1, -2, -3])
-    if a + b == 0: raise AssertionError
-    ok = (a + b) ** n
-    return dict(en='The sum of all coefficients in the expansion of \\(%s\\) is…' % binom_str(a, b, n), vi='Tổng các hệ số trong khai triển \\(%s\\) là…' % binom_str(a, b, n),
-      opts=pick_opts(r, str(ok), nums([2 ** n, (a - b) ** n, (abs(a) + abs(b)) ** n if (abs(a) + abs(b)) ** n != ok else ok + 1, a ** n + b ** n, n * (a + b)])), ans=0,
-      ee='Put \\(x=1\\): \\((%d%+d)^%d=%d\\).' % (a, b, n, ok), ev='Thay \\(x=1\\): \\((%d%+d)^%d=%d\\).' % (a, b, n, ok))
+def n_conj(r, lv):
+    """(a+√m)^4 + (a-√m)^4 bằng khai triển (thay câu "tổng các hệ số" – thuộc chuyên đề 10.1)."""
+    a, m = r.choice([1, 2, 3]), r.choice([2, 3, 5]); ok = 2 * (a ** 4 + 6 * a * a * m + m * m)
+    assert abs((a + m ** .5) ** 4 + (a - m ** .5) ** 4 - ok) < 1e-6
+    return dict(en='The value of \\((%d+\\sqrt{%d})^4+(%d-\\sqrt{%d})^4\\) is…' % (a, m, a, m), vi='Giá trị của biểu thức \\((%d+\\sqrt{%d})^4+(%d-\\sqrt{%d})^4\\) bằng…' % (a, m, a, m),
+      opts=pick_opts(r, str(ok), nums([ok // 2, 2 * (a ** 4 + m * m), 2 * (a ** 4 + 4 * a * a * m + m * m), 2 * a ** 4])), ans=0,
+      ee='Expand both powers; the terms with \\(\\sqrt{%d}\\) cancel: \\(2(%d+6\\cdot%d\\cdot%d+%d)=%d\\).' % (m, a ** 4, a * a, m, m * m, ok), ev='Khai triển hai lũy thừa, các số hạng chứa \\(\\sqrt{%d}\\) triệt tiêu: \\(2(%d+6\\cdot%d\\cdot%d+%d)=%d\\).' % (m, a ** 4, a * a, m, m * m, ok))
 
 
 def n_terms(r, lv):
@@ -210,4 +210,4 @@ def n_find(r, lv):
       ee='The coefficient of \\(x^{%d}\\) is \\(C_{%d}^{%d}a^{%d}=%d\\cdot a^{%d}=%d\\), so \\(a=%d\\)%s.' % (k, n, k, n - k, C(n, k), n - k, coef, b, ' (the exponent is even, so \\(a=%d\\) also works but is not among the options)' % -b if (n - k) % 2 == 0 else ''), ev='Hệ số của \\(x^{%d}\\) là \\(C_{%d}^{%d}a^{%d}=%d\\cdot a^{%d}=%d\\) nên \\(a=%d\\)%s.' % (k, n, k, n - k, C(n, k), n - k, coef, b, ' (số mũ chẵn nên \\(a=%d\\) cũng thỏa mãn nhưng không có trong các phương án)' % -b if (n - k) % 2 == 0 else ''))
 
 
-M25S10 = [n_coef, n_const, n_sum, n_terms, n_approx, n_mid, n_find, n_coef]
+M25S10 = [n_coef, n_const, n_conj, n_terms, n_approx, n_mid, n_find, n_coef]

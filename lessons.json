@@ -967,7 +967,7 @@
     "grade": 10,
     "category": "Mệnh đề và tập hợp",
     "title": "Tập hợp và các phép toán trên tập hợp",
-    "description": "Bài 2 – Tập hợp, tập con, hợp, giao, hiệu, phần bù; các tập hợp số (khoảng, đoạn, nửa khoảng) và bài toán đếm bằng biểu đồ Venn.",
+    "description": "Bài 2 – Tập hợp, tập con, hợp, giao, hiệu, phần bù; các tập hợp số (khoảng, đoạn, nửa khoảng) và bài toán đếm bằng biểu đồ Ven.",
     "level": "Beginner",
     "estimatedMinutes": 70,
     "prerequisites": [
@@ -982,7 +982,7 @@
       "hiệu",
       "phần bù",
       "khoảng",
-      "biểu đồ Venn"
+      "biểu đồ Ven"
     ],
     "no": 2
   },
@@ -1071,7 +1071,7 @@
     "grade": 10,
     "category": "Hệ thức lượng trong tam giác",
     "title": "Hệ thức lượng trong tam giác",
-    "description": "Bài 6 – Định lí cô-sin, định lí sin, công thức tính diện tích, giải tam giác và bài toán đo đạc.",
+    "description": "Bài 6 – Định lí côsin, định lí sin, công thức tính diện tích, giải tam giác và bài toán đo đạc.",
     "level": "Intermediate",
     "estimatedMinutes": 70,
     "prerequisites": [
@@ -1080,7 +1080,7 @@
     "path": "lessons/grade10/trigonometry/triangle-relations.html",
     "tags": [
       "định lí sin",
-      "định lí cô-sin",
+      "định lí côsin",
       "diện tích tam giác",
       "Heron",
       "giải tam giác"
@@ -1312,7 +1312,7 @@
     "grade": 10,
     "category": "Hàm số, đồ thị và ứng dụng",
     "title": "Phương trình quy về phương trình bậc hai",
-    "description": "Bài 18 – Phương trình chứa căn \\(\\sqrt{f}=\\sqrt{g}\\), \\(\\sqrt f=g\\), phương trình trùng phương và bài toán thực tế.",
+    "description": "Bài 18 – Phương trình chứa căn \\(\\sqrt{f}=\\sqrt{g}\\), \\(\\sqrt f=g\\) và bài toán thực tế.",
     "level": "Intermediate",
     "estimatedMinutes": 65,
     "prerequisites": [
@@ -1322,7 +1322,6 @@
     "tags": [
       "phương trình chứa căn",
       "nghiệm ngoại lai",
-      "trùng phương",
       "bình phương hai vế"
     ],
     "no": 18
@@ -1391,7 +1390,7 @@
     "grade": 10,
     "category": "Phương pháp tọa độ trong mặt phẳng",
     "title": "Ba đường conic",
-    "description": "Bài 22 – Elip, hypebol, parabol: định nghĩa, phương trình chính tắc, tiêu điểm, đỉnh, đường chuẩn; mô hình thực tế.",
+    "description": "Bài 22 – Elip, hypebol, parabol: định nghĩa, phương trình chính tắc, tiêu điểm, đường chuẩn; mô hình thực tế.",
     "level": "Intermediate",
     "estimatedMinutes": 75,
     "prerequisites": [
@@ -1449,7 +1448,7 @@
     "grade": 10,
     "category": "Đại số tổ hợp",
     "title": "Nhị thức Newton",
-    "description": "Bài 25 – Khai triển (a + b)^4, (a + b)^5; hệ số nhị thức, tam giác Pascal; hệ số của một số hạng; tính gần đúng.",
+    "description": "Bài 25 – Khai triển (a + b)^4, (a + b)^5; hệ số nhị thức; hệ số của một số hạng; tính gần đúng.",
     "level": "Intermediate",
     "estimatedMinutes": 60,
     "prerequisites": [
@@ -1458,8 +1457,7 @@
     "path": "lessons/grade10/combinatorics/binomial-theorem.html",
     "tags": [
       "nhị thức Newton",
-      "hệ số",
-      "tam giác Pascal"
+      "hệ số"
     ],
     "no": 25
   },
@@ -1500,28 +1498,6 @@
       "tần suất"
     ],
     "no": 27
-  },
-  {
-    "id": "g11-functions-01",
-    "grade": 11,
-    "category": "Hàm số và đồ thị",
-    "title": "Đồ thị hàm số",
-    "description": "Đọc và vẽ đồ thị hàm số: tập xác định, giao điểm với trục, đồng biến – nghịch biến, tiệm cận.",
-    "level": "Intermediate",
-    "estimatedMinutes": 50,
-    "prerequisites": [],
-    "path": "lessons/grade11/functions-and-graphs/graphs-of-functions.html",
-    "tags": [
-      "hàm số",
-      "đồ thị",
-      "tập xác định",
-      "giao điểm",
-      "đồng biến",
-      "nghịch biến",
-      "tiệm cận"
-    ],
-    "locked": true,
-    "lockNote": "Không thuộc danh mục Toán 11 KNTT"
   },
   {
     "id": "g11-trigf-01",
@@ -1597,28 +1573,6 @@
     "no": 3
   },
   {
-    "id": "g11-limits-02",
-    "grade": 11,
-    "category": "Giới hạn",
-    "title": "Giới hạn của hàm số",
-    "description": "Giới hạn của hàm số: giới hạn một bên, phân tích nhân tử, giới hạn tại vô cực và tiệm cận.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [
-      "g11-functions-01"
-    ],
-    "path": "lessons/grade11/limits/limits-of-functions.html",
-    "tags": [
-      "giới hạn",
-      "giới hạn một bên",
-      "vô cực",
-      "tiệm cận",
-      "dạng 0/0"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 16 (g11-limits-04)"
-  },
-  {
     "id": "g11-trige-01",
     "grade": 11,
     "category": "Phương trình lượng giác",
@@ -1639,28 +1593,6 @@
       "tan x = m"
     ],
     "no": 4
-  },
-  {
-    "id": "g11-derivatives-01",
-    "grade": 11,
-    "category": "Đạo hàm",
-    "title": "Đạo hàm: định nghĩa và tiếp tuyến",
-    "description": "Đạo hàm là giới hạn của tỉ số biến thiên và là hệ số góc của tiếp tuyến.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [
-      "g11-limits-02"
-    ],
-    "path": "lessons/grade11/derivatives/derivative-definition.html",
-    "tags": [
-      "đạo hàm",
-      "tiếp tuyến",
-      "hệ số góc",
-      "định nghĩa",
-      "cát tuyến"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 31 (g11-deriv-01)"
   },
   {
     "id": "g11-sequences-01",
@@ -1723,27 +1655,6 @@
       "tăng trưởng"
     ],
     "no": 7
-  },
-  {
-    "id": "g11-space-02",
-    "grade": 11,
-    "category": "Đường thẳng và mặt phẳng trong không gian",
-    "title": "Đường thẳng và mặt phẳng song song",
-    "description": "Hai đường thẳng song song, đường thẳng song song với mặt phẳng và hai mặt phẳng song song, kèm hình vẽ không gian.",
-    "level": "Intermediate",
-    "estimatedMinutes": 55,
-    "prerequisites": [],
-    "path": "lessons/grade11/lines-and-planes-in-space/parallel-lines-and-planes.html",
-    "tags": [
-      "song song",
-      "chéo nhau",
-      "mặt phẳng",
-      "hình chóp",
-      "hình lập phương",
-      "đường trung bình"
-    ],
-    "locked": true,
-    "lockNote": "Đã soạn lại thành Bài 12 (g11-space-06) và Bài 13 (g11-space-07)"
   },
   {
     "id": "g11-stats-01",
@@ -2293,6 +2204,93 @@
     ],
     "locked": true,
     "lockNote": "Đã soạn lại thành Bài 22–27 (g11-perp-01 … g11-perp-06)"
+  },
+  {
+    "id": "g11-functions-01",
+    "grade": 11,
+    "category": "Hàm số và đồ thị",
+    "title": "Đồ thị hàm số",
+    "description": "Đọc và vẽ đồ thị hàm số: tập xác định, giao điểm với trục, đồng biến – nghịch biến, tiệm cận.",
+    "level": "Intermediate",
+    "estimatedMinutes": 50,
+    "prerequisites": [],
+    "path": "lessons/grade11/functions-and-graphs/graphs-of-functions.html",
+    "tags": [
+      "hàm số",
+      "đồ thị",
+      "tập xác định",
+      "giao điểm",
+      "đồng biến",
+      "nghịch biến",
+      "tiệm cận"
+    ],
+    "locked": true,
+    "lockNote": "Không thuộc danh mục Toán 11 KNTT"
+  },
+  {
+    "id": "g11-limits-02",
+    "grade": 11,
+    "category": "Giới hạn",
+    "title": "Giới hạn của hàm số",
+    "description": "Giới hạn của hàm số: giới hạn một bên, phân tích nhân tử, giới hạn tại vô cực và tiệm cận.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [
+      "g11-functions-01"
+    ],
+    "path": "lessons/grade11/limits/limits-of-functions.html",
+    "tags": [
+      "giới hạn",
+      "giới hạn một bên",
+      "vô cực",
+      "tiệm cận",
+      "dạng 0/0"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 16 (g11-limits-04)"
+  },
+  {
+    "id": "g11-derivatives-01",
+    "grade": 11,
+    "category": "Đạo hàm",
+    "title": "Đạo hàm: định nghĩa và tiếp tuyến",
+    "description": "Đạo hàm là giới hạn của tỉ số biến thiên và là hệ số góc của tiếp tuyến.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [
+      "g11-limits-02"
+    ],
+    "path": "lessons/grade11/derivatives/derivative-definition.html",
+    "tags": [
+      "đạo hàm",
+      "tiếp tuyến",
+      "hệ số góc",
+      "định nghĩa",
+      "cát tuyến"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 31 (g11-deriv-01)"
+  },
+  {
+    "id": "g11-space-02",
+    "grade": 11,
+    "category": "Đường thẳng và mặt phẳng trong không gian",
+    "title": "Đường thẳng và mặt phẳng song song",
+    "description": "Hai đường thẳng song song, đường thẳng song song với mặt phẳng và hai mặt phẳng song song, kèm hình vẽ không gian.",
+    "level": "Intermediate",
+    "estimatedMinutes": 55,
+    "prerequisites": [],
+    "path": "lessons/grade11/lines-and-planes-in-space/parallel-lines-and-planes.html",
+    "tags": [
+      "song song",
+      "chéo nhau",
+      "mặt phẳng",
+      "hình chóp",
+      "hình lập phương",
+      "đường trung bình"
+    ],
+    "locked": true,
+    "lockNote": "Đã soạn lại thành Bài 12 (g11-space-06) và Bài 13 (g11-space-07)"
   },
   {
     "id": "g12-mono-01",

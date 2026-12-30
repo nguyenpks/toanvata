@@ -38,7 +38,7 @@ def v7_len(r, lv):
     elif kind == 'hexAD':
         en = 'ABCDEF is a regular hexagon with side %d. Then \\(|%s|=\\)…' % (a, ov('A', 'D')); vi = 'ABCDEF là lục giác đều cạnh %d. Khi đó \\(|%s|=\\)…' % (a, ov('A', 'D')); c = 2 * a; wr = [a, 3 * a, 4 * a, a * a]; e = 'AD passes through the center: AD = 2·side.'; ev = 'AD đi qua tâm: AD bằng hai lần cạnh.'
     else:
-        en = 'ABCDEF is a regular hexagon with side %d. Then \\(|%s|^2=\\)…' % (a, ov('A', 'C')); vi = 'ABCDEF là lục giác đều cạnh %d. Khi đó \\(|%s|^2=\\)…' % (a, ov('A', 'C')); c = 3 * a * a; wr = [a * a, 2 * a * a, 4 * a * a, 6 * a]; e = '\\(AC=a\\sqrt3\\) (law of cosines with \\(120^\\circ\\)).'; ev = '\\(AC=a\\sqrt3\\) (định lí cô-sin với góc \\(120^\\circ\\)).'
+        en = 'ABCDEF is a regular hexagon with side %d. Then \\(|%s|^2=\\)…' % (a, ov('A', 'C')); vi = 'ABCDEF là lục giác đều cạnh %d. Khi đó \\(|%s|^2=\\)…' % (a, ov('A', 'C')); c = 3 * a * a; wr = [a * a, 2 * a * a, 4 * a * a, 6 * a]; e = '\\(AC=a\\sqrt3\\) (law of cosines with \\(120^\\circ\\)).'; ev = '\\(AC=a\\sqrt3\\) (định lí côsin với góc \\(120^\\circ\\)).'
     return dict(en=en, vi=vi, opts=pick_opts(r, str(c), [str(x) for x in wr], fill=lambda k: str(c + 3 * k)), ans=0, ee=e, ev=ev)
 def v7_dir(r, lv):
     P = HEX; pairs = [(a, b) for a in P for b in P if a != b]

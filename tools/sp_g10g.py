@@ -97,12 +97,14 @@ def eq_t1(r, lv):
     return dict(en='Solve \\(\\sqrt{%s}=\\sqrt{%s}\\).' % (poly([1, b, c]), poly([m, n])), vi='Giải phương trình \\(\\sqrt{%s}=\\sqrt{%s}\\).' % (poly([1, b, c]), poly([m, n])),
       opts=pick_opts(r, ok, wr), ans=0,
       ee='Square: \\(%s=0\\), roots %d, %d; keep those with \\(%s\\ge0\\).' % (poly([1, b - m, c - n]), p, q, poly([m, n])), ev='Bình phương: \\(%s=0\\), nghiệm %d, %d; giữ nghiệm thỏa \\(%s\\ge0\\).' % (poly([1, b - m, c - n]), p, q, poly([m, n])))
-def eq_bi(r, lv):
-    u, v = r.sample([0, 1, 4, 9, 16, -1, -4], 2); cs = [1, 0, -(u + v), 0, u * v]
-    n = sum(1 if t == 0 else 2 if t > 0 else 0 for t in (u, v))
-    return dict(en='How many real roots does \\(%s=0\\) have?' % poly(cs), vi='Phương trình \\(%s=0\\) có bao nhiêu nghiệm thực?' % poly(cs),
+def eq_cnt(r, lv):
+    """Đếm nghiệm của √(2x² + px + q) = x - c (thay phương trình trùng phương – không có trong YCCĐ lớp 10)."""
+    c = r.randint(-2, 3); r1, r2 = r.sample([k for k in range(c - 5, c + 6) if k], 2); p, q = -(2 * c + r1 + r2), c * c + r1 * r2
+    good = sorted(x for x in (r1, r2) if x >= c); n = len(good); L = '\\sqrt{%s}' % poly([2, p, q])
+    assert all(2 * x * x + p * x + q == (x - c) ** 2 for x in (r1, r2)) and p
+    return dict(en='How many solutions does \\(%s=%s\\) have?' % (L, rhs(c)), vi='Phương trình \\(%s=%s\\) có bao nhiêu nghiệm?' % (L, rhs(c)),
       opts=pick_opts(r, str(n), [str(k) for k in range(5) if k != n]), ans=0,
-      ee='Put \\(t=x^2\\ge0\\): \\(t=%d\\) or \\(t=%d\\); each \\(t\\gt0\\) gives 2 roots and \\(t=0\\) gives 1 root.' % (u, v), ev='Đặt \\(t=x^2\\ge0\\): \\(t=%d\\) hoặc \\(t=%d\\); mỗi \\(t\\gt0\\) cho 2 nghiệm, \\(t=0\\) cho 1 nghiệm.' % (u, v))
+      ee='Square both sides: \\(x=%d\\) or \\(x=%d\\). Keep the values with \\(x\\ge%d\\): %d solution(s).' % (min(r1, r2), max(r1, r2), c, n), ev='Bình phương hai vế được \\(x=%d\\) hoặc \\(x=%d\\). Chỉ giữ giá trị thỏa mãn \\(x\\ge%d\\): có %d nghiệm.' % (min(r1, r2), max(r1, r2), c, n))
 def eq_extra(r, lv):
     c, r1, r2, a, b = _t2(r)
     return dict(en='After squaring \\(%s=%s\\) we get the roots %d and %d. Which is extraneous?' % (lhs(a, b), rhs(c), min(r1, r2), max(r1, r2)), vi='Bình phương hai vế phương trình \\(%s=%s\\) được hai nghiệm %d và %d. Nghiệm nào là nghiệm ngoại lai?' % (lhs(a, b), rhs(c), min(r1, r2), max(r1, r2)),
@@ -126,7 +128,7 @@ def eq_ladder(r, lv):
     return dict(en='A %d m ladder leans on a wall; its foot is \\(x\\) m from the wall and its top is \\(\\sqrt{%d-x^2}\\) m high. The top is at \\(%d\\) m when \\(x=\\)…' % (c, c * c, b), vi='Một chiếc thang dài %d m dựa vào tường; chân thang cách tường \\(x\\) m, đỉnh thang cao \\(\\sqrt{%d-x^2}\\) m. Đỉnh thang ở độ cao %d m khi \\(x=\\)…' % (c, c * c, b),
       opts=pick_opts(r, '%d\\text{ m}' % a, ['%d\\text{ m}' % (c - b), '%d\\text{ m}' % (a + d), '%d\\text{ m}' % (c - a), '%d\\text{ m}' % b]), ans=0,
       ee='\\(%d-x^2=%d\\Rightarrow x^2=%d\\), \\(x\\gt0\\).' % (c * c, b * b, a * a), ev='\\(%d-x^2=%d\\Rightarrow x^2=%d\\), \\(x\\gt0\\Rightarrow x=%d\\).' % (c * c, b * b, a * a, a))
-M18S10 = [eq_t2, eq_t1, eq_bi, eq_extra, eq_sum, eq_rect, eq_ladder, eq_t2]
+M18S10 = [eq_t2, eq_t1, eq_cnt, eq_extra, eq_sum, eq_rect, eq_ladder, eq_t2]
 # ================= Bài 19. Phương trình đường thẳng =================
 def norm3(a, b, c):
     g = math.gcd(math.gcd(abs(a), abs(b)), abs(c)) or 1; a, b, c = a // g, b // g, c // g

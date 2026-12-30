@@ -5,7 +5,7 @@ Ra: exam-bank/<mã bài>.json (thư mục ngoài website, đã có trong .gitign
 Tải các tệp exam-bank/*.json lên thư mục Drive "Ngân hàng đề kiểm tra" để máy chủ Apps Script dùng."""
 import sys, os, json, random, hashlib, traceback, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import core, g12, g12b, g12c, g12d, g12e, g12f, g12g, g10bank, g10x, g11, g11b, g11c, g11d, g11e, g11f, g11g
+import core, g12, g12b, g12c, g12d, g12e, g12f, g12g, g10bank, g10x, g10ct, g11, g11b, g11c, g11d, g11e, g11f, g11g
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SETS = {}
 SETS.update(g12.LESSONS)   # g12b, g12c… tự đăng kí vào g12.LESSONS qua @lesson
@@ -64,7 +64,7 @@ def build_g10(lid, K):
     for si, (part, lv, items) in enumerate(raw):
         vs, seen = [], set()
         for it in items:
-            it = clean(it)
+            it = g10ct.fix(lid, clean(it))
             key = json.dumps(it, ensure_ascii=False, sort_keys=True)
             if key in seen:
                 continue

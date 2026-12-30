@@ -48,14 +48,16 @@ def sy_min(r, lv):
     while True:
         a = r.choice([2, 3, 4]); b = r.choice([1, 2, 3]); c = r.choice([12, 18, 24]); u = r.choice([1, 2]); v = r.choice([3, 4, 6]); w = r.choice([12, 18, 24])
         p = r.randint(2, 5); q = r.randint(2, 5)
-        cons = [(-1, 0, 0), (0, -1, 0), (-a, -b, -c), (-u, -v, -w)]     # ax+by>=c, ux+vy>=w
+        X = max(-(-c // a), -(-w // u)); Y = max(-(-c // b), -(-w // v))     # chặn trên để miền nghiệm là miền đa giác (YCCĐ CT 2018)
+        cons = [(-1, 0, 0), (0, -1, 0), (-a, -b, -c), (-u, -v, -w), (1, 0, X), (0, 1, Y)]     # ax+by>=c, ux+vy>=w, x<=X, y<=Y
         V = vertices(cons)
         if len(V) >= 3: break
     vals = sorted({p * x + q * y for x, y in V}); mn = vals[0]
+    assert mn == min(p * x + q * y for x, y in vertices(cons[:4]))
     t = lambda a_, b_: lin(a_, 0, 'x') + '+' + ('' if b_ == 1 else str(b_)) + 'y'
-    return dict(en='Find the smallest value of \\(F=%s\\) on the region \\(x\\ge0,\\ y\\ge0,\\ %s\\ge%d,\\ %s\\ge%d\\).' % (t(p, q), t(a, b), c, t(u, v), w),
-      vi='Tìm giá trị nhỏ nhất của \\(F=%s\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ %s\\ge%d,\\ %s\\ge%d\\).' % (t(p, q), t(a, b), c, t(u, v), w),
-      opts=pick_opts(r, fr(mn), [fr(x) for x in vals[1:]] + [fr(mn + 1), fr(mn + 2)], fill=lambda k: fr(mn + 3 + k)), ans=0, ee='The smallest value is at a vertex: %s.' % fr(mn), ev='Giá trị nhỏ nhất đạt tại một đỉnh: %s.' % fr(mn))
+    return dict(en='Find the smallest value of \\(F=%s\\) on the region \\(0\\le x\\le%d,\\ 0\\le y\\le%d,\\ %s\\ge%d,\\ %s\\ge%d\\).' % (t(p, q), X, Y, t(a, b), c, t(u, v), w),
+      vi='Tìm giá trị nhỏ nhất của \\(F=%s\\) trên miền đa giác \\(0\\le x\\le%d,\\ 0\\le y\\le%d,\\ %s\\ge%d,\\ %s\\ge%d\\).' % (t(p, q), X, Y, t(a, b), c, t(u, v), w),
+      opts=pick_opts(r, fr(mn), [fr(x) for x in vals[1:]] + [fr(mn + 1), fr(mn + 2)], fill=lambda k: fr(mn + 3 + k)), ans=0, ee='The smallest value is reached at a vertex: \\(F=%s\\).' % fr(mn), ev='Tính \\(F\\) tại các đỉnh của miền đa giác; giá trị nhỏ nhất là \\(F=%s\\).' % fr(mn))
 
 def sy_count(r, lv):
     s, a, b, c = _sys(r, lv)

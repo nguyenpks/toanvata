@@ -14,7 +14,7 @@ vocab = defs(CV, [
  ('vertx', 'vertex', 'đỉnh (của parabol)', 'the turning point \\(I\\left(-\\dfrac b{2a};-\\dfrac\\Delta{4a}\\right)\\).', 'điểm \\(I\\left(-\\dfrac b{2a};-\\dfrac\\Delta{4a}\\right)\\) nơi đồ thị đổi chiều.', 'The vertex is the highest point.', '\\(I\\)'),
  ('axsym', 'axis of symmetry', 'trục đối xứng', 'the vertical line \\(x=-\\dfrac b{2a}\\) through the vertex.', 'đường thẳng \\(x=-\\dfrac b{2a}\\) đi qua đỉnh.', 'The axis of symmetry is \\(x=2\\).', ''),
  ('opensup', 'open upward / downward', 'bề lõm quay lên / quay xuống', '\\(a\\gt0\\): opens upward (lowest point); \\(a\\lt0\\): opens downward (highest point).', '\\(a\\gt0\\): bề lõm quay lên (có điểm thấp nhất); \\(a\\lt0\\): bề lõm quay xuống (có điểm cao nhất).', 'Since \\(a\\lt0\\), the parabola opens downward.', ''),
- ('varbl', 'variation table', 'bảng biến thiên', 'a table showing where the function increases and decreases and its extreme value.', 'bảng cho biết các khoảng đồng biến, nghịch biến và giá trị cực đại hoặc cực tiểu.', 'Draw the variation table.', '')])
+ ('varbl', 'variation table', 'bảng biến thiên', 'a table showing where the function increases and decreases and its extreme value.', 'bảng cho biết các khoảng đồng biến, nghịch biến và giá trị lớn nhất hoặc nhỏ nhất.', 'Draw the variation table.', '')])
 goals = [('find the vertex, the axis of symmetry and the direction of a parabola;', 'tìm [[đỉnh|đỉnh (của parabol)]], [[trục đối xứng]] và chiều [[bề lõm|bề lõm quay lên / quay xuống]] của [[parabol]];'),
          ('draw the graph and the variation table of \\(y=ax^2+bx+c\\);', 'vẽ đồ thị và lập [[bảng biến thiên]] của [[hàm số bậc hai]];'),
          ('find the largest or smallest value;', 'tìm giá trị lớn nhất, nhỏ nhất;'),

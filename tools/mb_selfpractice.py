@@ -52,6 +52,8 @@ def _items_html(x):
     if isinstance(x, (list, tuple)): return ''.join(_items_html(y) for y in x)
     return ''
 
+import re as _re0
+_KEEP = _re0.compile(r'\\lt (/?b)\\gt ')     # giữ lại thẻ <b>…</b> trong lời câu hỏi
 def SELF(builders, start=1, seeds=(101, 202, 303), avoid=()):
     """avoid: các mục bài tập đã có trong bài (để không sinh trùng câu hỏi)."""
     import html as _h
@@ -68,7 +70,7 @@ def SELF(builders, start=1, seeds=(101, 202, 303), avoid=()):
             def esc(t):                                  # tránh < > thô trong HTML, nhưng giữ nguyên bảng tần số và phương án văn bản '§'
                 if t.startswith('§'): return t
                 import re as _re
-                return ''.join(x if x.startswith('<div class="mbl-tablewrap') else x.replace('<', '\\lt ').replace('>', '\\gt ') for x in _re.split(r'(<div class="mbl-tablewrap.*?</table></div>)', t, flags=_re.S))
+                return ''.join(x if x.startswith('<div class="mbl-tablewrap') else _KEEP.sub(r'<\1>', x.replace('<', '\\lt ').replace('>', '\\gt ')) for x in _re.split(r'(<div class="mbl-tablewrap.*?</table></div>)', t, flags=_re.S))
             q = dict(q, en=esc(q['en']), vi=esc(q['vi']), ee=esc(q['ee']), ev=esc(q['ev']), opts=[esc(o) for o in q['opts']])
             opts = list(q['opts']); correct = opts[q['ans']]; assert len(set(opts)) == 4, (b.__name__, opts)
             idx = list(range(4)); r.shuffle(idx); sh = [opts[i] for i in idx]; L = 'abcd'[sh.index(correct)]

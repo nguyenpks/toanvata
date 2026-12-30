@@ -9,7 +9,6 @@ S = 'Tập hợp và khoảng'
 ensure_vocab([
  ('v-region', 'region', 'vùng', S, 'Write a number in each region.', ''),
  ('v-disjoint-sets', 'disjoint sets', 'hai tập rời nhau', S, 'A and B are disjoint sets.', '\\(A\\cap B=\\varnothing\\)'),
- ('v-inclusion-exclusion', 'inclusion–exclusion formula', 'công thức bao hàm – loại trừ', S, 'Use the inclusion–exclusion formula for three sets.', ''),
 ])
 load_vocab()
 CAT = ('Sets and Intervals', 'Tập hợp và khoảng')
@@ -23,15 +22,14 @@ assert 12+10+8-5-3-2+1 == 21 and 10+8+6-3-2-1+1 == 19
 assert 60-(35+28-10) == 7 and 25+19-38 == 6 and 20+22-36 == 6
 
 goals = [
- (r'read a Venn diagram of two sets and name its four regions;', r'đọc [[biểu đồ Venn]] của hai tập hợp và gọi tên bốn [[vùng]];'),
+ (r'read a Venn diagram of two sets and name its four regions;', r'đọc [[biểu đồ Ven]] của hai tập hợp và gọi tên bốn [[vùng]];'),
  (r'use \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\);', r'dùng công thức \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\);'),
  (r'find “only”, “both”, “at least one” and “neither” counts;', r'tìm số phần tử “chỉ”, “cả hai”, “ít nhất một” và “không … nào”;'),
- (r'solve word problems with a Venn diagram;', r'giải bài toán có lời văn bằng biểu đồ Venn;'),
- (r'(extension) count with three sets.', r'(mở rộng) đếm với ba tập hợp.')]
+ (r'solve word problems with a Venn diagram;', r'giải bài toán có lời văn bằng biểu đồ Ven.')]
 
 vocab = [
- (r'<b>Venn diagram</b> – a picture that uses circles to show sets. “Draw a Venn diagram of the two sets.”', r'[[Biểu đồ Venn]] – hình dùng các đường tròn (hình kín) để biểu diễn tập hợp. Ví dụ: “Vẽ biểu đồ Venn của hai tập hợp.”'),
- (r'<b>region</b> – a part of a Venn diagram. “Write a number in each region.”', r'[[Vùng]] – một phần của biểu đồ Venn. Ví dụ: “Điền số phần tử vào mỗi vùng.”'),
+ (r'<b>Venn diagram</b> – a picture that uses circles to show sets. “Draw a Venn diagram of the two sets.”', r'[[Biểu đồ Ven]] – hình dùng các đường tròn (hình kín) để biểu diễn tập hợp. Ví dụ: “Vẽ biểu đồ Ven của hai tập hợp.”'),
+ (r'<b>region</b> – a part of a Venn diagram. “Write a number in each region.”', r'[[Vùng]] – một phần của biểu đồ Ven. Ví dụ: “Điền số phần tử vào mỗi vùng.”'),
  (r'<b>number of elements</b> – how many elements a set has. We write \(n(A)\).', r'[[Số phần tử]] – tập hợp có bao nhiêu phần tử. Ta viết \(n(A)\).'),
  (r'<b>union</b> – elements in \(A\), in \(B\), or in both: \(A\cup B\).', r'[[Hợp]] – phần tử thuộc \(A\), thuộc \(B\), hoặc thuộc cả hai: \(A\cup B\).'),
  (r'<b>intersection</b> – elements in both \(A\) and \(B\): \(A\cap B\).', r'[[Giao]] – phần tử thuộc cả \(A\) và \(B\): \(A\cap B\).'),
@@ -43,9 +41,9 @@ phrases = [
  (r'“both” – in the intersection. “Find how many students like both subjects.”', r'“both” – thuộc [[giao]]. “Find how many students like both subjects.”'),
  (r'“only A” – in \(A\) but not in \(B\), so use \(n(A)-n(A\cap B)\).', r'“only A” – thuộc \(A\) nhưng không thuộc \(B\), dùng \(n(A)-n(A\cap B)\).'),
  (r'“neither” – outside both circles: total minus \(n(A\cup B)\).', r'“neither” – nằm ngoài cả hai đường tròn: tổng trừ \(n(A\cup B)\).'),
- (r'“Draw a Venn diagram and fill in the numbers.” – Draw the circles and write the number of elements in each region.', r'“Draw a Venn diagram and fill in the numbers.” – Vẽ [[biểu đồ Venn]] và điền số vào các vùng.')]
+ (r'“Draw a Venn diagram and fill in the numbers.” – Draw the circles and write the number of elements in each region.', r'“Draw a Venn diagram and fill in the numbers.” – Vẽ [[biểu đồ Ven]] và điền số vào các vùng.')]
 
-review = (T(r'Let \(A=\{1,2,3\}\) and \(B=\{2,3,4,5\}\). Then \(A\cap B=\{2,3\}\) and \(A\cup B=\{1,2,3,4,5\}\).', r'Cho \(A=\{1,2,3\}\) và \(B=\{2,3,4,5\}\). Khi đó \(A\cap B=\{2,3\}\) và \(A\cup B=\{1,2,3,4,5\}\).') +
+review = (T(r'Let \(A=\{1;2;3\}\) and \(B=\{2;3;4;5\}\). Then \(A\cap B=\{2;3\}\) and \(A\cup B=\{1;2;3;4;5\}\).', r'Cho \(A=\{1;2;3\}\) và \(B=\{2;3;4;5\}\). Khi đó \(A\cap B=\{2;3\}\) và \(A\cup B=\{1;2;3;4;5\}\).') +
  T(r'The <b>number of elements</b> are \(n(A)=3\), \(n(B)=4\), \(n(A\cap B)=2\), \(n(A\cup B)=5\). Notice that \(5=3+4-2\). This is the idea of the whole lesson.', r'[[Số phần tử]]: \(n(A)=3\), \(n(B)=4\), \(n(A\cap B)=2\), \(n(A\cup B)=5\). Chú ý \(5=3+4-2\). Đây là ý tưởng của cả bài học.'))
 
 reg_tab = TBL([TI('English phrase', 'Cụm từ tiếng Anh'), TI('Region', 'Vùng'), TI('Count', 'Cách đếm')], [
@@ -55,9 +53,9 @@ reg_tab = TBL([TI('English phrase', 'Cụm từ tiếng Anh'), TI('Region', 'Vù
  [TI('only B', 'chỉ B'), r'\(B\setminus A\)', r'\(n(B)-n(A\cap B)\)'],
  [TI('neither', 'không … nào'), TI('outside both circles', 'ngoài cả hai đường tròn'), TI('total \\(-\\,n(A\\cup B)\\)', 'tổng \\(-\\,n(A\\cup B)\\)')]])
 
-theory = ('<h3>5.1 %s</h3>' % TI('A Venn diagram with two sets', 'Biểu đồ Venn của hai tập hợp') +
- T(r'A <b>Venn diagram</b> uses two circles. They make four <b>regions</b>: \(A\) only, both, \(B\) only, and neither (outside the circles).', r'[[Biểu đồ Venn]] dùng hai đường tròn. Chúng tạo ra bốn [[vùng]]: chỉ \(A\), cả hai, chỉ \(B\), và không thuộc tập nào (ngoài hai đường tròn).') +
- FIGR(venn2('A∖B', 'A∩B', 'B∖A', 'neither', alt='Venn diagram with four regions'), 'The four regions of a Venn diagram.', 'Bốn vùng của biểu đồ Venn.') +
+theory = ('<h3>5.1 %s</h3>' % TI('A Venn diagram with two sets', 'Biểu đồ Ven của hai tập hợp') +
+ T(r'A <b>Venn diagram</b> uses two circles. They make four <b>regions</b>: \(A\) only, both, \(B\) only, and neither (outside the circles).', r'[[Biểu đồ Ven]] dùng hai đường tròn. Chúng tạo ra bốn [[vùng]]: chỉ \(A\), cả hai, chỉ \(B\), và không thuộc tập nào (ngoài hai đường tròn).') +
+ FIGR(venn2('A∖B', 'A∩B', 'B∖A', 'neither', alt='Venn diagram with four regions'), 'The four regions of a Venn diagram.', 'Bốn vùng của biểu đồ Ven.') +
  '<h3>5.2 %s</h3>' % TI('Counting formulas', 'Các công thức đếm') +
  BOX('mint', ('Formulas', 'Công thức'),
    M(r'n(A\cup B)=n(A)+n(B)-n(A\cap B)'), M(r'n(A\setminus B)=n(A)-n(A\cap B)\qquad n(B\setminus A)=n(B)-n(A\cap B)'),
@@ -69,11 +67,7 @@ theory = ('<h3>5.1 %s</h3>' % TI('A Venn diagram with two sets', 'Biểu đồ V
  OL([T(r'Name the sets (for example \(F\) and \(V\)) and write the given numbers.', r'Đặt tên cho các tập (ví dụ \(F\) và \(V\)) và ghi các số đã cho.'),
      T(r'Draw two circles inside a rectangle for the whole group.', r'Vẽ hai đường tròn trong một hình chữ nhật biểu diễn cả nhóm.'),
      T(r'Fill the middle region (both) first, then the “only” regions, then the outside.', r'Điền vùng giữa (cả hai) trước, rồi các vùng “chỉ”, rồi vùng ngoài.'),
-     T(r'Check: all regions must add up to the total.', r'Kiểm tra: tổng các vùng phải bằng tổng số.')]) +
- '<h3>5.5 %s</h3>' % TI('Extension: three sets', 'Mở rộng: ba tập hợp') +
- BOX('lavender', ('Extension', 'Mở rộng'), T(r'For three sets the <b>inclusion–exclusion formula</b> is', r'Với ba tập hợp, [[công thức bao hàm – loại trừ]] là'),
-   M(r'n(A\cup B\cup C)=n(A)+n(B)+n(C)-n(A\cap B)-n(A\cap C)-n(B\cap C)+n(A\cap B\cap C)'),
-   T(r'We subtract the pairs, but this removes the triple intersection too many times, so we add it back once.', r'Ta trừ các cặp, nhưng như vậy phần giao của cả ba tập bị trừ quá nhiều lần, nên phải cộng lại một lần.')))
+     T(r'Check: all regions must add up to the total.', r'Kiểm tra: tổng các vùng phải bằng tổng số.')]))
 
 ex = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Two sets', 'Hai tập hợp'),
   T(r'Let \(n(A)=20\), \(n(B)=15\) and \(n(A\cap B)=7\). Find \(n(A\cup B)\), \(n(A\setminus B)\) and \(n(B\setminus A)\).', r'Cho \(n(A)=20\), \(n(B)=15\), \(n(A\cap B)=7\). Tìm \(n(A\cup B)\), \(n(A\setminus B)\) và \(n(B\setminus A)\).'),
@@ -81,7 +75,7 @@ ex = EXAMPLE(1, ('Basic', 'Cơ bản'), ('Two sets', 'Hai tập hợp'),
   [T(r'\(n(A\cup B)=20+15-7=28\).', r'\(n(A\cup B)=20+15-7=28\).'),
    T(r'\(n(A\setminus B)=20-7=13\) and \(n(B\setminus A)=15-7=8\).', r'\(n(A\setminus B)=20-7=13\) và \(n(B\setminus A)=15-7=8\).'),
    T(r'Check: \(13+7+8=28\).', r'Kiểm tra: \(13+7+8=28\).') +
-   FIGR(venn2(13, 7, 8, alt='Venn diagram: 13, 7 and 8'), 'Venn diagram for Example 1.', 'Biểu đồ Venn cho Ví dụ 1.')],
+   FIGR(venn2(13, 7, 8, alt='Venn diagram: 13, 7 and 8'), 'Venn diagram for this example.', 'Biểu đồ Ven của ví dụ này.')],
   r'\(28\); \(13\); \(8\)')
 ex += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('A survey with “neither”', 'Khảo sát có “không … nào”'),
   T(r'In a group of 50 students, 30 like pop music, 25 like rock music and 10 like neither. How many like both? How many like pop only?', r'Trong nhóm 50 học sinh, 30 em thích nhạc pop, 25 em thích nhạc rock và 10 em không thích loại nào. Có bao nhiêu em thích cả hai? Bao nhiêu em chỉ thích pop?'),
@@ -89,22 +83,15 @@ ex += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('A survey with “neither”'
   [T(r'At least one: \(50-10=40\), so \(n(P\cup R)=40\).', r'Ít nhất một loại: \(50-10=40\), nên \(n(P\cup R)=40\).'),
    T(r'\(40=30+25-n(P\cap R)\), so \(n(P\cap R)=55-40=15\).', r'\(40=30+25-n(P\cap R)\) nên \(n(P\cap R)=55-40=15\).'),
    T(r'Pop only: \(30-15=15\). Rock only: \(25-15=10\). Check: \(15+15+10=40\).', r'Chỉ pop: \(30-15=15\). Chỉ rock: \(25-15=10\). Kiểm tra: \(15+15+10=40\).') +
-   FIGR(venn2(15, 15, 10, outside=10, la='P', lb='R', alt='Venn diagram: 15, 15, 10 and 10 outside'), 'Venn diagram for Example 2 (10 outside).', 'Biểu đồ Venn cho Ví dụ 2 (10 em ở ngoài).')],
-  r'both: \(15\); pop only: \(15\)')
+   FIGR(venn2(15, 15, 10, outside=10, la='P', lb='R', alt='Venn diagram: 15, 15, 10 and 10 outside'), 'Venn diagram for this example (10 outside).', 'Biểu đồ Ven của ví dụ này (10 em ở ngoài).')],
+  T(r'both: \(15\); pop only: \(15\)', r'cả hai: \(15\) em; chỉ thích pop: \(15\) em'))
 ex += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Finding “both” from “neither”', 'Tìm “cả hai” từ “không … nào”'),
   T(r'In a class of 45 students, 28 study French, 22 study German and 8 study neither language. How many study both? How many study French only?', r'Lớp có 45 học sinh: 28 em học tiếng Pháp, 22 em học tiếng Đức và 8 em không học thứ tiếng nào. Có bao nhiêu em học cả hai? Bao nhiêu em chỉ học tiếng Pháp?'),
   (r'The students who study at least one language are the whole class minus the “neither” group.', r'Số em học ít nhất một thứ tiếng bằng cả lớp trừ nhóm “không … nào”.'),
   [T(r'\(n(F\cup G)=45-8=37\).', r'\(n(F\cup G)=45-8=37\).'),
    T(r'\(n(F\cap G)=28+22-37=13\).', r'\(n(F\cap G)=28+22-37=13\).'),
    T(r'French only: \(28-13=15\). German only: \(22-13=9\). Check: \(15+13+9+8=45\).', r'Chỉ tiếng Pháp: \(28-13=15\). Chỉ tiếng Đức: \(22-13=9\). Kiểm tra: \(15+13+9+8=45\).')],
-  r'both: \(13\); French only: \(15\)')
-ex += EXAMPLE(4, ('Extension', 'Mở rộng'), ('Three sets', 'Ba tập hợp'),
-  T(r'Let \(n(A)=12\), \(n(B)=10\), \(n(C)=8\), \(n(A\cap B)=5\), \(n(A\cap C)=3\), \(n(B\cap C)=2\) and \(n(A\cap B\cap C)=1\). Find \(n(A\cup B\cup C)\).', r'Cho \(n(A)=12\), \(n(B)=10\), \(n(C)=8\), \(n(A\cap B)=5\), \(n(A\cap C)=3\), \(n(B\cap C)=2\) và \(n(A\cap B\cap C)=1\). Tìm \(n(A\cup B\cup C)\).'),
-  (r'Use the inclusion–exclusion formula for three sets: add the singles, subtract the pairs, add the triple.', r'Dùng [[công thức bao hàm – loại trừ]] cho ba tập: cộng các tập đơn, trừ các cặp, cộng lại phần giao của cả ba.'),
-  [T(r'Add the singles: \(12+10+8=30\).', r'Cộng các tập đơn: \(12+10+8=30\).'),
-   T(r'Subtract the pairs: \(30-(5+3+2)=20\).', r'Trừ các cặp: \(30-(5+3+2)=20\).'),
-   T(r'Add the triple: \(20+1=21\).', r'Cộng phần giao của cả ba: \(20+1=21\).')],
-  r'\(21\)')
+  T(r'both: \(13\); French only: \(15\)', r'cả hai: \(13\) em; chỉ học tiếng Pháp: \(15\) em'))
 
 _PR1 = [
  (('A. Multiple Choice', 'A. Trắc nghiệm nhiều lựa chọn'), [
@@ -127,15 +114,15 @@ _PR1 = [
         (r'Answer: 7. \(35+28-10=53\) study at least one language, so \(60-53=7\).', r'Đáp số: 7. \(35+28-10=53\) em học ít nhất một thứ tiếng nên \(60-53=7\).')),
   SHORT(10, (r'If \(n(A)=25\), \(n(B)=19\) and \(n(A\cup B)=38\), find \(n(A\cap B)\).', r'Nếu \(n(A)=25\), \(n(B)=19\), \(n(A\cup B)=38\), tìm \(n(A\cap B)\).'), '6', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 6. \(25+19-38=6\).', r'Đáp số: 6. \(25+19-38=6\).')),
-  SHORT(11, (r'(Extension) Let \(n(A)=10\), \(n(B)=8\), \(n(C)=6\), \(n(A\cap B)=3\), \(n(A\cap C)=2\), \(n(B\cap C)=1\) and \(n(A\cap B\cap C)=1\). Find \(n(A\cup B\cup C)\).', r'(Mở rộng) Cho \(n(A)=10\), \(n(B)=8\), \(n(C)=6\), \(n(A\cap B)=3\), \(n(A\cap C)=2\), \(n(B\cap C)=1\), \(n(A\cap B\cap C)=1\). Tìm \(n(A\cup B\cup C)\).'), '19', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
-        (r'Answer: 19. \(10+8+6-3-2-1+1=19\).', r'Đáp số: 19. \(10+8+6-3-2-1+1=19\).')),
+  SHORT(11, (r'In a class of 40 students, 26 play badminton and 21 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?', r'Một lớp có 40 học sinh, 26 em chơi cầu lông và 21 em chơi bóng bàn. Em nào cũng chơi ít nhất một trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?'), '33', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
+        (r'Answer: 33. Both: \(26+21-40=7\). Exactly one: \(40-7=33\).', r'Đáp số: 33. Cả hai môn: \(26+21-40=7\) em. Đúng một môn: \(40-7=33\) em.')),
   SHORT(12, (r'In a class of 36 students, 20 like tea and 22 like coffee. Every student likes at least one drink. How many like both?', r'Lớp có 36 học sinh, 20 em thích trà và 22 em thích cà phê. Mỗi em thích ít nhất một loại. Có bao nhiêu em thích cả hai?'), '6', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 6. \(36=20+22-n(T\cap C)\), so \(n(T\cap C)=6\).', r'Đáp số: 6. \(36=20+22-n(T\cap C)\) nên \(n(T\cap C)=6\).'))]),
  (('D. Mathematical English', 'D. Tiếng Anh Toán học'), [
   MCQ(13, (r'“The number of students who like tea only” means:', r'“Số học sinh chỉ thích trà” là số học sinh:'),
       [r'§thích trà nhưng không thích cà phê', r'§thích cả hai loại', r'§không thích loại nào', r'§thích ít nhất một loại'], 'a',
       (r'Answer: a. “Only” means the difference: tea but not coffee.', r'Đáp án a. “Chỉ thích trà” ứng với hiệu: thích trà nhưng không thích cà phê.')),
-  MCQ(14, (r'In a Venn diagram, “neither” is the region:', r'Trong biểu đồ Venn, nhóm “không thuộc tập nào” là vùng:'),
+  MCQ(14, (r'In a Venn diagram, “neither” is the region:', r'Trong biểu đồ Ven, nhóm “không thuộc tập nào” là vùng:'),
       [r'§chỉ nằm trong hình A', r'§nằm trong cả hai hình', r'§nằm ngoài cả hai hình', r'§chỉ nằm trong hình B'], 'c',
       (r'Answer: c. “Neither” means not in \(A\) and not in \(B\).', r'Đáp án c. Không thuộc \(A\) và không thuộc \(B\) nên nằm ngoài cả hai hình.'))]),
  (('E. Explanation (not scored)', 'E. Giải thích (không tính điểm)'), [
@@ -163,14 +150,14 @@ S2 = [
         (r'Answer: 5. \(30+24-9=45\) study at least one language, so \(50-45=5\).', r'Đáp số: 5. \(30+24-9=45\) em học ít nhất một thứ tiếng nên \(50-45=5\).')),
   SHORT(10, (r'If \(n(A)=30\), \(n(B)=22\) and \(n(A\cup B)=44\), find \(n(A\cap B)\).', r'Nếu \(n(A)=30\), \(n(B)=22\), \(n(A\cup B)=44\), tìm \(n(A\cap B)\).'), '8', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 8. \(30+22-44=8\).', r'Đáp số: 8. \(30+22-44=8\).')),
-  SHORT(11, (r'(Extension) Let \(n(A)=12\), \(n(B)=9\), \(n(C)=7\), \(n(A\cap B)=4\), \(n(A\cap C)=3\), \(n(B\cap C)=2\) and \(n(A\cap B\cap C)=1\). Find \(n(A\cup B\cup C)\).', r'(Mở rộng) Cho \(n(A)=12\), \(n(B)=9\), \(n(C)=7\), \(n(A\cap B)=4\), \(n(A\cap C)=3\), \(n(B\cap C)=2\), \(n(A\cap B\cap C)=1\). Tìm \(n(A\cup B\cup C)\).'), '20', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
-        (r'Answer: 20. \(12+9+7-4-3-2+1=20\).', r'Đáp số: 20. \(12+9+7-4-3-2+1=20\).')),
+  SHORT(11, (r'In a class of 45 students, 30 play badminton and 24 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?', r'Một lớp có 45 học sinh, 30 em chơi cầu lông và 24 em chơi bóng bàn. Em nào cũng chơi ít nhất một trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?'), '36', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
+        (r'Answer: 36. Both: \(30+24-45=9\). Exactly one: \(45-9=36\).', r'Đáp số: 36. Cả hai môn: \(30+24-45=9\) em. Đúng một môn: \(45-9=36\) em.')),
   SHORT(12, (r'In a class of 42 students, 25 like pizza and 28 like noodles. Every student likes at least one food. How many like both?', r'Lớp có 42 học sinh, 25 em thích pizza và 28 em thích mì. Mỗi em thích ít nhất một món. Có bao nhiêu em thích cả hai món?'), '11', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 11. \(42=25+28-n(P\cap N)\), so \(n(P\cap N)=11\).', r'Đáp số: 11. \(42=25+28-n(P\cap N)\) nên \(n(P\cap N)=11\).'))],
  [MCQ(13, (r'“Find the number of students who play badminton only” means:', r'“Find the number of students who play badminton only” có nghĩa là:'),
       [r'\text{students who play both sports}', r'\text{students who play badminton but not swimming}', r'\text{students who play neither sport}', r'\text{students who play at least one sport}'], 'b',
       (r'Answer: b. “Only” means the difference: badminton but not swimming.', r'Đáp án b. “Only” nghĩa là hiệu: chơi cầu lông nhưng không bơi.')),
-  MCQ(14, (r'In a Venn diagram, “both” is the region:', r'Trong biểu đồ Venn, “both” là vùng:'),
+  MCQ(14, (r'In a Venn diagram, “both” is the region:', r'Trong biểu đồ Ven, “both” là vùng:'),
       [r'\text{outside both circles}', r'\text{inside circle A only}', r'\text{inside both circles}', r'\text{inside circle B only}'], 'c',
       (r'Answer: c. “Both” means in \(A\) and in \(B\): the overlap of the two circles.', r'Đáp án c. “Both” nghĩa là thuộc \(A\) và thuộc \(B\): phần chung của hai hình tròn.'))],
  [T(r'In 2–3 simple English sentences, explain why we subtract \(n(A\cap B)\) in the formula \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\).', r'Viết 2–3 câu tiếng Anh đơn giản giải thích vì sao trong công thức \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\) phải trừ \(n(A\cap B)\).') +
@@ -187,20 +174,20 @@ S3 = [
   MCQ(5, (r'In a group of 90, \(n(A\cup B)=71\). How many are in neither set?', r'Trong nhóm 90 người, \(n(A\cup B)=71\). Có bao nhiêu người không thuộc tập nào?'), [r'161', r'71', r'19', r'29'], 'c',
       (r'Answer: c. \(90-71=19\).', r'Đáp án c. \(90-71=19\).'))],
  [TF(6, (r'True or false: \(n(A\cap B)\le n(A)\) is always true.', r'Đúng hay sai: \(n(A\cap B)\le n(A)\) luôn đúng.'), 'true', (r'True. \(A\cap B\subset A\), so \(A\cap B\) cannot have more elements than \(A\).', r'Đúng. \(A\cap B\subset A\) nên \(A\cap B\) không thể có nhiều phần tử hơn \(A\).')),
-  TF(7, (r'True or false: if \(n(A)=n(B)\), then \(A=B\).', r'Đúng hay sai: nếu \(n(A)=n(B)\) thì \(A=B\).'), 'false', (r'False. Two sets can have the same number of elements but different elements: \(\{1,2\}\) and \(\{3,4\}\).', r'Sai. Hai tập có thể có cùng số phần tử nhưng khác phần tử: \(\{1,2\}\) và \(\{3,4\}\).')),
-  TF(8, (r'True or false: \(n(A\cup B)\) can be equal to \(n(A)\).', r'Đúng hay sai: \(n(A\cup B)\) có thể bằng \(n(A)\).'), 'true', (r'True. This happens when \(B\subset A\). Example: \(A=\{1,2,3\}\), \(B=\{2\}\), so \(A\cup B=A\).', r'Đúng. Điều này xảy ra khi \(B\subset A\). Ví dụ \(A=\{1,2,3\}\), \(B=\{2\}\) thì \(A\cup B=A\).'))],
+  TF(7, (r'True or false: if \(n(A)=n(B)\), then \(A=B\).', r'Đúng hay sai: nếu \(n(A)=n(B)\) thì \(A=B\).'), 'false', (r'False. Two sets can have the same number of elements but different elements: \(\{1;2\}\) and \(\{3;4\}\).', r'Sai. Hai tập có thể có cùng số phần tử nhưng khác phần tử: \(\{1;2\}\) và \(\{3;4\}\).')),
+  TF(8, (r'True or false: \(n(A\cup B)\) can be equal to \(n(A)\).', r'Đúng hay sai: \(n(A\cup B)\) có thể bằng \(n(A)\).'), 'true', (r'True. This happens when \(B\subset A\). Example: \(A=\{1;2;3\}\), \(B=\{2\}\), so \(A\cup B=A\).', r'Đúng. Điều này xảy ra khi \(B\subset A\). Ví dụ \(A=\{1;2;3\}\), \(B=\{2\}\) thì \(A\cup B=A\).'))],
  [SHORT(9, (r'In a group of 70 students, 40 study English, 32 study Chinese and 12 study both. How many study neither language?', r'Trong nhóm 70 học sinh, 40 em học tiếng Anh, 32 em học tiếng Trung và 12 em học cả hai. Có bao nhiêu em không học thứ tiếng nào?'), '10', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 10. \(40+32-12=60\) study at least one language, so \(70-60=10\).', r'Đáp số: 10. \(40+32-12=60\) em học ít nhất một thứ tiếng nên \(70-60=10\).')),
   SHORT(10, (r'If \(n(A)=33\), \(n(B)=27\) and \(n(A\cup B)=51\), find \(n(A\cap B)\).', r'Nếu \(n(A)=33\), \(n(B)=27\), \(n(A\cup B)=51\), tìm \(n(A\cap B)\).'), '9', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 9. \(33+27-51=9\).', r'Đáp số: 9. \(33+27-51=9\).')),
-  SHORT(11, (r'(Extension) Let \(n(A)=15\), \(n(B)=11\), \(n(C)=9\), \(n(A\cap B)=5\), \(n(A\cap C)=4\), \(n(B\cap C)=3\) and \(n(A\cap B\cap C)=2\). Find \(n(A\cup B\cup C)\).', r'(Mở rộng) Cho \(n(A)=15\), \(n(B)=11\), \(n(C)=9\), \(n(A\cap B)=5\), \(n(A\cap C)=4\), \(n(B\cap C)=3\), \(n(A\cap B\cap C)=2\). Tìm \(n(A\cup B\cup C)\).'), '25', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
-        (r'Answer: 25. \(15+11+9-5-4-3+2=25\).', r'Đáp số: 25. \(15+11+9-5-4-3+2=25\).')),
+  SHORT(11, (r'In a class of 50 students, 33 play badminton and 29 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?', r'Một lớp có 50 học sinh, 33 em chơi cầu lông và 29 em chơi bóng bàn. Em nào cũng chơi ít nhất một trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?'), '38', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
+        (r'Answer: 38. Both: \(33+29-50=12\). Exactly one: \(50-12=38\).', r'Đáp số: 38. Cả hai môn: \(33+29-50=12\) em. Đúng một môn: \(50-12=38\) em.')),
   SHORT(12, (r'In a class of 48 students, 30 like cats and 26 like dogs. Every student likes at least one animal. How many like both?', r'Lớp có 48 học sinh, 30 em thích mèo và 26 em thích chó. Mỗi em thích ít nhất một con vật. Có bao nhiêu em thích cả hai?'), '8', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'),
         (r'Answer: 8. \(48=30+26-n(C\cap D)\), so \(n(C\cap D)=8\).', r'Đáp số: 8. \(48=30+26-n(C\cap D)\) nên \(n(C\cap D)=8\).'))],
  [MCQ(13, (r'“Find the number of students who like cats only” means:', r'“Find the number of students who like cats only” có nghĩa là:'),
       [r'\text{students who like both animals}', r'\text{students who like dogs but not cats}', r'\text{students who like cats but not dogs}', r'\text{students who like neither animal}'], 'c',
       (r'Answer: c. “Only” means the difference: cats but not dogs.', r'Đáp án c. “Only” nghĩa là hiệu: thích mèo nhưng không thích chó.')),
-  MCQ(14, (r'In a Venn diagram, “at least one” is the region:', r'Trong biểu đồ Venn, “at least one” là vùng:'),
+  MCQ(14, (r'In a Venn diagram, “at least one” is the region:', r'Trong biểu đồ Ven, “at least one” là vùng:'),
       [r'\text{outside both circles}', r'\text{inside at least one circle}', r'\text{the overlap only}', r'\text{inside circle B only}'], 'b',
       (r'Answer: b. “At least one” means in \(A\) or in \(B\) or in both: everything inside the two circles.', r'Đáp án b. “At least one” nghĩa là thuộc \(A\), hoặc thuộc \(B\), hoặc thuộc cả hai: toàn bộ phần bên trong hai hình tròn.'))],
  [T(r'In 2–3 simple English sentences, explain why \(n(A\cup B)=n(A)+n(B)\) is correct when \(A\) and \(B\) have no common element.', r'Viết 2–3 câu tiếng Anh đơn giản giải thích vì sao \(n(A\cup B)=n(A)+n(B)\) đúng khi \(A\) và \(B\) không có phần tử chung.') +
@@ -214,18 +201,18 @@ mistakes = [
  (r'<b>Forgetting “neither”.</b> The total group is bigger than \(n(A\cup B)\) when some students are in neither set.', r'<b>Quên nhóm “không thuộc tập nào”.</b> Cả nhóm lớn hơn \(n(A\cup B)\) khi có em không thuộc tập nào.'),
  (r'<b>No final check.</b> Always check that all regions add up to the total.', r'<b>Không kiểm tra lại.</b> Luôn kiểm tra tổng các vùng bằng tổng số.')]
 summary = [
- (r'A Venn diagram with two sets has four regions: \(A\) only, both, \(B\) only, neither.', r'[[Biểu đồ Venn]] hai tập có bốn [[vùng]]: chỉ \(A\), cả hai, chỉ \(B\), không thuộc tập nào.'),
+ (r'A Venn diagram with two sets has four regions: \(A\) only, both, \(B\) only, neither.', r'[[Biểu đồ Ven]] hai tập có bốn [[vùng]]: chỉ \(A\), cả hai, chỉ \(B\), không thuộc tập nào.'),
  (r'\(n(A\cup B)=n(A)+n(B)-n(A\cap B)\); \(n(A\setminus B)=n(A)-n(A\cap B)\).', r'\(n(A\cup B)=n(A)+n(B)-n(A\cap B)\); \(n(A\setminus B)=n(A)-n(A\cap B)\).'),
  (r'“At least one” = union; “both” = intersection; “only” = difference; “neither” = outside.', r'“Ít nhất một” = [[hợp]]; “cả hai” = [[giao]]; “chỉ …” = [[hiệu]]; “không … nào” = ngoài hai vòng.'),
  (r'Fill the middle first, then the “only” regions, then check the total.', r'Điền vùng giữa trước, rồi các vùng “chỉ”, rồi kiểm tra tổng.')]
 checks = [
- (r'I can read a Venn diagram with two sets.', r'Tôi đọc được [[biểu đồ Venn]] của hai tập.'),
+ (r'I can read a Venn diagram with two sets.', r'Tôi đọc được [[biểu đồ Ven]] của hai tập.'),
  (r'I can use \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\).', r'Tôi dùng được công thức \(n(A\cup B)=n(A)+n(B)-n(A\cap B)\).'),
  (r'I can find “only”, “both” and “neither” counts.', r'Tôi tìm được số phần tử “chỉ”, “cả hai” và “không … nào”.'),
- (r'I can solve a word problem with a Venn diagram.', r'Tôi giải được bài toán có lời văn bằng biểu đồ Venn.'),
+ (r'I can solve a word problem with a Venn diagram.', r'Tôi giải được bài toán có lời văn bằng biểu đồ Ven.'),
  STD_SUMMARY_CHECK_EN()]
 
-build('g10-sets-02', 'Counting with Venn Diagrams', 'Đếm bằng biểu đồ Venn', CAT,
+build('g10-sets-02', 'Counting with Venn Diagrams', 'Đếm bằng biểu đồ Ven', CAT,
   {'level': ('Intermediate', 'Trung bình'), 'time': ('about 50 minutes', 'khoảng 50 phút'), 'before': ('sets, union, intersection, difference', 'tập hợp, hợp, giao, hiệu')},
   goals, vocab, phrases, review, theory, ex, pr, mistakes, summary, checks,
   'lessons/grade10/sets-and-intervals/counting-with-venn-diagrams.html',

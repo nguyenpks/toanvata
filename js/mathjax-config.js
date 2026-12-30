@@ -112,7 +112,9 @@
       var s = p.s.replace(/^\s*((\\ |\\quad|\\qquad|\\;|\\,)\s*)*/, '');   // khoảng trắng sau dấu phẩy: thay bằng dấu cách thật giữa hai mảnh
       // Mảnh bắt đầu bằng dấu quan hệ / dấu phép tính: thêm {} để giữ khoảng cách như khi chưa tách.
       // Mảnh sau dấu phẩy là phần tử mới của danh sách: dấu − đứng đầu là dấu âm, không thêm {}.
-      return lead + (k > 0 && p.kind.indexOf('comma') < 0 ? '{}' : '') + s;
+      // Mảnh kết thúc bằng dấu "," hoặc ";" viết liền: thêm khoảng mỏng để {1;2;3} giãn đều như khi chưa tách.
+      var gap = out[k + 1] && out[k + 1].kind === 'comma0' ? '\\,' : '';
+      return lead + (k > 0 && p.kind.indexOf('comma') < 0 ? '{}' : '') + s + gap;
     });
     // khoảng cách giữa hai mảnh: dấu cách thật nếu bản gốc có khoảng trắng sau dấu phẩy, còn lại dấu cách độ rộng 0
     res.seps = out.map(function (p) { return p.kind === 'comma' ? ' ' : '\u200B'; });

@@ -151,19 +151,19 @@
    "section": "D",
    "type": "mcq",
    "form": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs # hours and a table needs # hours. There are at most # hours, and at most # items can be made. Which system describes this?",
-   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 4 hours and a table needs 5 hours. There are at most 60 hours, and at most 10 items can be made. Which system describes this?",
-   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 4 giờ, mỗi bàn cần 5 giờ. Xưởng có nhiều nhất 60 giờ và làm nhiều nhất 10 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
+   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 2 hours and a table needs 1 hours. There are at most 60 hours, and at most 10 items can be made. Which system describes this?",
+   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 2 giờ, mỗi bàn cần 1 giờ. Xưởng có nhiều nhất 60 giờ và làm nhiều nhất 10 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
    "options": [
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\le60\\\\ x+y\\ge10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\ge60\\\\ x+y\\le10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\le60\\\\ x+y\\le10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 5x+4y\\le60\\\\ x+y\\le10\\end{cases}\\)"
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le60\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\ge60\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 1x+2y\\le60\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le60\\\\ x+y\\ge10\\end{cases}\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Time: \\(4x+5y\\le60\\). Items: \\(x+y\\le10\\). Also \\(x,y\\ge0\\).",
-   "explain_vi": "Đáp án c. Thời gian: \\(4x+5y\\le60\\). Số sản phẩm: \\(x+y\\le10\\). Và \\(x,y\\ge0\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. Time: \\(2x+1y\\le60\\). Items: \\(x+y\\le10\\). Also \\(x,y\\ge0\\).",
+   "explain_vi": "Đáp án a. Thời gian: \\(2x+1y\\le60\\). Số sản phẩm: \\(x+y\\le10\\). Và \\(x,y\\ge0\\).",
    "images": [],
-   "id": "5e358ca8b016",
+   "id": "ac8c54b424b3",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -173,20 +173,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ x+#y\\ge#\\).",
-   "en": "Find the smallest value of \\(F=4x+4y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 3x+y\\ge24,\\ x+4y\\ge12\\).",
-   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+4y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 3x+y\\ge24,\\ x+4y\\ge12\\).",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(#\\le x\\le#,\\ #\\le y\\le#,\\ #x+#y\\ge#,\\ #x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=5x+2y\\) on the region \\(0\\le x\\le9,\\ 0\\le y\\le6,\\ 3x+2y\\ge12,\\ 2x+3y\\ge18\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=5x+2y\\) trên miền đa giác \\(0\\le x\\le9,\\ 0\\le y\\le6,\\ 3x+2y\\ge12,\\ 2x+3y\\ge18\\).",
    "options": [
-    "\\(96\\)",
-    "\\(\\dfrac{395}{11}\\)",
-    "\\(48\\)",
-    "\\(\\dfrac{384}{11}\\)"
+    "\\(45\\)",
+    "\\(57\\)",
+    "\\(12\\)",
+    "\\(13\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. The smallest value is at a vertex: \\dfrac{384}{11}.",
-   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: \\dfrac{384}{11}.",
+   "answer": "c",
+   "explain_en": "Answer: c. The smallest value is reached at a vertex: \\(F=12\\).",
+   "explain_vi": "Đáp án c. Tính \\(F\\) tại các đỉnh của miền đa giác; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> là \\(F=12\\).",
    "images": [],
-   "id": "dc4feb16c148",
+   "id": "7381002d2044",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -197,19 +197,42 @@
    "section": "D",
    "type": "mcq",
    "form": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le#\\) and \\(#x+y\\le#\\)?",
-   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le4\\) and \\(3x+y\\le8\\)?",
-   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le4\\) và \\(3x+y\\le8\\)?",
+   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le4\\) and \\(3x+y\\le6\\)?",
+   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le4\\) và \\(3x+y\\le6\\)?",
    "options": [
+    "\\(9\\)",
     "\\(11\\)",
-    "\\(13\\)",
-    "\\(14\\)",
+    "\\(10\\)",
     "\\(12\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. List the pairs for each \\(x\\) and add: 12 pairs.",
-   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 12 cặp.",
+   "answer": "c",
+   "explain_en": "Answer: c. List the pairs for each \\(x\\) and add: 10 pairs.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 10 cặp.",
    "images": [],
-   "id": "c790639c7479",
+   "id": "4352239cb311",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+#y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+y\\)?",
+   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le5\\\\ 3x+2y\\le12\\end{cases}\\), what is the largest value of \\(F=5x+y\\)?",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le5\\\\ 3x+2y\\le12\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=5x+y\\) là bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(5\\)",
+    "\\(13\\)",
+    "\\(20\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compute \\(F\\) at the vertices; the largest value is 20.",
+   "explain_vi": "Đáp án d. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 20.",
+   "images": [],
+   "id": "9a0e9e0d9054",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -233,29 +256,6 @@
    "explain_vi": "Đáp án a. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 35.",
    "images": [],
    "id": "2d1be8a17443",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 1,
-   "section": "D",
-   "type": "mcq",
-   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+#y\\)?",
-   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le12\\end{cases}\\), what is the largest value of \\(F=5x+3y\\)?",
-   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le12\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=5x+3y\\) là bao nhiêu?",
-   "options": [
-    "\\(0\\)",
-    "\\(21\\)",
-    "\\(31\\)",
-    "\\(30\\)"
-   ],
-   "answer": "c",
-   "explain_en": "Answer: c. Compute \\(F\\) at the vertices; the largest value is 31.",
-   "explain_vi": "Đáp án c. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 31.",
-   "images": [],
-   "id": "42abf9ecf59d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -315,16 +315,16 @@
    "en": "Which pair is a solution of the system \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le14\\end{cases}\\)?",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of a system\">nghiệm của hệ</b> \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le14\\end{cases}\\)?",
    "options": [
-    "\\((2;8)\\)",
-    "\\((8;6)\\)",
-    "\\((1;5)\\)",
-    "\\((3;8)\\)"
+    "\\((6;5)\\)",
+    "\\((2;7)\\)",
+    "\\((2;3)\\)",
+    "\\((7;6)\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. Substitute into every inequality; only (1;5) satisfies all of them.",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (1;5) thỏa mãn cả hệ.",
+   "explain_en": "Answer: c. Substitute into every inequality; only (2;3) satisfies all of them.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (2;3) thỏa mãn cả hệ.",
    "images": [],
-   "id": "5ef8f481960d",
+   "id": "0b380e149c5a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -476,19 +476,19 @@
    "section": "D",
    "type": "mcq",
    "form": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs # hours and a table needs # hours. There are at most # hours, and at most # items can be made. Which system describes this?",
-   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 2 hours and a table needs 1 hours. There are at most 80 hours, and at most 10 items can be made. Which system describes this?",
-   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 2 giờ, mỗi bàn cần 1 giờ. Xưởng có nhiều nhất 80 giờ và làm nhiều nhất 10 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
+   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 4 hours and a table needs 2 hours. There are at most 60 hours, and at most 6 items can be made. Which system describes this?",
+   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 4 giờ, mỗi bàn cần 2 giờ. Xưởng có nhiều nhất 60 giờ và làm nhiều nhất 6 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
    "options": [
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le80\\\\ x+y\\le10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\ge80\\\\ x+y\\le10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le80\\\\ x+y\\ge10\\end{cases}\\)",
-    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 1x+2y\\le80\\\\ x+y\\le10\\end{cases}\\)"
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+2y\\le60\\\\ x+y\\le6\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+4y\\le60\\\\ x+y\\le6\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+2y\\le60\\\\ x+y\\ge6\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+2y\\ge60\\\\ x+y\\le6\\end{cases}\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Time: \\(2x+1y\\le80\\). Items: \\(x+y\\le10\\). Also \\(x,y\\ge0\\).",
-   "explain_vi": "Đáp án a. Thời gian: \\(2x+1y\\le80\\). Số sản phẩm: \\(x+y\\le10\\). Và \\(x,y\\ge0\\).",
+   "explain_en": "Answer: a. Time: \\(4x+2y\\le60\\). Items: \\(x+y\\le6\\). Also \\(x,y\\ge0\\).",
+   "explain_vi": "Đáp án a. Thời gian: \\(4x+2y\\le60\\). Số sản phẩm: \\(x+y\\le6\\). Và \\(x,y\\ge0\\).",
    "images": [],
-   "id": "1a58036a011d",
+   "id": "4dfe18062c94",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -498,20 +498,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ #x+#y\\ge#\\).",
-   "en": "Find the smallest value of \\(F=4x+4y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 4x+y\\ge18,\\ 2x+6y\\ge24\\).",
-   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+4y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 4x+y\\ge18,\\ 2x+6y\\ge24\\).",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(#\\le x\\le#,\\ #\\le y\\le#,\\ #x+#y\\ge#,\\ #x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=4x+2y\\) on the region \\(0\\le x\\le9,\\ 0\\le y\\le9,\\ 2x+2y\\ge18,\\ 2x+4y\\ge12\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+2y\\) trên miền đa giác \\(0\\le x\\le9,\\ 0\\le y\\le9,\\ 2x+2y\\ge18,\\ 2x+4y\\ge12\\).",
    "options": [
-    "\\(48\\)",
-    "\\(72\\)",
-    "\\(\\dfrac{288}{11}\\)",
-    "\\(\\dfrac{299}{11}\\)"
+    "\\(18\\)",
+    "\\(54\\)",
+    "\\(19\\)",
+    "\\(36\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. The smallest value is at a vertex: \\dfrac{288}{11}.",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: \\dfrac{288}{11}.",
+   "answer": "a",
+   "explain_en": "Answer: a. The smallest value is reached at a vertex: \\(F=18\\).",
+   "explain_vi": "Đáp án a. Tính \\(F\\) tại các đỉnh của miền đa giác; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> là \\(F=18\\).",
    "images": [],
-   "id": "b988f58fa3ab",
+   "id": "e3e3422578b4",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -522,19 +522,42 @@
    "section": "D",
    "type": "mcq",
    "form": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le#\\) and \\(#x+#y\\le#\\)?",
-   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le8\\) and \\(3x+2y\\le17\\)?",
-   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le8\\) và \\(3x+2y\\le17\\)?",
+   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le8\\) and \\(4x+2y\\le22\\)?",
+   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le8\\) và \\(4x+2y\\le22\\)?",
    "options": [
-    "\\(33\\)",
+    "\\(37\\)",
     "\\(35\\)",
-    "\\(32\\)",
-    "\\(34\\)"
+    "\\(36\\)",
+    "\\(38\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. List the pairs for each \\(x\\) and add: 36 pairs.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 36 cặp.",
+   "images": [],
+   "id": "08d90e20857a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+#y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+#y\\)?",
+   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le18\\end{cases}\\), what is the largest value of \\(F=2x+5y\\)?",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le18\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=2x+5y\\) là bao nhiêu?",
+   "options": [
+    "\\(30\\)",
+    "\\(21\\)",
+    "\\(9\\)",
+    "\\(0\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. List the pairs for each \\(x\\) and add: 33 pairs.",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 33 cặp.",
+   "explain_en": "Answer: a. Compute \\(F\\) at the vertices; the largest value is 30.",
+   "explain_vi": "Đáp án a. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 30.",
    "images": [],
-   "id": "adffda68f1f6",
+   "id": "d1d0e0eb0ae9",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -558,29 +581,6 @@
    "explain_vi": "Đáp án a. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 16.",
    "images": [],
    "id": "0e5a70b529f4",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "D",
-   "type": "mcq",
-   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+#y\\)?",
-   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le4\\\\ 3x+y\\le8\\end{cases}\\), what is the largest value of \\(F=5x+4y\\)?",
-   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le4\\\\ 3x+y\\le8\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=5x+4y\\) là bao nhiêu?",
-   "options": [
-    "\\(0\\)",
-    "\\(18\\)",
-    "\\(16\\)",
-    "\\(\\dfrac{40}{3}\\)"
-   ],
-   "answer": "b",
-   "explain_en": "Answer: b. Compute \\(F\\) at the vertices; the largest value is 18.",
-   "explain_vi": "Đáp án b. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 18.",
-   "images": [],
-   "id": "4b0b7b4e958c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -637,19 +637,19 @@
    "section": "D",
    "type": "mcq",
    "form": "Which pair is a solution of the system \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\)?",
-   "en": "Which pair is a solution of the system \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le9\\end{cases}\\)?",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of a system\">nghiệm của hệ</b> \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le9\\end{cases}\\)?",
+   "en": "Which pair is a solution of the system \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le5\\\\ 3x+y\\le7\\end{cases}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of a system\">nghiệm của hệ</b> \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le5\\\\ 3x+y\\le7\\end{cases}\\)?",
    "options": [
-    "\\((8;6)\\)",
-    "\\((4;4)\\)",
-    "\\((8;3)\\)",
-    "\\((1;6)\\)"
+    "\\((7;3)\\)",
+    "\\((1;2)\\)",
+    "\\((4;3)\\)",
+    "\\((6;6)\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. Substitute into every inequality; only (1;6) satisfies all of them.",
-   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (1;6) thỏa mãn cả hệ.",
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute into every inequality; only (1;2) satisfies all of them.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (1;2) thỏa mãn cả hệ.",
    "images": [],
-   "id": "8dfcc90bb869",
+   "id": "f5730f9ec0c1",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -823,20 +823,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ x+#y\\ge#\\).",
-   "en": "Find the smallest value of \\(F=4x+2y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
-   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+2y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(#\\le x\\le#,\\ #\\le y\\le#,\\ #x+y\\ge#,\\ x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=4x+2y\\) on the region \\(0\\le x\\le12,\\ 0\\le y\\le18,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+2y\\) trên miền đa giác \\(0\\le x\\le12,\\ 0\\le y\\le18,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
    "options": [
     "\\(36\\)",
-    "\\(38\\)",
     "\\(37\\)",
+    "\\(84\\)",
     "\\(48\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. The smallest value is at a vertex: 36.",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: 36.",
+   "explain_en": "Answer: a. The smallest value is reached at a vertex: \\(F=36\\).",
+   "explain_vi": "Đáp án a. Tính \\(F\\) tại các đỉnh của miền đa giác; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> là \\(F=36\\).",
    "images": [],
-   "id": "72a65a058ba4",
+   "id": "049d5553451b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -976,6 +976,259 @@
    "images": [],
    "id": "225195175761",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs # hours and a table needs # hours. There are at most # hours, and at most # items can be made. Which system describes this?",
+   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 4 hours and a table needs 5 hours. There are at most 60 hours, and at most 10 items can be made. Which system describes this?",
+   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 4 giờ, mỗi bàn cần 5 giờ. Xưởng có nhiều nhất 60 giờ và làm nhiều nhất 10 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
+   "options": [
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\le60\\\\ x+y\\ge10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\ge60\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 4x+5y\\le60\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 5x+4y\\le60\\\\ x+y\\le10\\end{cases}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Time: \\(4x+5y\\le60\\). Items: \\(x+y\\le10\\). Also \\(x,y\\ge0\\).",
+   "explain_vi": "Đáp án c. Thời gian: \\(4x+5y\\le60\\). Số sản phẩm: \\(x+y\\le10\\). Và \\(x,y\\ge0\\).",
+   "images": [],
+   "id": "5e358ca8b016",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=4x+4y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 3x+y\\ge24,\\ x+4y\\ge12\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+4y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 3x+y\\ge24,\\ x+4y\\ge12\\).",
+   "options": [
+    "\\(96\\)",
+    "\\(\\dfrac{395}{11}\\)",
+    "\\(48\\)",
+    "\\(\\dfrac{384}{11}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The smallest value is at a vertex: \\dfrac{384}{11}.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: \\dfrac{384}{11}.",
+   "images": [],
+   "id": "dc4feb16c148",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le#\\) and \\(#x+y\\le#\\)?",
+   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le4\\) and \\(3x+y\\le8\\)?",
+   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le4\\) và \\(3x+y\\le8\\)?",
+   "options": [
+    "\\(11\\)",
+    "\\(13\\)",
+    "\\(14\\)",
+    "\\(12\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. List the pairs for each \\(x\\) and add: 12 pairs.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 12 cặp.",
+   "images": [],
+   "id": "c790639c7479",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+#y\\)?",
+   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le12\\end{cases}\\), what is the largest value of \\(F=5x+3y\\)?",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le12\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=5x+3y\\) là bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(21\\)",
+    "\\(31\\)",
+    "\\(30\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compute \\(F\\) at the vertices; the largest value is 31.",
+   "explain_vi": "Đáp án c. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 31.",
+   "images": [],
+   "id": "42abf9ecf59d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which pair is a solution of the system \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+#y\\le#\\end{cases}\\)?",
+   "en": "Which pair is a solution of the system \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le14\\end{cases}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of a system\">nghiệm của hệ</b> \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le6\\\\ 4x+2y\\le14\\end{cases}\\)?",
+   "options": [
+    "\\((2;8)\\)",
+    "\\((8;6)\\)",
+    "\\((1;5)\\)",
+    "\\((3;8)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute into every inequality; only (1;5) satisfies all of them.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (1;5) thỏa mãn cả hệ.",
+   "images": [],
+   "id": "5ef8f481960d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs # hours and a table needs # hours. There are at most # hours, and at most # items can be made. Which system describes this?",
+   "en": "A workshop makes \\(x\\) chairs and \\(y\\) tables. A chair needs 2 hours and a table needs 1 hours. There are at most 80 hours, and at most 10 items can be made. Which system describes this?",
+   "vi": "Một xưởng làm \\(x\\) cái ghế và \\(y\\) cái bàn. Mỗi ghế cần 2 giờ, mỗi bàn cần 1 giờ. Xưởng có nhiều nhất 80 giờ và làm nhiều nhất 10 sản phẩm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"system of inequalities\">Hệ bất phương trình</b> nào mô tả điều đó?",
+   "options": [
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le80\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\ge80\\\\ x+y\\le10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 2x+1y\\le80\\\\ x+y\\ge10\\end{cases}\\)",
+    "\\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ 1x+2y\\le80\\\\ x+y\\le10\\end{cases}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Time: \\(2x+1y\\le80\\). Items: \\(x+y\\le10\\). Also \\(x,y\\ge0\\).",
+   "explain_vi": "Đáp án a. Thời gian: \\(2x+1y\\le80\\). Số sản phẩm: \\(x+y\\le10\\). Và \\(x,y\\ge0\\).",
+   "images": [],
+   "id": "1a58036a011d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ #x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=4x+4y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 4x+y\\ge18,\\ 2x+6y\\ge24\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+4y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 4x+y\\ge18,\\ 2x+6y\\ge24\\).",
+   "options": [
+    "\\(48\\)",
+    "\\(72\\)",
+    "\\(\\dfrac{288}{11}\\)",
+    "\\(\\dfrac{299}{11}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The smallest value is at a vertex: \\dfrac{288}{11}.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: \\dfrac{288}{11}.",
+   "images": [],
+   "id": "b988f58fa3ab",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le#\\) and \\(#x+#y\\le#\\)?",
+   "en": "How many pairs of natural numbers \\((x;y)\\) satisfy \\(x+y\\le8\\) and \\(3x+2y\\le17\\)?",
+   "vi": "Có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> tự nhiên \\((x;y)\\) thỏa \\(x+y\\le8\\) và \\(3x+2y\\le17\\)?",
+   "options": [
+    "\\(33\\)",
+    "\\(35\\)",
+    "\\(32\\)",
+    "\\(34\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. List the pairs for each \\(x\\) and add: 33 pairs.",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"listing method\">Liệt kê</b> theo từng \\(x\\) rồi cộng lại: 33 cặp.",
+   "images": [],
+   "id": "adffda68f1f6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "On the region of \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\), what is the largest value of \\(F=#x+#y\\)?",
+   "en": "On the region of \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le4\\\\ 3x+y\\le8\\end{cases}\\), what is the largest value of \\(F=5x+4y\\)?",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution region\">miền nghiệm</b> của hệ \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le4\\\\ 3x+y\\le8\\end{cases}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> của \\(F=5x+4y\\) là bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(18\\)",
+    "\\(16\\)",
+    "\\(\\dfrac{40}{3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compute \\(F\\) at the vertices; the largest value is 18.",
+   "explain_vi": "Đáp án b. Tính \\(F\\) tại các đỉnh; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"maximum value\">giá trị lớn nhất</b> là 18.",
+   "images": [],
+   "id": "4b0b7b4e958c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Which pair is a solution of the system \\(\\begin{cases}x\\ge#,\\ y\\ge#\\\\ x+y\\le#\\\\ #x+y\\le#\\end{cases}\\)?",
+   "en": "Which pair is a solution of the system \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le9\\end{cases}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"solution of a system\">nghiệm của hệ</b> \\(\\begin{cases}x\\ge0,\\ y\\ge0\\\\ x+y\\le7\\\\ 2x+y\\le9\\end{cases}\\)?",
+   "options": [
+    "\\((8;6)\\)",
+    "\\((4;4)\\)",
+    "\\((8;3)\\)",
+    "\\((1;6)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Substitute into every inequality; only (1;6) satisfies all of them.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"substitute\">Thay vào</b> từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"inequality (with a variable)\">bất phương trình</b>; chỉ (1;6) thỏa mãn cả hệ.",
+   "images": [],
+   "id": "8dfcc90bb869",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "Find the smallest value of \\(F=#x+#y\\) on the region \\(x\\ge#,\\ y\\ge#,\\ #x+y\\ge#,\\ x+#y\\ge#\\).",
+   "en": "Find the smallest value of \\(F=4x+2y\\) on the region \\(x\\ge0,\\ y\\ge0,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">giá trị nhỏ nhất</b> của \\(F=4x+2y\\) trên miền \\(x\\ge0,\\ y\\ge0,\\ 2x+y\\ge18,\\ x+3y\\ge12\\).",
+   "options": [
+    "\\(36\\)",
+    "\\(38\\)",
+    "\\(37\\)",
+    "\\(48\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The smallest value is at a vertex: 36.",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"minimum value\">Giá trị nhỏ nhất</b> đạt tại một đỉnh: 36.",
+   "images": [],
+   "id": "72a65a058ba4",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]

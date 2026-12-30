@@ -14,7 +14,7 @@ ensure_vocab([
  ('v-listing-method', 'listing method', 'liệt kê', S, 'Write the set by the listing method.', ''),
  ('v-set-builder', 'set-builder notation', 'nêu tính chất đặc trưng', S, 'Use set-builder notation to describe the set.', '\\(\\{x\\mid\\dots\\}\\)'),
  ('v-belongs-to', 'belongs to', 'thuộc', S, 'The number 2 belongs to the set A.', '\\(\\in\\)'),
- ('v-venn-diagram', 'Venn diagram', 'biểu đồ Venn', S, 'Draw a Venn diagram of the two sets.', ''),
+ ('v-venn-diagram', 'Venn diagram', 'biểu đồ Ven', S, 'Draw a Venn diagram of the two sets.', ''),
  ('v-number-of-elements', 'number of elements', 'số phần tử', S, 'Find the number of elements of A.', '\\(n(A)\\)'),
  ('v-variable', 'variable', 'biến số', A, 'The letter x is a variable.', ''),
  ('v-constant', 'constant', 'hằng số', A, 'In 2x + 5, the number 5 is a constant.', ''),

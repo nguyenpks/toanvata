@@ -56,7 +56,7 @@ examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Numbers with condition
 assert sum(1 for d in range(1, 361) if 360 % d == 0) == 24
 examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Counting divisors', 'Đếm ước số'), T('How many positive divisors does 360 have?', 'Số 360 có bao nhiêu ước nguyên dương?'),
   T('\\(360=2^3\\cdot3^2\\cdot5\\); a divisor is \\(2^i3^j5^k\\).', '\\(360=2^3\\cdot3^2\\cdot5\\); mỗi ước có dạng \\(2^i3^j5^k\\).'),
-  [T('\\(i\\in\\{0,1,2,3\\}\\) (4 ways), \\(j\\) 3 ways, \\(k\\) 2 ways.', '\\(i\\in\\{0,1,2,3\\}\\) (4 cách), \\(j\\) có 3 cách, \\(k\\) có 2 cách.'), T('\\(4\\cdot3\\cdot2=24\\).', '\\(4\\cdot3\\cdot2=24\\).')], T('24 divisors.', '24 ước.'))
+  [T('\\(i\\in\\{0;1;2;3\\}\\) (4 ways), \\(j\\) 3 ways, \\(k\\) 2 ways.', '\\(i\\in\\{0;1;2;3\\}\\) (4 cách), \\(j\\) có 3 cách, \\(k\\) có 2 cách.'), T('\\(4\\cdot3\\cdot2=24\\).', '\\(4\\cdot3\\cdot2=24\\).')], T('24 divisors.', '24 ước.'))
 assert 36 ** 6 - 26 ** 6 == 1867866560
 examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('A password policy', 'Quy định mật khẩu'), T('A password has 6 characters, each a digit (10) or a lowercase letter (26), and must contain <b>at least one digit</b>. How many passwords are possible?', 'Mật khẩu gồm 6 kí tự, mỗi kí tự là một chữ số (10) hoặc một chữ cái thường (26), và phải có <b>ít nhất một chữ số</b>. Có bao nhiêu mật khẩu?'),
   T('Complement: passwords with no digit.', 'Phần bù: mật khẩu không có chữ số nào.'),

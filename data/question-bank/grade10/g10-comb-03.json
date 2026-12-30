@@ -55,20 +55,20 @@
    "level": 1,
    "section": "A",
    "type": "mcq",
-   "form": "The sum of the coefficients of \\((#x-#)^#\\) is…",
-   "en": "The sum of the coefficients of \\((2x-3)^5\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((2x-3)^5\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((1+\\sqrt{2})^4+(1-\\sqrt{2})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((1+\\sqrt{2})^4+(1-\\sqrt{2})^4\\) bằng…",
    "options": [
-    "\\(-1\\)",
-    "\\(32\\)",
-    "\\(3125\\)",
-    "\\(-211\\)"
+    "\\(34\\)",
+    "\\(17\\)",
+    "\\(10\\)",
+    "\\(26\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Put \\(x=1\\): \\((2-3)^{5}=-1\\).",
-   "explain_vi": "Đáp án a. Thay \\(x=1\\): \\((2-3)^{5}=-1\\).",
+   "explain_en": "Answer: a. Expand both powers; the terms with \\(\\sqrt{2}\\) cancel: \\(2(1+6\\cdot1\\cdot2+4)=34\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{2}\\) triệt tiêu: \\(2(1+6\\cdot1\\cdot2+4)=34\\).",
    "images": [],
-   "id": "ba9936c68bb6",
+   "id": "dd2c70116510",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -101,8 +101,8 @@
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> không chứa \\(x\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\(\\left(x+\\dfrac{3}{x}\\right)^4\\) bằng 54.",
    "options": [],
    "answer": "true",
-   "explain_en": "\\(k=2\\): \\(C_4^2\\cdot 3^2=54\\).",
-   "explain_vi": "\\(k=2\\): \\(C_4^2\\cdot 3^2=54\\).",
+   "explain_en": "The term \\(6a^2b^2\\) gives \\(6\\cdot 3^2=54\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> \\(6a^2b^2\\) cho \\(6\\cdot 3^2=54\\).",
    "images": [],
    "id": "3c638341dcd2",
    "status": "đang dùng",
@@ -150,20 +150,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "In the expansion of \\((#x-#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
-   "en": "In the expansion of \\((3x-1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 4 is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x-1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 4 là…",
+   "form": "In the expansion of \\((#x+#)^#\\) in decreasing powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((3x+3)^5\\) in <b>decreasing</b> powers of \\(x\\), the term number 2 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x+3)^5\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> <b>giảm dần</b> của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 2 là…",
    "options": [
-    "\\(4x\\)",
-    "\\(-12x^3\\)",
-    "\\(-12x\\)",
-    "\\(-108x^3\\)"
+    "\\(5x^4\\)",
+    "\\(1215x^4\\)",
+    "\\(1215x\\)",
+    "\\(2430x^3\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) with \\(k=3\\).",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) với \\(k=3\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Term \\(k+1\\) is \\(C_{5}^{k}(3x)^{5-k}(3)^{k}\\) with \\(k=1\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{5}^{k}(3x)^{5-k}(3)^{k}\\) với \\(k=1\\).",
    "images": [],
-   "id": "25b41bc1fbda",
+   "id": "c824a89b725c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -173,20 +173,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "en": "In the expansion of \\((x+a)^5\\) the coefficient of \\(x^{4}\\) is \\(5\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^5\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{4}\\) bằng \\(5\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(-#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^5\\) the coefficient of \\(x^{4}\\) is \\(-5\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^5\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{4}\\) bằng \\(-5\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
    "options": [
-    "\\(2\\)",
+    "\\(0\\)",
     "\\(-1\\)",
-    "\\(1\\)",
-    "\\(3\\)"
+    "\\(-2\\)",
+    "\\(1\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. The coefficient of \\(x^{4}\\) is \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=5\\), so \\(a=1\\).",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{4}\\) là \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=5\\) nên \\(a=1\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. The coefficient of \\(x^{4}\\) is \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=-5\\), so \\(a=-1\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{4}\\) là \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=-5\\) nên \\(a=-1\\).",
    "images": [],
-   "id": "ed0e4618b414",
+   "id": "906b61fec910",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -252,8 +252,8 @@
     "\\(12\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. General term \\(C_4^kx^{4-k}\\left(\\dfrac{-2}{x}\\right)^k=C_4^k(-2)^kx^{4-2k}\\); it has no \\(x\\) when \\(k=2\\): \\(C_4^2\\cdot(-2)^2=24\\).",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"general term\">Số hạng tổng quát</b> \\(C_4^kx^{4-k}\\left(\\dfrac{-2}{x}\\right)^k=C_4^k(-2)^kx^{4-2k}\\); không chứa \\(x\\) khi \\(k=2\\): \\(C_4^2\\cdot(-2)^2=24\\).",
+   "explain_en": "Answer: a. In the expansion of \\((a+b)^4\\) only the term \\(6a^2b^2\\) has no \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{-2}{x}\\right)^2=6\\cdot(-2)^2=24\\).",
+   "explain_vi": "Đáp án a. Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((a+b)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"index\">chỉ số</b> hạng \\(6a^2b^2\\) không chứa \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{-2}{x}\\right)^2=6\\cdot(-2)^2=24\\).",
    "images": [],
    "id": "d0ffcb8c4955",
    "status": "đang dùng",
@@ -266,19 +266,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The middle term of the expansion of \\((#x+#)^#\\) is…",
-   "en": "The middle term of the expansion of \\((3x+3)^4\\) is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x+3)^4\\) là…",
+   "en": "The middle term of the expansion of \\((2x+3)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((2x+3)^4\\) là…",
    "options": [
-    "\\(486x^3\\)",
-    "\\(486x^2\\)",
-    "\\(6x^2\\)",
-    "\\(324x^3\\)"
+    "\\(216x^3\\)",
+    "\\(96x^3\\)",
+    "\\(216x^2\\)",
+    "\\(6x^2\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(3x)^2(3)^2=486x^2\\).",
-   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(3x)^2(3)^2=486x^2\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. 5 terms; the 3rd term: \\(C_4^2(2x)^2(3)^2=216x^2\\).",
+   "explain_vi": "Đáp án c. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(2x)^2(3)^2=216x^2\\).",
    "images": [],
-   "id": "dbbea96369c2",
+   "id": "e06907c0ceef",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -288,20 +288,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The sum of all coefficients in the expansion of \\((#x-#)^#\\) is…",
-   "en": "The sum of all coefficients in the expansion of \\((3x-1)^4\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-1)^4\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((1+\\sqrt{3})^4+(1-\\sqrt{3})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((1+\\sqrt{3})^4+(1-\\sqrt{3})^4\\) bằng…",
    "options": [
-    "\\(82\\)",
-    "\\(8\\)",
-    "\\(256\\)",
-    "\\(16\\)"
+    "\\(44\\)",
+    "\\(20\\)",
+    "\\(56\\)",
+    "\\(28\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. Put \\(x=1\\): \\((3-1)^4=16\\).",
-   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((3-1)^4=16\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. Expand both powers; the terms with \\(\\sqrt{3}\\) cancel: \\(2(1+6\\cdot1\\cdot3+9)=56\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{3}\\) triệt tiêu: \\(2(1+6\\cdot1\\cdot3+9)=56\\).",
    "images": [],
-   "id": "6440b9770f60",
+   "id": "bcdb364b5985",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -312,19 +312,19 @@
    "section": "D",
    "type": "mcq",
    "form": "Using the first two terms of the binomial expansion, \\((#)^#\\approx\\)…",
-   "en": "Using the first two terms of the binomial expansion, \\((2.03)^4\\approx\\)…",
-   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((2{,}03)^4\\approx\\)…",
+   "en": "Using the first two terms of the binomial expansion, \\((2.99)^5\\approx\\)…",
+   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((2{,}99)^5\\approx\\)…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">\\(17.06\\)</span><span class=\"vi\">\\(17{,}06\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(16.03\\)</span><span class=\"vi\">\\(16{,}03\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(16.12\\)</span><span class=\"vi\">\\(16{,}12\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(16.96\\)</span><span class=\"vi\">\\(16{,}96\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">\\(242.95\\)</span><span class=\"vi\">\\(242{,}95\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(239.05\\)</span><span class=\"vi\">\\(239{,}05\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(238.95\\)</span><span class=\"vi\">\\(238{,}95\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(242.99\\)</span><span class=\"vi\">\\(242{,}99\\)</span></span>"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\((2+\\dfrac{3}{100})^4\\approx2^4+4\\cdot2^{3}\\cdot\\dfrac{3}{100}=16.96\\) (exact value \\(\\approx16.9818\\)).",
-   "explain_vi": "Đáp án d. \\((2+\\dfrac{3}{100})^4\\approx2^4+4\\cdot2^{3}\\cdot(\\dfrac{3}{100})=16{,}96\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx16{,}9818\\)).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\((3-\\dfrac{1}{100})^5\\approx3^5+5\\cdot3^{4}\\cdot-\\dfrac{1}{100}=238.95\\) (exact value \\(\\approx238.9769\\)).",
+   "explain_vi": "Đáp án c. \\((3-\\dfrac{1}{100})^5\\approx3^5+5\\cdot3^{4}\\cdot(-\\dfrac{1}{100})=238{,}95\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx238{,}9769\\)).",
    "images": [],
-   "id": "736dc21d04f9",
+   "id": "288914c719cd",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -380,20 +380,20 @@
    "level": 2,
    "section": "A",
    "type": "mcq",
-   "form": "The sum of the coefficients of \\((#x-#)^#\\) is…",
-   "en": "The sum of the coefficients of \\((3x-2)^4\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-2)^4\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((2+\\sqrt{3})^4+(2-\\sqrt{3})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((2+\\sqrt{3})^4+(2-\\sqrt{3})^4\\) bằng…",
    "options": [
-    "\\(16\\)",
-    "\\(625\\)",
     "\\(97\\)",
-    "\\(1\\)"
+    "\\(194\\)",
+    "\\(50\\)",
+    "\\(146\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. Put \\(x=1\\): \\((3-2)^{4}=1\\).",
-   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((3-2)^{4}=1\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Expand both powers; the terms with \\(\\sqrt{3}\\) cancel: \\(2(16+6\\cdot4\\cdot3+9)=194\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{3}\\) triệt tiêu: \\(2(16+6\\cdot4\\cdot3+9)=194\\).",
    "images": [],
-   "id": "0be45e7d5c4e",
+   "id": "e03d5a86c0e9",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -408,8 +408,8 @@
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> không chứa \\(x\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\(\\left(x-\\dfrac{2}{x}\\right)^4\\) bằng 16.",
    "options": [],
    "answer": "false",
-   "explain_en": "\\(k=2\\): \\(C_4^2\\cdot(-2)^2=24\\).",
-   "explain_vi": "\\(k=2\\): \\(C_4^2\\cdot(-2)^2=24\\).",
+   "explain_en": "The term \\(6a^2b^2\\) gives \\(6\\cdot(-2)^2=24\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> \\(6a^2b^2\\) cho \\(6\\cdot(-2)^2=24\\).",
    "images": [],
    "id": "c3d8df505b64",
    "status": "đang dùng",
@@ -475,20 +475,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "In the expansion of \\((#x+#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
-   "en": "In the expansion of \\((3x+1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 1 is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x+1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 1 là…",
+   "form": "In the expansion of \\((#x-#)^#\\) in decreasing powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((2x-1)^5\\) in <b>decreasing</b> powers of \\(x\\), the term number 4 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((2x-1)^5\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> <b>giảm dần</b> của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 4 là…",
    "options": [
-    "\\(x^4\\)",
-    "\\(81x^4\\)",
-    "\\(1\\)",
-    "\\(81\\)"
+    "\\(80x^3\\)",
+    "\\(-40x^3\\)",
+    "\\(-40x^2\\)",
+    "\\(10x^2\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(1)^{k}\\) with \\(k=0\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(1)^{k}\\) với \\(k=0\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. Term \\(k+1\\) is \\(C_{5}^{k}(2x)^{5-k}(-1)^{k}\\) with \\(k=3\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{5}^{k}(2x)^{5-k}(-1)^{k}\\) với \\(k=3\\).",
    "images": [],
-   "id": "fbf1251e9ba9",
+   "id": "21a087306c50",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -499,19 +499,42 @@
    "section": "D",
    "type": "mcq",
    "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "en": "In the expansion of \\((x+a)^5\\) the coefficient of \\(x^{3}\\) is \\(90\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^5\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{3}\\) bằng \\(90\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^4\\) the coefficient of \\(x^{3}\\) is \\(8\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{3}\\) bằng \\(8\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
    "options": [
-    "\\(-3\\)",
-    "\\(-6\\)",
-    "\\(-1\\)",
+    "\\(3\\)",
+    "\\(2\\)",
+    "\\(4\\)",
     "\\(-2\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. The coefficient of \\(x^{3}\\) is \\(C_{5}^{3}a^{2}=10\\cdot a^{2}=90\\), so \\(a=-3\\) (the exponent is even, so \\(a=3\\) also works but is not among the options).",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) là \\(C_{5}^{3}a^{2}=10\\cdot a^{2}=90\\) nên \\(a=-3\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> chẵn nên \\(a=3\\) cũng thỏa mãn nhưng không có trong các phương án).",
+   "answer": "b",
+   "explain_en": "Answer: b. The coefficient of \\(x^{3}\\) is \\(C_{4}^{3}a^{1}=4\\cdot a^{1}=8\\), so \\(a=2\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) là \\(C_{4}^{3}a^{1}=4\\cdot a^{1}=8\\) nên \\(a=2\\).",
    "images": [],
-   "id": "78972216f238",
+   "id": "97b2db968834",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The coefficient of \\(x^{#}\\) in \\((#x+#)^#\\) is…",
+   "en": "The coefficient of \\(x^{3}\\) in \\((3x+2)^5\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x+2)^5\\) là…",
+   "options": [
+    "\\(1080\\)",
+    "\\(40\\)",
+    "\\(10\\)",
+    "\\(270\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The term containing \\(x^{3}\\): \\(C_{5}^{3}(3x)^{3}(2)^{2}\\); coefficient \\(=1080\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{3}\\): \\(C_{5}^{3}(3x)^{3}(2)^{2}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=1080\\).",
+   "images": [],
+   "id": "d375e77fc05d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -544,29 +567,6 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The coefficient of \\(x^{#}\\) in \\((-x+#)^#\\) is…",
-   "en": "The coefficient of \\(x^{3}\\) in \\((-x+2)^5\\) is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-x+2)^5\\) là…",
-   "options": [
-    "\\(10\\)",
-    "\\(40\\)",
-    "\\(-10\\)",
-    "\\(-40\\)"
-   ],
-   "answer": "d",
-   "explain_en": "Answer: d. The term containing \\(x^{3}\\): \\(C_{5}^{3}(-1x)^{3}(2)^{2}\\); coefficient \\(=-40\\).",
-   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{3}\\): \\(C_{5}^{3}(-1x)^{3}(2)^{2}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=-40\\).",
-   "images": [],
-   "id": "b9d75d28b3c6",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "D",
-   "type": "mcq",
    "form": "The constant term in \\(\\left(x-\\dfrac{#}{x}\\right)^#\\) is…",
    "en": "The constant term in \\(\\left(x-\\dfrac{1}{x}\\right)^4\\) is…",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> không chứa \\(x\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\(\\left(x-\\dfrac{1}{x}\\right)^4\\) là…",
@@ -577,8 +577,8 @@
     "\\(1\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. General term \\(C_4^kx^{4-k}\\left(\\dfrac{-1}{x}\\right)^k=C_4^k(-1)^kx^{4-2k}\\); it has no \\(x\\) when \\(k=2\\): \\(C_4^2\\cdot(-1)^2=6\\).",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"general term\">Số hạng tổng quát</b> \\(C_4^kx^{4-k}\\left(\\dfrac{-1}{x}\\right)^k=C_4^k(-1)^kx^{4-2k}\\); không chứa \\(x\\) khi \\(k=2\\): \\(C_4^2\\cdot(-1)^2=6\\).",
+   "explain_en": "Answer: a. In the expansion of \\((a+b)^4\\) only the term \\(6a^2b^2\\) has no \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{-1}{x}\\right)^2=6\\cdot(-1)^2=6\\).",
+   "explain_vi": "Đáp án a. Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((a+b)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"index\">chỉ số</b> hạng \\(6a^2b^2\\) không chứa \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{-1}{x}\\right)^2=6\\cdot(-1)^2=6\\).",
    "images": [],
    "id": "0e78b0f5aa44",
    "status": "đang dùng",
@@ -590,20 +590,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The middle term of the expansion of \\((x-#)^#\\) is…",
-   "en": "The middle term of the expansion of \\((x-3)^4\\) is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^4\\) là…",
+   "form": "The middle term of the expansion of \\((x+#)^#\\) is…",
+   "en": "The middle term of the expansion of \\((x+2)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+2)^4\\) là…",
    "options": [
-    "\\(54x^3\\)",
-    "\\(54x^2\\)",
-    "\\(-12x^3\\)",
+    "\\(24x^3\\)",
+    "\\(8x^3\\)",
+    "\\(24x^2\\)",
     "\\(6x^2\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
-   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. 5 terms; the 3rd term: \\(C_4^2(1x)^2(2)^2=24x^2\\).",
+   "explain_vi": "Đáp án c. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(1x)^2(2)^2=24x^2\\).",
    "images": [],
-   "id": "aefeddf17868",
+   "id": "102c55b2b16a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -613,20 +613,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The sum of all coefficients in the expansion of \\((-x-#)^#\\) is…",
-   "en": "The sum of all coefficients in the expansion of \\((-x-1)^5\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-x-1)^5\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((3+\\sqrt{5})^4+(3-\\sqrt{5})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((3+\\sqrt{5})^4+(3-\\sqrt{5})^4\\) bằng…",
    "options": [
-    "\\(0\\)",
-    "\\(-32\\)",
-    "\\(32\\)",
-    "\\(-2\\)"
+    "\\(376\\)",
+    "\\(572\\)",
+    "\\(212\\)",
+    "\\(752\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. Put \\(x=1\\): \\((-1-1)^5=-32\\).",
-   "explain_vi": "Đáp án b. Thay \\(x=1\\): \\((-1-1)^5=-32\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. Expand both powers; the terms with \\(\\sqrt{5}\\) cancel: \\(2(81+6\\cdot9\\cdot5+25)=752\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{5}\\) triệt tiêu: \\(2(81+6\\cdot9\\cdot5+25)=752\\).",
    "images": [],
-   "id": "572c60d74440",
+   "id": "422aedbe7ab9",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -637,19 +637,19 @@
    "section": "D",
    "type": "mcq",
    "form": "Using the first two terms of the binomial expansion, \\((#)^#\\approx\\)…",
-   "en": "Using the first two terms of the binomial expansion, \\((1.02)^4\\approx\\)…",
-   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((1{,}02)^4\\approx\\)…",
+   "en": "Using the first two terms of the binomial expansion, \\((3.01)^4\\approx\\)…",
+   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((3{,}01)^4\\approx\\)…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">\\(1.18\\)</span><span class=\"vi\">\\(1{,}18\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(0.92\\)</span><span class=\"vi\">\\(0{,}92\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(1.02\\)</span><span class=\"vi\">\\(1{,}02\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(1.08\\)</span><span class=\"vi\">\\(1{,}08\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">\\(81.04\\)</span><span class=\"vi\">\\(81{,}04\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(82.08\\)</span><span class=\"vi\">\\(82{,}08\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(81.01\\)</span><span class=\"vi\">\\(81{,}01\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(82.18\\)</span><span class=\"vi\">\\(82{,}18\\)</span></span>"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\((1+\\dfrac{1}{50})^4\\approx1^4+4\\cdot1^{3}\\cdot\\dfrac{1}{50}=1.08\\) (exact value \\(\\approx1.0824\\)).",
-   "explain_vi": "Đáp án d. \\((1+\\dfrac{1}{50})^4\\approx1^4+4\\cdot1^{3}\\cdot(\\dfrac{1}{50})=1{,}08\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx1{,}0824\\)).",
+   "answer": "b",
+   "explain_en": "Answer: b. \\((3+\\dfrac{1}{100})^4\\approx3^4+4\\cdot3^{3}\\cdot\\dfrac{1}{100}=82.08\\) (exact value \\(\\approx82.0854\\)).",
+   "explain_vi": "Đáp án b. \\((3+\\dfrac{1}{100})^4\\approx3^4+4\\cdot3^{3}\\cdot(\\dfrac{1}{100})=82{,}08\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx82{,}0854\\)).",
    "images": [],
-   "id": "dcc94a8f2abe",
+   "id": "167aa795452e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -705,20 +705,38 @@
    "level": 3,
    "section": "A",
    "type": "mcq",
-   "form": "The sum of the coefficients of \\((x+#)^#\\) is…",
-   "en": "The sum of the coefficients of \\((x+2)^4\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+2)^4\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((3+\\sqrt{2})^4+(3-\\sqrt{2})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((3+\\sqrt{2})^4+(3-\\sqrt{2})^4\\) bằng…",
    "options": [
-    "\\(81\\)",
-    "\\(16\\)",
-    "\\(82\\)",
-    "\\(17\\)"
+    "\\(193\\)",
+    "\\(386\\)",
+    "\\(170\\)",
+    "\\(314\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. Put \\(x=1\\): \\((1+2)^{4}=81\\).",
-   "explain_vi": "Đáp án a. Thay \\(x=1\\): \\((1+2)^{4}=81\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Expand both powers; the terms with \\(\\sqrt{2}\\) cancel: \\(2(81+6\\cdot9\\cdot2+4)=386\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{2}\\) triệt tiêu: \\(2(81+6\\cdot9\\cdot2+4)=386\\).",
    "images": [],
-   "id": "1a693afce666",
+   "id": "d14540d08e80",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The expansion of \\((#x+#)^#\\) has exactly six terms.",
+   "en": "The expansion of \\((3x+1)^5\\) has exactly six terms.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x+1)^5\\) có đúng sáu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Expand or use \\(C_n^k\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hoặc dùng \\(C_n^k\\) để kiểm tra.",
+   "images": [],
+   "id": "e4b80a5adfa3",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -733,28 +751,10 @@
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> không chứa \\(x\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\(\\left(x+\\dfrac{1}{x}\\right)^4\\) bằng 6.",
    "options": [],
    "answer": "true",
-   "explain_en": "\\(k=2\\): \\(C_4^2\\cdot 1^2=6\\).",
-   "explain_vi": "\\(k=2\\): \\(C_4^2\\cdot 1^2=6\\).",
+   "explain_en": "The term \\(6a^2b^2\\) gives \\(6\\cdot 1^2=6\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> \\(6a^2b^2\\) cho \\(6\\cdot 1^2=6\\).",
    "images": [],
    "id": "9286f303ed5c",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 3,
-   "section": "B",
-   "type": "tf",
-   "form": "\\(C_#^#+C_#^#+C_#^#+C_#^#+C_#^#+C_#^#=#\\).",
-   "en": "\\(C_5^0+C_5^1+C_5^2+C_5^3+C_5^4+C_5^5=32\\).",
-   "vi": "\\(C_5^0+C_5^1+C_5^2+C_5^3+C_5^4+C_5^5=32\\).",
-   "options": [],
-   "answer": "true",
-   "explain_en": "Expand or use \\(C_n^k\\).",
-   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hoặc dùng \\(C_n^k\\) để kiểm tra.",
-   "images": [],
-   "id": "5ab7516e9b8a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -800,9 +800,9 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "In the expansion of \\((#x-#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
-   "en": "In the expansion of \\((3x-1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 3 is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x-1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 3 là…",
+   "form": "In the expansion of \\((#x-#)^#\\) in decreasing powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((3x-1)^4\\) in <b>decreasing</b> powers of \\(x\\), the term number 3 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x-1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> <b>giảm dần</b> của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 3 là…",
    "options": [
     "\\(6x^2\\)",
     "\\(-54x^2\\)",
@@ -813,7 +813,7 @@
    "explain_en": "Answer: d. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) with \\(k=2\\).",
    "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) với \\(k=2\\).",
    "images": [],
-   "id": "e874164dc931",
+   "id": "c732f048090d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -823,20 +823,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "en": "In the expansion of \\((x+a)^4\\) the coefficient of \\(x^{2}\\) is \\(54\\), and \\(a\\) is an integer. Then \\(a=\\)…",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{2}\\) bằng \\(54\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(-#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^4\\) the coefficient of \\(x^{1}\\) is \\(-108\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{1}\\) bằng \\(-108\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
    "options": [
+    "\\(-6\\)",
+    "\\(-3\\)",
     "\\(3\\)",
-    "\\(5\\)",
-    "\\(6\\)",
-    "\\(4\\)"
+    "\\(-2\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. The coefficient of \\(x^{2}\\) is \\(C_{4}^{2}a^{2}=6\\cdot a^{2}=54\\), so \\(a=3\\) (the exponent is even, so \\(a=-3\\) also works but is not among the options).",
-   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{2}\\) là \\(C_{4}^{2}a^{2}=6\\cdot a^{2}=54\\) nên \\(a=3\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> chẵn nên \\(a=-3\\) cũng thỏa mãn nhưng không có trong các phương án).",
+   "answer": "b",
+   "explain_en": "Answer: b. The coefficient of \\(x^{1}\\) is \\(C_{4}^{1}a^{3}=4\\cdot a^{3}=-108\\), so \\(a=-3\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{1}\\) là \\(C_{4}^{1}a^{3}=4\\cdot a^{3}=-108\\) nên \\(a=-3\\).",
    "images": [],
-   "id": "273d158cc02a",
+   "id": "47de7918959b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -870,19 +870,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The coefficient of \\(x^{#}\\) in \\((x-#)^#\\) is…",
-   "en": "The coefficient of \\(x^{3}\\) in \\((x-3)^4\\) is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^4\\) là…",
+   "en": "The coefficient of \\(x^{4}\\) in \\((x-3)^5\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{4}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^5\\) là…",
    "options": [
-    "\\(12\\)",
-    "\\(-12\\)",
-    "\\(-108\\)",
-    "\\(4\\)"
+    "\\(15\\)",
+    "\\(-15\\)",
+    "\\(405\\)",
+    "\\(5\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. The term containing \\(x^{3}\\): \\(C_{4}^{3}(1x)^{3}(-3)^{1}\\); coefficient \\(=-12\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{3}\\): \\(C_{4}^{3}(1x)^{3}(-3)^{1}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=-12\\).",
+   "explain_en": "Answer: b. The term containing \\(x^{4}\\): \\(C_{5}^{4}(1x)^{4}(-3)^{1}\\); coefficient \\(=-15\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{4}\\): \\(C_{5}^{4}(1x)^{4}(-3)^{1}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=-15\\).",
    "images": [],
-   "id": "854f3885dfe5",
+   "id": "16ccf02bc9dd",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -902,8 +902,8 @@
     "\\(16\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. General term \\(C_4^kx^{4-k}\\left(\\dfrac{2}{x}\\right)^k=C_4^k(2)^kx^{4-2k}\\); it has no \\(x\\) when \\(k=2\\): \\(C_4^2\\cdot 2^2=24\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"general term\">Số hạng tổng quát</b> \\(C_4^kx^{4-k}\\left(\\dfrac{2}{x}\\right)^k=C_4^k(2)^kx^{4-2k}\\); không chứa \\(x\\) khi \\(k=2\\): \\(C_4^2\\cdot 2^2=24\\).",
+   "explain_en": "Answer: b. In the expansion of \\((a+b)^4\\) only the term \\(6a^2b^2\\) has no \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{2}{x}\\right)^2=6\\cdot 2^2=24\\).",
+   "explain_vi": "Đáp án b. Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((a+b)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"index\">chỉ số</b> hạng \\(6a^2b^2\\) không chứa \\(x\\): \\(6x^2\\cdot\\left(\\dfrac{2}{x}\\right)^2=6\\cdot 2^2=24\\).",
    "images": [],
    "id": "c49a385909b3",
    "status": "đang dùng",
@@ -915,20 +915,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The middle term of the expansion of \\((#x-#)^#\\) is…",
-   "en": "The middle term of the expansion of \\((3x-2)^4\\) is…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-2)^4\\) là…",
+   "form": "The middle term of the expansion of \\((x-#)^#\\) is…",
+   "en": "The middle term of the expansion of \\((x-3)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^4\\) là…",
    "options": [
-    "\\(6x^2\\)",
-    "\\(216x^2\\)",
-    "\\(-216x^3\\)",
-    "\\(216x^3\\)"
+    "\\(54x^2\\)",
+    "\\(-12x^3\\)",
+    "\\(54x^3\\)",
+    "\\(6x^2\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(3x)^2(-2)^2=216x^2\\).",
-   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(3x)^2(-2)^2=216x^2\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. 5 terms; the 3rd term: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
+   "explain_vi": "Đáp án a. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
    "images": [],
-   "id": "b2e93b074298",
+   "id": "9a1f60eb1d47",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -938,20 +938,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The sum of all coefficients in the expansion of \\((-#x-#)^#\\) is…",
-   "en": "The sum of all coefficients in the expansion of \\((-2x-2)^5\\) is…",
-   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-2x-2)^5\\) là…",
+   "form": "The value of \\((#+\\sqrt{#})^#+(#-\\sqrt{#})^#\\) is…",
+   "en": "The value of \\((2+\\sqrt{5})^4+(2-\\sqrt{5})^4\\) is…",
+   "vi": "Giá trị của biểu thức \\((2+\\sqrt{5})^4+(2-\\sqrt{5})^4\\) bằng…",
    "options": [
-    "\\(32\\)",
-    "\\(1024\\)",
-    "\\(0\\)",
-    "\\(-1024\\)"
+    "\\(161\\)",
+    "\\(242\\)",
+    "\\(82\\)",
+    "\\(322\\)"
    ],
    "answer": "d",
-   "explain_en": "Answer: d. Put \\(x=1\\): \\((-2-2)^5=-1024\\).",
-   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((-2-2)^5=-1024\\).",
+   "explain_en": "Answer: d. Expand both powers; the terms with \\(\\sqrt{5}\\) cancel: \\(2(16+6\\cdot4\\cdot5+25)=322\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> chứa \\(\\sqrt{5}\\) triệt tiêu: \\(2(16+6\\cdot4\\cdot5+25)=322\\).",
    "images": [],
-   "id": "05472c6a7fb4",
+   "id": "aad5209beb4a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -976,6 +976,461 @@
    "images": [],
    "id": "8dd5a2be8e1d",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The sum of the coefficients of \\((#x-#)^#\\) is…",
+   "en": "The sum of the coefficients of \\((2x-3)^5\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((2x-3)^5\\) là…",
+   "options": [
+    "\\(-1\\)",
+    "\\(32\\)",
+    "\\(3125\\)",
+    "\\(-211\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Put \\(x=1\\): \\((2-3)^{5}=-1\\).",
+   "explain_vi": "Đáp án a. Thay \\(x=1\\): \\((2-3)^{5}=-1\\).",
+   "images": [],
+   "id": "ba9936c68bb6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((#x-#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((3x-1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 4 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x-1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 4 là…",
+   "options": [
+    "\\(4x\\)",
+    "\\(-12x^3\\)",
+    "\\(-12x\\)",
+    "\\(-108x^3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) with \\(k=3\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) với \\(k=3\\).",
+   "images": [],
+   "id": "25b41bc1fbda",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^5\\) the coefficient of \\(x^{4}\\) is \\(5\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^5\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{4}\\) bằng \\(5\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "options": [
+    "\\(2\\)",
+    "\\(-1\\)",
+    "\\(1\\)",
+    "\\(3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The coefficient of \\(x^{4}\\) is \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=5\\), so \\(a=1\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{4}\\) là \\(C_{5}^{4}a^{1}=5\\cdot a^{1}=5\\) nên \\(a=1\\).",
+   "images": [],
+   "id": "ed0e4618b414",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The middle term of the expansion of \\((#x+#)^#\\) is…",
+   "en": "The middle term of the expansion of \\((3x+3)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x+3)^4\\) là…",
+   "options": [
+    "\\(486x^3\\)",
+    "\\(486x^2\\)",
+    "\\(6x^2\\)",
+    "\\(324x^3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(3x)^2(3)^2=486x^2\\).",
+   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(3x)^2(3)^2=486x^2\\).",
+   "images": [],
+   "id": "dbbea96369c2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The sum of all coefficients in the expansion of \\((#x-#)^#\\) is…",
+   "en": "The sum of all coefficients in the expansion of \\((3x-1)^4\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-1)^4\\) là…",
+   "options": [
+    "\\(82\\)",
+    "\\(8\\)",
+    "\\(256\\)",
+    "\\(16\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Put \\(x=1\\): \\((3-1)^4=16\\).",
+   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((3-1)^4=16\\).",
+   "images": [],
+   "id": "6440b9770f60",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Using the first two terms of the binomial expansion, \\((#)^#\\approx\\)…",
+   "en": "Using the first two terms of the binomial expansion, \\((2.03)^4\\approx\\)…",
+   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((2{,}03)^4\\approx\\)…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(17.06\\)</span><span class=\"vi\">\\(17{,}06\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(16.03\\)</span><span class=\"vi\">\\(16{,}03\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(16.12\\)</span><span class=\"vi\">\\(16{,}12\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(16.96\\)</span><span class=\"vi\">\\(16{,}96\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\((2+\\dfrac{3}{100})^4\\approx2^4+4\\cdot2^{3}\\cdot\\dfrac{3}{100}=16.96\\) (exact value \\(\\approx16.9818\\)).",
+   "explain_vi": "Đáp án d. \\((2+\\dfrac{3}{100})^4\\approx2^4+4\\cdot2^{3}\\cdot(\\dfrac{3}{100})=16{,}96\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx16{,}9818\\)).",
+   "images": [],
+   "id": "736dc21d04f9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The sum of the coefficients of \\((#x-#)^#\\) is…",
+   "en": "The sum of the coefficients of \\((3x-2)^4\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-2)^4\\) là…",
+   "options": [
+    "\\(16\\)",
+    "\\(625\\)",
+    "\\(97\\)",
+    "\\(1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Put \\(x=1\\): \\((3-2)^{4}=1\\).",
+   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((3-2)^{4}=1\\).",
+   "images": [],
+   "id": "0be45e7d5c4e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((#x+#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((3x+1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 1 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x+1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 1 là…",
+   "options": [
+    "\\(x^4\\)",
+    "\\(81x^4\\)",
+    "\\(1\\)",
+    "\\(81\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(1)^{k}\\) with \\(k=0\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(1)^{k}\\) với \\(k=0\\).",
+   "images": [],
+   "id": "fbf1251e9ba9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^5\\) the coefficient of \\(x^{3}\\) is \\(90\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^5\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{3}\\) bằng \\(90\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "options": [
+    "\\(-3\\)",
+    "\\(-6\\)",
+    "\\(-1\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The coefficient of \\(x^{3}\\) is \\(C_{5}^{3}a^{2}=10\\cdot a^{2}=90\\), so \\(a=-3\\) (the exponent is even, so \\(a=3\\) also works but is not among the options).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) là \\(C_{5}^{3}a^{2}=10\\cdot a^{2}=90\\) nên \\(a=-3\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> chẵn nên \\(a=3\\) cũng thỏa mãn nhưng không có trong các phương án).",
+   "images": [],
+   "id": "78972216f238",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The coefficient of \\(x^{#}\\) in \\((-x+#)^#\\) is…",
+   "en": "The coefficient of \\(x^{3}\\) in \\((-x+2)^5\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-x+2)^5\\) là…",
+   "options": [
+    "\\(10\\)",
+    "\\(40\\)",
+    "\\(-10\\)",
+    "\\(-40\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The term containing \\(x^{3}\\): \\(C_{5}^{3}(-1x)^{3}(2)^{2}\\); coefficient \\(=-40\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{3}\\): \\(C_{5}^{3}(-1x)^{3}(2)^{2}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=-40\\).",
+   "images": [],
+   "id": "b9d75d28b3c6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The middle term of the expansion of \\((x-#)^#\\) is…",
+   "en": "The middle term of the expansion of \\((x-3)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^4\\) là…",
+   "options": [
+    "\\(54x^3\\)",
+    "\\(54x^2\\)",
+    "\\(-12x^3\\)",
+    "\\(6x^2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
+   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(1x)^2(-3)^2=54x^2\\).",
+   "images": [],
+   "id": "aefeddf17868",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The sum of all coefficients in the expansion of \\((-x-#)^#\\) is…",
+   "en": "The sum of all coefficients in the expansion of \\((-x-1)^5\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-x-1)^5\\) là…",
+   "options": [
+    "\\(0\\)",
+    "\\(-32\\)",
+    "\\(32\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Put \\(x=1\\): \\((-1-1)^5=-32\\).",
+   "explain_vi": "Đáp án b. Thay \\(x=1\\): \\((-1-1)^5=-32\\).",
+   "images": [],
+   "id": "572c60d74440",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Using the first two terms of the binomial expansion, \\((#)^#\\approx\\)…",
+   "en": "Using the first two terms of the binomial expansion, \\((1.02)^4\\approx\\)…",
+   "vi": "Dùng hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"first term\">số hạng đầu</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> nhị thức, \\((1{,}02)^4\\approx\\)…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(1.18\\)</span><span class=\"vi\">\\(1{,}18\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.92\\)</span><span class=\"vi\">\\(0{,}92\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(1.02\\)</span><span class=\"vi\">\\(1{,}02\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(1.08\\)</span><span class=\"vi\">\\(1{,}08\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\((1+\\dfrac{1}{50})^4\\approx1^4+4\\cdot1^{3}\\cdot\\dfrac{1}{50}=1.08\\) (exact value \\(\\approx1.0824\\)).",
+   "explain_vi": "Đáp án d. \\((1+\\dfrac{1}{50})^4\\approx1^4+4\\cdot1^{3}\\cdot(\\dfrac{1}{50})=1{,}08\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exact value\">giá trị đúng</b> \\(\\approx1{,}0824\\)).",
+   "images": [],
+   "id": "dcc94a8f2abe",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The sum of the coefficients of \\((x+#)^#\\) is…",
+   "en": "The sum of the coefficients of \\((x+2)^4\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+2)^4\\) là…",
+   "options": [
+    "\\(81\\)",
+    "\\(16\\)",
+    "\\(82\\)",
+    "\\(17\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Put \\(x=1\\): \\((1+2)^{4}=81\\).",
+   "explain_vi": "Đáp án a. Thay \\(x=1\\): \\((1+2)^{4}=81\\).",
+   "images": [],
+   "id": "1a693afce666",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(C_#^#+C_#^#+C_#^#+C_#^#+C_#^#+C_#^#=#\\).",
+   "en": "\\(C_5^0+C_5^1+C_5^2+C_5^3+C_5^4+C_5^5=32\\).",
+   "vi": "\\(C_5^0+C_5^1+C_5^2+C_5^3+C_5^4+C_5^5=32\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Expand or use \\(C_n^k\\).",
+   "explain_vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> hoặc dùng \\(C_n^k\\) để kiểm tra.",
+   "images": [],
+   "id": "5ab7516e9b8a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((#x-#)^#\\) in \\lt b\\gt decreasing\\lt /b\\gt powers of \\(x\\), the term number # is…",
+   "en": "In the expansion of \\((3x-1)^4\\) in \\lt b\\gt decreasing\\lt /b\\gt  powers of \\(x\\), the term number 3 is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">Khai triển</b> \\((3x-1)^4\\) theo <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> \\lt b\\gt giảm dần\\lt /b\\gt  của \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ 3 là…",
+   "options": [
+    "\\(6x^2\\)",
+    "\\(-54x^2\\)",
+    "\\(-12x\\)",
+    "\\(54x^2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Term \\(k+1\\) is \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) with \\(k=2\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> thứ \\(k+1\\) là \\(C_{4}^{k}(3x)^{4-k}(-1)^{k}\\) với \\(k=2\\).",
+   "images": [],
+   "id": "e874164dc931",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "In the expansion of \\((x+a)^#\\) the coefficient of \\(x^{#}\\) is \\(#\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "en": "In the expansion of \\((x+a)^4\\) the coefficient of \\(x^{2}\\) is \\(54\\), and \\(a\\) is an integer. Then \\(a=\\)…",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x+a)^4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> của \\(x^{2}\\) bằng \\(54\\), với \\(a\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b>. Khi đó \\(a=\\)…",
+   "options": [
+    "\\(3\\)",
+    "\\(5\\)",
+    "\\(6\\)",
+    "\\(4\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The coefficient of \\(x^{2}\\) is \\(C_{4}^{2}a^{2}=6\\cdot a^{2}=54\\), so \\(a=3\\) (the exponent is even, so \\(a=-3\\) also works but is not among the options).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{2}\\) là \\(C_{4}^{2}a^{2}=6\\cdot a^{2}=54\\) nên \\(a=3\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> chẵn nên \\(a=-3\\) cũng thỏa mãn nhưng không có trong các phương án).",
+   "images": [],
+   "id": "273d158cc02a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The coefficient of \\(x^{#}\\) in \\((x-#)^#\\) is…",
+   "en": "The coefficient of \\(x^{3}\\) in \\((x-3)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">Hệ số</b> của \\(x^{3}\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((x-3)^4\\) là…",
+   "options": [
+    "\\(12\\)",
+    "\\(-12\\)",
+    "\\(-108\\)",
+    "\\(4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The term containing \\(x^{3}\\): \\(C_{4}^{3}(1x)^{3}(-3)^{1}\\); coefficient \\(=-12\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chứa \\(x^{3}\\): \\(C_{4}^{3}(1x)^{3}(-3)^{1}\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> \\(=-12\\).",
+   "images": [],
+   "id": "854f3885dfe5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The middle term of the expansion of \\((#x-#)^#\\) is…",
+   "en": "The middle term of the expansion of \\((3x-2)^4\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">Số hạng</b> chính giữa của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((3x-2)^4\\) là…",
+   "options": [
+    "\\(6x^2\\)",
+    "\\(216x^2\\)",
+    "\\(-216x^3\\)",
+    "\\(216x^3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 5 terms; the 3rd term: \\(C_4^2(3x)^2(-2)^2=216x^2\\).",
+   "explain_vi": "Đáp án b. Có 5 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b>; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> thứ 3: \\(C_4^2(3x)^2(-2)^2=216x^2\\).",
+   "images": [],
+   "id": "b2e93b074298",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The sum of all coefficients in the expansion of \\((-#x-#)^#\\) is…",
+   "en": "The sum of all coefficients in the expansion of \\((-2x-2)^5\\) is…",
+   "vi": "Tổng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expand\">khai triển</b> \\((-2x-2)^5\\) là…",
+   "options": [
+    "\\(32\\)",
+    "\\(1024\\)",
+    "\\(0\\)",
+    "\\(-1024\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Put \\(x=1\\): \\((-2-2)^5=-1024\\).",
+   "explain_vi": "Đáp án d. Thay \\(x=1\\): \\((-2-2)^5=-1024\\).",
+   "images": [],
+   "id": "05472c6a7fb4",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]

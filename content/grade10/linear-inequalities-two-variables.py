@@ -140,7 +140,7 @@ examples += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('Modelling', 'Bài toá
 assert [x for x in range(0, 10) if 2 * x + 3 * 2 <= 12] == [0, 1, 2, 3]
 examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('Largest value on a region', 'Giá trị lớn nhất trên một miền'),
   T(r'On the region of Example 3, find the largest value of \(F=3x+2y\).', r'Trên miền nghiệm ở Ví dụ 3, tìm giá trị lớn nhất của \(F=3x+2y\).'),
-  ('A linear expression reaches its largest value at a vertex of the region.', 'Biểu thức bậc nhất đạt giá trị lớn nhất tại một đỉnh của miền.'),
+  ('The region is a polygon, so a linear expression reaches its largest value at a vertex.', 'Miền nghiệm là miền đa giác nên biểu thức bậc nhất đạt giá trị lớn nhất tại một đỉnh của miền.'),
   [T(r'\(F(O)=0\); \(F(A)=3\cdot3=9\); \(F(B)=3\cdot2+2\cdot2=10\); \(F(C)=2\cdot4=8\).', r'\(F(O)=0\); \(F(A)=3\cdot3=9\); \(F(B)=3\cdot2+2\cdot2=10\); \(F(C)=2\cdot4=8\).')],
   T(r'The largest value is \(10\), at \(B(2;2)\).', r'Giá trị lớn nhất là \(10\), đạt tại \(B(2;2)\).'))
 

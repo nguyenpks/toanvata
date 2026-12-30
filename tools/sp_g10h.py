@@ -260,12 +260,12 @@ def efrm(a2, b2): return '\\dfrac{x^2}{%d}+\\dfrac{y^2}{%d}=1' % (a2, b2)
 def hfrm(a2, b2): return '\\dfrac{x^2}{%d}-\\dfrac{y^2}{%d}=1' % (a2, b2)
 
 
-def e_axes(r, lv):
-    a, b, c = r.choice(ELL)
-    o = lambda p, q: TT('major axis \\(%d\\), minor axis \\(%d\\)' % (p, q), 'trục lớn \\(%d\\), trục nhỏ \\(%d\\)' % (p, q))
-    return dict(en='The ellipse \\(%s\\) has…' % efrm(a * a, b * b), vi='Elip \\(%s\\) có độ dài…' % efrm(a * a, b * b),
-      opts=pick_opts(r, o(2 * a, 2 * b), [o(a, b), o(2 * b, 2 * a), o(a * a, b * b), o(2 * a, 2 * c)]), ans=0,
-      ee='\\(a=%d\\), \\(b=%d\\); major axis \\(2a=%d\\), minor axis \\(2b=%d\\).' % (a, b, 2 * a, 2 * b), ev='\\(a=%d\\), \\(b=%d\\); trục lớn \\(2a=%d\\), trục nhỏ \\(2b=%d\\).' % (a, b, 2 * a, 2 * b))
+def e_point(r, lv):
+    """Viết phương trình chính tắc của elip đi qua hai điểm trên hai trục (thay câu về độ dài trục – thuộc chuyên đề 10.3)."""
+    a, b, c = r.choice(ELL); n = r.choice([b, -b])
+    return dict(en='An ellipse in standard form passes through \\(A(%d;0)\\) and \\(B(0;%d)\\). Its equation is…' % (a, n), vi='Elip (dạng chính tắc) đi qua hai điểm \\(A(%d;0)\\) và \\(B(0;%d)\\). Phương trình của elip là…' % (a, n),
+      opts=pick_opts(r, efrm(a * a, b * b), [efrm(b * b, a * a), hfrm(a * a, b * b), efrm(a, b), efrm(a * a, c * c)]), ans=0,
+      ee='Substitute the points: \\(\\dfrac{%d}{a^2}=1\\Rightarrow a^2=%d\\); \\(\\dfrac{%d}{b^2}=1\\Rightarrow b^2=%d\\).' % (a * a, a * a, b * b, b * b), ev='Thay tọa độ hai điểm: \\(\\dfrac{%d}{a^2}=1\\Rightarrow a^2=%d\\); \\(\\dfrac{%d}{b^2}=1\\Rightarrow b^2=%d\\).' % (a * a, a * a, b * b, b * b))
 
 
 def e_foci(r, lv):
@@ -277,7 +277,7 @@ def e_foci(r, lv):
 
 def e_write(r, lv):
     a, b, c = r.choice(ELL)
-    return dict(en='An ellipse (standard form) has major axis \\(%d\\) and focal distance \\(F_1F_2=%d\\). Its equation is…' % (2 * a, 2 * c), vi='Elip (dạng chính tắc) có độ dài trục lớn \\(%d\\) và tiêu cự \\(%d\\). Phương trình của elip là…' % (2 * a, 2 * c),
+    return dict(en='Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_1+MF_2=%d\\), and the focal distance is \\(F_1F_2=%d\\). Its equation is…' % (2 * a, 2 * c), vi='Elip (dạng chính tắc) gồm các điểm \\(M\\) thỏa mãn \\(MF_1+MF_2=%d\\), có tiêu cự \\(F_1F_2=%d\\). Phương trình của elip là…' % (2 * a, 2 * c),
       opts=pick_opts(r, efrm(a * a, b * b), [efrm(a * a, c * c), efrm(4 * a * a, 4 * b * b), hfrm(a * a, b * b), efrm(a * a, a * a + c * c)]), ans=0,
       ee='\\(a=%d\\), \\(c=%d\\), \\(b^2=a^2-c^2=%d\\).' % (a, c, b * b), ev='\\(a=%d\\), \\(c=%d\\), \\(b^2=a^2-c^2=%d\\).' % (a, c, b * b))
 
@@ -295,11 +295,12 @@ def h_foci(r, lv):
       ee='For a hyperbola \\(c^2=a^2+b^2=%d\\Rightarrow c=%d\\).' % (c * c, c), ev='Với hypebol: \\(c^2=a^2+b^2=%d\\Rightarrow c=%d\\).' % (c * c, c))
 
 
-def h_asym(r, lv):
-    a, b, c = r.choice(HYP); k = F(b, a)
-    return dict(en='The asymptotes of the hyperbola \\(%s\\) are…' % hfrm(a * a, b * b), vi='Hai đường tiệm cận của hypebol \\(%s\\) là…' % hfrm(a * a, b * b),
-      opts=pick_opts(r, 'y=\\pm%sx' % fr(k), ['y=\\pm%sx' % fr(1 / k), 'y=\\pm%sx' % fr(F(b * b, a * a)), 'y=\\pm%sx' % fr(F(c, a)), 'y=\\pm%sx' % fr(F(b, c))]), ans=0,
-      ee='Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm%sx\\).' % fr(k), ev='Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm%sx\\).' % fr(k))
+def h_focal(r, lv):
+    """Tiêu cự của hypebol (thay câu về tiệm cận – thuộc chuyên đề 10.3)."""
+    a, b, c = r.choice(HYP)
+    return dict(en='The focal distance \\(F_1F_2\\) of the hyperbola \\(%s\\) is…' % hfrm(a * a, b * b), vi='Tiêu cự \\(F_1F_2\\) của hypebol \\(%s\\) là…' % hfrm(a * a, b * b),
+      opts=pick_opts(r, str(2 * c), [str(c), str(2 * a), str(2 * b), str(a + b)]), ans=0,
+      ee='\\(c^2=a^2+b^2=%d\\Rightarrow c=%d\\); \\(F_1F_2=2c=%d\\).' % (c * c, c, 2 * c), ev='\\(c^2=a^2+b^2=%d\\Rightarrow c=%d\\); tiêu cự \\(F_1F_2=2c=%d\\).' % (c * c, c, 2 * c))
 
 
 def h_diff(r, lv):
@@ -310,7 +311,7 @@ def h_diff(r, lv):
 
 def p_focus(r, lv):
     p = r.choice([1, 2, 3, 4, 6, 8, F(1, 2), F(3, 2), 5]); q = 2 * p
-    return dict(en='The focus and directrix of the parabola \\(y^2=%sx\\) are…' % fr(q), vi='Tiêu điểm và đường chuẩn của parabol \\(y^2=%sx\\) là…' % fr(q),
+    return dict(en='The focus and directrix of the parabola \\(y^2=%sx\\) are…' % ('' if q == 1 else fr(q)), vi='Tiêu điểm và đường chuẩn của parabol \\(y^2=%sx\\) là…' % ('' if q == 1 else fr(q)),
       opts=pick_opts(r, 'F(%s;0),\\ \\Delta: x=-%s' % (fr(p / 2), fr(p / 2)), ['F(%s;0),\\ \\Delta: x=-%s' % (fr(p), fr(p)), 'F(%s;0),\\ \\Delta: x=-%s' % (fr(q), fr(q)), 'F(-%s;0),\\ \\Delta: x=%s' % (fr(p / 2), fr(p / 2)), 'F(0;%s),\\ \\Delta: y=-%s' % (fr(p / 2), fr(p / 2))]), ans=0,
       ee='\\(y^2=2px\\) with \\(p=%s\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).' % fr(p), ev='\\(y^2=2px\\) với \\(p=%s\\): tiêu điểm \\(F\\left(\\tfrac p2;0\\right)\\), đường chuẩn \\(x=-\\tfrac p2\\).' % fr(p))
 
@@ -319,7 +320,7 @@ def p_dist(r, lv):
     p = r.choice([2, 4, 6, 8, 1, 3]); x0 = r.choice([1, 2, 3, 4, 5, 8]); y2 = 2 * p * x0
     return dict(en='\\(M\\) on the parabola \\(y^2=%dx\\) has \\(x_M=%d\\). Its distance to the focus is…' % (2 * p, x0), vi='Điểm \\(M\\) thuộc parabol \\(y^2=%dx\\) có hoành độ \\(%d\\). Khoảng cách từ \\(M\\) đến tiêu điểm là…' % (2 * p, x0),
       opts=pick_opts(r, fr(x0 + F(p, 2)), [fr(x0 + p), fr(x0 - F(p, 2)) if x0 * 2 != p else fr(x0 + 2 * p), fr(F(p, 2)), rt(y2)]), ans=0,
-      ee='\\(MF=d(M,\\Delta)=x_M+\\dfrac p2=%d+%s\\).' % (x0, fr(F(p, 2))), ev='\\(MF=d(M,\\Delta)=x_M+\\dfrac p2=%d+%s\\).' % (x0, fr(F(p, 2))))
+      ee='Directrix \\(\\Delta: x=-%s\\). By definition \\(MF=d(M,\\Delta)=%d+%s=%s\\).' % (fr(F(p, 2)), x0, fr(F(p, 2)), fr(x0 + F(p, 2))), ev='Đường chuẩn \\(\\Delta: x=-%s\\). Theo định nghĩa parabol: \\(MF=d(M,\\Delta)=%d+%s=%s\\).' % (fr(F(p, 2)), x0, fr(F(p, 2)), fr(x0 + F(p, 2))))
 
 
 def k_type(r, lv):
@@ -339,4 +340,4 @@ def p_dish(r, lv):
       ee='\\(y^2=2px\\) passes through \\((%d;%d)\\), so \\(2p=\\dfrac{%d}{%d}=%s\\); the focus is \\(\\dfrac p2=%s\\) cm from the vertex.' % (h, D // 2, (D // 2) ** 2, h, fr(p2), fr(f)), ev='\\(y^2=2px\\) đi qua \\((%d;%d)\\) nên \\(2p=\\dfrac{%d}{%d}=%s\\); tiêu điểm cách đỉnh \\(\\dfrac p2=%s\\) cm.' % (h, D // 2, (D // 2) ** 2, h, fr(p2), fr(f)))
 
 
-M22S10 = [e_axes, e_foci, e_write, e_sum, h_foci, h_asym, h_diff, p_focus, p_dist, k_type, p_dish]
+M22S10 = [e_point, e_foci, e_write, e_sum, h_foci, h_focal, h_diff, p_focus, p_dist, k_type, p_dish]

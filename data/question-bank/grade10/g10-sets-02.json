@@ -178,24 +178,6 @@
    "level": 1,
    "section": "C",
    "type": "short",
-   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "en": "(Extension) Let \\(n(A)=10\\), \\(n(B)=8\\), \\(n(C)=6\\), \\(n(A\\cap B)=3\\), \\(n(A\\cap C)=2\\), \\(n(B\\cap C)=1\\) and \\(n(A\\cap B\\cap C)=1\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "vi": "(Mở rộng) Cho \\(n(A)=10\\), \\(n(B)=8\\), \\(n(C)=6\\), \\(n(A\\cap B)=3\\), \\(n(A\\cap C)=2\\), \\(n(B\\cap C)=1\\), \\(n(A\\cap B\\cap C)=1\\). Tìm \\(n(A\\cup B\\cup C)\\).",
-   "options": [],
-   "answer": "19",
-   "explain_en": "Answer: 19. \\(10+8+6-3-2-1+1=19\\).",
-   "explain_vi": "Đáp số: 19. \\(10+8+6-3-2-1+1=19\\).",
-   "images": [],
-   "id": "2dea25050f99",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 1,
-   "section": "C",
-   "type": "short",
    "form": "If \\(n(A)=#\\), \\(n(B)=#\\) and \\(n(A\\cup B)=#\\), find \\(n(A\\cap B)\\).",
    "en": "If \\(n(A)=25\\), \\(n(B)=19\\) and \\(n(A\\cup B)=38\\), find \\(n(A\\cap B)\\).",
    "vi": "Nếu \\(n(A)=25\\), \\(n(B)=19\\), \\(n(A\\cup B)=38\\), tìm \\(n(A\\cap B)\\).",
@@ -232,6 +214,24 @@
    "level": 1,
    "section": "C",
    "type": "short",
+   "form": "In a class of # students, # play badminton and # play table tennis. Everyone plays at least one of the two sports. How many students play exactly one sport?",
+   "en": "In a class of 40 students, 26 play badminton and 21 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?",
+   "vi": "Một lớp có 40 học sinh, 26 em chơi cầu lông và 21 em chơi bóng bàn. Em nào cũng chơi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?",
+   "options": [],
+   "answer": "33",
+   "explain_en": "Answer: 33. Both: \\(26+21-40=7\\). Exactly one: \\(40-7=33\\).",
+   "explain_vi": "Đáp số: 33. Cả hai môn: \\(26+21-40=7\\) em. Đúng một môn: \\(40-7=33\\) em.",
+   "images": [],
+   "id": "0c5d3f401443",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
    "form": "In a group of # students, # study French, # study German and # study both. How many study neither language?",
    "en": "In a group of 60 students, 35 study French, 28 study German and 10 study both. How many study neither language?",
    "vi": "Trong nhóm 60 học sinh, 35 em học tiếng Pháp, 28 em học tiếng Đức và 10 em học cả hai. Có bao nhiêu em không học thứ tiếng nào?",
@@ -252,7 +252,7 @@
    "type": "mcq",
    "form": "In a Venn diagram, “neither” is the region:",
    "en": "In a Venn diagram, “neither” is the region:",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Venn</b>, nhóm “không thuộc tập nào” là vùng:",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Ven</b>, nhóm “không thuộc tập nào” là vùng:",
    "options": [
     "chỉ nằm trong hình A",
     "nằm trong cả hai hình",
@@ -465,24 +465,6 @@
    "level": 2,
    "section": "C",
    "type": "short",
-   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "en": "(Extension) Let \\(n(A)=12\\), \\(n(B)=9\\), \\(n(C)=7\\), \\(n(A\\cap B)=4\\), \\(n(A\\cap C)=3\\), \\(n(B\\cap C)=2\\) and \\(n(A\\cap B\\cap C)=1\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "vi": "(Mở rộng) Cho \\(n(A)=12\\), \\(n(B)=9\\), \\(n(C)=7\\), \\(n(A\\cap B)=4\\), \\(n(A\\cap C)=3\\), \\(n(B\\cap C)=2\\), \\(n(A\\cap B\\cap C)=1\\). Tìm \\(n(A\\cup B\\cup C)\\).",
-   "options": [],
-   "answer": "20",
-   "explain_en": "Answer: 20. \\(12+9+7-4-3-2+1=20\\).",
-   "explain_vi": "Đáp số: 20. \\(12+9+7-4-3-2+1=20\\).",
-   "images": [],
-   "id": "50688ffb3fc5",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "C",
-   "type": "short",
    "form": "If \\(n(A)=#\\), \\(n(B)=#\\) and \\(n(A\\cup B)=#\\), find \\(n(A\\cap B)\\).",
    "en": "If \\(n(A)=30\\), \\(n(B)=22\\) and \\(n(A\\cup B)=44\\), find \\(n(A\\cap B)\\).",
    "vi": "Nếu \\(n(A)=30\\), \\(n(B)=22\\), \\(n(A\\cup B)=44\\), tìm \\(n(A\\cap B)\\).",
@@ -519,6 +501,24 @@
    "level": 2,
    "section": "C",
    "type": "short",
+   "form": "In a class of # students, # play badminton and # play table tennis. Everyone plays at least one of the two sports. How many students play exactly one sport?",
+   "en": "In a class of 45 students, 30 play badminton and 24 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?",
+   "vi": "Một lớp có 45 học sinh, 30 em chơi cầu lông và 24 em chơi bóng bàn. Em nào cũng chơi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?",
+   "options": [],
+   "answer": "36",
+   "explain_en": "Answer: 36. Both: \\(30+24-45=9\\). Exactly one: \\(45-9=36\\).",
+   "explain_vi": "Đáp số: 36. Cả hai môn: \\(30+24-45=9\\) em. Đúng một môn: \\(45-9=36\\) em.",
+   "images": [],
+   "id": "920dc8bb30af",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
    "form": "In a group of # students, # study Japanese, # study Korean and # study both. How many study neither language?",
    "en": "In a group of 50 students, 30 study Japanese, 24 study Korean and 9 study both. How many study neither language?",
    "vi": "Trong nhóm 50 học sinh, 30 em học tiếng Nhật, 24 em học tiếng Hàn và 9 em học cả hai. Có bao nhiêu em không học thứ tiếng nào?",
@@ -539,7 +539,7 @@
    "type": "mcq",
    "form": "In a Venn diagram, “both” is the region:",
    "en": "In a Venn diagram, “both” is the region:",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Venn</b>, “both” là vùng:",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Ven</b>, “both” là vùng:",
    "options": [
     "\\(\\text{outside both circles}\\)",
     "\\(\\text{inside circle A only}\\)",
@@ -721,8 +721,8 @@
    "vi": "Đúng hay sai: \\(n(A\\cup B)\\) có thể bằng \\(n(A)\\).",
    "options": [],
    "answer": "true",
-   "explain_en": "True. This happens when \\(B\\subset A\\). Example: \\(A=\\{1,2,3\\}\\), \\(B=\\{2\\}\\), so \\(A\\cup B=A\\).",
-   "explain_vi": "Đúng. Điều này xảy ra khi \\(B\\subset A\\). Ví dụ \\(A=\\{1,2,3\\}\\), \\(B=\\{2\\}\\) thì \\(A\\cup B=A\\).",
+   "explain_en": "True. This happens when \\(B\\subset A\\). Example: \\(A=\\{1;2;3\\}\\), \\(B=\\{2\\}\\), so \\(A\\cup B=A\\).",
+   "explain_vi": "Đúng. Điều này xảy ra khi \\(B\\subset A\\). Ví dụ \\(A=\\{1;2;3\\}\\), \\(B=\\{2\\}\\) thì \\(A\\cup B=A\\).",
    "images": [],
    "id": "862a76ebe1f4",
    "status": "đang dùng",
@@ -739,28 +739,10 @@
    "vi": "Đúng hay sai: nếu \\(n(A)=n(B)\\) thì \\(A=B\\).",
    "options": [],
    "answer": "false",
-   "explain_en": "False. Two sets can have the same number of elements but different elements: \\(\\{1,2\\}\\) and \\(\\{3,4\\}\\).",
-   "explain_vi": "Sai. Hai tập có thể có cùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number of elements (cardinality)\">số phần tử</b> nhưng khác <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b>: \\(\\{1,2\\}\\) và \\(\\{3,4\\}\\).",
+   "explain_en": "False. Two sets can have the same number of elements but different elements: \\(\\{1;2\\}\\) and \\(\\{3;4\\}\\).",
+   "explain_vi": "Sai. Hai tập có thể có cùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number of elements (cardinality)\">số phần tử</b> nhưng khác <b class=\"mbl-term\" tabindex=\"0\" data-en=\"element\">phần tử</b>: \\(\\{1;2\\}\\) và \\(\\{3;4\\}\\).",
    "images": [],
    "id": "0e38b58c350c",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 3,
-   "section": "C",
-   "type": "short",
-   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "en": "(Extension) Let \\(n(A)=15\\), \\(n(B)=11\\), \\(n(C)=9\\), \\(n(A\\cap B)=5\\), \\(n(A\\cap C)=4\\), \\(n(B\\cap C)=3\\) and \\(n(A\\cap B\\cap C)=2\\). Find \\(n(A\\cup B\\cup C)\\).",
-   "vi": "(Mở rộng) Cho \\(n(A)=15\\), \\(n(B)=11\\), \\(n(C)=9\\), \\(n(A\\cap B)=5\\), \\(n(A\\cap C)=4\\), \\(n(B\\cap C)=3\\), \\(n(A\\cap B\\cap C)=2\\). Tìm \\(n(A\\cup B\\cup C)\\).",
-   "options": [],
-   "answer": "25",
-   "explain_en": "Answer: 25. \\(15+11+9-5-4-3+2=25\\).",
-   "explain_vi": "Đáp số: 25. \\(15+11+9-5-4-3+2=25\\).",
-   "images": [],
-   "id": "82f1e78dc2a8",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -806,6 +788,24 @@
    "level": 3,
    "section": "C",
    "type": "short",
+   "form": "In a class of # students, # play badminton and # play table tennis. Everyone plays at least one of the two sports. How many students play exactly one sport?",
+   "en": "In a class of 50 students, 33 play badminton and 29 play table tennis. Everyone plays at least one of the two sports. How many students play <b>exactly one</b> sport?",
+   "vi": "Một lớp có 50 học sinh, 33 em chơi cầu lông và 29 em chơi bóng bàn. Em nào cũng chơi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at least one\">ít nhất một</b> trong hai môn. Có bao nhiêu em chơi <b>đúng một</b> môn?",
+   "options": [],
+   "answer": "38",
+   "explain_en": "Answer: 38. Both: \\(33+29-50=12\\). Exactly one: \\(50-12=38\\).",
+   "explain_vi": "Đáp số: 38. Cả hai môn: \\(33+29-50=12\\) em. Đúng một môn: \\(50-12=38\\) em.",
+   "images": [],
+   "id": "27001b562bae",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
    "form": "In a group of # students, # study English, # study Chinese and # study both. How many study neither language?",
    "en": "In a group of 70 students, 40 study English, 32 study Chinese and 12 study both. How many study neither language?",
    "vi": "Trong nhóm 70 học sinh, 40 em học tiếng Anh, 32 em học tiếng Trung và 12 em học cả hai. Có bao nhiêu em không học thứ tiếng nào?",
@@ -826,7 +826,7 @@
    "type": "mcq",
    "form": "In a Venn diagram, “at least one” is the region:",
    "en": "In a Venn diagram, “at least one” is the region:",
-   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Venn</b>, “at least one” là vùng:",
+   "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"Venn diagram\">biểu đồ Ven</b>, “at least one” là vùng:",
    "options": [
     "\\(\\text{outside both circles}\\)",
     "\\(\\text{inside at least one circle}\\)",
@@ -862,6 +862,24 @@
    "images": [],
    "id": "464b42d5540a",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "en": "(Extension) Let \\(n(A)=10\\), \\(n(B)=8\\), \\(n(C)=6\\), \\(n(A\\cap B)=3\\), \\(n(A\\cap C)=2\\), \\(n(B\\cap C)=1\\) and \\(n(A\\cap B\\cap C)=1\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "vi": "(Mở rộng) Cho \\(n(A)=10\\), \\(n(B)=8\\), \\(n(C)=6\\), \\(n(A\\cap B)=3\\), \\(n(A\\cap C)=2\\), \\(n(B\\cap C)=1\\), \\(n(A\\cap B\\cap C)=1\\). Tìm \\(n(A\\cup B\\cup C)\\).",
+   "options": [],
+   "answer": "19",
+   "explain_en": "Answer: 19. \\(10+8+6-3-2-1+1=19\\).",
+   "explain_vi": "Đáp số: 19. \\(10+8+6-3-2-1+1=19\\).",
+   "images": [],
+   "id": "2dea25050f99",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]
@@ -907,6 +925,42 @@
    "explain_vi": "Đáp án a. “Only” nghĩa là hiệu: thích trà nhưng không thích cà phê.",
    "images": [],
    "id": "df7513f8b052",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "en": "(Extension) Let \\(n(A)=12\\), \\(n(B)=9\\), \\(n(C)=7\\), \\(n(A\\cap B)=4\\), \\(n(A\\cap C)=3\\), \\(n(B\\cap C)=2\\) and \\(n(A\\cap B\\cap C)=1\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "vi": "(Mở rộng) Cho \\(n(A)=12\\), \\(n(B)=9\\), \\(n(C)=7\\), \\(n(A\\cap B)=4\\), \\(n(A\\cap C)=3\\), \\(n(B\\cap C)=2\\), \\(n(A\\cap B\\cap C)=1\\). Tìm \\(n(A\\cup B\\cup C)\\).",
+   "options": [],
+   "answer": "20",
+   "explain_en": "Answer: 20. \\(12+9+7-4-3-2+1=20\\).",
+   "explain_vi": "Đáp số: 20. \\(12+9+7-4-3-2+1=20\\).",
+   "images": [],
+   "id": "50688ffb3fc5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "(Extension) Let \\(n(A)=#\\), \\(n(B)=#\\), \\(n(C)=#\\), \\(n(A\\cap B)=#\\), \\(n(A\\cap C)=#\\), \\(n(B\\cap C)=#\\) and \\(n(A\\cap B\\cap C)=#\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "en": "(Extension) Let \\(n(A)=15\\), \\(n(B)=11\\), \\(n(C)=9\\), \\(n(A\\cap B)=5\\), \\(n(A\\cap C)=4\\), \\(n(B\\cap C)=3\\) and \\(n(A\\cap B\\cap C)=2\\). Find \\(n(A\\cup B\\cup C)\\).",
+   "vi": "(Mở rộng) Cho \\(n(A)=15\\), \\(n(B)=11\\), \\(n(C)=9\\), \\(n(A\\cap B)=5\\), \\(n(A\\cap C)=4\\), \\(n(B\\cap C)=3\\), \\(n(A\\cap B\\cap C)=2\\). Tìm \\(n(A\\cup B\\cup C)\\).",
+   "options": [],
+   "answer": "25",
+   "explain_en": "Answer: 25. \\(15+11+9-5-4-3+2=25\\).",
+   "explain_vi": "Đáp số: 25. \\(15+11+9-5-4-3+2=25\\).",
+   "images": [],
+   "id": "82f1e78dc2a8",
    "status": "đã thay ra",
    "sources": [
     "hiện tại"

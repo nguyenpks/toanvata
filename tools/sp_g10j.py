@@ -16,7 +16,7 @@ def b_dice_sum(r, lv):
     s = r.randint(3, 11); k = sum(1 for a, b in D2 if a + b == s)
     return dict(en='Two fair dice are rolled. The probability that the sum is %d is…' % s, vi='Gieo hai con xúc xắc cân đối. Xác suất để tổng số chấm bằng %d là…' % s,
       opts=pick_opts(r, fr(P(k, 36)), frs([F(k, 6) if k < 6 else F(1, 2), F(k + 1, 36), F(1, 11), F(k, 12), F(s, 36)])), ans=0,
-      ee='\\(n(\\Omega)=36\\); favorable outcomes: %s – %d outcomes, so \\(P=%s\\).' % (', '.join('(%d,%d)' % (a, b) for a, b in D2 if a + b == s), k, fr(F(k, 36))), ev='\\(n(\\Omega)=36\\); các kết quả thuận lợi: %s – có %d kết quả, nên \\(P=%s\\).' % (', '.join('(%d,%d)' % (a, b) for a, b in D2 if a + b == s), k, fr(F(k, 36))))
+      ee='\\(n(\\Omega)=36\\); favorable outcomes: %s – %d outcomes, so \\(P=%s\\).' % (', '.join('(%d; %d)' % (a, b) for a, b in D2 if a + b == s), k, fr(F(k, 36))), ev='\\(n(\\Omega)=36\\); các kết quả thuận lợi: %s – có %d kết quả, nên \\(P=%s\\).' % (', '.join('(%d; %d)' % (a, b) for a, b in D2 if a + b == s), k, fr(F(k, 36))))
 
 
 def b_coins(r, lv):
@@ -123,10 +123,11 @@ def t_card(r, lv):
 
 
 def t_sim(r, lv):
-    N = r.choice([50, 100, 200]); p = r.choice([F(1, 6), F(1, 4), F(1, 2), F(1, 3)])
-    return dict(en='A die is rolled %d times by simulation. Theoretically, about how many times do we expect the event of probability %s to occur?' % (N, fr(p)), vi='Mô phỏng gieo xúc xắc %d lần. Về lí thuyết, biến cố có xác suất %s xảy ra khoảng bao nhiêu lần?' % (N, fr(p)),
-      opts=pick_opts(r, fr(N * p) if (N * p).denominator == 1 else '%.1f' % float(N * p), [str(N // 2) if N * p != N // 2 else str(N // 3), str(N // 10), str(N), fr(F(N, 6)) if N * p != F(N, 6) else str(N // 5)]), ans=0,
-      ee='Expected count \\(\\approx N\\cdot P=%d\\cdot%s\\); the experimental frequency varies around the probability.' % (N, fr(p)), ev='Số lần dự kiến \\(\\approx N\\cdot P=%d\\cdot%s\\); tần suất thực nghiệm dao động quanh xác suất.' % (N, fr(p)))
+    p = r.choice([F(1, 6), F(1, 3), F(1, 2), F(2, 3)]); N = r.choice([60, 90, 120, 150, 300]); ok = N * p       # p là xác suất có thật khi gieo một con xúc xắc; số lần là số nguyên
+    others = [x for x in dict.fromkeys([N * (1 - p), F(N, 2), F(N, 6), F(N, 10), F(N)]) if x != ok]
+    return dict(en='A die is rolled %d times by simulation. Theoretically, about how many times do we expect an event of probability \\(%s\\) to occur?' % (N, fr(p)), vi='Mô phỏng gieo một con xúc xắc %d lần. Về lí thuyết, biến cố có xác suất \\(%s\\) xảy ra khoảng bao nhiêu lần?' % (N, fr(p)),
+      opts=pick_opts(r, fr(ok), [fr(x) for x in others]), ans=0,
+      ee='Expected count \\(\\approx N\\cdot P=%d\\cdot%s=%s\\); the experimental frequency varies around the probability.' % (N, fr(p), fr(ok)), ev='Số lần dự kiến \\(\\approx N\\cdot P=%d\\cdot%s=%s\\); tần suất thực nghiệm dao động quanh xác suất.' % (N, fr(p), fr(ok)))
 
 
 M27S10 = [t_prod, t_diff, t_max, t_ge, t_pair, t_adj, t_card, t_sim]

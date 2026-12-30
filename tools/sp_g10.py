@@ -104,7 +104,7 @@ def p_equiv(r, lv):
 B1 = [p_prop, p_true, p_neg, p_impl, p_equiv, p_count, p_neg, p_true]
 
 # ---------- Bài 2: tập hợp ----------
-def st(s): return '\\{%s\\}' % ','.join(str(x) for x in sorted(s)) if s else '\\varnothing'
+def st(s): return '\\{%s\\}' % ';'.join(str(x) for x in sorted(s)) if s else '\\varnothing'
 def s_op(r, lv):
     U = range(1, 8 + 3 * lv); A = set(r.sample(list(U), r.randint(4, 6))); B = set(r.sample(list(U), r.randint(4, 6))); op = r.choice(['\\cap', '\\cup', '\\setminus'])
     res = {'\\cap': A & B, '\\cup': A | B, '\\setminus': A - B}[op]
@@ -115,14 +115,15 @@ def s_op(r, lv):
       opts=pick_opts(r, st(res), [st(o) for o in others if o != res and o]), ans=0, ee='The %s: \\(A%s B=%s\\).' % (nm[0], op, st(res)), ev='Phép %s: \\(A%s B=%s\\).' % (nm[1], op, st(res)))
 
 def s_subsets(r, lv):
-    a = r.randint(-3, 0); b = a + r.randint(3, 3 + lv); S = [x for x in range(a, b)]; n = len(S); kind = r.choice(['all', 'proper'])
-    val = 2 ** n if kind == 'all' else 2 ** n - 1
-    opts = pick_opts(r, str(val), [str(2 ** n - 1 if kind == 'all' else 2 ** n), str(2 * n), str(n * n), str(2 ** n - 2 if kind == 'proper' else 2 ** (n - 1))])
-    return dict(en='How many %ssubsets does \\(\\{x\\in\\mathbb{Z}\\mid %d\\le x<%d\\}\\) have?' % ('' if kind == 'all' else 'proper ', a, b), vi='Tập \\(\\{x\\in\\mathbb{Z}\\mid %d\\le x<%d\\}\\) có bao nhiêu tập con%s?' % (a, b, '' if kind == 'all' else ' thực sự'),
-      opts=opts, ans=0, ee='The set has %d elements, so it has \\(2^{%d}=%d\\) subsets%s.' % (n, n, 2 ** n, '' if kind == 'all' else ' (%d proper subsets, without the set itself)' % val),
-      ev='Tập có %d phần tử nên có \\(2^{%d}=%d\\) tập con%s.' % (n, n, 2 ** n, '' if kind == 'all' else ' (%d tập con thực sự, trừ chính nó)' % val))
+    a = r.randint(-3, 0); b = a + r.randint(3, 3 + lv); S = [x for x in range(a, b)]; n = len(S); kind = r.choice(['all', 'two'])
+    val = 2 ** n if kind == 'all' else n * (n - 1) // 2
+    others = [2 ** n - 1, 2 * n, n * n, 2 ** (n - 1)] if kind == 'all' else [n * (n - 1), 2 ** n, n, n * n]
+    opts = pick_opts(r, str(val), [str(o) for o in others if o != val])
+    return dict(en='How many subsets%s does \\(\\{x\\in\\mathbb{Z}\\mid %d\\le x<%d\\}\\) have?' % ('' if kind == 'all' else ' with exactly two elements', a, b), vi='Tập \\(\\{x\\in\\mathbb{Z}\\mid %d\\le x<%d\\}\\) có bao nhiêu tập con%s?' % (a, b, '' if kind == 'all' else ' gồm đúng hai phần tử'),
+      opts=opts, ans=0, ee=('The set has %d elements, so it has \\(2^{%d}=%d\\) subsets.' % (n, n, val)) if kind == 'all' else 'The set is \\(%s\\). List the pairs of elements: there are %d subsets with two elements.' % (st(S), val),
+      ev=('Tập có %d phần tử nên có \\(2^{%d}=%d\\) tập con.' % (n, n, val)) if kind == 'all' else 'Tập đã cho là \\(%s\\). Liệt kê các cặp phần tử được %d tập con gồm đúng hai phần tử.' % (st(S), val))
 
-def _iv(a, ac, b, bc): return '%s%d,%d%s' % ('[' if ac else '(', a, b, ']' if bc else ')')
+def _iv(a, ac, b, bc): return '%s%d;%d%s' % ('[' if ac else '(', a, b, ']' if bc else ')')
 def _inI(x, I): a, ac, b, bc = I; return (x > a or (ac and x == a)) and (x < b or (bc and x == b))
 def s_interval(r, lv):
     while True:
@@ -155,7 +156,7 @@ def s_venn(r, lv):
 
 def s_comp(r, lv):
     a = r.randint(-5, 3); b = a + r.randint(2, 6); ac, bc = r.random() < .5, r.random() < .5
-    I = (a, ac, b, bc); cp = lambda a_, ac_, b_, bc_: '(-\\infty,%d%s\\cup%s%d,+\\infty)' % (a_, ')' if not ac_ else ']', '(' if not bc_ else '[', b_)
+    I = (a, ac, b, bc); cp = lambda a_, ac_, b_, bc_: '(-\\infty;%d%s\\cup%s%d;+\\infty)' % (a_, ')' if not ac_ else ']', '(' if not bc_ else '[', b_)
     gr = [F(i, 2) for i in range(2 * (a - 3), 2 * (b + 3) + 1)]
     true = (a, not ac, b, not bc)      # phần bù: đầu mút a được lấy khi a không thuộc I
     assert all((not _inI(x, I)) == ((x < a or (not ac and x == a)) or (x > b or (not bc and x == b))) for x in gr)

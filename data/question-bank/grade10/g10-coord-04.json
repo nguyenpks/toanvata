@@ -55,9 +55,9 @@
    "level": 1,
    "section": "A",
    "type": "mcq",
-   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
-   "en": "The hyperbola with vertices \\((\\pm3;0)\\) and foci \\((\\pm5;0)\\) is…",
-   "vi": "Hypebol có đỉnh \\((\\pm3;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm5;0)\\) là…",
+   "form": "The hyperbola with foci \\(F_{#}(\\pm#;#)\\) and \\(|MF_#-MF_#|=#\\) for every point \\(M\\) on it is…",
+   "en": "The hyperbola with foci \\(F_{1,2}(\\pm5;0)\\) and \\(|MF_1-MF_2|=6\\) for every point \\(M\\) on it is…",
+   "vi": "Hypebol có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_{1,2}(\\pm5;0)\\) và \\(|MF_1-MF_2|=6\\) với mọi điểm \\(M\\) thuộc hypebol là…",
    "options": [
     "\\(\\dfrac{x^2}{9}-\\dfrac{y^2}{34}=1\\)",
     "\\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\)",
@@ -65,10 +65,10 @@
     "\\(\\dfrac{x^2}{25}-\\dfrac{y^2}{9}=1\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(b^2=c^2-a^2\\).",
-   "explain_vi": "Đáp án c. \\(b^2=c^2-a^2=16\\).",
+   "explain_en": "Answer: c. \\(2a=6\\Rightarrow a=3\\); \\(b^2=c^2-a^2=16\\).",
+   "explain_vi": "Đáp án c. \\(2a=6\\Rightarrow a=3\\); \\(b^2=c^2-a^2=16\\).",
    "images": [],
-   "id": "7e6b25a16b38",
+   "id": "348bb06d4e38",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -173,20 +173,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
-   "en": "An ellipse (standard form) has major axis \\(30\\) and focal distance \\(F_1F_2=18\\). Its equation is…",
-   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(30\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(18\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "form": "An ellipse in standard form passes through \\(A(#;#)\\) and \\(B(#;#)\\). Its equation is…",
+   "en": "An ellipse in standard form passes through \\(A(15;0)\\) and \\(B(0;12)\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) đi qua hai điểm \\(A(15;0)\\) và \\(B(0;12)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
    "options": [
+    "\\(\\dfrac{x^2}{15}+\\dfrac{y^2}{12}=1\\)",
     "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\)",
-    "\\(\\dfrac{x^2}{900}+\\dfrac{y^2}{576}=1\\)",
-    "\\(\\dfrac{x^2}{225}-\\dfrac{y^2}{144}=1\\)",
-    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1\\)"
+    "\\(\\dfrac{x^2}{144}+\\dfrac{y^2}{225}=1\\)",
+    "\\(\\dfrac{x^2}{225}-\\dfrac{y^2}{144}=1\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
-   "explain_vi": "Đáp án a. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute the points: \\(\\dfrac{225}{a^2}=1\\Rightarrow a^2=225\\); \\(\\dfrac{144}{b^2}=1\\Rightarrow b^2=144\\).",
+   "explain_vi": "Đáp án b. Thay tọa độ hai điểm: \\(\\dfrac{225}{a^2}=1\\Rightarrow a^2=225\\); \\(\\dfrac{144}{b^2}=1\\Rightarrow b^2=144\\).",
    "images": [],
-   "id": "e2e3438a6e9e",
+   "id": "df8bcc4fc4b8",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -196,20 +196,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) are…",
-   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) là…",
+   "form": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_#+MF_#=#\\), and the focal distance is \\(F_#F_#=#\\). Its equation is…",
+   "en": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_1+MF_2=20\\), and the focal distance is \\(F_1F_2=12\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) gồm các điểm \\(M\\) thỏa mãn \\(MF_1+MF_2=20\\), có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=12\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
    "options": [
-    "\\(y=\\pm\\dfrac{17}{15}x\\)",
-    "\\(y=\\pm\\dfrac{15}{8}x\\)",
-    "\\(y=\\pm\\dfrac{8}{15}x\\)",
-    "\\(y=\\pm\\dfrac{64}{225}x\\)"
+    "\\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\)",
+    "\\(\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1\\)",
+    "\\(\\dfrac{x^2}{400}+\\dfrac{y^2}{256}=1\\)",
+    "\\(\\dfrac{x^2}{100}-\\dfrac{y^2}{64}=1\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{8}{15}x\\).",
-   "explain_vi": "Đáp án c. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{8}{15}x\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. \\(a=10\\), \\(c=6\\), \\(b^2=a^2-c^2=64\\).",
+   "explain_vi": "Đáp án b. \\(a=10\\), \\(c=6\\), \\(b^2=a^2-c^2=64\\).",
    "images": [],
-   "id": "fd8c8df5a07b",
+   "id": "94a8bf401f8b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -242,20 +242,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
-   "en": "The ellipse \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) has…",
-   "vi": "Elip \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) có độ dài…",
+   "form": "The focal distance \\(F_#F_#\\) of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) is…",
+   "en": "The focal distance \\(F_1F_2\\) of the hyperbola \\(\\dfrac{x^2}{81}-\\dfrac{y^2}{144}=1\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">Tiêu cự</b> \\(F_1F_2\\) của hypebol \\(\\dfrac{x^2}{81}-\\dfrac{y^2}{144}=1\\) là…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">major axis \\(30\\), minor axis \\(24\\)</span><span class=\"vi\">trục lớn \\(30\\), trục nhỏ \\(24\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(225\\), minor axis \\(144\\)</span><span class=\"vi\">trục lớn \\(225\\), trục nhỏ \\(144\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(24\\), minor axis \\(30\\)</span><span class=\"vi\">trục lớn \\(24\\), trục nhỏ \\(30\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(15\\), minor axis \\(12\\)</span><span class=\"vi\">trục lớn \\(15\\), trục nhỏ \\(12\\)</span></span>"
+    "\\(24\\)",
+    "\\(15\\)",
+    "\\(30\\)",
+    "\\(18\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. \\(a=15\\), \\(b=12\\); major axis \\(2a=30\\), minor axis \\(2b=24\\).",
-   "explain_vi": "Đáp án a. \\(a=15\\), \\(b=12\\); trục lớn \\(2a=30\\), trục nhỏ \\(2b=24\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\(c^2=a^2+b^2=225\\Rightarrow c=15\\); \\(F_1F_2=2c=30\\).",
+   "explain_vi": "Đáp án c. \\(c^2=a^2+b^2=225\\Rightarrow c=15\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=2c=30\\).",
    "images": [],
-   "id": "7e67be8f95a7",
+   "id": "8e83a6f2ecc2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -266,19 +266,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) là…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(\\pm\\sqrt{353};\\,0)\\)",
-    "\\(F_{1,2}(0;\\,\\pm15)\\)",
-    "\\(F_{1,2}(\\pm17;\\,0)\\)",
-    "\\(F_{1,2}(\\pm15;\\,0)\\)"
+    "\\(F_{1,2}(0;\\,\\pm12)\\)",
+    "\\(F_{1,2}(\\pm12;\\,0)\\)",
+    "\\(F_{1,2}(\\pm15;\\,0)\\)",
+    "\\(F_{1,2}(\\pm3\\sqrt{34};\\,0)\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. For an ellipse: \\(c^2=a^2-b^2=289-64=225\\Rightarrow c=15\\).",
-   "explain_vi": "Đáp án d. Với elip: \\(c^2=a^2-b^2=289-64=225\\Rightarrow c=15\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. For an ellipse: \\(c^2=a^2-b^2=225-81=144\\Rightarrow c=12\\).",
+   "explain_vi": "Đáp án b. Với elip: \\(c^2=a^2-b^2=225-81=144\\Rightarrow c=12\\).",
    "images": [],
-   "id": "7b3e6bc54c34",
+   "id": "e8a96dac031e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -289,19 +289,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{36}-\\dfrac{y^2}{64}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{36}-\\dfrac{y^2}{64}=1\\) là…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{25}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{25}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(0;\\,\\pm10)\\)",
-    "\\(F_{1,2}(\\pm6;\\,0)\\)",
-    "\\(F_{1,2}(\\pm10;\\,0)\\)",
-    "\\(F_{1,2}(\\pm2\\sqrt{7};\\,0)\\)"
+    "\\(F_{1,2}(\\pm12;\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm13)\\)",
+    "\\(F_{1,2}(\\pm13;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{119};\\,0)\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. For a hyperbola \\(c^2=a^2+b^2=100\\Rightarrow c=10\\).",
-   "explain_vi": "Đáp án c. Với hypebol: \\(c^2=a^2+b^2=100\\Rightarrow c=10\\).",
+   "explain_en": "Answer: c. For a hyperbola \\(c^2=a^2+b^2=169\\Rightarrow c=13\\).",
+   "explain_vi": "Đáp án c. Với hypebol: \\(c^2=a^2+b^2=169\\Rightarrow c=13\\).",
    "images": [],
-   "id": "f65e78c12ed8",
+   "id": "8bf748670e46",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -311,9 +311,9 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
-   "en": "The focus and directrix of the parabola \\(y^2=1x\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=1x\\) là…",
+   "form": "The focus and directrix of the parabola \\(y^#=x\\) are…",
+   "en": "The focus and directrix of the parabola \\(y^2=x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=x\\) là…",
    "options": [
     "\\(F(1;0),\\ \\Delta: x=-1\\)",
     "\\(F(-\\dfrac{1}{4};0),\\ \\Delta: x=\\dfrac{1}{4}\\)",
@@ -324,7 +324,7 @@
    "explain_en": "Answer: c. \\(y^2=2px\\) with \\(p=\\dfrac{1}{2}\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
    "explain_vi": "Đáp án c. \\(y^2=2px\\) với \\(p=\\dfrac{1}{2}\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
    "images": [],
-   "id": "a6d5d22599c1",
+   "id": "e7f857940e5c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -335,19 +335,19 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
-   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
-   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
    "options": [
-    "\\(24\\)",
-    "\\(26\\)",
-    "\\(13\\)",
-    "\\(10\\)"
+    "\\(12\\)",
+    "\\(10\\)",
+    "\\(20\\)",
+    "\\(16\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(MF_1+MF_2=2a\\).",
-   "explain_vi": "Đáp án b. Theo định nghĩa elip: \\(MF_1+MF_2=2a=26\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MF_1+MF_2=2a\\).",
+   "explain_vi": "Đáp án c. Theo định nghĩa elip: \\(MF_1+MF_2=2a=20\\).",
    "images": [],
-   "id": "1107b8e47e6a",
+   "id": "6562dd072edc",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -390,8 +390,8 @@
     "\\(11\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=3+4\\).",
-   "explain_vi": "Đáp án c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=3+4\\).",
+   "explain_en": "Answer: c. Directrix \\(\\Delta: x=-4\\). By definition \\(MF=d(M,\\Delta)=3+4=7\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">Đường chuẩn</b> \\(\\Delta: x=-4\\). Theo định nghĩa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: \\(MF=d(M,\\Delta)=3+4=7\\).",
    "images": [],
    "id": "af2c9febff0c",
    "status": "đang dùng",
@@ -449,9 +449,9 @@
    "level": 2,
    "section": "A",
    "type": "mcq",
-   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
-   "en": "The hyperbola with vertices \\((\\pm4;0)\\) and foci \\((\\pm5;0)\\) is…",
-   "vi": "Hypebol có đỉnh \\((\\pm4;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm5;0)\\) là…",
+   "form": "The hyperbola with foci \\(F_{#}(\\pm#;#)\\) and \\(|MF_#-MF_#|=#\\) for every point \\(M\\) on it is…",
+   "en": "The hyperbola with foci \\(F_{1,2}(\\pm5;0)\\) and \\(|MF_1-MF_2|=8\\) for every point \\(M\\) on it is…",
+   "vi": "Hypebol có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_{1,2}(\\pm5;0)\\) và \\(|MF_1-MF_2|=8\\) với mọi điểm \\(M\\) thuộc hypebol là…",
    "options": [
     "\\(\\dfrac{x^2}{16}-\\dfrac{y^2}{41}=1\\)",
     "\\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\)",
@@ -459,10 +459,10 @@
     "\\(\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(b^2=c^2-a^2\\).",
-   "explain_vi": "Đáp án c. \\(b^2=c^2-a^2=9\\).",
+   "explain_en": "Answer: c. \\(2a=8\\Rightarrow a=4\\); \\(b^2=c^2-a^2=9\\).",
+   "explain_vi": "Đáp án c. \\(2a=8\\Rightarrow a=4\\); \\(b^2=c^2-a^2=9\\).",
    "images": [],
-   "id": "0edc6dbd1899",
+   "id": "07d24d85ecab",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -545,42 +545,19 @@
    "section": "D",
    "type": "mcq",
    "form": "A satellite dish has a parabolic cross-section: diameter # cm, depth # cm. Its receiver must be at the focus, at distance … from the vertex.",
-   "en": "A satellite dish has a parabolic cross-section: diameter 100 cm, depth 20 cm. Its receiver must be at the focus, at distance … from the vertex.",
-   "vi": "Một chảo ăng-ten có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> miệng 100 cm, độ sâu 20 cm. Đầu thu đặt tại <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b>, cách đỉnh chảo…",
+   "en": "A satellite dish has a parabolic cross-section: diameter 120 cm, depth 15 cm. Its receiver must be at the focus, at distance … from the vertex.",
+   "vi": "Một chảo ăng-ten có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> miệng 120 cm, độ sâu 15 cm. Đầu thu đặt tại <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b>, cách đỉnh chảo…",
    "options": [
-    "\\(\\dfrac{125}{4}\\text{ cm}\\)",
-    "\\(\\dfrac{125}{2}\\text{ cm}\\)",
-    "\\(50\\text{ cm}\\)",
-    "\\(125\\text{ cm}\\)"
-   ],
-   "answer": "a",
-   "explain_en": "Answer: a. \\(y^2=2px\\) passes through \\((20;50)\\), so \\(2p=\\dfrac{2500}{20}=125\\); the focus is \\(\\dfrac p2=\\dfrac{125}{4}\\) cm from the vertex.",
-   "explain_vi": "Đáp án a. \\(y^2=2px\\) đi qua \\((20;50)\\) nên \\(2p=\\dfrac{2500}{20}=125\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> cách đỉnh \\(\\dfrac p2=\\dfrac{125}{4}\\) cm.",
-   "images": [],
-   "id": "488a154bc448",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "D",
-   "type": "mcq",
-   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
-   "en": "An ellipse (standard form) has major axis \\(34\\) and focal distance \\(F_1F_2=30\\). Its equation is…",
-   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(34\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(30\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
-   "options": [
-    "\\(\\dfrac{x^2}{1156}+\\dfrac{y^2}{256}=1\\)",
-    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\)",
-    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\)",
-    "\\(\\dfrac{x^2}{289}-\\dfrac{y^2}{64}=1\\)"
+    "\\(75\\text{ cm}\\)",
+    "\\(120\\text{ cm}\\)",
+    "\\(60\\text{ cm}\\)",
+    "\\(240\\text{ cm}\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
-   "explain_vi": "Đáp án c. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
+   "explain_en": "Answer: c. \\(y^2=2px\\) passes through \\((15;60)\\), so \\(2p=\\dfrac{3600}{15}=240\\); the focus is \\(\\dfrac p2=60\\) cm from the vertex.",
+   "explain_vi": "Đáp án c. \\(y^2=2px\\) đi qua \\((15;60)\\) nên \\(2p=\\dfrac{3600}{15}=240\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> cách đỉnh \\(\\dfrac p2=60\\) cm.",
    "images": [],
-   "id": "c1f5063261de",
+   "id": "46fe8ec09a7f",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -590,20 +567,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1\\) are…",
-   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1\\) là…",
+   "form": "An ellipse in standard form passes through \\(A(#;#)\\) and \\(B(#;-#)\\). Its equation is…",
+   "en": "An ellipse in standard form passes through \\(A(17;0)\\) and \\(B(0;-15)\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) đi qua hai điểm \\(A(17;0)\\) và \\(B(0;-15)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
    "options": [
-    "\\(y=\\pm\\dfrac{4}{3}x\\)",
-    "\\(y=\\pm\\dfrac{16}{9}x\\)",
-    "\\(y=\\pm\\dfrac{5}{3}x\\)",
-    "\\(y=\\pm\\dfrac{3}{4}x\\)"
+    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{289}=1\\)",
+    "\\(\\dfrac{x^2}{289}-\\dfrac{y^2}{225}=1\\)",
+    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\)",
+    "\\(\\dfrac{x^2}{17}+\\dfrac{y^2}{15}=1\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{4}{3}x\\).",
-   "explain_vi": "Đáp án a. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{4}{3}x\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute the points: \\(\\dfrac{289}{a^2}=1\\Rightarrow a^2=289\\); \\(\\dfrac{225}{b^2}=1\\Rightarrow b^2=225\\).",
+   "explain_vi": "Đáp án c. Thay tọa độ hai điểm: \\(\\dfrac{289}{a^2}=1\\Rightarrow a^2=289\\); \\(\\dfrac{225}{b^2}=1\\Rightarrow b^2=225\\).",
    "images": [],
-   "id": "9e6666de1a5e",
+   "id": "69c05b38c1b0",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -613,20 +590,43 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The curve \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) is…",
-   "en": "The curve \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) is…",
-   "vi": "Đường cong \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) là…",
+   "form": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_#+MF_#=#\\), and the focal distance is \\(F_#F_#=#\\). Its equation is…",
+   "en": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_1+MF_2=34\\), and the focal distance is \\(F_1F_2=30\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) gồm các điểm \\(M\\) thỏa mãn \\(MF_1+MF_2=34\\), có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=30\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "options": [
+    "\\(\\dfrac{x^2}{289}-\\dfrac{y^2}{64}=1\\)",
+    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\)",
+    "\\(\\dfrac{x^2}{1156}+\\dfrac{y^2}{256}=1\\)",
+    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
+   "explain_vi": "Đáp án d. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
+   "images": [],
+   "id": "ca268d5870e4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The curve \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) is…",
+   "en": "The curve \\(\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1\\) is…",
+   "vi": "Đường cong \\(\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1\\) là…",
    "options": [
     "<span class=\"txi\"><span class=\"en\">circle</span><span class=\"vi\">đường tròn</span></span>",
-    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>",
     "<span class=\"txi\"><span class=\"en\">parabola</span><span class=\"vi\">đường parabol</span></span>",
-    "<span class=\"txi\"><span class=\"en\">hyperbola</span><span class=\"vi\">đường hypebol</span></span>"
+    "<span class=\"txi\"><span class=\"en\">hyperbola</span><span class=\"vi\">đường hypebol</span></span>",
+    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. Compare with the three standard forms: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (ellipse), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hyperbola), \\(y^2=2px\\) (parabola).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> với ba dạng chính tắc: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (elip), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hypebol), \\(y^2=2px\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>).",
+   "answer": "c",
+   "explain_en": "Answer: c. Compare with the three standard forms: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (ellipse), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hyperbola), \\(y^2=2px\\) (parabola).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> với ba dạng chính tắc: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (elip), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hypebol), \\(y^2=2px\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>).",
    "images": [],
-   "id": "216efe91762b",
+   "id": "3d4f02e16d85",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -636,20 +636,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
-   "en": "The ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) has…",
-   "vi": "Elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) có độ dài…",
+   "form": "The focal distance \\(F_#F_#\\) of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) is…",
+   "en": "The focal distance \\(F_1F_2\\) of the hyperbola \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">Tiêu cự</b> \\(F_1F_2\\) của hypebol \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) là…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">major axis \\(30\\), minor axis \\(34\\)</span><span class=\"vi\">trục lớn \\(30\\), trục nhỏ \\(34\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(34\\), minor axis \\(30\\)</span><span class=\"vi\">trục lớn \\(34\\), trục nhỏ \\(30\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(17\\), minor axis \\(15\\)</span><span class=\"vi\">trục lớn \\(17\\), trục nhỏ \\(15\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(289\\), minor axis \\(225\\)</span><span class=\"vi\">trục lớn \\(289\\), trục nhỏ \\(225\\)</span></span>"
+    "\\(17\\)",
+    "\\(34\\)",
+    "\\(16\\)",
+    "\\(30\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. \\(a=17\\), \\(b=15\\); major axis \\(2a=34\\), minor axis \\(2b=30\\).",
-   "explain_vi": "Đáp án b. \\(a=17\\), \\(b=15\\); trục lớn \\(2a=34\\), trục nhỏ \\(2b=30\\).",
+   "explain_en": "Answer: b. \\(c^2=a^2+b^2=289\\Rightarrow c=17\\); \\(F_1F_2=2c=34\\).",
+   "explain_vi": "Đáp án b. \\(c^2=a^2+b^2=289\\Rightarrow c=17\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=2c=34\\).",
    "images": [],
-   "id": "bbb97191b40a",
+   "id": "f7c45363d9c2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -660,19 +660,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the ellipse \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) là…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(\\pm13;\\,0)\\)",
-    "\\(F_{1,2}(\\pm\\sqrt{194};\\,0)\\)",
-    "\\(F_{1,2}(\\pm12;\\,0)\\)",
-    "\\(F_{1,2}(0;\\,\\pm12)\\)"
+    "\\(F_{1,2}(0;\\,\\pm8)\\)",
+    "\\(F_{1,2}(\\pm17;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{514};\\,0)\\)",
+    "\\(F_{1,2}(\\pm8;\\,0)\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. For an ellipse: \\(c^2=a^2-b^2=169-25=144\\Rightarrow c=12\\).",
-   "explain_vi": "Đáp án c. Với elip: \\(c^2=a^2-b^2=169-25=144\\Rightarrow c=12\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. For an ellipse: \\(c^2=a^2-b^2=289-225=64\\Rightarrow c=8\\).",
+   "explain_vi": "Đáp án d. Với elip: \\(c^2=a^2-b^2=289-225=64\\Rightarrow c=8\\).",
    "images": [],
-   "id": "8389078f905c",
+   "id": "de05a8a3068e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -683,19 +683,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) là…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(\\pm17;\\,0)\\)",
-    "\\(F_{1,2}(\\pm15;\\,0)\\)",
     "\\(F_{1,2}(0;\\,\\pm17)\\)",
-    "\\(F_{1,2}(\\pm\\sqrt{161};\\,0)\\)"
+    "\\(F_{1,2}(\\pm17;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{161};\\,0)\\)",
+    "\\(F_{1,2}(\\pm8;\\,0)\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. For a hyperbola \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
-   "explain_vi": "Đáp án a. Với hypebol: \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. For a hyperbola \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "explain_vi": "Đáp án b. Với hypebol: \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
    "images": [],
-   "id": "782b16715f0c",
+   "id": "29794133b52b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -706,19 +706,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
-   "en": "The focus and directrix of the parabola \\(y^2=6x\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=6x\\) là…",
+   "en": "The focus and directrix of the parabola \\(y^2=3x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=3x\\) là…",
    "options": [
-    "\\(F(6;0),\\ \\Delta: x=-6\\)",
     "\\(F(3;0),\\ \\Delta: x=-3\\)",
-    "\\(F(-\\dfrac{3}{2};0),\\ \\Delta: x=\\dfrac{3}{2}\\)",
-    "\\(F(\\dfrac{3}{2};0),\\ \\Delta: x=-\\dfrac{3}{2}\\)"
+    "\\(F(\\dfrac{3}{4};0),\\ \\Delta: x=-\\dfrac{3}{4}\\)",
+    "\\(F(\\dfrac{3}{2};0),\\ \\Delta: x=-\\dfrac{3}{2}\\)",
+    "\\(F(-\\dfrac{3}{4};0),\\ \\Delta: x=\\dfrac{3}{4}\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\(y^2=2px\\) with \\(p=3\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
-   "explain_vi": "Đáp án d. \\(y^2=2px\\) với \\(p=3\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. \\(y^2=2px\\) with \\(p=\\dfrac{3}{2}\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
+   "explain_vi": "Đáp án b. \\(y^2=2px\\) với \\(p=\\dfrac{3}{2}\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
    "images": [],
-   "id": "330e4e053340",
+   "id": "58c97cd2edda",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -729,19 +729,19 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
-   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
-   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
    "options": [
-    "\\(34\\)",
-    "\\(16\\)",
-    "\\(30\\)",
-    "\\(17\\)"
+    "\\(10\\)",
+    "\\(26\\)",
+    "\\(24\\)",
+    "\\(13\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. \\(MF_1+MF_2=2a\\).",
-   "explain_vi": "Đáp án a. Theo định nghĩa elip: \\(MF_1+MF_2=2a=34\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. \\(MF_1+MF_2=2a\\).",
+   "explain_vi": "Đáp án b. Theo định nghĩa elip: \\(MF_1+MF_2=2a=26\\).",
    "images": [],
-   "id": "ca4ce7b79546",
+   "id": "f594174b9f33",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -752,19 +752,19 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) lies on the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\). Then \\(|MF_#-MF_#|=\\)…",
-   "en": "\\(M\\) lies on the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\). Then \\(|MF_1-MF_2|=\\)…",
-   "vi": "Điểm \\(M\\) thuộc hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\). Khi đó \\(|MF_1-MF_2|=\\)…",
+   "en": "\\(M\\) lies on the hyperbola \\(\\dfrac{x^2}{81}-\\dfrac{y^2}{144}=1\\). Then \\(|MF_1-MF_2|=\\)…",
+   "vi": "Điểm \\(M\\) thuộc hypebol \\(\\dfrac{x^2}{81}-\\dfrac{y^2}{144}=1\\). Khi đó \\(|MF_1-MF_2|=\\)…",
    "options": [
-    "\\(16\\)",
+    "\\(18\\)",
+    "\\(24\\)",
     "\\(30\\)",
-    "\\(15\\)",
-    "\\(34\\)"
+    "\\(9\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(|MF_1-MF_2|=2a\\).",
-   "explain_vi": "Đáp án b. Theo định nghĩa hypebol: \\(|MF_1-MF_2|=2a=30\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. \\(|MF_1-MF_2|=2a\\).",
+   "explain_vi": "Đáp án a. Theo định nghĩa hypebol: \\(|MF_1-MF_2|=2a=18\\).",
    "images": [],
-   "id": "2de2ed37c0ad",
+   "id": "07e2b26def0c",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -775,19 +775,19 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) on the parabola \\(y^#=#x\\) has \\(x_M=#\\). Its distance to the focus is…",
-   "en": "\\(M\\) on the parabola \\(y^2=12x\\) has \\(x_M=1\\). Its distance to the focus is…",
-   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=12x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(1\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
+   "en": "\\(M\\) on the parabola \\(y^2=8x\\) has \\(x_M=8\\). Its distance to the focus is…",
+   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=8x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(8\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
    "options": [
-    "\\(3\\)",
-    "\\(-2\\)",
-    "\\(4\\)",
-    "\\(7\\)"
+    "\\(6\\)",
+    "\\(12\\)",
+    "\\(2\\)",
+    "\\(10\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=1+3\\).",
-   "explain_vi": "Đáp án c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=1+3\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. Directrix \\(\\Delta: x=-2\\). By definition \\(MF=d(M,\\Delta)=8+2=10\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">Đường chuẩn</b> \\(\\Delta: x=-2\\). Theo định nghĩa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: \\(MF=d(M,\\Delta)=8+2=10\\).",
    "images": [],
-   "id": "070a5d6f78dc",
+   "id": "f8534f97e51a",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -843,9 +843,9 @@
    "level": 3,
    "section": "A",
    "type": "mcq",
-   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
-   "en": "The hyperbola with vertices \\((\\pm12;0)\\) and foci \\((\\pm13;0)\\) is…",
-   "vi": "Hypebol có đỉnh \\((\\pm12;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm13;0)\\) là…",
+   "form": "The hyperbola with foci \\(F_{#}(\\pm#;#)\\) and \\(|MF_#-MF_#|=#\\) for every point \\(M\\) on it is…",
+   "en": "The hyperbola with foci \\(F_{1,2}(\\pm13;0)\\) and \\(|MF_1-MF_2|=24\\) for every point \\(M\\) on it is…",
+   "vi": "Hypebol có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_{1,2}(\\pm13;0)\\) và \\(|MF_1-MF_2|=24\\) với mọi điểm \\(M\\) thuộc hypebol là…",
    "options": [
     "\\(\\dfrac{x^2}{144}-\\dfrac{y^2}{25}=1\\)",
     "\\(\\dfrac{x^2}{144}-\\dfrac{y^2}{313}=1\\)",
@@ -853,10 +853,10 @@
     "\\(\\dfrac{x^2}{169}-\\dfrac{y^2}{144}=1\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. \\(b^2=c^2-a^2\\).",
-   "explain_vi": "Đáp án a. \\(b^2=c^2-a^2=25\\).",
+   "explain_en": "Answer: a. \\(2a=24\\Rightarrow a=12\\); \\(b^2=c^2-a^2=25\\).",
+   "explain_vi": "Đáp án a. \\(2a=24\\Rightarrow a=12\\); \\(b^2=c^2-a^2=25\\).",
    "images": [],
-   "id": "937b78faa1d9",
+   "id": "ce4070483186",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -961,20 +961,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
-   "en": "An ellipse (standard form) has major axis \\(26\\) and focal distance \\(F_1F_2=10\\). Its equation is…",
-   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(26\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(10\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "form": "An ellipse in standard form passes through \\(A(#;#)\\) and \\(B(#;#)\\). Its equation is…",
+   "en": "An ellipse in standard form passes through \\(A(5;0)\\) and \\(B(0;4)\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) đi qua hai điểm \\(A(5;0)\\) và \\(B(0;4)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
    "options": [
-    "\\(\\dfrac{x^2}{676}+\\dfrac{y^2}{576}=1\\)",
-    "\\(\\dfrac{x^2}{169}+\\dfrac{y^2}{144}=1\\)",
-    "\\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\)",
-    "\\(\\dfrac{x^2}{169}-\\dfrac{y^2}{144}=1\\)"
+    "\\(\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1\\)",
+    "\\(\\dfrac{x^2}{5}+\\dfrac{y^2}{4}=1\\)",
+    "\\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\)",
+    "\\(\\dfrac{x^2}{16}+\\dfrac{y^2}{25}=1\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(a=13\\), \\(c=5\\), \\(b^2=a^2-c^2=144\\).",
-   "explain_vi": "Đáp án b. \\(a=13\\), \\(c=5\\), \\(b^2=a^2-c^2=144\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute the points: \\(\\dfrac{25}{a^2}=1\\Rightarrow a^2=25\\); \\(\\dfrac{16}{b^2}=1\\Rightarrow b^2=16\\).",
+   "explain_vi": "Đáp án c. Thay tọa độ hai điểm: \\(\\dfrac{25}{a^2}=1\\Rightarrow a^2=25\\); \\(\\dfrac{16}{b^2}=1\\Rightarrow b^2=16\\).",
    "images": [],
-   "id": "2d9a95928bff",
+   "id": "f21245b2191b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -984,20 +984,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) are…",
-   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) là…",
+   "form": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_#+MF_#=#\\), and the focal distance is \\(F_#F_#=#\\). Its equation is…",
+   "en": "Every point \\(M\\) of an ellipse (standard form) satisfies \\(MF_1+MF_2=30\\), and the focal distance is \\(F_1F_2=18\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) gồm các điểm \\(M\\) thỏa mãn \\(MF_1+MF_2=30\\), có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=18\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
    "options": [
-    "\\(y=\\pm\\dfrac{9}{16}x\\)",
-    "\\(y=\\pm\\dfrac{3}{4}x\\)",
-    "\\(y=\\pm\\dfrac{4}{3}x\\)",
-    "\\(y=\\pm\\dfrac{5}{4}x\\)"
+    "\\(\\dfrac{x^2}{900}+\\dfrac{y^2}{576}=1\\)",
+    "\\(\\dfrac{x^2}{225}-\\dfrac{y^2}{144}=1\\)",
+    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1\\)",
+    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{3}{4}x\\).",
-   "explain_vi": "Đáp án b. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{3}{4}x\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
+   "explain_vi": "Đáp án d. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
    "images": [],
-   "id": "e8a5e0db533c",
+   "id": "530e21e0c754",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1008,19 +1008,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The curve \\(y^#=#x\\) is…",
-   "en": "The curve \\(y^2=6x\\) is…",
-   "vi": "Đường cong \\(y^2=6x\\) là…",
+   "en": "The curve \\(y^2=2x\\) is…",
+   "vi": "Đường cong \\(y^2=2x\\) là…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>",
-    "<span class=\"txi\"><span class=\"en\">parabola</span><span class=\"vi\">đường parabol</span></span>",
     "<span class=\"txi\"><span class=\"en\">circle</span><span class=\"vi\">đường tròn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parabola</span><span class=\"vi\">đường parabol</span></span>",
+    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>",
     "<span class=\"txi\"><span class=\"en\">hyperbola</span><span class=\"vi\">đường hypebol</span></span>"
    ],
    "answer": "b",
    "explain_en": "Answer: b. Compare with the three standard forms: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (ellipse), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hyperbola), \\(y^2=2px\\) (parabola).",
    "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> với ba dạng chính tắc: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (elip), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hypebol), \\(y^2=2px\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>).",
    "images": [],
-   "id": "9232d2f604ce",
+   "id": "06b71dd433e2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1030,20 +1030,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
-   "en": "The ellipse \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\) has…",
-   "vi": "Elip \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\) có độ dài…",
+   "form": "The focal distance \\(F_#F_#\\) of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) is…",
+   "en": "The focal distance \\(F_1F_2\\) of the hyperbola \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) is…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">Tiêu cự</b> \\(F_1F_2\\) của hypebol \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) là…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">major axis \\(25\\), minor axis \\(16\\)</span><span class=\"vi\">trục lớn \\(25\\), trục nhỏ \\(16\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(10\\), minor axis \\(8\\)</span><span class=\"vi\">trục lớn \\(10\\), trục nhỏ \\(8\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(8\\), minor axis \\(10\\)</span><span class=\"vi\">trục lớn \\(8\\), trục nhỏ \\(10\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">major axis \\(5\\), minor axis \\(4\\)</span><span class=\"vi\">trục lớn \\(5\\), trục nhỏ \\(4\\)</span></span>"
+    "\\(24\\)",
+    "\\(30\\)",
+    "\\(15\\)",
+    "\\(18\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. \\(a=5\\), \\(b=4\\); major axis \\(2a=10\\), minor axis \\(2b=8\\).",
-   "explain_vi": "Đáp án b. \\(a=5\\), \\(b=4\\); trục lớn \\(2a=10\\), trục nhỏ \\(2b=8\\).",
+   "explain_en": "Answer: b. \\(c^2=a^2+b^2=225\\Rightarrow c=15\\); \\(F_1F_2=2c=30\\).",
+   "explain_vi": "Đáp án b. \\(c^2=a^2+b^2=225\\Rightarrow c=15\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(F_1F_2=2c=30\\).",
    "images": [],
-   "id": "c7a4531a9c56",
+   "id": "785d339e0725",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1054,19 +1054,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the ellipse \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\) là…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(\\pm4;\\,0)\\)",
-    "\\(F_{1,2}(\\pm\\sqrt{34};\\,0)\\)",
-    "\\(F_{1,2}(0;\\,\\pm4)\\)",
-    "\\(F_{1,2}(\\pm5;\\,0)\\)"
+    "\\(F_{1,2}(\\pm15;\\,0)\\)",
+    "\\(F_{1,2}(\\pm3\\sqrt{41};\\,0)\\)",
+    "\\(F_{1,2}(\\pm9;\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm9)\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. For an ellipse: \\(c^2=a^2-b^2=25-9=16\\Rightarrow c=4\\).",
-   "explain_vi": "Đáp án a. Với elip: \\(c^2=a^2-b^2=25-9=16\\Rightarrow c=4\\).",
+   "answer": "c",
+   "explain_en": "Answer: c. For an ellipse: \\(c^2=a^2-b^2=225-144=81\\Rightarrow c=9\\).",
+   "explain_vi": "Đáp án c. Với elip: \\(c^2=a^2-b^2=225-144=81\\Rightarrow c=9\\).",
    "images": [],
-   "id": "fd287c62d07f",
+   "id": "d8d1d368f1a2",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1077,19 +1077,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
-   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) là…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{25}-\\dfrac{y^2}{144}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{25}-\\dfrac{y^2}{144}=1\\) là…",
    "options": [
-    "\\(F_{1,2}(\\pm17;\\,0)\\)",
-    "\\(F_{1,2}(\\pm8;\\,0)\\)",
-    "\\(F_{1,2}(0;\\,\\pm17)\\)",
-    "\\(F_{1,2}(\\pm\\sqrt{161};\\,0)\\)"
+    "\\(F_{1,2}(\\pm5;\\,0)\\)",
+    "\\(F_{1,2}(\\pm13;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{119};\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm13)\\)"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. For a hyperbola \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
-   "explain_vi": "Đáp án a. Với hypebol: \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. For a hyperbola \\(c^2=a^2+b^2=169\\Rightarrow c=13\\).",
+   "explain_vi": "Đáp án b. Với hypebol: \\(c^2=a^2+b^2=169\\Rightarrow c=13\\).",
    "images": [],
-   "id": "10aafbfe9c49",
+   "id": "1fbf59c066ac",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1100,19 +1100,19 @@
    "section": "D",
    "type": "mcq",
    "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
-   "en": "The focus and directrix of the parabola \\(y^2=8x\\) are…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=8x\\) là…",
+   "en": "The focus and directrix of the parabola \\(y^2=6x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=6x\\) là…",
    "options": [
-    "\\(F(4;0),\\ \\Delta: x=-4\\)",
-    "\\(F(-2;0),\\ \\Delta: x=2\\)",
-    "\\(F(2;0),\\ \\Delta: x=-2\\)",
-    "\\(F(8;0),\\ \\Delta: x=-8\\)"
+    "\\(F(\\dfrac{3}{2};0),\\ \\Delta: x=-\\dfrac{3}{2}\\)",
+    "\\(F(-\\dfrac{3}{2};0),\\ \\Delta: x=\\dfrac{3}{2}\\)",
+    "\\(F(6;0),\\ \\Delta: x=-6\\)",
+    "\\(F(3;0),\\ \\Delta: x=-3\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. \\(y^2=2px\\) with \\(p=4\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
-   "explain_vi": "Đáp án c. \\(y^2=2px\\) với \\(p=4\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. \\(y^2=2px\\) with \\(p=3\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
+   "explain_vi": "Đáp án a. \\(y^2=2px\\) với \\(p=3\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
    "images": [],
-   "id": "5d0264d7a6d8",
+   "id": "6a607210975b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1123,19 +1123,19 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
-   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
-   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
    "options": [
-    "\\(10\\)",
-    "\\(12\\)",
-    "\\(16\\)",
-    "\\(20\\)"
+    "\\(18\\)",
+    "\\(15\\)",
+    "\\(24\\)",
+    "\\(30\\)"
    ],
    "answer": "d",
    "explain_en": "Answer: d. \\(MF_1+MF_2=2a\\).",
-   "explain_vi": "Đáp án d. Theo định nghĩa elip: \\(MF_1+MF_2=2a=20\\).",
+   "explain_vi": "Đáp án d. Theo định nghĩa elip: \\(MF_1+MF_2=2a=30\\).",
    "images": [],
-   "id": "cf502f3c0097",
+   "id": "16bf1f62722d",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1169,20 +1169,43 @@
    "section": "D",
    "type": "mcq",
    "form": "\\(M\\) on the parabola \\(y^#=#x\\) has \\(x_M=#\\). Its distance to the focus is…",
-   "en": "\\(M\\) on the parabola \\(y^2=6x\\) has \\(x_M=8\\). Its distance to the focus is…",
-   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=6x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(8\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
+   "en": "\\(M\\) on the parabola \\(y^2=4x\\) has \\(x_M=8\\). Its distance to the focus is…",
+   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=4x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(8\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
    "options": [
-    "\\(11\\)",
-    "\\(\\dfrac{19}{2}\\)",
-    "\\(\\dfrac{3}{2}\\)",
-    "\\(\\dfrac{13}{2}\\)"
+    "\\(9\\)",
+    "\\(1\\)",
+    "\\(7\\)",
+    "\\(10\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=8+\\dfrac{3}{2}\\).",
-   "explain_vi": "Đáp án b. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=8+\\dfrac{3}{2}\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. Directrix \\(\\Delta: x=-1\\). By definition \\(MF=d(M,\\Delta)=8+1=9\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">Đường chuẩn</b> \\(\\Delta: x=-1\\). Theo định nghĩa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: \\(MF=d(M,\\Delta)=8+1=9\\).",
    "images": [],
-   "id": "0a83ca8cb2c6",
+   "id": "72a872a980a7",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
+   "en": "The hyperbola with vertices \\((\\pm3;0)\\) and foci \\((\\pm5;0)\\) is…",
+   "vi": "Hypebol có đỉnh \\((\\pm3;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm5;0)\\) là…",
+   "options": [
+    "\\(\\dfrac{x^2}{9}-\\dfrac{y^2}{34}=1\\)",
+    "\\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\)",
+    "\\(\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1\\)",
+    "\\(\\dfrac{x^2}{25}-\\dfrac{y^2}{9}=1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(b^2=c^2-a^2\\).",
+   "explain_vi": "Đáp án c. \\(b^2=c^2-a^2=16\\).",
+   "images": [],
+   "id": "7e6b25a16b38",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]
@@ -1207,6 +1230,190 @@
    ]
   },
   {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
+   "en": "An ellipse (standard form) has major axis \\(30\\) and focal distance \\(F_1F_2=18\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(30\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(18\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "options": [
+    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\)",
+    "\\(\\dfrac{x^2}{900}+\\dfrac{y^2}{576}=1\\)",
+    "\\(\\dfrac{x^2}{225}-\\dfrac{y^2}{144}=1\\)",
+    "\\(\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
+   "explain_vi": "Đáp án a. \\(a=15\\), \\(c=9\\), \\(b^2=a^2-c^2=144\\).",
+   "images": [],
+   "id": "e2e3438a6e9e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) are…",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) là…",
+   "options": [
+    "\\(y=\\pm\\dfrac{17}{15}x\\)",
+    "\\(y=\\pm\\dfrac{15}{8}x\\)",
+    "\\(y=\\pm\\dfrac{8}{15}x\\)",
+    "\\(y=\\pm\\dfrac{64}{225}x\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{8}{15}x\\).",
+   "explain_vi": "Đáp án c. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{8}{15}x\\).",
+   "images": [],
+   "id": "fd8c8df5a07b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
+   "en": "The ellipse \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) has…",
+   "vi": "Elip \\(\\dfrac{x^2}{225}+\\dfrac{y^2}{144}=1\\) có độ dài…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">major axis \\(30\\), minor axis \\(24\\)</span><span class=\"vi\">trục lớn \\(30\\), trục nhỏ \\(24\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(225\\), minor axis \\(144\\)</span><span class=\"vi\">trục lớn \\(225\\), trục nhỏ \\(144\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(24\\), minor axis \\(30\\)</span><span class=\"vi\">trục lớn \\(24\\), trục nhỏ \\(30\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(15\\), minor axis \\(12\\)</span><span class=\"vi\">trục lớn \\(15\\), trục nhỏ \\(12\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(a=15\\), \\(b=12\\); major axis \\(2a=30\\), minor axis \\(2b=24\\).",
+   "explain_vi": "Đáp án a. \\(a=15\\), \\(b=12\\); trục lớn \\(2a=30\\), trục nhỏ \\(2b=24\\).",
+   "images": [],
+   "id": "7e67be8f95a7",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(\\pm\\sqrt{353};\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm15)\\)",
+    "\\(F_{1,2}(\\pm17;\\,0)\\)",
+    "\\(F_{1,2}(\\pm15;\\,0)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. For an ellipse: \\(c^2=a^2-b^2=289-64=225\\Rightarrow c=15\\).",
+   "explain_vi": "Đáp án d. Với elip: \\(c^2=a^2-b^2=289-64=225\\Rightarrow c=15\\).",
+   "images": [],
+   "id": "7b3e6bc54c34",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{36}-\\dfrac{y^2}{64}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{36}-\\dfrac{y^2}{64}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(0;\\,\\pm10)\\)",
+    "\\(F_{1,2}(\\pm6;\\,0)\\)",
+    "\\(F_{1,2}(\\pm10;\\,0)\\)",
+    "\\(F_{1,2}(\\pm2\\sqrt{7};\\,0)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. For a hyperbola \\(c^2=a^2+b^2=100\\Rightarrow c=10\\).",
+   "explain_vi": "Đáp án c. Với hypebol: \\(c^2=a^2+b^2=100\\Rightarrow c=10\\).",
+   "images": [],
+   "id": "f65e78c12ed8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
+   "en": "The focus and directrix of the parabola \\(y^2=1x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=1x\\) là…",
+   "options": [
+    "\\(F(1;0),\\ \\Delta: x=-1\\)",
+    "\\(F(-\\dfrac{1}{4};0),\\ \\Delta: x=\\dfrac{1}{4}\\)",
+    "\\(F(\\dfrac{1}{4};0),\\ \\Delta: x=-\\dfrac{1}{4}\\)",
+    "\\(F(\\dfrac{1}{2};0),\\ \\Delta: x=-\\dfrac{1}{2}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(y^2=2px\\) with \\(p=\\dfrac{1}{2}\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
+   "explain_vi": "Đáp án c. \\(y^2=2px\\) với \\(p=\\dfrac{1}{2}\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
+   "images": [],
+   "id": "a6d5d22599c1",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "options": [
+    "\\(24\\)",
+    "\\(26\\)",
+    "\\(13\\)",
+    "\\(10\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(MF_1+MF_2=2a\\).",
+   "explain_vi": "Đáp án b. Theo định nghĩa elip: \\(MF_1+MF_2=2a=26\\).",
+   "images": [],
+   "id": "1107b8e47e6a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
+   "en": "The hyperbola with vertices \\((\\pm4;0)\\) and foci \\((\\pm5;0)\\) is…",
+   "vi": "Hypebol có đỉnh \\((\\pm4;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm5;0)\\) là…",
+   "options": [
+    "\\(\\dfrac{x^2}{16}-\\dfrac{y^2}{41}=1\\)",
+    "\\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\)",
+    "\\(\\dfrac{x^2}{16}-\\dfrac{y^2}{9}=1\\)",
+    "\\(\\dfrac{x^2}{25}-\\dfrac{y^2}{16}=1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(b^2=c^2-a^2\\).",
+   "explain_vi": "Đáp án c. \\(b^2=c^2-a^2=9\\).",
+   "images": [],
+   "id": "0edc6dbd1899",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 2,
    "section": "C",
    "type": "short",
@@ -1226,6 +1433,282 @@
    ]
   },
   {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "A satellite dish has a parabolic cross-section: diameter # cm, depth # cm. Its receiver must be at the focus, at distance … from the vertex.",
+   "en": "A satellite dish has a parabolic cross-section: diameter 100 cm, depth 20 cm. Its receiver must be at the focus, at distance … from the vertex.",
+   "vi": "Một chảo ăng-ten có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>: <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> miệng 100 cm, độ sâu 20 cm. Đầu thu đặt tại <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b>, cách đỉnh chảo…",
+   "options": [
+    "\\(\\dfrac{125}{4}\\text{ cm}\\)",
+    "\\(\\dfrac{125}{2}\\text{ cm}\\)",
+    "\\(50\\text{ cm}\\)",
+    "\\(125\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(y^2=2px\\) passes through \\((20;50)\\), so \\(2p=\\dfrac{2500}{20}=125\\); the focus is \\(\\dfrac p2=\\dfrac{125}{4}\\) cm from the vertex.",
+   "explain_vi": "Đáp án a. \\(y^2=2px\\) đi qua \\((20;50)\\) nên \\(2p=\\dfrac{2500}{20}=125\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> cách đỉnh \\(\\dfrac p2=\\dfrac{125}{4}\\) cm.",
+   "images": [],
+   "id": "488a154bc448",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
+   "en": "An ellipse (standard form) has major axis \\(34\\) and focal distance \\(F_1F_2=30\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(34\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(30\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "options": [
+    "\\(\\dfrac{x^2}{1156}+\\dfrac{y^2}{256}=1\\)",
+    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\)",
+    "\\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\)",
+    "\\(\\dfrac{x^2}{289}-\\dfrac{y^2}{64}=1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
+   "explain_vi": "Đáp án c. \\(a=17\\), \\(c=15\\), \\(b^2=a^2-c^2=64\\).",
+   "images": [],
+   "id": "c1f5063261de",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1\\) are…",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1\\) là…",
+   "options": [
+    "\\(y=\\pm\\dfrac{4}{3}x\\)",
+    "\\(y=\\pm\\dfrac{16}{9}x\\)",
+    "\\(y=\\pm\\dfrac{5}{3}x\\)",
+    "\\(y=\\pm\\dfrac{3}{4}x\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{4}{3}x\\).",
+   "explain_vi": "Đáp án a. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{4}{3}x\\).",
+   "images": [],
+   "id": "9e6666de1a5e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The curve \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) is…",
+   "en": "The curve \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) is…",
+   "vi": "Đường cong \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1\\) là…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">circle</span><span class=\"vi\">đường tròn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parabola</span><span class=\"vi\">đường parabol</span></span>",
+    "<span class=\"txi\"><span class=\"en\">hyperbola</span><span class=\"vi\">đường hypebol</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare with the three standard forms: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (ellipse), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hyperbola), \\(y^2=2px\\) (parabola).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> với ba dạng chính tắc: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (elip), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hypebol), \\(y^2=2px\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>).",
+   "images": [],
+   "id": "216efe91762b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
+   "en": "The ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) has…",
+   "vi": "Elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{225}=1\\) có độ dài…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">major axis \\(30\\), minor axis \\(34\\)</span><span class=\"vi\">trục lớn \\(30\\), trục nhỏ \\(34\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(34\\), minor axis \\(30\\)</span><span class=\"vi\">trục lớn \\(34\\), trục nhỏ \\(30\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(17\\), minor axis \\(15\\)</span><span class=\"vi\">trục lớn \\(17\\), trục nhỏ \\(15\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(289\\), minor axis \\(225\\)</span><span class=\"vi\">trục lớn \\(289\\), trục nhỏ \\(225\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(a=17\\), \\(b=15\\); major axis \\(2a=34\\), minor axis \\(2b=30\\).",
+   "explain_vi": "Đáp án b. \\(a=17\\), \\(b=15\\); trục lớn \\(2a=34\\), trục nhỏ \\(2b=30\\).",
+   "images": [],
+   "id": "bbb97191b40a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(\\pm13;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{194};\\,0)\\)",
+    "\\(F_{1,2}(\\pm12;\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm12)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. For an ellipse: \\(c^2=a^2-b^2=169-25=144\\Rightarrow c=12\\).",
+   "explain_vi": "Đáp án c. Với elip: \\(c^2=a^2-b^2=169-25=144\\Rightarrow c=12\\).",
+   "images": [],
+   "id": "8389078f905c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(\\pm17;\\,0)\\)",
+    "\\(F_{1,2}(\\pm15;\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm17)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{161};\\,0)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For a hyperbola \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "explain_vi": "Đáp án a. Với hypebol: \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "images": [],
+   "id": "782b16715f0c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
+   "en": "The focus and directrix of the parabola \\(y^2=6x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=6x\\) là…",
+   "options": [
+    "\\(F(6;0),\\ \\Delta: x=-6\\)",
+    "\\(F(3;0),\\ \\Delta: x=-3\\)",
+    "\\(F(-\\dfrac{3}{2};0),\\ \\Delta: x=\\dfrac{3}{2}\\)",
+    "\\(F(\\dfrac{3}{2};0),\\ \\Delta: x=-\\dfrac{3}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y^2=2px\\) with \\(p=3\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
+   "explain_vi": "Đáp án d. \\(y^2=2px\\) với \\(p=3\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
+   "images": [],
+   "id": "330e4e053340",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{289}+\\dfrac{y^2}{64}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "options": [
+    "\\(34\\)",
+    "\\(16\\)",
+    "\\(30\\)",
+    "\\(17\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(MF_1+MF_2=2a\\).",
+   "explain_vi": "Đáp án a. Theo định nghĩa elip: \\(MF_1+MF_2=2a=34\\).",
+   "images": [],
+   "id": "ca4ce7b79546",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) lies on the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\). Then \\(|MF_#-MF_#|=\\)…",
+   "en": "\\(M\\) lies on the hyperbola \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\). Then \\(|MF_1-MF_2|=\\)…",
+   "vi": "Điểm \\(M\\) thuộc hypebol \\(\\dfrac{x^2}{225}-\\dfrac{y^2}{64}=1\\). Khi đó \\(|MF_1-MF_2|=\\)…",
+   "options": [
+    "\\(16\\)",
+    "\\(30\\)",
+    "\\(15\\)",
+    "\\(34\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|MF_1-MF_2|=2a\\).",
+   "explain_vi": "Đáp án b. Theo định nghĩa hypebol: \\(|MF_1-MF_2|=2a=30\\).",
+   "images": [],
+   "id": "2de2ed37c0ad",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) on the parabola \\(y^#=#x\\) has \\(x_M=#\\). Its distance to the focus is…",
+   "en": "\\(M\\) on the parabola \\(y^2=12x\\) has \\(x_M=1\\). Its distance to the focus is…",
+   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=12x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(1\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
+   "options": [
+    "\\(3\\)",
+    "\\(-2\\)",
+    "\\(4\\)",
+    "\\(7\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=1+3\\).",
+   "explain_vi": "Đáp án c. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=1+3\\).",
+   "images": [],
+   "id": "070a5d6f78dc",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The hyperbola with vertices \\((\\pm#;#)\\) and foci \\((\\pm#;#)\\) is…",
+   "en": "The hyperbola with vertices \\((\\pm12;0)\\) and foci \\((\\pm13;0)\\) is…",
+   "vi": "Hypebol có đỉnh \\((\\pm12;0)\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\((\\pm13;0)\\) là…",
+   "options": [
+    "\\(\\dfrac{x^2}{144}-\\dfrac{y^2}{25}=1\\)",
+    "\\(\\dfrac{x^2}{144}-\\dfrac{y^2}{313}=1\\)",
+    "\\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\)",
+    "\\(\\dfrac{x^2}{169}-\\dfrac{y^2}{144}=1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(b^2=c^2-a^2\\).",
+   "explain_vi": "Đáp án a. \\(b^2=c^2-a^2=25\\).",
+   "images": [],
+   "id": "937b78faa1d9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
    "level": 3,
    "section": "C",
    "type": "short",
@@ -1242,6 +1725,213 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "An ellipse (standard form) has major axis \\(#\\) and focal distance \\(F_#F_#=#\\). Its equation is…",
+   "en": "An ellipse (standard form) has major axis \\(26\\) and focal distance \\(F_1F_2=10\\). Its equation is…",
+   "vi": "Elip (dạng chính tắc) có độ dài trục lớn \\(26\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance between the foci (2c)\">tiêu cự</b> \\(10\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">Phương trình</b> của elip là…",
+   "options": [
+    "\\(\\dfrac{x^2}{676}+\\dfrac{y^2}{576}=1\\)",
+    "\\(\\dfrac{x^2}{169}+\\dfrac{y^2}{144}=1\\)",
+    "\\(\\dfrac{x^2}{169}+\\dfrac{y^2}{25}=1\\)",
+    "\\(\\dfrac{x^2}{169}-\\dfrac{y^2}{144}=1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(a=13\\), \\(c=5\\), \\(b^2=a^2-c^2=144\\).",
+   "explain_vi": "Đáp án b. \\(a=13\\), \\(c=5\\), \\(b^2=a^2-c^2=144\\).",
+   "images": [],
+   "id": "2d9a95928bff",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The asymptotes of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The asymptotes of the hyperbola \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) are…",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"asymptote\">đường tiệm cận</b> của hypebol \\(\\dfrac{x^2}{144}-\\dfrac{y^2}{81}=1\\) là…",
+   "options": [
+    "\\(y=\\pm\\dfrac{9}{16}x\\)",
+    "\\(y=\\pm\\dfrac{3}{4}x\\)",
+    "\\(y=\\pm\\dfrac{4}{3}x\\)",
+    "\\(y=\\pm\\dfrac{5}{4}x\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Asymptotes of the hyperbola: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{3}{4}x\\).",
+   "explain_vi": "Đáp án b. Tiệm cận của hypebol: \\(y=\\pm\\dfrac bax=\\pm\\dfrac{3}{4}x\\).",
+   "images": [],
+   "id": "e8a5e0db533c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The curve \\(y^#=#x\\) is…",
+   "en": "The curve \\(y^2=6x\\) is…",
+   "vi": "Đường cong \\(y^2=6x\\) là…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">ellipse</span><span class=\"vi\">đường elip</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parabola</span><span class=\"vi\">đường parabol</span></span>",
+    "<span class=\"txi\"><span class=\"en\">circle</span><span class=\"vi\">đường tròn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">hyperbola</span><span class=\"vi\">đường hypebol</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare with the three standard forms: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (ellipse), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hyperbola), \\(y^2=2px\\) (parabola).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> với ba dạng chính tắc: \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) (elip), \\(\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\) (hypebol), \\(y^2=2px\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b>).",
+   "images": [],
+   "id": "9232d2f604ce",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) has…",
+   "en": "The ellipse \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\) has…",
+   "vi": "Elip \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1\\) có độ dài…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">major axis \\(25\\), minor axis \\(16\\)</span><span class=\"vi\">trục lớn \\(25\\), trục nhỏ \\(16\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(10\\), minor axis \\(8\\)</span><span class=\"vi\">trục lớn \\(10\\), trục nhỏ \\(8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(8\\), minor axis \\(10\\)</span><span class=\"vi\">trục lớn \\(8\\), trục nhỏ \\(10\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">major axis \\(5\\), minor axis \\(4\\)</span><span class=\"vi\">trục lớn \\(5\\), trục nhỏ \\(4\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(a=5\\), \\(b=4\\); major axis \\(2a=10\\), minor axis \\(2b=8\\).",
+   "explain_vi": "Đáp án b. \\(a=5\\), \\(b=4\\); trục lớn \\(2a=10\\), trục nhỏ \\(2b=8\\).",
+   "images": [],
+   "id": "c7a4531a9c56",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the ellipse \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của elip \\(\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(\\pm4;\\,0)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{34};\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm4)\\)",
+    "\\(F_{1,2}(\\pm5;\\,0)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For an ellipse: \\(c^2=a^2-b^2=25-9=16\\Rightarrow c=4\\).",
+   "explain_vi": "Đáp án a. Với elip: \\(c^2=a^2-b^2=25-9=16\\Rightarrow c=4\\).",
+   "images": [],
+   "id": "fd287c62d07f",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The foci of the hyperbola \\(\\dfrac{x^#}{#}-\\dfrac{y^#}{#}=#\\) are…",
+   "en": "The foci of the hyperbola \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> của hypebol \\(\\dfrac{x^2}{64}-\\dfrac{y^2}{225}=1\\) là…",
+   "options": [
+    "\\(F_{1,2}(\\pm17;\\,0)\\)",
+    "\\(F_{1,2}(\\pm8;\\,0)\\)",
+    "\\(F_{1,2}(0;\\,\\pm17)\\)",
+    "\\(F_{1,2}(\\pm\\sqrt{161};\\,0)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For a hyperbola \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "explain_vi": "Đáp án a. Với hypebol: \\(c^2=a^2+b^2=289\\Rightarrow c=17\\).",
+   "images": [],
+   "id": "10aafbfe9c49",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The focus and directrix of the parabola \\(y^#=#x\\) are…",
+   "en": "The focus and directrix of the parabola \\(y^2=8x\\) are…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">Tiêu điểm</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=8x\\) là…",
+   "options": [
+    "\\(F(4;0),\\ \\Delta: x=-4\\)",
+    "\\(F(-2;0),\\ \\Delta: x=2\\)",
+    "\\(F(2;0),\\ \\Delta: x=-2\\)",
+    "\\(F(8;0),\\ \\Delta: x=-8\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(y^2=2px\\) with \\(p=4\\): \\(F(\\tfrac p2;0)\\), \\(x=-\\tfrac p2\\).",
+   "explain_vi": "Đáp án c. \\(y^2=2px\\) với \\(p=4\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F\\left(\\tfrac p2;0\\right)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"directrix\">đường chuẩn</b> \\(x=-\\tfrac p2\\).",
+   "images": [],
+   "id": "5d0264d7a6d8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) lies on the ellipse \\(\\dfrac{x^#}{#}+\\dfrac{y^#}{#}=#\\) with foci \\(F_#\\), \\(F_#\\). Then \\(MF_#+MF_#=\\)…",
+   "en": "\\(M\\) lies on the ellipse \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1\\) with foci \\(F_1\\), \\(F_2\\). Then \\(MF_1+MF_2=\\)…",
+   "vi": "Điểm \\(M\\) thuộc elip \\(\\dfrac{x^2}{100}+\\dfrac{y^2}{64}=1\\) có hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> \\(F_1\\), \\(F_2\\). Khi đó \\(MF_1+MF_2=\\)…",
+   "options": [
+    "\\(10\\)",
+    "\\(12\\)",
+    "\\(16\\)",
+    "\\(20\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(MF_1+MF_2=2a\\).",
+   "explain_vi": "Đáp án d. Theo định nghĩa elip: \\(MF_1+MF_2=2a=20\\).",
+   "images": [],
+   "id": "cf502f3c0097",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "\\(M\\) on the parabola \\(y^#=#x\\) has \\(x_M=#\\). Its distance to the focus is…",
+   "en": "\\(M\\) on the parabola \\(y^2=6x\\) has \\(x_M=8\\). Its distance to the focus is…",
+   "vi": "Điểm \\(M\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parabola\">parabol</b> \\(y^2=6x\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"x-coordinate (abscissa)\">hoành độ</b> \\(8\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> từ \\(M\\) đến <b class=\"mbl-term\" tabindex=\"0\" data-en=\"focus (plural foci)\">tiêu điểm</b> là…",
+   "options": [
+    "\\(11\\)",
+    "\\(\\dfrac{19}{2}\\)",
+    "\\(\\dfrac{3}{2}\\)",
+    "\\(\\dfrac{13}{2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=8+\\dfrac{3}{2}\\).",
+   "explain_vi": "Đáp án b. \\(MF=d(M,\\Delta)=x_M+\\dfrac p2=8+\\dfrac{3}{2}\\).",
+   "images": [],
+   "id": "0a83ca8cb2c6",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   }
  ]
