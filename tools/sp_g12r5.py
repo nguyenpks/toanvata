@@ -208,6 +208,12 @@ def v6_count(r, lv, ctx):
                 ee='\\(%s\\) is %s; the opposite faces of a parallelepiped are parallelograms, so we list the parallel segments of the same length and keep the right direction: %d vectors.' % (vv(p, q), kind_e, good),
                 ev='\\(%s\\) là %s; các mặt đối diện của hình hộp là hình bình hành nên ta liệt kê các đoạn song song, cùng độ dài rồi chọn đúng hướng: có %d vectơ.' % (vv(p, q), kind_v, good))
 
+from sp_g12r import BAS, sg3
+def lxy(p, q):
+    o = ''
+    for k, v in ((p, 'x'), (q, 'y')):
+        if k: o += ('-' if k < 0 else ('+' if o else '')) + ('' if abs(k) == 1 else str(abs(k))) + v
+    return o or '0'
 QUAD = [(2, 3, 6, 7), (1, 4, 8, 9), (2, 6, 9, 11), (4, 4, 7, 9), (6, 6, 7, 11), (3, 4, 12, 13), (2, 10, 11, 15), (4, 8, 8, 12), (1, 2, 2, 3), (2, 2, 1, 3)]
 def v6_room_cos(r, lv, ctx):
     """Phòng hình hộp a×b×c: cos giữa hai đường chéo (vectơ) của hình hộp."""
@@ -229,8 +235,8 @@ def v6_room_cos(r, lv, ctx):
     args = (a, b, c, U, W, U, W) if lv != 2 else (a, b, c, U, W)
     bads = [-cs, F(dot(u, w), d), F(abs(dot(u, w)) + 2 * min(a, b, c) ** 2, d * d), F(1, d * d) * (a * a + b * b - c * c), 1 - cs]
     return dict(en=qe % args, vi=qv % args, opts=fo(cs, [x for x in bads if x != cs]), fig=boxfig(P, [(p1, q1, ARR), (p2, q2, ARR2)], 'Room'),
-                ee='Put \\(A\\) at the origin, \\(AB\\), \\(AD\\), \\(AA′\\) on the axes: \\(%s=%s\\), \\(%s=%s\\), both of length \\(\\sqrt{%d}=%d\\). \\(\\cos=\\dfrac{%d}{%d}=%s\\).' % (U, V3(u), W, V3(w), d * d, d, dot(u, w), d * d, frt(cs)),
-                ev='Đặt \\(A\\) ở gốc tọa độ, \\(AB\\), \\(AD\\), \\(AA′\\) trên các trục: \\(%s=%s\\), \\(%s=%s\\), cùng độ dài \\(\\sqrt{%d}=%d\\). \\(\\cos=\\dfrac{%d}{%d}=%s\\).' % (U, V3(u), W, V3(w), d * d, d, dot(u, w), d * d, frt(cs)))
+                ee='Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (pairwise perpendicular). \\(%s=%s\\), \\(%s=%s\\), both of length \\(\\sqrt{%d}=%d\\). The dot product is \\(%d\\), so \\(\\cos=\\dfrac{%d}{%d}=%s\\).' % (U, BAS(sg3(u)), W, BAS(sg3(w)), d * d, d, dot(u, w), dot(u, w), d * d, frt(cs)),
+                ev='Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (đôi một vuông góc). \\(%s=%s\\), \\(%s=%s\\), cùng độ dài \\(\\sqrt{%d}=%d\\). Tích vô hướng bằng \\(%d\\) nên \\(\\cos=\\dfrac{%d}{%d}=%s\\).' % (U, BAS(sg3(u)), W, BAS(sg3(w)), d * d, d, dot(u, w), dot(u, w), d * d, frt(cs)))
 
 def v6_tent(r, lv, ctx):
     """Lều dạng chóp tứ giác đều S.ABCD, tâm đáy O, OA = e, SO = h: SA·SC = h² − e², SA·SB = h²."""
@@ -267,8 +273,8 @@ def v6_tf_perp(r, lv, ctx):
     qe = V(lv, ['\\(ABCD.A′B′C′D′\\) is a cube (see the figure). Then \\(%s\\perp%s\\).', 'In the cube \\(ABCD.A′B′C′D′\\) (figure), the vectors \\(%s\\) and \\(%s\\) are perpendicular.', 'For the cube \\(ABCD.A′B′C′D′\\) shown in the figure: \\(%s\\cdot%s=0\\).'])
     qv = V(lv, ['Cho hình lập phương \\(ABCD.A′B′C′D′\\) (xem hình). Khi đó \\(%s\\perp%s\\).', 'Trong hình lập phương \\(ABCD.A′B′C′D′\\) (hình vẽ), hai vectơ \\(%s\\) và \\(%s\\) vuông góc với nhau.', 'Với hình lập phương \\(ABCD.A′B′C′D′\\) như hình vẽ: \\(%s\\cdot%s=0\\).'])
     return dict(en=qe % (vv(p, q), vv(s, t)), vi=qv % (vv(p, q), vv(s, t)), truth=truth, fig=boxfig(CUBE4, [(p, q, ARR), (s, t, ARR2)], 'Cube'),
-                ee='Take the cube with edge 1 and \\(A\\) at the origin: \\(%s=%s\\), \\(%s=%s\\), dot product \\(%d\\), so the statement is %s.' % (vv(p, q), V3(u), vv(s, t), V3(w), dot(u, w), 'true' if truth else 'false'),
-                ev='Xét hình lập phương cạnh 1, \\(A\\) ở gốc tọa độ: \\(%s=%s\\), \\(%s=%s\\), tích vô hướng bằng \\(%d\\), nên mệnh đề %s.' % (vv(p, q), V3(u), vv(s, t), V3(w), dot(u, w), 'đúng' if truth else 'sai'))
+                ee='Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (pairwise perpendicular): \\(%s=%s\\), \\(%s=%s\\), dot product \\(%d\\), so the statement is %s.' % (vv(p, q), BAS(u), vv(s, t), BAS(w), dot(u, w), 'true' if truth else 'false'),
+                ev='Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (đôi một vuông góc): \\(%s=%s\\), \\(%s=%s\\), tích vô hướng bằng \\(%d\\), nên mệnh đề %s.' % (vv(p, q), BAS(u), vv(s, t), BAS(w), dot(u, w), 'đúng' if truth else 'sai'))
 
 TETM = {'A': (F(-1, 5), F(3, 10), F(17, 5)), 'B': (F(-13, 5), 0, 0), 'C': (F(4, 5), -2, 0), 'D': (F(14, 5), F(8, 5), 0)}
 def v6_sh_midlen(r, lv, ctx):
@@ -389,8 +395,8 @@ def c7_sh_move(r, lv, ctx):
     args_e = (V3(A), V3(u)) + ((nm,) if lv != 3 else ()); args_v = (V3(A), V3(u)) + ((tv.get(nm, ''),) if lv != 3 else ())
     cfg_pts = {'A': A, 'B': B}
     return dict(en=qe % args_e, vi=qv % args_v, key=key(good), fig=oxyz_fig(cfg_pts, [('A', 'B', ARR)], 'Displacement in Oxyz'),
-                ee='\\(\\overrightarrow{AB}=(x_B-x_A;\\,y_B-y_A;\\,z_B-z_A)\\Rightarrow B=A+\\overrightarrow{AB}=%s\\)%s.' % (V3(B), ', so \\(x_B+y_B+z_B=%d\\)' % good if k is None else ''),
-                ev='\\(\\overrightarrow{AB}=(x_B-x_A;\\,y_B-y_A;\\,z_B-z_A)\\Rightarrow B=A+\\overrightarrow{AB}=%s\\)%s.' % (V3(B), ', nên \\(x_B+y_B+z_B=%d\\)' % good if k is None else ''))
+                ee='\\(\\overrightarrow{AB}=(x_B-x_A;\\,y_B-y_A;\\,z_B-z_A)\\Rightarrow B%s\\)%s.' % (V3(B), ', so \\(x_B+y_B+z_B=%d\\)' % good if k is None else ''),
+                ev='\\(\\overrightarrow{AB}=(x_B-x_A;\\,y_B-y_A;\\,z_B-z_A)\\Rightarrow B%s\\)%s.' % (V3(B), ', nên \\(x_B+y_B+z_B=%d\\)' % good if k is None else ''))
 
 B7 = dict(A=[c7_vec, c7_flycam, c7_cube_pt], B=[c7_tf_plane], C=[c7_sh_move])
 
@@ -435,8 +441,8 @@ def c8_work(r, lv, ctx):
                 'Dưới tác dụng của lực không đổi \\(\\vec F=%s\\) (N), một xe đẩy đi từ \\(A%s\\) đến \\(B%s\\) (m) (hình vẽ). Tính công của lực \\(\\vec F\\) (J).'])
     args = (V3(Fv), V3(A), V3(B)) if lv != 2 else (V3(A), V3(B), V3(Fv))
     return dict(en=qe % args, vi=qv % args, opts=nopts(r, W, [dot(Fv, B), -W, dot(Fv, add(A, B)), sum(Fv) * sum(d)]), fig=oxyz_fig({'A': A, 'B': B}, [('A', 'B', ARR)], 'Displacement AB'),
-                ee='\\(\\overrightarrow{AB}=%s\\), \\(W=%s=%d\\).' % (V3(d), '+'.join('(%d)\\cdot(%d)' % (x, y) for x, y in zip(Fv, d)), W),
-                ev='\\(\\overrightarrow{AB}=%s\\), \\(W=%s=%d\\).' % (V3(d), '+'.join('(%d)\\cdot(%d)' % (x, y) for x, y in zip(Fv, d)), W))
+                ee='\\(\\overrightarrow{AB}=%s\\), \\(W=%s=%d\\).' % (V3(d), '+'.join('%s\\cdot%s' % (('%d' if x >= 0 or i == 0 else '(%d)') % x, ('%d' if y >= 0 else '(%d)') % y) for i, (x, y) in enumerate(zip(Fv, d))), W),
+                ev='\\(\\overrightarrow{AB}=%s\\), \\(W=%s=%d\\).' % (V3(d), '+'.join('%s\\cdot%s' % (('%d' if x >= 0 or i == 0 else '(%d)') % x, ('%d' if y >= 0 else '(%d)') % y) for i, (x, y) in enumerate(zip(Fv, d))), W))
 
 def c8_combo(r, lv, ctx):
     """c = x·a + y·b: giải hệ hai phương trình rồi kiểm tra phương trình thứ ba."""
@@ -456,12 +462,12 @@ def c8_combo(r, lv, ctx):
     qv = V(lv, ['Cho \\(\\vec a=%s\\), \\(\\vec b=%s\\), \\(\\vec c=%s\\) (xem hình). Các số \\(x\\), \\(y\\) thỏa mãn \\(\\vec c=x\\vec a+y\\vec b\\) là…', 'Cho \\(\\vec a=%s\\), \\(\\vec b=%s\\), \\(\\vec c=%s\\) (hình vẽ) và \\(\\vec c=x\\vec a+y\\vec b\\). Tính \\(x+y\\).', 'Biểu diễn \\(\\vec c=%s\\) dưới dạng \\(x\\vec a+y\\vec b\\) với \\(\\vec a=%s\\), \\(\\vec b=%s\\) (hình vẽ). Khi đó \\(x+y=\\)…'])
     args = (V3(a), V3(b), V3(c)) if lv != 3 else (V3(c), V3(a), V3(b))
     cfg = vecfig({'P': a, 'Q': b, 'R': c}, [['K', 'P', ARR], ['K', 'Q', ARR2], ['K', 'R', {'color': '#15803d', 'width': 3, 'arrow': True}]])
-    lab_e = '<p style="text-align:center;font-size:.9em">%s</p>' % 'Orange: \\(\\vec a\\); blue: \\(\\vec b\\); green: \\(\\vec c\\).'
-    lab_v = '<p style="text-align:center;font-size:.9em">%s</p>' % 'Cam: \\(\\vec a\\); xanh dương: \\(\\vec b\\); xanh lá: \\(\\vec c\\).'
+    lab_e = '<p class="en" style="text-align:center;font-size:.9em">%s</p>' % 'Orange: \\(\\vec a\\); blue: \\(\\vec b\\); green: \\(\\vec c\\).'
+    lab_v = '<p class="vi" style="text-align:center;font-size:.9em">%s</p>' % 'Cam: \\(\\vec a\\); xanh dương: \\(\\vec b\\); xanh lá: \\(\\vec c\\).'
     fe, fv = Q3D(cfg, 'Vectors a, b, c from O', px=280)
     return dict(en=qe % args, vi=qv % args, opts=opts, fig=(fe + lab_e, fv + lab_v),
-                ee='From the first two coordinates: \\(%dx%+dy=%d\\), \\(%dx%+dy=%d\\Rightarrow x=%d,\\ y=%d\\); check the third: \\(%d\\cdot%d%+d\\cdot%d=%d\\).%s' % (a[0], b[0], c[0], a[1], b[1], c[1], x, y, a[2], x, b[2], y, c[2], '' if ask == 'pair' else ' So \\(x+y=%d\\).' % (x + y)),
-                ev='Từ hai tọa độ đầu: \\(%dx%+dy=%d\\), \\(%dx%+dy=%d\\Rightarrow x=%d,\\ y=%d\\); kiểm tra tọa độ thứ ba: \\(%d\\cdot%d%+d\\cdot%d=%d\\).%s' % (a[0], b[0], c[0], a[1], b[1], c[1], x, y, a[2], x, b[2], y, c[2], '' if ask == 'pair' else ' Vậy \\(x+y=%d\\).' % (x + y)))
+                ee='From the first two coordinates: \\(%s=%d\\), \\(%s=%d\\Rightarrow x=%d,\\ y=%d\\); check the third: \\(%d\\cdot%d%+d\\cdot%d=%d\\).%s' % (lxy(a[0], b[0]), c[0], lxy(a[1], b[1]), c[1], x, y, a[2], x, b[2], y, c[2], '' if ask == 'pair' else ' So \\(x+y=%d\\).' % (x + y)),
+                ev='Từ hai tọa độ đầu: \\(%s=%d\\), \\(%s=%d\\Rightarrow x=%d,\\ y=%d\\); kiểm tra cao độ: \\(%d\\cdot%d%+d\\cdot%d=%d\\).%s' % (lxy(a[0], b[0]), c[0], lxy(a[1], b[1]), c[1], x, y, a[2], x, b[2], y, c[2], '' if ask == 'pair' else ' Vậy \\(x+y=%d\\).' % (x + y)))
 
 def c8_tf_closer(r, lv, ctx):
     for _ in range(500):
@@ -502,7 +508,7 @@ def c8_sh_angle(r, lv, ctx):
                 'Hai tia laser xuất phát từ một điểm với hướng \\(\\vec u=%s\\), \\(\\vec v=%s\\) (hình vẽ). Góc giữa hai tia bằng bao nhiêu độ (làm tròn đến độ)?'])
     cfg = vecfig({'P': u, 'Q': w}, [['K', 'P', ARR], ['K', 'Q', ARR2]])
     fe, fv = Q3D(cfg, 'Two direction vectors', px=280)
-    lab_e = '<p style="text-align:center;font-size:.9em">Orange: \\(\\vec u\\); blue: \\(\\vec v\\).</p>'; lab_v = '<p style="text-align:center;font-size:.9em">Cam: \\(\\vec u\\); xanh dương: \\(\\vec v\\).</p>'
+    lab_e = '<p class="en" style="text-align:center;font-size:.9em">Orange: \\(\\vec u\\); blue: \\(\\vec v\\).</p>'; lab_v = '<p class="vi" style="text-align:center;font-size:.9em">Cam: \\(\\vec u\\); xanh dương: \\(\\vec v\\).</p>'
     cse = '%.4f' % cs
     return dict(en=qe % (V3(u), V3(w)), vi=qv % (V3(u), V3(w)), key=key(good), fig=(fe + lab_e, fv + lab_v), hint=('Enter a whole number of degrees.', 'Nhập số độ (số nguyên).'),
                 ee='\\(\\cos(\\vec u,\\vec v)=\\dfrac{%d}{\\sqrt{%d}\\cdot\\sqrt{%d}}\\approx%s\\), so the angle \\(\\approx%d^\\circ\\).' % (dot(u, w), n2(u), n2(w), cse, good),

@@ -96,15 +96,15 @@
    "level": 1,
    "section": "B",
    "type": "tf",
-   "form": "The area bounded by \\(y=x^#-#x\\) and the \\(x\\)-axis is \\(\\dfrac{#}{#}\\).",
-   "en": "The area bounded by \\(y=x^3-1x\\) and the \\(x\\)-axis is \\(\\dfrac{1}{2}\\).",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"area of a plane region\">Diện tích hình phẳng</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"limit\">giới hạn</b> bởi \\(y=x^3-1x\\) và trục hoành bằng \\(\\dfrac{1}{2}\\).",
+   "form": "The area bounded by \\(y=x^#-x\\) and the \\(x\\)-axis is \\(\\dfrac{#}{#}\\).",
+   "en": "The area bounded by \\(y=x^3-x\\) and the \\(x\\)-axis is \\(\\dfrac{1}{2}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"area of a plane region\">Diện tích hình phẳng</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"limit\">giới hạn</b> bởi \\(y=x^3-x\\) và trục hoành bằng \\(\\dfrac{1}{2}\\).",
    "options": [],
    "answer": "true",
    "explain_en": "Split at 0: \\(S=2\\int_0^{1}(1x-x^3)\\,dx=\\dfrac{1}{2}\\).",
    "explain_vi": "Tách tại 0: \\(S=2\\int_0^{1}(1x-x^3)\\,dx=\\dfrac{1}{2}\\).",
    "images": [],
-   "id": "a881b6cb3bb5",
+   "id": "74c17dd9a0da",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -116,7 +116,7 @@
    "type": "short",
    "form": "A solid lies between \\(x=#\\) and \\(x=#\\). The cross-section at \\(x\\) is a square of side \\(x\\). Find the volume.",
    "en": "A solid lies between \\(x=0\\) and \\(x=3\\). The cross-section at \\(x\\) is a square of side \\(x\\). Find the volume.",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=3\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> tại \\(x\\) là hình vuông cạnh \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=3\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> tại \\(x\\) là hình vuông cạnh \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
    "options": [],
    "answer": "9",
    "explain_en": "\\(V=\\int_0^{3}S(x)\\,dx=9\\).",
@@ -175,7 +175,7 @@
    "type": "mcq",
    "form": "A solid lies between the planes \\(x=#\\) and \\(x=#\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is an equilateral triangle with side \\(x\\). Its volume is…",
    "en": "A solid lies between the planes \\(x=0\\) and \\(x=4\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is an equilateral triangle with side \\(x\\). Its volume is…",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=4\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Thiết diện</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một tam giác đều cạnh \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=4\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Mặt cắt</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một tam giác đều cạnh \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
    "options": [
     "\\(\\dfrac{16\\sqrt{3}}{3}\\)",
     "\\(\\dfrac{64}{3}\\)",
@@ -447,7 +447,7 @@
    "type": "short",
    "form": "A solid lies between \\(x=#\\) and \\(x=#\\). The cross-section at \\(x\\) is a right isosceles triangle with legs \\(x\\). Find the volume.",
    "en": "A solid lies between \\(x=0\\) and \\(x=6\\). The cross-section at \\(x\\) is a right isosceles triangle with legs \\(x\\). Find the volume.",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> tại \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right triangle\">tam giác vuông</b> cân có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"leg (of a right triangle)\">cạnh góc vuông</b> bằng \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> tại \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right triangle\">tam giác vuông</b> cân có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"leg (of a right triangle)\">cạnh góc vuông</b> bằng \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
    "options": [],
    "answer": "36",
    "explain_en": "\\(V=\\int_0^{6}S(x)\\,dx=36\\).",
@@ -506,7 +506,7 @@
    "type": "mcq",
    "form": "A solid lies between the planes \\(x=#\\) and \\(x=#\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is a semicircle with diameter \\(x\\). Its volume is…",
    "en": "A solid lies between the planes \\(x=0\\) and \\(x=6\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is a semicircle with diameter \\(x\\). Its volume is…",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Thiết diện</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một nửa hình tròn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Mặt cắt</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một nửa hình tròn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
    "options": [
     "\\(36\\pi\\)",
     "\\(9\\pi\\)",
@@ -778,7 +778,7 @@
    "type": "short",
    "form": "A solid lies between \\(x=#\\) and \\(x=#\\). The cross-section at \\(x\\) is a square of side \\(x\\). Find the volume.",
    "en": "A solid lies between \\(x=0\\) and \\(x=6\\). The cross-section at \\(x\\) is a square of side \\(x\\). Find the volume.",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">thiết diện</b> tại \\(x\\) là hình vuông cạnh \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=6\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> tại \\(x\\) là hình vuông cạnh \\(x\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">thể tích</b> vật thể.",
    "options": [],
    "answer": "72",
    "explain_en": "\\(V=\\int_0^{6}S(x)\\,dx=72\\).",
@@ -837,7 +837,7 @@
    "type": "mcq",
    "form": "A solid lies between the planes \\(x=#\\) and \\(x=#\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is a semicircle with diameter \\(x\\). Its volume is…",
    "en": "A solid lies between the planes \\(x=0\\) and \\(x=4\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is a semicircle with diameter \\(x\\). Its volume is…",
-   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=4\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Thiết diện</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một nửa hình tròn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
+   "vi": "Một vật thể nằm giữa hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\(x=0\\) và \\(x=4\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">Mặt cắt</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với \\(Ox\\) tại \\(x\\) là một nửa hình tròn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"diameter\">đường kính</b> \\(x\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"volume\">Thể tích</b> vật thể là",
    "options": [
     "\\(\\dfrac{32\\pi}{3}\\)",
     "\\(\\dfrac{64\\pi}{3}\\)",
@@ -994,6 +994,24 @@
    ],
    "id": "eb0571807aa5",
    "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The area bounded by \\(y=x^#-#x\\) and the \\(x\\)-axis is \\(\\dfrac{#}{#}\\).",
+   "en": "The area bounded by \\(y=x^3-1x\\) and the \\(x\\)-axis is \\(\\dfrac{1}{2}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"area of a plane region\">Diện tích hình phẳng</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"limit\">giới hạn</b> bởi \\(y=x^3-1x\\) và trục hoành bằng \\(\\dfrac{1}{2}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "Split at 0: \\(S=2\\int_0^{1}(1x-x^3)\\,dx=\\dfrac{1}{2}\\).",
+   "explain_vi": "Tách tại 0: \\(S=2\\int_0^{1}(1x-x^3)\\,dx=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "a881b6cb3bb5",
+   "status": "đã thay ra",
    "sources": [
     "hiện tại"
    ]

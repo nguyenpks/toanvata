@@ -137,7 +137,7 @@ def a13_cross(r, lv):
         Vv = F(b ** 3, 24); g = pifrac(Vv); bad = [pifrac(Vv * 4), pifrac(Vv * 2), pifrac(Vv * 8)]
         de, dv = 'a semicircle with diameter \\(x\\)', 'một nửa hình tròn đường kính \\(x\\)'; Se = '\\dfrac{\\pi}{8}x^2'
     return dict(en='A solid lies between the planes \\(x=0\\) and \\(x=%d\\). Its cross-section perpendicular to \\(Ox\\) at \\(x\\) is %s. Its volume is…' % (b, de),
-                vi='Một vật thể nằm giữa hai mặt phẳng \\(x=0\\) và \\(x=%d\\). Thiết diện vuông góc với \\(Ox\\) tại \\(x\\) là %s. Thể tích vật thể là' % (b, dv),
+                vi='Một vật thể nằm giữa hai mặt phẳng \\(x=0\\) và \\(x=%d\\). Mặt cắt vuông góc với \\(Ox\\) tại \\(x\\) là %s. Thể tích vật thể là' % (b, dv),
                 opts=[g] + bad, ee='\\(S(x)=%s\\), \\(V=\\displaystyle\\int_0^{%d}S(x)\\,dx=%s\\).' % (Se, b, g), ev='\\(S(x)=%s\\), \\(V=\\displaystyle\\int_0^{%d}S(x)\\,dx=%s\\).' % (Se, b, g))
 
 WI = [('x', 'x^2', lambda x: x, lambda x: x * x, 0, 1, 2), ('2x', 'x^2', lambda x: 2 * x, lambda x: x * x, 0, 2, 3), ('1', 'x^2', lambda x: 1.0, lambda x: x * x, 0, 1, 2), ('4', 'x^2', lambda x: 4.0, lambda x: x * x, 0, 2, 3)]
@@ -287,8 +287,8 @@ def l15_foot(r, lv):
     M = tuple(int(x) for x in add(H, w)); H = tuple(int(x) for x in H)
     return dict(en='The foot of the perpendicular from \\(M%s\\) to the line \\(d: %s\\) is…' % (V3(M), par(P, u)), vi='Hình chiếu vuông góc của \\(M%s\\) lên đường thẳng \\(d: %s\\) là' % (V3(M), par(P, u)),
                 opts=fo(V3(H), [V3(P) if P != H else V3(tuple(int(x) for x in add(H, u))), V3(tuple(int(x) for x in add(H, u))) if P != tuple(int(x) for x in add(H, u)) else V3(tuple(int(x) for x in sub(H, u))), V3(tuple(int(x) for x in sub(H, w)))]),
-                ee='\\(H=(%s)+t%s\\); \\(\\overrightarrow{MH}\\cdot\\vec u=0\\) gives \\(t=%d\\), \\(H%s\\).' % (';'.join(map(str, P)), V3(u), t0, V3(H)),
-                ev='\\(H=(%s)+t%s\\); \\(\\overrightarrow{MH}\\cdot\\vec u=0\\) cho \\(t=%d\\), \\(H%s\\).' % (';'.join(map(str, P)), V3(u), t0, V3(H)))
+                ee='\\(H\\in d\\) with parameter \\(t\\); \\(\\overrightarrow{MH}\\cdot\\vec u=0\\) gives \\(t=%d\\), \\(H%s\\).' % (t0, V3(H)),
+                ev='\\(H\\in d\\) ứng với tham số \\(t\\); \\(\\overrightarrow{MH}\\cdot\\vec u=0\\) cho \\(t=%d\\), \\(H%s\\).' % (t0, V3(H)))
 
 def l15_dist(r, lv):
     for _ in range(3000):
@@ -298,7 +298,7 @@ def l15_dist(r, lv):
     M = tuple(int(x) for x in add(add(P, mul(t0, u)), w)); dd = math.isqrt(n2(w))
     return dict(en='The distance from \\(M%s\\) to the line \\(d: %s\\) is…' % (V3(M), can(P, u)), vi='Khoảng cách từ \\(M%s\\) đến đường thẳng \\(d: %s\\) bằng' % (V3(M), can(P, u)),
                 opts=fo(str(dd), [sq(n2(sub(M, P))), str(dd + 1), sq(dd * dd + n2(u)), str(dd * 2)]),
-                ee='\\(d(M,d)=\\dfrac{\\left|[\\overrightarrow{PM},\\vec u]\\right|}{|\\vec u|}=%d\\).' % dd, ev='\\(d(M,d)=\\dfrac{\\left|[\\overrightarrow{PM},\\vec u]\\right|}{|\\vec u|}=%d\\).' % dd)
+                ee='Let \\(H\\in d\\) with \\(\\overrightarrow{MH}\\cdot\\vec u=0\\): \\(t=%d\\), \\(H%s\\). The distance is \\(MH=%d\\).' % (t0, V3(tuple(int(x) for x in add(P, mul(t0, u)))), dd), ev='Gọi \\(H\\in d\\) sao cho \\(\\overrightarrow{MH}\\cdot\\vec u=0\\): \\(t=%d\\), \\(H%s\\). Khoảng cách bằng \\(MH=%d\\).' % (t0, V3(tuple(int(x) for x in add(P, mul(t0, u)))), dd))
 
 def l15_box(r, lv):
     a, b, c = r.sample([2, 3, 4], 3); kind = r.choice(['OB′', 'AC′', 'CA′'])
@@ -333,7 +333,7 @@ def l15_laser(r, lv):
     return dict(en='A laser beam starts at \\(A%s\\) (m) and travels in the direction \\(\\vec u=%s\\). Where does it hit the floor \\((Oxy)\\)?' % (V3(A), V3(u)),
                 vi='Một tia laser xuất phát từ \\(A%s\\) (m) và đi theo hướng \\(\\vec u=%s\\). Tia laser chạm sàn \\((Oxy)\\) tại điểm nào?' % (V3(A), V3(u)),
                 opts=fo(V3(Hh), [V3((A[0], A[1], 0)), V3(tuple(int(x) for x in sub(A, mul(t0, u))))[:-1] + ')' if False else V3(tuple(int(x) for x in sub(A, mul(t0, u)))), V3((Hh[0] + u[0], Hh[1] + u[1], 0))]),
-                ee='\\(z=%d%+dt=0\\Leftrightarrow t=%d\\): the point \\(%s\\).' % (h, u[2], t0, V3(Hh)), ev='\\(z=%d%+dt=0\\Leftrightarrow t=%d\\): điểm \\(%s\\).' % (h, u[2], t0, V3(Hh)))
+                ee='\\(z=%s=0\\Leftrightarrow t=%d\\): the point \\(%s\\).' % (('%d%+dt' % (h, u[2])).replace('+1t', '+t').replace('-1t', '-t'), t0, V3(Hh)), ev='\\(z=%s=0\\Leftrightarrow t=%d\\): điểm \\(%s\\).' % (('%d%+dt' % (h, u[2])).replace('+1t', '+t').replace('-1t', '-t'), t0, V3(Hh)))
 
 D15 = [l15_relpos, l15_par, l15_perp2, l15_foot, l15_dist, l15_box, l15_parm, l15_laser]
 

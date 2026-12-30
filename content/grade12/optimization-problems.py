@@ -13,7 +13,7 @@ vocab = defs(CV, [
  ('domain', 'domain', 'tập xác định (miền của biến)', 'the values the variable may take in the real situation.', 'các giá trị mà biến có thể nhận trong tình huống thực tế.', 'Here \\(0\\lt x\\lt 10\\).', ''),
  ('maxv', 'maximum value', 'giá trị lớn nhất', 'the largest value of the function on its domain.', 'giá trị lớn nhất của hàm số trên miền đang xét.', 'The maximum value is 50.', '\\(\\max f\\)'),
  ('minv', 'minimum value', 'giá trị nhỏ nhất', 'the smallest value of the function on its domain.', 'giá trị nhỏ nhất của hàm số trên miền đang xét.', 'The minimum cost is 12.', '\\(\\min f\\)'),
- ('critical', 'critical point', 'điểm tới hạn', 'a point where \\(f\'(x)=0\\).', 'điểm mà tại đó \\(f\'(x)=0\\).', 'Find the critical points.', ''),
+ ('critical', 'critical point', 'điểm tới hạn', 'a point where \\(f\'(x)=0\\) or the derivative does not exist.', 'điểm mà tại đó \\(f\'(x)=0\\) hoặc đạo hàm không tồn tại.', 'Find the critical points.', ''),
  ('fence', 'fence', 'hàng rào', 'a barrier around a piece of land.', 'vật chắn bao quanh một mảnh đất.', 'We have 40 m of fence.', '')])
 goals = [('translate a real situation into a function of one variable;', 'chuyển một tình huống thực tế thành hàm số một biến;'),
  ('use the derivative to find the largest or smallest value;', 'dùng đạo hàm tìm [[giá trị lớn nhất]], [[giá trị nhỏ nhất]];'),

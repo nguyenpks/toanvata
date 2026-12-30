@@ -22,13 +22,11 @@ ensure_vocab([
  ('v-sketching','sketching a graph','khảo sát và vẽ đồ thị','Applications of Derivatives','Sketch the graph of the function.',''),
  ('v-even-function','even function','hàm số chẵn','Applications of Derivatives','An even function is symmetric about the y-axis.',''),
  ('v-odd-function','odd function','hàm số lẻ','Applications of Derivatives','An odd function is symmetric about the origin.',''),
- ('v-center-symmetry','center of symmetry','tâm đối xứng','Applications of Derivatives','The center of symmetry is (-1, 2).',''),
+ ('v-center-symmetry','center of symmetry','tâm đối xứng','Applications of Derivatives','The center of symmetry is (-1; 2).',''),
  ('v-intercept','intercept','giao điểm với trục','Applications of Derivatives','Find the x-intercepts.',''),
  ('v-antiderivative','antiderivative','nguyên hàm','Antiderivatives','F is an antiderivative of f.','\\(\\int f(x)\\,dx\\)'),
  ('v-constant-integration','constant of integration','hằng số tích phân','Antiderivatives','Do not forget the constant C.','\\(C\\)'),
  ('v-initial-condition','initial condition','điều kiện ban đầu','Antiderivatives','Use the initial condition F(1) = 4.',''),
- ('v-substitution','substitution','phép đổi biến','Antiderivatives','Use the substitution u = x^2 + 1.',''),
- ('v-integration-parts','integration by parts','nguyên hàm từng phần','Antiderivatives','Use integration by parts.',''),
  ('v-linear-expression','linear expression','biểu thức bậc nhất','Antiderivatives','Replace x by the linear expression ax + b.',''),
 ])
 load_vocab()
@@ -36,7 +34,7 @@ CAT1 = ('Applications of Derivatives', 'Ứng dụng đạo hàm'); CAT3 = ('Ant
 
 # ========================= g12-deriv-app-02 =========================
 f1 = lambda x: (x - 1) ** 2 * (x + 2)
-f2 = lambda x: x ** 4 - 2 * x ** 2
+f2 = lambda x: -x ** 3 + 3 * x ** 2 - 4 * x + 2
 f3 = lambda x: (2 * x - 1) / (x + 1)
 f4 = lambda x: x + 1 / (x - 1)
 fig = lambda f, xr, yr, **k: FIG(svg_graph(f, xr, yr, **k), '', '', 'Graph of the function', '')
@@ -55,95 +53,97 @@ theory = ('<h3>5.1 %s</h3>' % TI('Steps for sketching a graph', 'Các bước kh
   UL([T('The graph of an even function is symmetric about the y-axis.', 'Đồ thị hàm số chẵn đối xứng qua trục tung.'), T('The graph of an odd function is symmetric about the origin.', 'Đồ thị hàm số lẻ đối xứng qua gốc tọa độ.')]) +
   '<h3>5.3 %s</h3>' % TI('Three common types', 'Ba dạng hàm thường gặp') +
   UL([T('Cubic \\(y=ax^3+bx^2+cx+d\\): at most two extreme points; the graph is symmetric about a <b>center of symmetry</b>.', 'Hàm bậc ba \\(y=ax^3+bx^2+cx+d\\): có tối đa hai điểm cực trị; đồ thị có một [[tâm đối xứng]].'),
-      T('Quartic \\(y=ax^4+bx^2+c\\): even function, with one or three extreme points.', 'Hàm trùng phương \\(y=ax^4+bx^2+c\\): là hàm chẵn, có một hoặc ba điểm cực trị.'),
-      T('\\(y=\\dfrac{ax+b}{cx+d}\\) with \\(ad-bc\\ne0\\): \\(y\'=\\dfrac{ad-bc}{(cx+d)^2}\\) has a constant sign; the asymptotes are \\(x=-\\dfrac dc\\) and \\(y=\\dfrac ac\\), and their intersection is the center of symmetry.', '\\(y=\\dfrac{ax+b}{cx+d}\\) với \\(ad-bc\\ne0\\): \\(y\'=\\dfrac{ad-bc}{(cx+d)^2}\\) có dấu không đổi; các tiệm cận là \\(x=-\\dfrac dc\\) và \\(y=\\dfrac ac\\), giao điểm của chúng là tâm đối xứng.')]))
+      T('\\(y=\\dfrac{ax+b}{cx+d}\\) with \\(c\\ne0\\), \\(ad-bc\\ne0\\): \\(y\'=\\dfrac{ad-bc}{(cx+d)^2}\\) has a constant sign; the asymptotes are \\(x=-\\dfrac dc\\) and \\(y=\\dfrac ac\\).', '\\(y=\\dfrac{ax+b}{cx+d}\\) với \\(c\\ne0\\), \\(ad-bc\\ne0\\): \\(y\'=\\dfrac{ad-bc}{(cx+d)^2}\\) có dấu không đổi; các tiệm cận là \\(x=-\\dfrac dc\\) và \\(y=\\dfrac ac\\).'),
+      T('\\(y=\\dfrac{ax^2+bx+c}{px+q}\\) (\\(a\\ne0\\), \\(p\\ne0\\), the numerator is not divisible by the denominator): a vertical asymptote and an <b>oblique asymptote</b>; two extreme points or none.', '\\(y=\\dfrac{ax^2+bx+c}{px+q}\\) (\\(a\\ne0\\), \\(p\\ne0\\), tử không chia hết cho mẫu): có tiệm cận đứng và [[tiệm cận xiên]]; có hai điểm cực trị hoặc không có cực trị.'),
+      T('For the two rational types, the intersection of the asymptotes is the center of symmetry. For a cubic, the \\(x\\)-coordinate of the center is the root of \\(y\'\'=0\\).', 'Với hai dạng phân thức, giao điểm của hai tiệm cận là tâm đối xứng. Với hàm bậc ba, hoành độ của tâm đối xứng là nghiệm của \\(y\'\'=0\\).')]))
 ex = EXAMPLE(1, ('Basic', 'Cơ bản'), ('A cubic function', 'Hàm số bậc ba'),
   T('Sketch the graph of \\(y=x^3-3x+2=(x-1)^2(x+2)\\).', 'Khảo sát và vẽ đồ thị \\(y=x^3-3x+2=(x-1)^2(x+2)\\).'),
   ('The domain is \\(\\mathbb{R}\\). Use \\(y\'\\) to find the extrema, then the intercepts.', 'Tập xác định là \\(\\mathbb{R}\\). Dùng \\(y\'\\) tìm cực trị, rồi tìm giao điểm với trục.'),
-  [T('\\(y\'=3x^2-3=3(x-1)(x+1)\\). Increasing on \\((-\\infty,-1)\\) and \\((1,+\\infty)\\); decreasing on \\((-1,1)\\).', '\\(y\'=3x^2-3=3(x-1)(x+1)\\). Đồng biến trên \\((-\\infty,-1)\\) và \\((1,+\\infty)\\); nghịch biến trên \\((-1,1)\\).'),
+  [T('\\(y\'=3x^2-3=3(x-1)(x+1)\\). Increasing on \\((-\\infty;-1)\\) and \\((1;+\\infty)\\); decreasing on \\((-1;1)\\).', '\\(y\'=3x^2-3=3(x-1)(x+1)\\). Đồng biến trên \\((-\\infty;-1)\\) và \\((1;+\\infty)\\); nghịch biến trên \\((-1;1)\\).'),
    T('Local maximum \\(y(-1)=4\\); local minimum \\(y(1)=0\\). Limits: \\(y\\to\\pm\\infty\\) as \\(x\\to\\pm\\infty\\).', 'Cực đại \\(y(-1)=4\\); cực tiểu \\(y(1)=0\\). Giới hạn: \\(y\\to\\pm\\infty\\) khi \\(x\\to\\pm\\infty\\).'),
    T('Intercepts: \\(y(0)=2\\); \\(y=0\\) at \\(x=-2\\) and \\(x=1\\) (a double root, so the graph touches the x-axis).', 'Giao điểm: \\(y(0)=2\\); \\(y=0\\) tại \\(x=-2\\) và \\(x=1\\) (nghiệm kép nên đồ thị tiếp xúc trục hoành).'),
    FG(f1, (-3, 3), (-3, 6), ('The graph of \\(y=x^3-3x+2\\).', 'Đồ thị của \\(y=x^3-3x+2\\).'), label_pts=[(-1, 4, ''), (1, 0, '')])],
-  'max \\((-1,4)\\), min \\((1,0)\\), passes through \\((-2,0)\\), \\((0,2)\\)')
-ex += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('An even quartic function', 'Hàm trùng phương (hàm chẵn)'),
-  T('Sketch the graph of \\(y=x^4-2x^2\\).', 'Khảo sát và vẽ đồ thị \\(y=x^4-2x^2\\).'),
-  ('The function is even, so the graph is symmetric about the y-axis.', 'Hàm số chẵn nên đồ thị đối xứng qua trục tung.'),
-  [T('\\(y(-x)=y(x)\\): even. \\(y\'=4x(x^2-1)\\), zero at \\(x=0,\\pm1\\).', '\\(y(-x)=y(x)\\): hàm chẵn. \\(y\'=4x(x^2-1)\\), bằng 0 tại \\(x=0,\\pm1\\).'),
-   T('Local minima \\(y(\\pm1)=-1\\); local maximum \\(y(0)=0\\).', 'Cực tiểu \\(y(\\pm1)=-1\\); cực đại \\(y(0)=0\\).'),
-   T('The x-intercepts are \\(x=0\\) and \\(x=\\pm\\sqrt2\\).', 'Giao điểm với trục hoành: \\(x=0\\) và \\(x=\\pm\\sqrt2\\).'),
-   FG(f2, (-2, 2), (-2, 3), ('The graph of \\(y=x^4-2x^2\\).', 'Đồ thị của \\(y=x^4-2x^2\\).'), label_pts=[(-1, -1, ''), (1, -1, ''), (0, 0, '')])],
-  'min \\((\\pm1,-1)\\), max \\((0,0)\\)')
+  T('max \\((-1;4)\\), min \\((1;0)\\), passes through \\((-2;0)\\), \\((0;2)\\)', 'điểm cực đại \\((-1;4)\\), điểm cực tiểu \\((1;0)\\), đi qua \\((-2;0)\\), \\((0;2)\\)'))
+ex += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('A cubic with no extrema', 'Hàm số bậc ba không có cực trị'),
+  T('Sketch the graph of \\(y=-x^3+3x^2-4x+2\\).', 'Khảo sát và vẽ đồ thị \\(y=-x^3+3x^2-4x+2\\).'),
+  ('Check the discriminant of \\(y\'\\). Then find the center of symmetry from \\(y\'\'=0\\).', 'Xét biệt thức của \\(y\'\\). Sau đó tìm tâm đối xứng từ \\(y\'\'=0\\).'),
+  [T('\\(y\'=-3x^2+6x-4\\) has \\(\\Delta\'=9-12=-3<0\\) and \\(a=-3<0\\), so \\(y\'<0\\) for all \\(x\\): the function is decreasing on \\(\\mathbb{R}\\), no extrema.', '\\(y\'=-3x^2+6x-4\\) có \\(\\Delta\'=9-12=-3<0\\) và \\(a=-3<0\\) nên \\(y\'<0\\) với mọi \\(x\\): hàm số nghịch biến trên \\(\\mathbb{R}\\), không có cực trị.'),
+   T('Limits: \\(y\\to+\\infty\\) as \\(x\\to-\\infty\\); \\(y\\to-\\infty\\) as \\(x\\to+\\infty\\).', 'Giới hạn: \\(y\\to+\\infty\\) khi \\(x\\to-\\infty\\); \\(y\\to-\\infty\\) khi \\(x\\to+\\infty\\).'),
+   T('\\(y\'\'=-6x+6=0\\) at \\(x=1\\), \\(y(1)=0\\): the center of symmetry is \\((1;0)\\).', '\\(y\'\'=-6x+6=0\\) tại \\(x=1\\), \\(y(1)=0\\): tâm đối xứng là \\((1;0)\\).'),
+   T('The graph passes through \\((0;2)\\), \\((1;0)\\), \\((2;-2)\\).', 'Đồ thị đi qua \\((0;2)\\), \\((1;0)\\), \\((2;-2)\\).'),
+   FG(f2, (-1, 3), (-5, 6), ('The graph of \\(y=-x^3+3x^2-4x+2\\).', 'Đồ thị của \\(y=-x^3+3x^2-4x+2\\).'), label_pts=[(0, 2, ''), (1, 0, ''), (2, -2, '')])],
+  T('decreasing on \\(\\mathbb{R}\\); center \\((1;0)\\)', 'nghịch biến trên \\(\\mathbb{R}\\); tâm đối xứng \\((1;0)\\)'))
 ex += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('A rational function', 'Hàm phân thức bậc nhất'),
   T('Sketch the graph of \\(y=\\dfrac{2x-1}{x+1}\\).', 'Khảo sát và vẽ đồ thị \\(y=\\dfrac{2x-1}{x+1}\\).'),
   ('Here \\(ad-bc=2\\cdot1-(-1)\\cdot1=3>0\\).', 'Ở đây \\(ad-bc=2\\cdot1-(-1)\\cdot1=3>0\\).'),
-  [T('Domain \\(x\\ne-1\\). \\(y\'=\\dfrac{3}{(x+1)^2}>0\\): increasing on each of \\((-\\infty,-1)\\) and \\((-1,+\\infty)\\), no extrema.', 'Tập xác định \\(x\\ne-1\\). \\(y\'=\\dfrac{3}{(x+1)^2}>0\\): đồng biến trên từng khoảng \\((-\\infty,-1)\\) và \\((-1,+\\infty)\\), không có cực trị.'),
-   T('Asymptotes: \\(x=-1\\) (vertical) and \\(y=2\\) (horizontal). The center of symmetry is \\((-1,2)\\).', 'Tiệm cận: \\(x=-1\\) (đứng) và \\(y=2\\) (ngang). Tâm đối xứng là \\((-1,2)\\).'),
+  [T('Domain \\(x\\ne-1\\). \\(y\'=\\dfrac{3}{(x+1)^2}>0\\): increasing on each of \\((-\\infty;-1)\\) and \\((-1;+\\infty)\\), no extrema.', 'Tập xác định \\(x\\ne-1\\). \\(y\'=\\dfrac{3}{(x+1)^2}>0\\): đồng biến trên từng khoảng \\((-\\infty;-1)\\) và \\((-1;+\\infty)\\), không có cực trị.'),
+   T('Asymptotes: \\(x=-1\\) (vertical) and \\(y=2\\) (horizontal). The center of symmetry is \\((-1;2)\\).', 'Tiệm cận: \\(x=-1\\) (đứng) và \\(y=2\\) (ngang). Tâm đối xứng là \\((-1;2)\\).'),
    T('Intercepts: \\(y(0)=-1\\); \\(y=0\\) at \\(x=\\tfrac12\\).', 'Giao điểm: \\(y(0)=-1\\); \\(y=0\\) tại \\(x=\\tfrac12\\).'),
    FG(f3, (-5, 4), (-4, 7), ('The graph of \\(y=\\dfrac{2x-1}{x+1}\\).', 'Đồ thị của \\(y=\\dfrac{2x-1}{x+1}\\).'), vlines=[-1], hlines=[2])],
-  'asymptotes \\(x=-1\\), \\(y=2\\); center \\((-1,2)\\)')
+  T('asymptotes \\(x=-1\\), \\(y=2\\); center \\((-1;2)\\)', 'tiệm cận \\(x=-1\\), \\(y=2\\); tâm đối xứng \\((-1;2)\\)'))
 ex += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('An oblique asymptote', 'Có tiệm cận xiên'),
   T('Sketch the graph of \\(y=\\dfrac{x^2-x+1}{x-1}\\).', 'Khảo sát và vẽ đồ thị \\(y=\\dfrac{x^2-x+1}{x-1}\\).'),
   ('Divide first: \\(y=x+\\dfrac{1}{x-1}\\).', 'Chia đa thức trước: \\(y=x+\\dfrac{1}{x-1}\\).'),
   [T('Domain \\(x\\ne1\\). \\(y\'=1-\\dfrac{1}{(x-1)^2}=\\dfrac{x(x-2)}{(x-1)^2}\\), zero at \\(x=0\\) and \\(x=2\\).', 'Tập xác định \\(x\\ne1\\). \\(y\'=1-\\dfrac{1}{(x-1)^2}=\\dfrac{x(x-2)}{(x-1)^2}\\), bằng 0 tại \\(x=0\\) và \\(x=2\\).'),
-   T('Local maximum \\(y(0)=-1\\); local minimum \\(y(2)=3\\). Increasing on \\((-\\infty,0)\\) and \\((2,+\\infty)\\); decreasing on \\((0,1)\\) and \\((1,2)\\).', 'Cực đại \\(y(0)=-1\\); cực tiểu \\(y(2)=3\\). Đồng biến trên \\((-\\infty,0)\\) và \\((2,+\\infty)\\); nghịch biến trên \\((0,1)\\) và \\((1,2)\\).'),
-   T('Asymptotes: \\(x=1\\) (vertical) and \\(y=x\\) (oblique).', 'Tiệm cận: \\(x=1\\) (đứng) và \\(y=x\\) (xiên).'),
+   T('Local maximum \\(y(0)=-1\\); local minimum \\(y(2)=3\\). Increasing on \\((-\\infty;0)\\) and \\((2;+\\infty)\\); decreasing on \\((0;1)\\) and \\((1;2)\\).', 'Cực đại \\(y(0)=-1\\); cực tiểu \\(y(2)=3\\). Đồng biến trên \\((-\\infty;0)\\) và \\((2;+\\infty)\\); nghịch biến trên \\((0;1)\\) và \\((1;2)\\).'),
+   T('Asymptotes: \\(x=1\\) (vertical) and \\(y=x\\) (oblique). They meet at the center of symmetry \\((1;1)\\).', 'Tiệm cận: \\(x=1\\) (đứng) và \\(y=x\\) (xiên). Giao điểm \\((1;1)\\) của hai tiệm cận là tâm đối xứng.'),
    FG(f4, (-3, 5), (-5, 7), ('The graph of \\(y=\\dfrac{x^2-x+1}{x-1}\\).', 'Đồ thị của \\(y=\\dfrac{x^2-x+1}{x-1}\\).'), vlines=[1], lines=[(1, 0, 'y = x')], label_pts=[(0, -1, ''), (2, 3, '')])],
-  'max \\((0,-1)\\), min \\((2,3)\\); asymptotes \\(x=1\\), \\(y=x\\)')
+  T('max \\((0;-1)\\), min \\((2;3)\\); asymptotes \\(x=1\\), \\(y=x\\); center \\((1;1)\\)', 'điểm cực đại \\((0;-1)\\), điểm cực tiểu \\((2;3)\\); tiệm cận \\(x=1\\), \\(y=x\\); tâm đối xứng \\((1;1)\\)'))
 Q = lambda *a: a
 pr = [(('A. Multiple Choice', 'A. Trắc nghiệm nhiều lựa chọn'), [
-  MCQ(1, ('Where is the local minimum point of \\(y=x^3-3x^2\\)?', 'Điểm cực tiểu của đồ thị \\(y=x^3-3x^2\\) là điểm nào?'), ['(0,0)', '(2,-4)', '(-2,-20)', '(1,-2)'], 'b', ('Answer: b. \\(y\'=3x(x-2)\\); the sign changes from \\(-\\) to \\(+\\) at \\(x=2\\), and \\(y(2)=8-12=-4\\).', 'Đáp án b. \\(y\'=3x(x-2)\\); dấu đổi từ \\(-\\) sang \\(+\\) tại \\(x=2\\), và \\(y(2)=8-12=-4\\).')),
-  MCQ(2, ('What is the center of symmetry of \\(y=\\dfrac{2x-1}{x+1}\\)?', 'Tâm đối xứng của đồ thị \\(y=\\dfrac{2x-1}{x+1}\\) là điểm nào?'), ['(-1,2)', '(2,-1)', '(1,-2)', '(-1,-2)'], 'a', ('Answer: a. It is the intersection of the asymptotes \\(x=-1\\) and \\(y=2\\).', 'Đáp án a. Đó là giao điểm của hai tiệm cận \\(x=-1\\) và \\(y=2\\).')),
+  MCQ(1, ('Where is the local minimum point of \\(y=x^3-3x^2\\)?', 'Điểm cực tiểu của đồ thị \\(y=x^3-3x^2\\) là điểm nào?'), ['(0;0)', '(2;-4)', '(-2;-20)', '(1;-2)'], 'b', ('Answer: b. \\(y\'=3x(x-2)\\); the sign changes from \\(-\\) to \\(+\\) at \\(x=2\\), and \\(y(2)=8-12=-4\\).', 'Đáp án b. \\(y\'=3x(x-2)\\); dấu đổi từ \\(-\\) sang \\(+\\) tại \\(x=2\\), và \\(y(2)=8-12=-4\\).')),
+  MCQ(2, ('What is the center of symmetry of \\(y=\\dfrac{2x-1}{x+1}\\)?', 'Tâm đối xứng của đồ thị \\(y=\\dfrac{2x-1}{x+1}\\) là điểm nào?'), ['(-1;2)', '(2;-1)', '(1;-2)', '(-1;-2)'], 'a', ('Answer: a. It is the intersection of the asymptotes \\(x=-1\\) and \\(y=2\\).', 'Đáp án a. Đó là giao điểm của hai tiệm cận \\(x=-1\\) và \\(y=2\\).')),
   MCQ(3, ('What is the horizontal asymptote of \\(y=\\dfrac{3x+1}{x-2}\\)?', 'Tiệm cận ngang của đồ thị \\(y=\\dfrac{3x+1}{x-2}\\) là đường nào?'), ['y=3', 'y=2', 'y=-2', r'y=\frac13'], 'a', ('Answer: a. \\(y=\\dfrac ac=\\dfrac31=3\\).', 'Đáp án a. \\(y=\\dfrac ac=\\dfrac31=3\\).')),
   MCQ(4, ('What is the local maximum value of \\(y=x^3-3x+2\\)?', 'Giá trị cực đại của hàm số \\(y=x^3-3x+2\\) là bao nhiêu?'), ['4', '0', '2', '-4'], 'a', ('Answer: a. The maximum is at \\(x=-1\\): \\(-1+3+2=4\\).', 'Đáp án a. Cực đại tại \\(x=-1\\): \\(-1+3+2=4\\).'))]),
  (('B. True or False', 'B. Đúng hoặc sai'), [
-  TF(5, ('True or false: the graph of \\(y=x^4-2x^2\\) is symmetric about the y-axis.', 'Đúng hay sai: đồ thị \\(y=x^4-2x^2\\) đối xứng qua trục tung.'), 'true', ('True. The function is even.', 'Đúng. Đây là hàm số chẵn.')),
+  TF(5, ('True or false: the graph of \\(y=x^3-3x^2+1\\) has the center of symmetry \\((1;-1)\\).', 'Đúng hay sai: đồ thị \\(y=x^3-3x^2+1\\) có tâm đối xứng là \\((1;-1)\\).'), 'true', ('True. \\(y\'\'=6x-6=0\\) at \\(x=1\\), and \\(y(1)=1-3+1=-1\\).', 'Đúng. \\(y\'\'=6x-6=0\\) tại \\(x=1\\), và \\(y(1)=1-3+1=-1\\).')),
   TF(6, ('True or false: the graph of \\(y=x^3\\) is symmetric about the y-axis.', 'Đúng hay sai: đồ thị \\(y=x^3\\) đối xứng qua trục tung.'), 'false', ('False. \\(y=x^3\\) is odd: its graph is symmetric about the origin.', 'Sai. \\(y=x^3\\) là hàm số lẻ: đồ thị đối xứng qua gốc tọa độ.'))]),
  (('C. Short Answer', 'C. Trả lời ngắn'), [
   SHORT(7, ('Find the y-intercept of \\(y=(x-1)^2(x+2)\\).', 'Tìm tung độ giao điểm của \\(y=(x-1)^2(x+2)\\) với trục tung.'), '2', 'number', ('Enter a number.', 'Nhập một số.'), ('Answer: 2. \\(y(0)=1\\cdot2=2\\).', 'Đáp án: 2. \\(y(0)=1\\cdot2=2\\).')),
-  SHORT(8, ('How many different x-intercepts does \\(y=x^4-2x^2\\) have?', 'Đồ thị \\(y=x^4-2x^2\\) có bao nhiêu giao điểm phân biệt với trục hoành?'), '3', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'), ('Answer: 3. \\(x^2(x^2-2)=0\\) gives \\(x=0,\\pm\\sqrt2\\).', 'Đáp án: 3. \\(x^2(x^2-2)=0\\) cho \\(x=0,\\pm\\sqrt2\\).')),
+  SHORT(8, ('How many different x-intercepts does \\(y=x^3-3x^2+2\\) have?', 'Đồ thị \\(y=x^3-3x^2+2\\) có bao nhiêu giao điểm phân biệt với trục hoành?'), '3', 'number', ('Enter a whole number.', 'Nhập một số nguyên.'), ('Answer: 3. \\((x-1)(x^2-2x-2)=0\\) gives \\(x=1\\) and \\(x=1\\pm\\sqrt3\\).', 'Đáp án: 3. \\((x-1)(x^2-2x-2)=0\\) cho \\(x=1\\) và \\(x=1\\pm\\sqrt3\\).')),
   SHORT(9, ('Find the local minimum value of \\(y=\\dfrac{x^2-x+1}{x-1}\\) at \\(x=2\\).', 'Tìm giá trị cực tiểu của \\(y=\\dfrac{x^2-x+1}{x-1}\\) tại \\(x=2\\).'), '3', 'number', ('Enter a number.', 'Nhập một số.'), ('Answer: 3. \\(y(2)=\\dfrac{4-2+1}{1}=3\\).', 'Đáp án: 3. \\(y(2)=\\dfrac{4-2+1}{1}=3\\).')),
-  SHORT(10, ('The graph of \\(y=\\dfrac{ax+1}{x-1}\\) has the center of symmetry \\((1,2)\\). Find \\(a\\).', 'Đồ thị \\(y=\\dfrac{ax+1}{x-1}\\) có tâm đối xứng \\((1,2)\\). Tìm \\(a\\).'), '2', 'number', ('Enter a number.', 'Nhập một số.'), ('Answer: 2. The horizontal asymptote is \\(y=a\\), so \\(a=2\\).', 'Đáp án: 2. Tiệm cận ngang là \\(y=a\\) nên \\(a=2\\).'))])]
+  SHORT(10, ('The graph of \\(y=\\dfrac{ax+1}{x-1}\\) has the center of symmetry \\((1;2)\\). Find \\(a\\).', 'Đồ thị \\(y=\\dfrac{ax+1}{x-1}\\) có tâm đối xứng \\((1;2)\\). Tìm \\(a\\).'), '2', 'number', ('Enter a number.', 'Nhập một số.'), ('Answer: 2. The horizontal asymptote is \\(y=a\\), so \\(a=2\\).', 'Đáp án: 2. Tiệm cận ngang là \\(y=a\\) nên \\(a=2\\).'))])]
 S2 = [
- [_m(1, r'Where is the local minimum point of \(y=x^3-6x^2\)?§Điểm cực tiểu của đồ thị \(y=x^3-6x^2\) là điểm nào?', ['(0,0)', '(2,-16)', '(4,-32)', '(-4,-160)'], 'c',
+ [_m(1, r'Where is the local minimum point of \(y=x^3-6x^2\)?§Điểm cực tiểu của đồ thị \(y=x^3-6x^2\) là điểm nào?', ['(0;0)', '(2;-16)', '(4;-32)', '(-4;-160)'], 'c',
       r'\(y′=3x(x-4)\); the sign changes from \(-\) to \(+\) at \(x=4\), and \(y(4)=64-96=-32\).§\(y′=3x(x-4)\); dấu đổi từ \(-\) sang \(+\) tại \(x=4\), và \(y(4)=64-96=-32\).'),
-  _m(2, r'What is the center of symmetry of \(y=\dfrac{3x+2}{x-1}\)?§Tâm đối xứng của đồ thị \(y=\dfrac{3x+2}{x-1}\) là điểm nào?', ['(3,1)', '(-1,3)', '(1,-3)', '(1,3)'], 'd',
+  _m(2, r'What is the center of symmetry of \(y=\dfrac{3x+2}{x-1}\)?§Tâm đối xứng của đồ thị \(y=\dfrac{3x+2}{x-1}\) là điểm nào?', ['(3;1)', '(-1;3)', '(1;-3)', '(1;3)'], 'd',
       r'It is the intersection of the asymptotes \(x=1\) and \(y=3\).§Đó là giao điểm của hai tiệm cận \(x=1\) và \(y=3\).'),
   _m(3, r'What is the horizontal asymptote of \(y=\dfrac{5x-2}{x+4}\)?§Tiệm cận ngang của đồ thị \(y=\dfrac{5x-2}{x+4}\) là đường nào?', ['y=-4', 'y=4', 'y=5', 'y=-2'], 'c',
       r'\(y=\dfrac ac=\dfrac51=5\).'),
   _m(4, r'What is the local maximum value of \(y=x^3-12x+5\)?§Giá trị cực đại của hàm số \(y=x^3-12x+5\) là bao nhiêu?', ['21', '-11', '5', '-21'], 'a',
       r'The maximum is at \(x=-2\): \(-8+24+5=21\).§Cực đại tại \(x=-2\): \(-8+24+5=21\).')],
- [_t(5, r'True or false: the graph of \(y=x^6-x^2\) is symmetric about the y-axis.§Đúng hay sai: đồ thị \(y=x^6-x^2\) đối xứng qua trục tung.', 'true',
-      r'The function is even.§Đây là hàm số chẵn.'),
+ [_t(5, r'True or false: the graph of \(y=x^3-6x^2+2\) has the center of symmetry \((2;-14)\).§Đúng hay sai: đồ thị \(y=x^3-6x^2+2\) có tâm đối xứng là \((2;-14)\).', 'true',
+      r'\(y″=6x-12=0\) at \(x=2\), and \(y(2)=8-24+2=-14\).§\(y″=6x-12=0\) tại \(x=2\), và \(y(2)=8-24+2=-14\).'),
   _t(6, r'True or false: the graph of \(y=x^3-x\) is symmetric about the y-axis.§Đúng hay sai: đồ thị \(y=x^3-x\) đối xứng qua trục tung.', 'false',
       r'\(y=x^3-x\) is odd: its graph is symmetric about the origin.§\(y=x^3-x\) là hàm số lẻ: đồ thị đối xứng qua gốc tọa độ.')],
  [_s(7, r'Find the y-intercept of \(y=(x+1)^2(x-3)\).§Tìm tung độ giao điểm của \(y=(x+1)^2(x-3)\) với trục tung.', '-3', r'\(-3\)', 'n',
       r'\(y(0)=1\cdot(-3)=-3\).'),
-  _s(8, r'How many different x-intercepts does \(y=x^4-5x^2+4\) have?§Đồ thị \(y=x^4-5x^2+4\) có bao nhiêu giao điểm phân biệt với trục hoành?', '4', '4', 'w',
-      r'\((x^2-1)(x^2-4)=0\) gives \(x=\pm1,\pm2\).§\((x^2-1)(x^2-4)=0\) cho \(x=\pm1,\pm2\).'),
+  _s(8, r'How many different x-intercepts does \(y=x^3-3x^2+4\) have?§Đồ thị \(y=x^3-3x^2+4\) có bao nhiêu giao điểm phân biệt với trục hoành?', '2', '2', 'w',
+      r'\((x+1)(x-2)^2=0\) gives \(x=-1\) and \(x=2\) (a double root).§\((x+1)(x-2)^2=0\) cho \(x=-1\) và \(x=2\) (nghiệm kép).'),
   _s(9, r'Find the local minimum value of \(y=\dfrac{x^2-2x+4}{x-2}\) at \(x=4\).§Tìm giá trị cực tiểu của \(y=\dfrac{x^2-2x+4}{x-2}\) tại \(x=4\).', '6', '6', 'n',
       r'\(y(4)=\dfrac{16-8+4}{2}=6\).'),
-  _s(10, r'The graph of \(y=\dfrac{ax-1}{x+2}\) has the center of symmetry \((-2,3)\). Find \(a\).§Đồ thị \(y=\dfrac{ax-1}{x+2}\) có tâm đối xứng \((-2,3)\). Tìm \(a\).', '3', '3', 'n',
+  _s(10, r'The graph of \(y=\dfrac{ax-1}{x+2}\) has the center of symmetry \((-2;3)\). Find \(a\).§Đồ thị \(y=\dfrac{ax-1}{x+2}\) có tâm đối xứng \((-2;3)\). Tìm \(a\).', '3', '3', 'n',
       r'The horizontal asymptote is \(y=a\), so \(a=3\).§Tiệm cận ngang là \(y=a\) nên \(a=3\).')]]
 S3 = [
- [_m(1, r'Where is the local minimum point of \(y=x^3-12x\)?§Điểm cực tiểu của đồ thị \(y=x^3-12x\) là điểm nào?', ['(2,-16)', '(-2,16)', '(0,0)', '(4,16)'], 'a',
+ [_m(1, r'Where is the local minimum point of \(y=x^3-12x\)?§Điểm cực tiểu của đồ thị \(y=x^3-12x\) là điểm nào?', ['(2;-16)', '(-2;16)', '(0;0)', '(4;16)'], 'a',
       r'\(y′=3x^2-12\); the sign changes from \(-\) to \(+\) at \(x=2\), and \(y(2)=8-24=-16\).§\(y′=3x^2-12\); dấu đổi từ \(-\) sang \(+\) tại \(x=2\), và \(y(2)=8-24=-16\).'),
-  _m(2, r'What is the center of symmetry of \(y=\dfrac{4x+1}{x+3}\)?§Tâm đối xứng của đồ thị \(y=\dfrac{4x+1}{x+3}\) là điểm nào?', ['(3,4)', '(4,-3)', '(-3,4)', '(-3,-4)'], 'c',
+  _m(2, r'What is the center of symmetry of \(y=\dfrac{4x+1}{x+3}\)?§Tâm đối xứng của đồ thị \(y=\dfrac{4x+1}{x+3}\) là điểm nào?', ['(3;4)', '(4;-3)', '(-3;4)', '(-3;-4)'], 'c',
       r'It is the intersection of the asymptotes \(x=-3\) and \(y=4\).§Đó là giao điểm của hai tiệm cận \(x=-3\) và \(y=4\).'),
   _m(3, r'What is the horizontal asymptote of \(y=\dfrac{2x+7}{3x-1}\)?§Tiệm cận ngang của đồ thị \(y=\dfrac{2x+7}{3x-1}\) là đường nào?', [r'y=\frac32', 'y=2', r'y=-\frac13', r'y=\frac23'], 'd',
       r'\(y=\dfrac ac=\dfrac23\).'),
   _m(4, r'What is the local maximum value of \(y=-x^3+3x+1\)?§Giá trị cực đại của hàm số \(y=-x^3+3x+1\) là bao nhiêu?', ['-1', '1', '5', '3'], 'd',
       r'\(y′=-3x^2+3=0\) at \(x=\pm1\). The maximum is at \(x=1\): \(-1+3+1=3\).§\(y′=-3x^2+3=0\) tại \(x=\pm1\). Cực đại tại \(x=1\): \(-1+3+1=3\).')],
- [_t(5, r'True or false: the graph of \(y=-x^4+4x^2\) is symmetric about the y-axis.§Đúng hay sai: đồ thị \(y=-x^4+4x^2\) đối xứng qua trục tung.', 'true',
-      r'The function is even.§Đây là hàm số chẵn.'),
+ [_t(5, r'True or false: the graph of \(y=-x^3+3x^2+2\) has the center of symmetry \((1;4)\).§Đúng hay sai: đồ thị \(y=-x^3+3x^2+2\) có tâm đối xứng là \((1;4)\).', 'true',
+      r'\(y″=-6x+6=0\) at \(x=1\), and \(y(1)=-1+3+2=4\).§\(y″=-6x+6=0\) tại \(x=1\), và \(y(1)=-1+3+2=4\).'),
   _t(6, r'True or false: the graph of \(y=x^3+2x\) is symmetric about the y-axis.§Đúng hay sai: đồ thị \(y=x^3+2x\) đối xứng qua trục tung.', 'false',
       r'\(y=x^3+2x\) is odd: its graph is symmetric about the origin.§\(y=x^3+2x\) là hàm số lẻ: đồ thị đối xứng qua gốc tọa độ.')],
  [_s(7, r'Find the y-intercept of \(y=(x-2)^2(x+1)\).§Tìm tung độ giao điểm của \(y=(x-2)^2(x+1)\) với trục tung.', '4', '4', 'n',
       r'\(y(0)=4\cdot1=4\).'),
-  _s(8, r'How many different x-intercepts does \(y=x^4+x^2-2\) have?§Đồ thị \(y=x^4+x^2-2\) có bao nhiêu giao điểm phân biệt với trục hoành?', '2', '2', 'w',
-      r'\((x^2+2)(x^2-1)=0\) gives only \(x=\pm1\), because \(x^2+2>0\).§\((x^2+2)(x^2-1)=0\) chỉ cho \(x=\pm1\) vì \(x^2+2>0\).'),
+  _s(8, r'How many different x-intercepts does \(y=x^3+x-2\) have?§Đồ thị \(y=x^3+x-2\) có bao nhiêu giao điểm phân biệt với trục hoành?', '1', '1', 'w',
+      r'\((x-1)(x^2+x+2)=0\) gives only \(x=1\), because \(x^2+x+2>0\).§\((x-1)(x^2+x+2)=0\) chỉ cho \(x=1\) vì \(x^2+x+2>0\).'),
   _s(9, r'Find the local minimum value of \(y=\dfrac{x^2-4x+9}{x-4}\) at \(x=7\).§Tìm giá trị cực tiểu của \(y=\dfrac{x^2-4x+9}{x-4}\) tại \(x=7\).', '10', '10', 'n',
       r'\(y(7)=\dfrac{49-28+9}{3}=10\).'),
-  _s(10, r'The graph of \(y=\dfrac{ax+2}{x-3}\) has the center of symmetry \((3,4)\). Find \(a\).§Đồ thị \(y=\dfrac{ax+2}{x-3}\) có tâm đối xứng \((3,4)\). Tìm \(a\).', '4', '4', 'n',
+  _s(10, r'The graph of \(y=\dfrac{ax+2}{x-3}\) has the center of symmetry \((3;4)\). Find \(a\).§Đồ thị \(y=\dfrac{ax+2}{x-3}\) có tâm đối xứng \((3;4)\). Tìm \(a\).', '4', '4', 'n',
       r'The horizontal asymptote is \(y=a\), so \(a=4\).§Tiệm cận ngang là \(y=a\) nên \(a=4\).')]]
 _T = [t for t, _ in pr]
 S1 = [g for _, g in pr]
@@ -157,13 +157,13 @@ pr.sort(key=lambda t: t[2][0])
 
 build('g12-deriv-app-02', 'Analyzing and Graphing Functions', 'Khảo sát và vẽ đồ thị hàm số', CAT1,
   {'level': ('Intermediate', 'Trung bình'), 'time': ('about 60 minutes', 'khoảng 60 phút'), 'before': ('asymptotes, monotonicity, extrema', 'tiệm cận, tính đơn điệu, cực trị')},
-  [('follow the standard steps to study and sketch a graph;', 'thực hiện đúng các bước khảo sát và vẽ đồ thị;'), ('use symmetry, asymptotes and the variation table;', 'dùng tính đối xứng, tiệm cận và [[bảng biến thiên]];'), ('sketch cubic, quartic and rational graphs;', 'vẽ đồ thị hàm bậc ba, trùng phương và phân thức;'), ('describe a graph in English.', 'mô tả đồ thị bằng tiếng Anh.')],
+  [('follow the standard steps to study and sketch a graph;', 'thực hiện đúng các bước khảo sát và vẽ đồ thị;'), ('use symmetry, asymptotes and the variation table;', 'dùng tính đối xứng, tiệm cận và [[bảng biến thiên]];'), ('sketch cubic and rational graphs (linear/linear, quadratic/linear);', 'vẽ đồ thị hàm bậc ba, hàm phân thức bậc nhất trên bậc nhất và bậc hai trên bậc nhất;'), ('describe a graph in English.', 'mô tả đồ thị bằng tiếng Anh.')],
   [('<b>sketching a graph</b> – studying a function and drawing its graph.', '[[Khảo sát và vẽ đồ thị]] – nghiên cứu hàm số rồi vẽ đồ thị.'), ('<b>even function</b> – \\(f(-x)=f(x)\\).', '[[Hàm số chẵn]] – \\(f(-x)=f(x)\\).'), ('<b>odd function</b> – \\(f(-x)=-f(x)\\).', '[[Hàm số lẻ]] – \\(f(-x)=-f(x)\\).'),
    ('<b>center of symmetry</b> – a point about which the graph is symmetric.', '[[Tâm đối xứng]] – điểm mà đồ thị đối xứng qua nó.'), ('<b>intercept</b> – a point where the graph meets an axis.', '[[Giao điểm với trục]] – điểm đồ thị cắt một trục tọa độ.'), ('<b>variation table</b> – a table showing increase, decrease and extrema.', '[[Bảng biến thiên]] – bảng cho biết chiều biến thiên và cực trị.')],
-  [('Study and sketch the graph of the function.', 'Khảo sát và vẽ đồ thị của hàm số.'), ('The graph is symmetric about the y-axis.', 'Đồ thị đối xứng qua trục tung.'), ('Find the intercepts with the axes.', 'Tìm giao điểm của đồ thị với các trục tọa độ.'), ('Draw the asymptotes with dashed lines.', 'Vẽ các đường tiệm cận bằng nét đứt.')],
+  [('Study and sketch the graph of the function.', 'Khảo sát và vẽ đồ thị của hàm số.'), ('The graph is symmetric about the point \\((1;0)\\).', 'Đồ thị nhận điểm \\((1;0)\\) làm tâm đối xứng.'), ('Find the intercepts with the axes.', 'Tìm giao điểm của đồ thị với các trục tọa độ.'), ('Draw the asymptotes with dashed lines.', 'Vẽ các đường tiệm cận bằng nét đứt.')],
   review, theory, ex, pr,
   [('<b>Skipping the domain.</b> A missing point (like \\(x=1\\)) changes the whole shape.', '<b>Bỏ qua tập xác định.</b> Điểm bị thiếu (như \\(x=1\\)) làm thay đổi hình dạng đồ thị.'), ('<b>Forgetting the limits.</b> The ends of the graph come from the limits, not from the extrema.', '<b>Quên giới hạn.</b> Hai đầu đồ thị do giới hạn quyết định, không phải do cực trị.'), ('<b>Drawing the graph across an asymptote.</b> A vertical asymptote splits the graph into separate branches.', '<b>Vẽ đồ thị cắt qua tiệm cận đứng.</b> Tiệm cận đứng chia đồ thị thành các nhánh riêng.')],
-  [('Follow the six steps: domain, derivative, limits, variation table, intercepts, drawing.', 'Sáu bước: tập xác định, đạo hàm, giới hạn, bảng biến thiên, giao điểm, vẽ.'), ('Even functions are symmetric about the y-axis; odd ones about the origin.', 'Hàm chẵn đối xứng qua trục tung; hàm lẻ đối xứng qua gốc tọa độ.'), ('For \\(\\dfrac{ax+b}{cx+d}\\), the asymptotes cross at the center of symmetry.', 'Với \\(\\dfrac{ax+b}{cx+d}\\), hai tiệm cận cắt nhau tại tâm đối xứng.')],
+  [('Follow the six steps: domain, derivative, limits, variation table, intercepts, drawing.', 'Sáu bước: tập xác định, đạo hàm, giới hạn, bảng biến thiên, giao điểm, vẽ.'), ('Even functions are symmetric about the y-axis; odd ones about the origin.', 'Hàm chẵn đối xứng qua trục tung; hàm lẻ đối xứng qua gốc tọa độ.'), ('For the rational types, the asymptotes cross at the center of symmetry.', 'Với hàm phân thức, hai tiệm cận cắt nhau tại tâm đối xứng.')],
   [('I can follow the steps to sketch a graph.', 'Em thực hiện được các bước khảo sát và vẽ đồ thị.'), ('I can use symmetry and asymptotes.', 'Em dùng được tính đối xứng và tiệm cận.'), ('I can read a graph and describe it.', 'Em đọc và mô tả được đồ thị.'), STD_SUMMARY_CHECK_EN()],
   'lessons/grade12/derivative-applications/sketching-graphs.html',
   ENTRY('g12-deriv-app-02', 'Analyzing and Graphing Functions', 'Study a function and sketch its graph step by step.', 'Intermediate', 60, ['g12-deriv-app-01'], 'lessons/grade12/derivative-applications/sketching-graphs.html', ['graph', 'sketching', 'symmetry', 'asymptote'], order=20))
@@ -187,7 +187,7 @@ ex += EXAMPLE(2, ('Basic', 'Cơ bản'), ('A polynomial', 'Đa thức'),
   T('Find \\(\\displaystyle\\int(3x^2-4x+5)\\,dx\\).', 'Tìm \\(\\displaystyle\\int(3x^2-4x+5)\\,dx\\).'), ('Use the sum rule and the power rule term by term.', 'Dùng quy tắc tổng và quy tắc lũy thừa cho từng số hạng.'),
   [T('\\(\\displaystyle\\int3x^2dx=x^3\\), \\(\\displaystyle\\int4x\\,dx=2x^2\\), \\(\\displaystyle\\int5\\,dx=5x\\).', '\\(\\displaystyle\\int3x^2dx=x^3\\), \\(\\displaystyle\\int4x\\,dx=2x^2\\), \\(\\displaystyle\\int5\\,dx=5x\\).'), T('Combine and add one constant \\(C\\).', 'Gộp lại và cộng một hằng số \\(C\\).')], '\\(x^3-2x^2+5x+C\\)')
 ex += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('Negative powers and exponentials', 'Lũy thừa âm và hàm mũ'),
-  T('Find \\(\\displaystyle\\int\\left(\\frac1{x^2}+2e^x\\right)dx\\) on \\((0,+\\infty)\\).', 'Tìm \\(\\displaystyle\\int\\left(\\frac1{x^2}+2e^x\\right)dx\\) trên \\((0,+\\infty)\\).'), ('Write \\(\\dfrac1{x^2}=x^{-2}\\).', 'Viết \\(\\dfrac1{x^2}=x^{-2}\\).'),
+  T('Find \\(\\displaystyle\\int\\left(\\frac1{x^2}+2e^x\\right)dx\\) on \\((0;+\\infty)\\).', 'Tìm \\(\\displaystyle\\int\\left(\\frac1{x^2}+2e^x\\right)dx\\) trên \\((0;+\\infty)\\).'), ('Write \\(\\dfrac1{x^2}=x^{-2}\\).', 'Viết \\(\\dfrac1{x^2}=x^{-2}\\).'),
   [T('\\(\\displaystyle\\int x^{-2}dx=\\frac{x^{-1}}{-1}=-\\frac1x\\).', '\\(\\displaystyle\\int x^{-2}dx=\\frac{x^{-1}}{-1}=-\\frac1x\\).'), T('\\(\\displaystyle\\int2e^xdx=2e^x\\).', '\\(\\displaystyle\\int2e^xdx=2e^x\\).')], '\\(-\\dfrac1x+2e^x+C\\)')
 ex += EXAMPLE(4, ('Intermediate', 'Trung bình'), ('An initial condition', 'Có điều kiện ban đầu'),
   T('Find the antiderivative \\(F\\) of \\(f(x)=2x-3\\) such that \\(F(1)=4\\).', 'Tìm nguyên hàm \\(F\\) của \\(f(x)=2x-3\\) thỏa mãn \\(F(1)=4\\).'), ('First find the general antiderivative, then find \\(C\\).', 'Tìm nguyên hàm tổng quát trước, rồi tìm \\(C\\).'),
@@ -258,7 +258,7 @@ build('g12-antider-01', 'Antiderivatives', 'Nguyên hàm', CAT3,
   ENTRY('g12-antider-01', 'Antiderivatives', 'Learn antiderivatives, the basic table and initial conditions.', 'Intermediate', 45, [], 'lessons/grade12/antiderivatives/antiderivatives.html', ['antiderivative', 'integral', 'constant of integration'], order=60))
 
 # ========================= g12-antider-02 =========================
-review = T('You know the basic table. Now you need two ideas: replacing a part of the function by a new variable (<b>substitution</b>) and reversing the product rule (<b>integration by parts</b>).', 'Em đã biết bảng nguyên hàm cơ bản. Bây giờ cần hai ý tưởng: thay một phần của hàm bằng biến mới ([[phép đổi biến]]) và đảo ngược quy tắc đạo hàm của tích ([[nguyên hàm từng phần]]).')
+review = T('You know the basic table. Now you need two ideas: replacing a part of the function by a new variable (<b>substitution</b>) and reversing the product rule (<b>integration by parts</b>).', 'Em đã biết bảng nguyên hàm cơ bản. Bây giờ cần hai ý tưởng: thay một phần của hàm bằng biến mới (<b>phép đổi biến</b>) và đảo ngược quy tắc đạo hàm của tích (<b>nguyên hàm từng phần</b>).')
 theory = ('<h3>5.1 %s</h3>' % TI('A linear expression inside', 'Biểu thức bậc nhất bên trong') +
   BOX('mint', ('Rule', 'Quy tắc'), T('If \\(\\int f(x)\\,dx=F(x)+C\\), then for \\(a\\ne0\\), with a <b>linear expression</b> \\(ax+b\\):', 'Nếu \\(\\int f(x)\\,dx=F(x)+C\\) thì với \\(a\\ne0\\) và [[biểu thức bậc nhất]] \\(ax+b\\):'), M(r'\int f(ax+b)\,dx=\frac1a\,F(ax+b)+C')) +
   '<h3>5.2 %s</h3>' % TI('Substitution', 'Phương pháp đổi biến') +
@@ -332,8 +332,8 @@ pr = LEVEL_PRACTICE(_T, {1: S1, 2: S2, 3: S3})
 
 build('g12-antider-02', 'Techniques of Finding Antiderivatives', 'Các phương pháp tìm nguyên hàm', CAT3,
   {'level': ('Intermediate', 'Trung bình'), 'time': ('about 50 minutes', 'khoảng 50 phút'), 'before': ('antiderivatives, chain rule, product rule', 'nguyên hàm, đạo hàm hàm hợp, đạo hàm của tích')},
-  [('integrate functions of a linear expression;', 'tìm nguyên hàm của hàm có [[biểu thức bậc nhất]] bên trong;'), ('use a substitution \\(u=g(x)\\);', 'dùng [[phép đổi biến]] \\(u=g(x)\\);'), ('use integration by parts for simple products;', 'dùng [[nguyên hàm từng phần]] cho tích đơn giản;'), ('explain each step in English.', 'giải thích từng bước bằng tiếng Anh.')],
-  [('<b>substitution</b> – replacing part of the integrand by a new variable \\(u\\).', '[[Phép đổi biến]] – thay một phần biểu thức bằng biến mới \\(u\\).'), ('<b>integration by parts</b> – the formula \\(\\int u\\,dv=uv-\\int v\\,du\\).', '[[Nguyên hàm từng phần]] – công thức \\(\\int u\\,dv=uv-\\int v\\,du\\).'), ('<b>linear expression</b> – an expression \\(ax+b\\).', '[[Biểu thức bậc nhất]] – biểu thức \\(ax+b\\).'), ('<b>antiderivative</b> – a function whose derivative is the given function.', '[[Nguyên hàm]] – hàm số có đạo hàm bằng hàm đã cho.')],
+  [('integrate functions of a linear expression;', 'tìm nguyên hàm của hàm có [[biểu thức bậc nhất]] bên trong;'), ('use a substitution \\(u=g(x)\\);', 'dùng <b>phép đổi biến</b> \\(u=g(x)\\);'), ('use integration by parts for simple products;', 'dùng <b>nguyên hàm từng phần</b> cho tích đơn giản;'), ('explain each step in English.', 'giải thích từng bước bằng tiếng Anh.')],
+  [('<b>substitution</b> – replacing part of the integrand by a new variable \\(u\\).', '<b>Phép đổi biến</b> – thay một phần biểu thức bằng biến mới \\(u\\).'), ('<b>integration by parts</b> – the formula \\(\\int u\\,dv=uv-\\int v\\,du\\).', '<b>Nguyên hàm từng phần</b> – công thức \\(\\int u\\,dv=uv-\\int v\\,du\\).'), ('<b>linear expression</b> – an expression \\(ax+b\\).', '[[Biểu thức bậc nhất]] – biểu thức \\(ax+b\\).'), ('<b>antiderivative</b> – a function whose derivative is the given function.', '[[Nguyên hàm]] – hàm số có đạo hàm bằng hàm đã cho.')],
   [('Use the substitution \\(u=x^2+1\\).', 'Dùng phép đổi biến \\(u=x^2+1\\).'), ('Replace \\(x\\,dx\\) by \\(\\tfrac12du\\).', 'Thay \\(x\\,dx\\) bằng \\(\\tfrac12du\\).'), ('Use integration by parts with \\(u=x\\).', 'Dùng nguyên hàm từng phần với \\(u=x\\).'), ('Go back to the variable \\(x\\).', 'Quay về biến \\(x\\).')],
   review, theory, ex, pr,
   [('<b>Forgetting the factor \\(\\dfrac1a\\).</b> \\(\\int f(ax+b)\\,dx\\) needs \\(\\dfrac1a\\).', '<b>Quên thừa số \\(\\dfrac1a\\).</b> \\(\\int f(ax+b)\\,dx\\) phải nhân \\(\\dfrac1a\\).'), ('<b>Not returning to \\(x\\).</b> The final answer must be in the original variable.', '<b>Không quay về biến \\(x\\).</b> Kết quả cuối phải theo biến ban đầu.'), ('<b>Choosing \\(u\\) badly in parts.</b> Take \\(u=x\\), not \\(u=e^x\\).', '<b>Chọn \\(u\\) chưa hợp lí khi lấy từng phần.</b> Nên chọn \\(u=x\\), không chọn \\(u=e^x\\).')],

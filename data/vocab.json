@@ -251,14 +251,14 @@
     "term": "increasing function",
     "vi": "hàm số đồng biến",
     "category": "Tính đơn điệu và cực trị",
-    "example": "The function is increasing on (0, 2)."
+    "example": "The function is increasing on (0; 2)."
   },
   {
     "id": "v-decreasing",
     "term": "decreasing function",
     "vi": "hàm số nghịch biến",
     "category": "Tính đơn điệu và cực trị",
-    "example": "The function is decreasing on (-1, 1)."
+    "example": "The function is decreasing on (-1; 1)."
   },
   {
     "id": "v-monotonicity",
@@ -314,7 +314,7 @@
     "term": "second derivative",
     "vi": "đạo hàm cấp hai",
     "category": "Tính đơn điệu và cực trị",
-    "example": "Use the second derivative test.",
+    "example": "Find the second derivative of the function.",
     "symbol": "\\(f''(x)\\)"
   },
   {
@@ -344,14 +344,14 @@
     "term": "maximum value",
     "vi": "giá trị lớn nhất",
     "category": "Tính đơn điệu và cực trị",
-    "example": "Find the maximum value of f on [0, 2]."
+    "example": "Find the maximum value of f on [0; 2]."
   },
   {
     "id": "v-minimum-value",
     "term": "minimum value",
     "vi": "giá trị nhỏ nhất",
     "category": "Tính đơn điệu và cực trị",
-    "example": "Find the minimum value of f on [0, 2]."
+    "example": "Find the minimum value of f on [0; 2]."
   },
   {
     "id": "v-endpoint",
@@ -393,7 +393,7 @@
     "term": "center of symmetry",
     "vi": "tâm đối xứng",
     "category": "Ứng dụng của đạo hàm",
-    "example": "The center of symmetry is (-1, 2)."
+    "example": "The center of symmetry is (-1; 2)."
   },
   {
     "id": "v-intercept",
@@ -424,20 +424,6 @@
     "vi": "điều kiện ban đầu",
     "category": "Nguyên hàm",
     "example": "Use the initial condition F(1) = 4."
-  },
-  {
-    "id": "v-substitution",
-    "term": "substitution",
-    "vi": "phép đổi biến",
-    "category": "Nguyên hàm",
-    "example": "Use the substitution u = x^2 + 1."
-  },
-  {
-    "id": "v-integration-parts",
-    "term": "integration by parts",
-    "vi": "nguyên hàm từng phần",
-    "category": "Nguyên hàm",
-    "example": "Use integration by parts."
   },
   {
     "id": "v-linear-expression",
@@ -2723,14 +2709,6 @@
     "symbol": "\\(S\\)"
   },
   {
-    "id": "q-xsec",
-    "term": "cross-section",
-    "vi": "thiết diện (mặt cắt)",
-    "category": "Ứng dụng hình học của tích phân",
-    "example": "Each cross-section is a square.",
-    "symbol": "\\(S(x)\\)"
-  },
-  {
     "id": "q-solrev",
     "term": "solid of revolution",
     "vi": "khối tròn xoay",
@@ -2945,13 +2923,6 @@
     "example": "The canonical equation of the line."
   },
   {
-    "id": "q-mixprod",
-    "term": "mixed product",
-    "vi": "tích hỗn tạp",
-    "category": "Phương trình đường thẳng trong không gian",
-    "example": "The mixed product is zero, so the lines are coplanar."
-  },
-  {
     "id": "q-angll",
     "term": "angle between two lines",
     "vi": "góc giữa hai đường thẳng (tọa độ)",
@@ -3127,13 +3098,6 @@
     "example": "Find the center from the general equation."
   },
   {
-    "id": "q-tanplane",
-    "term": "tangent plane",
-    "vi": "tiếp diện",
-    "category": "Phương trình mặt cầu",
-    "example": "The plane is tangent to the sphere."
-  },
-  {
     "id": "q-secircle",
     "term": "cross-section circle",
     "vi": "đường tròn giao tuyến",
@@ -3182,13 +3146,6 @@
     "vi": "công thức Bayes",
     "category": "Công thức xác suất toàn phần và công thức Bayes",
     "example": "Bayes' formula updates the probability."
-  },
-  {
-    "id": "q-partition",
-    "term": "complete system of events",
-    "vi": "hệ biến cố đầy đủ",
-    "category": "Công thức xác suất toàn phần và công thức Bayes",
-    "example": "B and its complement form a complete system."
   },
   {
     "id": "q-treediag",
@@ -6888,13 +6845,6 @@
     "example": ""
   },
   {
-    "id": "moet-g12-stats-02-coefficient-of-variation",
-    "term": "coefficient of variation",
-    "vi": "hệ số biến thiên",
-    "category": "Các số đặc trưng đo mức độ phân tán",
-    "example": ""
-  },
-  {
     "id": "moet-g12-int-01-with-respect-to-x",
     "term": "with respect to x",
     "vi": "theo biến x",
@@ -7035,13 +6985,6 @@
     "example": ""
   },
   {
-    "id": "moet-g12-prob-02-partition",
-    "term": "partition",
-    "vi": "hệ đầy đủ các biến cố rời nhau",
-    "category": "Xác suất có điều kiện",
-    "example": ""
-  },
-  {
     "id": "moet-g12-prob-02-prior-probability",
     "term": "prior probability",
     "vi": "xác suất ban đầu",
@@ -7091,5 +7034,27 @@
     "category": "Phương trình lượng giác",
     "example": "Use a calculator to find an approximate solution.",
     "symbol": "\\(x\\approx 0.3\\)"
+  },
+  {
+    "id": "q-xsec",
+    "term": "cross-section",
+    "vi": "mặt cắt",
+    "category": "Ứng dụng hình học của tích phân",
+    "example": "Each cross-section is a square.",
+    "symbol": "\\(S(x)\\)"
+  },
+  {
+    "id": "q-tanplane",
+    "term": "plane tangent to a sphere",
+    "vi": "mặt phẳng tiếp xúc với mặt cầu",
+    "category": "Phương trình mặt cầu",
+    "example": "The plane is tangent to the sphere."
+  },
+  {
+    "id": "q-partition",
+    "term": "an event and its complement",
+    "vi": "biến cố và biến cố đối",
+    "category": "Công thức xác suất toàn phần và công thức Bayes",
+    "example": "Machine I makes the product, or machine II does."
   }
 ]

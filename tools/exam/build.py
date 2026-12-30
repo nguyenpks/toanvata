@@ -15,8 +15,11 @@ MATH = re.compile(r'\\\((.*?)\\\)', re.S)
 NUM = r'(?:\\dfrac\{[^{}]*\}\{[^{}]*\}|\d+(?:\{,\}\d+)?)'
 def tidy(t):
     """1n → n, 1\\sin x → \\sin x, \\sqrt[2]{a} → \\sqrt{a}, a+-b → a+(-b), a\\cdot-b → a\\cdot(-b)"""
-    t = re.sub(r'(?<![\d,}._c^])1(?=(?:n|x|t|\\sin|\\cos|\\sqrt)(?![a-z]))', '', t).replace('\\sqrt[2]{', '\\sqrt{')
+    t = re.sub(r'(?<![\d,}._c^])1(?=(?:n|x|y|z|t|m|\\pi|\\ln|\\sin|\\cos|\\sqrt)(?![a-z]))', '', t).replace('\\sqrt[2]{', '\\sqrt{')
     t = re.sub(r'(?<==)\(x\)(?=\+)', 'x', t)
+    t = re.sub(r'\\cdot\s*\((\d+(?:\{,\}\d+)?)\)', r'\\cdot \1', t)               # a·(5) → a·5
+    t = re.sub(r'(?<=\d)-\((\d+)\)', r'-\1', t)                                    # 36-(0) → 36-0
+    t = re.sub(r'\+\\dfrac\{-(\d+)\}', r'-\\dfrac{\1}', t)                      # +(-4)/(x+1) → -4/(x+1)
     return re.sub(r'(\+|(?<!\{)-|\\cdot)\s*(-' + NUM + r'(?:[nxt](?:\^\{?\d\}?)?)?)', r'\1(\2)', t)
 def clean(x):
     """Trong công thức \\( \\): đổi < > thành \\lt \\gt để không bị trình duyệt hiểu nhầm là thẻ HTML."""
@@ -87,6 +90,8 @@ def main():
     ids = [x for x in a if not x.isdigit()] or list(SETS)
     if ids == ['g10']:
         ids = list(g10bank.LESSONS)
+    if ids == ['g12']:              # 30/12/2026: g12-stats-02 đã có học sinh làm bài → không sinh lại
+        ids = [x for x in SETS if x.startswith('g12-') and x != 'g12-stats-02']
     if ids == ['g11']:
         ids = [x for x in SETS if x.startswith('g11-')]
     L = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'lessons.json'), encoding='utf-8'))}

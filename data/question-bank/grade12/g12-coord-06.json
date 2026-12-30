@@ -209,7 +209,7 @@
    "type": "short",
    "form": "A ball of radius # cm is cut by a plane # cm from its center. Find the radius of the cut (cm).",
    "en": "A ball of radius 10 cm is cut by a plane 6 cm from its center. Find the radius of the cut (cm).",
-   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 10 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 6 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của mặt cắt (cm).",
+   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 10 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 6 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> (cm).",
    "options": [],
    "answer": "8",
    "explain_en": "\\(r=\\sqrt{R^2-d^2}=\\sqrt{100-36}=8\\).",
@@ -252,6 +252,29 @@
    "explain_vi": "\\(R=d(I,(P))=\\dfrac{|9|}{3}=3\\).",
    "images": [],
    "id": "c61cda1a7ca7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "A mobile phone station at \\(I(#;\\,#;\\,#)\\) covers every point at most \\(#\\) km away (unit on each axis: # km). Which position is NOT covered?",
+   "en": "A mobile phone station at \\(I(0;\\,3;\\,2)\\) covers every point at most \\(5\\) km away (unit on each axis: 1 km). Which position is NOT covered?",
+   "vi": "Một trạm phát sóng điện thoại đặt tại \\(I(0;\\,3;\\,2)\\) phủ sóng mọi điểm cách nó không quá \\(5\\) km (đơn vị trên mỗi trục: 1 km). Vị trí nào KHÔNG được phủ sóng?",
+   "options": [
+    "\\((-1;\\,7;\\,1)\\)",
+    "\\((-6;\\,2;\\,5)\\)",
+    "\\((-3;\\,5;\\,0)\\)",
+    "\\((-3;\\,4;\\,1)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare \\(IM^2\\) with \\(R^2=25\\): only \\(M(-6;\\,2;\\,5)\\) gives \\(IM^2=46\\gt25\\), so it lies outside the sphere.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> \\(IM^2\\) với \\(R^2=25\\): chỉ có \\(M(-6;\\,2;\\,5)\\) cho \\(IM^2=46\\gt25\\), tức là nằm ngoài <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b>.",
+   "images": [],
+   "id": "dd493334d1ad",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -309,20 +332,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "Find \\(m\\) so that the plane \\((P): x+#y+#z+m=#\\) is tangent to \\((S): (x+#)^#+(y-#)^#+z^#=#\\).",
-   "en": "Find \\(m\\) so that the plane \\((P): x+2y+2z+m=0\\) is tangent to \\((S): (x+2)^2+(y-2)^2+z^2=1\\).",
-   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\((P): x+2y+2z+m=0\\) tiếp xúc với \\((S): (x+2)^2+(y-2)^2+z^2=1\\).",
+   "form": "Find \\(m\\) so that the plane \\((P): #x+#y-z+m=#\\) is tangent to \\((S): (x+#)^#+(y-#)^#+(z-#)^#=#\\).",
+   "en": "Find \\(m\\) so that the plane \\((P): 2x+2y-z+m=0\\) is tangent to \\((S): (x+1)^2+(y-1)^2+(z-1)^2=1\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\((P): 2x+2y-z+m=0\\) tiếp xúc với \\((S): (x+1)^2+(y-1)^2+(z-1)^2=1\\).",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">\\(m=-3\\ \\text{or}\\ m=-1\\)</span><span class=\"vi\">\\(m=-3\\ \\text{hoặc}\\ m=-1\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-1\\ \\text{or}\\ m=5\\)</span><span class=\"vi\">\\(m=-1\\ \\text{hoặc}\\ m=5\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-5\\ \\text{or}\\ m=1\\)</span><span class=\"vi\">\\(m=-5\\ \\text{hoặc}\\ m=1\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-11\\ \\text{or}\\ m=7\\)</span><span class=\"vi\">\\(m=-11\\ \\text{hoặc}\\ m=7\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">\\(m=-4\\ \\text{or}\\ m=2\\)</span><span class=\"vi\">\\(m=-4\\ \\text{hoặc}\\ m=2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=0\\ \\text{or}\\ m=2\\)</span><span class=\"vi\">\\(m=0\\ \\text{hoặc}\\ m=2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-8\\ \\text{or}\\ m=10\\)</span><span class=\"vi\">\\(m=-8\\ \\text{hoặc}\\ m=10\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-2\\ \\text{or}\\ m=4\\)</span><span class=\"vi\">\\(m=-2\\ \\text{hoặc}\\ m=4\\)</span></span>"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. \\(d(I,(P))=\\dfrac{|2+m|}{3}=1\\Leftrightarrow m=1\\) or \\(m=-5\\).",
-   "explain_vi": "Đáp án c. \\(d(I,(P))=\\dfrac{|2+m|}{3}=1\\Leftrightarrow m=1\\) hoặc \\(m=-5\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=1\\Leftrightarrow m=4\\) or \\(m=-2\\).",
+   "explain_vi": "Đáp án d. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=1\\Leftrightarrow m=4\\) hoặc \\(m=-2\\).",
    "images": [],
-   "id": "28a9dce8fbe2",
+   "id": "ed7b328d7ced",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -357,20 +380,20 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
-   "form": "The point \\(A(#;\\,-#;\\,-#)\\) lies on the sphere \\(x^#+(y-#)^#+(z-#)^#=#\\). The tangent plane to the sphere at \\(A\\) is…",
-   "en": "The point \\(A(2;\\,-8;\\,-10)\\) lies on the sphere \\(x^2+(y-2)^2+(z-1)^2=225\\). The tangent plane to the sphere at \\(A\\) is…",
-   "vi": "Điểm \\(A(2;\\,-8;\\,-10)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\(x^2+(y-2)^2+(z-1)^2=225\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tangent plane\">Tiếp diện</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> tại \\(A\\) là…",
+   "form": "The point \\(A(-#;\\,#;\\,#)\\) lies on the sphere \\((x-#)^#+(y-#)^#+(z-#)^#=#\\). The tangent plane to the sphere at \\(A\\) is…",
+   "en": "The point \\(A(-2;\\,3;\\,9)\\) lies on the sphere \\((x-2)^2+(y-2)^2+(z-1)^2=81\\). The tangent plane to the sphere at \\(A\\) is…",
+   "vi": "Điểm \\(A(-2;\\,3;\\,9)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\((x-2)^2+(y-2)^2+(z-1)^2=81\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane tangent to a sphere\">Mặt phẳng tiếp xúc với mặt cầu</b> tại \\(A\\) là…",
    "options": [
-    "\\(2x-10y-11z+194=0\\)",
-    "\\(2x-10y-11z+31=0\\)",
-    "\\(2x-10y-11z-194=0\\)",
-    "\\(2x-8y-10z-168=0\\)"
+    "\\(-4x+y+8z-2=0\\)",
+    "\\(-4x+y+8z-83=0\\)",
+    "\\(-2x+3y+9z-94=0\\)",
+    "\\(-4x+y+8z+83=0\\)"
    ],
-   "answer": "c",
-   "explain_en": "Answer: c. Normal vector \\(\\overrightarrow{IA}=(2;\\,-10;\\,-11)\\), the plane passes through \\(A\\): \\(2x-10y-11z-194=0\\).",
-   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(2;\\,-10;\\,-11)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(2x-10y-11z-194=0\\).",
+   "answer": "b",
+   "explain_en": "Answer: b. Normal vector \\(\\overrightarrow{IA}=(-4;\\,1;\\,8)\\), the plane passes through \\(A\\): \\(-4x+y+8z-83=0\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(-4;\\,1;\\,8)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(-4x+y+8z-83=0\\).",
    "images": [],
-   "id": "210af16e5cc4",
+   "id": "73927df254e4",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -396,31 +419,6 @@
     "img/fig3d/805c69a1a532228d.svg"
    ],
    "id": "ee7e7c739367",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 1,
-   "section": "D",
-   "type": "mcq",
-   "form": "Two balls touch each other from outside (figure). The first is \\(x^#+(y+#)^#+(z+#)^#=#\\); the second has center \\(J(-#;\\,-#;\\,#)\\). Its radius is…",
-   "en": "Two balls touch each other from outside (figure). The first is \\(x^2+(y+1)^2+(z+1)^2=1\\); the second has center \\(J(-2;\\,-2;\\,1)\\). Its radius is…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
-   "vi": "Hai quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"externally tangent\">tiếp xúc ngoài</b> với nhau (hình vẽ). Quả thứ nhất là \\(x^2+(y+1)^2+(z+1)^2=1\\); quả thứ hai có tâm \\(J(-2;\\,-2;\\,1)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">Bán kính</b> quả thứ hai là…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
-   "options": [
-    "\\(1\\)",
-    "\\(4\\)",
-    "\\(3\\)",
-    "\\(2\\)"
-   ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\(IJ=3=R_1+R_2\\Rightarrow R_2=3-1=2\\).",
-   "explain_vi": "Đáp án d. \\(IJ=3=R_1+R_2\\Rightarrow R_2=3-1=2\\).",
-   "images": [
-    "img/fig3d/b6f28845e20d2578.svg"
-   ],
-   "id": "451727749ef5",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -655,7 +653,7 @@
    "type": "short",
    "form": "A ball of radius # cm is cut by a plane # cm from its center. Find the radius of the cut (cm).",
    "en": "A ball of radius 13 cm is cut by a plane 5 cm from its center. Find the radius of the cut (cm).",
-   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 13 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 5 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của mặt cắt (cm).",
+   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 13 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 5 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> (cm).",
    "options": [],
    "answer": "12",
    "explain_en": "\\(r=\\sqrt{R^2-d^2}=\\sqrt{169-25}=12\\).",
@@ -723,6 +721,29 @@
     "img/fig3d/cb52858f762517c8.svg"
    ],
    "id": "3943524d3774",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "A sound sensor at \\(I(#;\\,#;\\,#)\\) can detect sounds from at most \\(#\\) m away (unit: # m). From which position can it detect a sound?",
+   "en": "A sound sensor at \\(I(0;\\,4;\\,4)\\) can detect sounds from at most \\(6\\) m away (unit: 1 m). From which position can it detect a sound?",
+   "vi": "Một cảm biến âm thanh đặt tại \\(I(0;\\,4;\\,4)\\) thu được âm phát ra cách nó không quá \\(6\\) m (đơn vị: 1 m). Cảm biến thu được âm phát ra từ vị trí nào?",
+   "options": [
+    "\\((7;\\,5;\\,2)\\)",
+    "\\((-2;\\,10;\\,2)\\)",
+    "\\((6;\\,2;\\,7)\\)",
+    "\\((-1;\\,9;\\,2)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare \\(IM^2\\) with \\(R^2=36\\): only \\(M(-1;\\,9;\\,2)\\) gives \\(IM^2=30\\lt36\\), so it lies inside the sphere.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> \\(IM^2\\) với \\(R^2=36\\): chỉ có \\(M(-1;\\,9;\\,2)\\) cho \\(IM^2=30\\lt36\\), tức là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lies in\">nằm trong</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b>.",
+   "images": [],
+   "id": "8af27d9d70b5",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -805,20 +826,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The plane \\(#x+#y-z+m=#\\) touches the sphere \\((x+#)^#+(y-#)^#+(z-#)^#=#\\) exactly when…",
-   "en": "The plane \\(2x+2y-z+m=0\\) touches the sphere \\((x+2)^2+(y-1)^2+(z-2)^2=9\\) exactly when…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> \\(2x+2y-z+m=0\\) tiếp xúc với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\((x+2)^2+(y-1)^2+(z-2)^2=9\\) khi và chỉ khi…",
+   "form": "The plane \\(#x+y-#z+m=#\\) touches the sphere \\((x+#)^#+(y-#)^#+(z-#)^#=#\\) exactly when…",
+   "en": "The plane \\(2x+y-2z+m=0\\) touches the sphere \\((x+2)^2+(y-2)^2+(z-2)^2=4\\) exactly when…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> \\(2x+y-2z+m=0\\) tiếp xúc với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\((x+2)^2+(y-2)^2+(z-2)^2=4\\) khi và chỉ khi…",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">\\(m=1\\ \\text{or}\\ m=7\\)</span><span class=\"vi\">\\(m=1\\ \\text{hoặc}\\ m=7\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-13\\ \\text{or}\\ m=5\\)</span><span class=\"vi\">\\(m=-13\\ \\text{hoặc}\\ m=5\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-23\\ \\text{or}\\ m=31\\)</span><span class=\"vi\">\\(m=-23\\ \\text{hoặc}\\ m=31\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-5\\ \\text{or}\\ m=13\\)</span><span class=\"vi\">\\(m=-5\\ \\text{hoặc}\\ m=13\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">\\(m=-12\\ \\text{or}\\ m=24\\)</span><span class=\"vi\">\\(m=-12\\ \\text{hoặc}\\ m=24\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=4\\ \\text{or}\\ m=8\\)</span><span class=\"vi\">\\(m=4\\ \\text{hoặc}\\ m=8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-12\\ \\text{or}\\ m=0\\)</span><span class=\"vi\">\\(m=-12\\ \\text{hoặc}\\ m=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=0\\ \\text{or}\\ m=12\\)</span><span class=\"vi\">\\(m=0\\ \\text{hoặc}\\ m=12\\)</span></span>"
    ],
    "answer": "d",
-   "explain_en": "Answer: d. \\(d(I,(P))=\\dfrac{|-4+m|}{3}=3\\Leftrightarrow m=13\\) or \\(m=-5\\).",
-   "explain_vi": "Đáp án d. \\(d(I,(P))=\\dfrac{|-4+m|}{3}=3\\Leftrightarrow m=13\\) hoặc \\(m=-5\\).",
+   "explain_en": "Answer: d. \\(d(I,(P))=\\dfrac{|-6+m|}{3}=2\\Leftrightarrow m=12\\) or \\(m=0\\).",
+   "explain_vi": "Đáp án d. \\(d(I,(P))=\\dfrac{|-6+m|}{3}=2\\Leftrightarrow m=12\\) hoặc \\(m=0\\).",
    "images": [],
-   "id": "98a902514986",
+   "id": "52bbcd5fb177",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -828,45 +849,20 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
-   "form": "The sphere with center \\(J(-#;\\,-#;\\,#)\\) is tangent externally to \\((S): x^#+(y-#)^#+(z-#)^#=#\\). Its radius is…",
-   "en": "The sphere with center \\(J(-7;\\,-2;\\,5)\\) is tangent externally to \\((S): x^2+(y-2)^2+(z-1)^2=36\\). Its radius is…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">Mặt cầu</b> tâm \\(J(-7;\\,-2;\\,5)\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"externally tangent\">tiếp xúc ngoài</b> với \\((S): x^2+(y-2)^2+(z-1)^2=36\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">Bán kính</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> đó là…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "form": "Write the equation of the plane tangent to \\((S): x^#+(y-#)^#+z^#=#\\) at \\(A(#;\\,#;\\,-#)\\).",
+   "en": "Write the equation of the plane tangent to \\((S): x^2+(y-1)^2+z^2=169\\) at \\(A(12;\\,5;\\,-3)\\).",
+   "vi": "Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> tiếp xúc với \\((S): x^2+(y-1)^2+z^2=169\\) tại \\(A(12;\\,5;\\,-3)\\).",
    "options": [
-    "\\(15\\)",
-    "\\(6\\)",
-    "\\(9\\)",
-    "\\(3\\)"
+    "\\(12x+4y-3z-173=0\\)",
+    "\\(12x+4y-3z+173=0\\)",
+    "\\(12x+4y-3z-4=0\\)",
+    "\\(12x+5y-3z-178=0\\)"
    ],
-   "answer": "d",
-   "explain_en": "Answer: d. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-6=3\\).",
-   "explain_vi": "Đáp án d. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-6=3\\).",
-   "images": [
-    "img/fig3d/b6f28845e20d2578.svg"
-   ],
-   "id": "67579e4f5185",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 2,
-   "section": "D",
-   "type": "mcq",
-   "form": "Write the equation of the plane tangent to \\((S): (x+#)^#+(y-#)^#+(z-#)^#=#\\) at \\(A(#;\\,#;\\,#)\\).",
-   "en": "Write the equation of the plane tangent to \\((S): (x+1)^2+(y-1)^2+(z-2)^2=49\\) at \\(A(5;\\,4;\\,4)\\).",
-   "vi": "Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> tiếp xúc với \\((S): (x+1)^2+(y-1)^2+(z-2)^2=49\\) tại \\(A(5;\\,4;\\,4)\\).",
-   "options": [
-    "\\(6x+3y+2z-1=0\\)",
-    "\\(6x+3y+2z-50=0\\)",
-    "\\(5x+4y+4z-57=0\\)",
-    "\\(6x+3y+2z+50=0\\)"
-   ],
-   "answer": "b",
-   "explain_en": "Answer: b. Normal vector \\(\\overrightarrow{IA}=(6;\\,3;\\,2)\\), the plane passes through \\(A\\): \\(6x+3y+2z-50=0\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(6;\\,3;\\,2)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(6x+3y+2z-50=0\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. Normal vector \\(\\overrightarrow{IA}=(12;\\,4;\\,-3)\\), the plane passes through \\(A\\): \\(12x+4y-3z-173=0\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(12;\\,4;\\,-3)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(12x+4y-3z-173=0\\).",
    "images": [],
-   "id": "b8eff7042a12",
+   "id": "78a7493a7d6f",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1101,7 +1097,7 @@
    "type": "short",
    "form": "A ball of radius # cm is cut by a plane # cm from its center. Find the radius of the cut (cm).",
    "en": "A ball of radius 17 cm is cut by a plane 8 cm from its center. Find the radius of the cut (cm).",
-   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 17 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 8 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của mặt cắt (cm).",
+   "vi": "Một quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> 17 cm bị cắt bởi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> cách tâm 8 cm. Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cross-section\">mặt cắt</b> (cm).",
    "options": [],
    "answer": "15",
    "explain_en": "\\(r=\\sqrt{R^2-d^2}=\\sqrt{289-64}=15\\).",
@@ -1203,6 +1199,29 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
+   "form": "A drone is controlled from \\(I(-#;\\,-#;\\,#)\\); the signal reaches \\(#\\) hm (unit: # hm). At which position is the drone out of range?",
+   "en": "A drone is controlled from \\(I(-1;\\,-1;\\,3)\\); the signal reaches \\(6\\) hm (unit: 1 hm). At which position is the drone out of range?",
+   "vi": "Một flycam được điều khiển từ \\(I(-1;\\,-1;\\,3)\\), tín hiệu truyền xa nhất \\(6\\) hm (đơn vị: 1 hm). Ở vị trí nào thì flycam mất tín hiệu?",
+   "options": [
+    "\\((0;\\,-6;\\,6)\\)",
+    "\\((4;\\,-2;\\,4)\\)",
+    "\\((-4;\\,-2;\\,7)\\)",
+    "\\((3;\\,5;\\,2)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare \\(IM^2\\) with \\(R^2=36\\): only \\(M(3;\\,5;\\,2)\\) gives \\(IM^2=53\\gt36\\), so it lies outside the sphere.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> \\(IM^2\\) với \\(R^2=36\\): chỉ có \\(M(3;\\,5;\\,2)\\) cho \\(IM^2=53\\gt36\\), tức là nằm ngoài <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b>.",
+   "images": [],
+   "id": "d589c78dd6ee",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
    "form": "A student solved: Step #: \\(x^#+y^#+z^#-#x+#y-#z+#=#\\Leftrightarrow (x+#)^#+(y-#)^#+(z+#)^#=#\\). Step #: center \\(I(-#;\\,#;\\,-#)\\), radius \\(R=#\\). Which comment is correct?",
    "en": "A student solved: Step 1: \\(x^2+y^2+z^2-4x+4y-4z+8=0\\Leftrightarrow (x+2)^2+(y-2)^2+(z+2)^2=4\\). Step 2: center \\(I(-2;\\,2;\\,-2)\\), radius \\(R=2\\). Which comment is correct?",
    "vi": "Một bạn giải: Bước 1: \\(x^2+y^2+z^2-4x+4y-4z+8=0\\Leftrightarrow (x+2)^2+(y-2)^2+(z+2)^2=4\\). Bước 2: tâm \\(I(-2;\\,2;\\,-2)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> \\(R=2\\). Nhận xét nào đúng?",
@@ -1226,20 +1245,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "For which \\(m\\) is \\((P): x+#y+#z+m=#\\) a tangent plane of \\((x-#)^#+(y+#)^#+z^#=#\\)?",
-   "en": "For which \\(m\\) is \\((P): x+2y+2z+m=0\\) a tangent plane of \\((x-1)^2+(y+1)^2+z^2=9\\)?",
-   "vi": "Với giá trị nào của \\(m\\) thì \\((P): x+2y+2z+m=0\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tangent plane\">tiếp diện</b> của \\((x-1)^2+(y+1)^2+z^2=9\\)?",
+   "form": "For which \\(m\\) does \\((P): #x+y-#z+m=#\\) touch \\((x-#)^#+(y-#)^#+(z-#)^#=#\\)?",
+   "en": "For which \\(m\\) does \\((P): 2x+y-2z+m=0\\) touch \\((x-1)^2+(y-1)^2+(z-1)^2=1\\)?",
+   "vi": "Với giá trị nào của \\(m\\) thì \\((P): 2x+y-2z+m=0\\) tiếp xúc với \\((x-1)^2+(y-1)^2+(z-1)^2=1\\)?",
    "options": [
-    "<span class=\"txi\"><span class=\"en\">\\(m=-8\\ \\text{or}\\ m=10\\)</span><span class=\"vi\">\\(m=-8\\ \\text{hoặc}\\ m=10\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-26\\ \\text{or}\\ m=28\\)</span><span class=\"vi\">\\(m=-26\\ \\text{hoặc}\\ m=28\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-2\\ \\text{or}\\ m=0\\)</span><span class=\"vi\">\\(m=-2\\ \\text{hoặc}\\ m=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-2\\ \\text{or}\\ m=4\\)</span><span class=\"vi\">\\(m=-2\\ \\text{hoặc}\\ m=4\\)</span></span>",
     "<span class=\"txi\"><span class=\"en\">\\(m=-10\\ \\text{or}\\ m=8\\)</span><span class=\"vi\">\\(m=-10\\ \\text{hoặc}\\ m=8\\)</span></span>",
-    "<span class=\"txi\"><span class=\"en\">\\(m=-2\\ \\text{or}\\ m=4\\)</span><span class=\"vi\">\\(m=-2\\ \\text{hoặc}\\ m=4\\)</span></span>"
+    "<span class=\"txi\"><span class=\"en\">\\(m=-4\\ \\text{or}\\ m=2\\)</span><span class=\"vi\">\\(m=-4\\ \\text{hoặc}\\ m=2\\)</span></span>"
    ],
-   "answer": "a",
-   "explain_en": "Answer: a. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=3\\Leftrightarrow m=10\\) or \\(m=-8\\).",
-   "explain_vi": "Đáp án a. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=3\\Leftrightarrow m=10\\) hoặc \\(m=-8\\).",
+   "answer": "d",
+   "explain_en": "Answer: d. \\(d(I,(P))=\\dfrac{|1+m|}{3}=1\\Leftrightarrow m=2\\) or \\(m=-4\\).",
+   "explain_vi": "Đáp án d. \\(d(I,(P))=\\dfrac{|1+m|}{3}=1\\Leftrightarrow m=2\\) hoặc \\(m=-4\\).",
    "images": [],
-   "id": "9d07d5fb1ce2",
+   "id": "ce9dac84cdd8",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1274,20 +1293,20 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
-   "form": "The plane touching \\((x+#)^#+(y+#)^#+(z+#)^#=#\\) at the point \\(A(#;\\,-#;\\,-#)\\) has the equation…",
-   "en": "The plane touching \\((x+1)^2+(y+1)^2+(z+1)^2=225\\) at the point \\(A(9;\\,-3;\\,-12)\\) has the equation…",
-   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> tiếp xúc với \\((x+1)^2+(y+1)^2+(z+1)^2=225\\) tại điểm \\(A(9;\\,-3;\\,-12)\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b>…",
+   "form": "The plane touching \\((x-#)^#+(y-#)^#+(z-#)^#=#\\) at the point \\(A(#;\\,#;\\,#)\\) has the equation…",
+   "en": "The plane touching \\((x-1)^2+(y-2)^2+(z-2)^2=81\\) at the point \\(A(5;\\,6;\\,9)\\) has the equation…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> tiếp xúc với \\((x-1)^2+(y-2)^2+(z-2)^2=81\\) tại điểm \\(A(5;\\,6;\\,9)\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b>…",
    "options": [
-    "\\(9x-3y-12z-234=0\\)",
-    "\\(10x-2y-11z-228=0\\)",
-    "\\(10x-2y-11z+228=0\\)",
-    "\\(10x-2y-11z-3=0\\)"
+    "\\(4x+4y+7z-107=0\\)",
+    "\\(5x+6y+9z-142=0\\)",
+    "\\(4x+4y+7z-26=0\\)",
+    "\\(4x+4y+7z+107=0\\)"
    ],
-   "answer": "b",
-   "explain_en": "Answer: b. Normal vector \\(\\overrightarrow{IA}=(10;\\,-2;\\,-11)\\), the plane passes through \\(A\\): \\(10x-2y-11z-228=0\\).",
-   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(10;\\,-2;\\,-11)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(10x-2y-11z-228=0\\).",
+   "answer": "a",
+   "explain_en": "Answer: a. Normal vector \\(\\overrightarrow{IA}=(4;\\,4;\\,7)\\), the plane passes through \\(A\\): \\(4x+4y+7z-107=0\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(4;\\,4;\\,7)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(4x+4y+7z-107=0\\).",
    "images": [],
-   "id": "844ca6848c72",
+   "id": "c08e50c3411b",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1313,31 +1332,6 @@
     "img/fig3d/f9f2483fdd7c071b.svg"
    ],
    "id": "9fb33d0aeecc",
-   "status": "đang dùng",
-   "sources": [
-    "hiện tại"
-   ]
-  },
-  {
-   "level": 3,
-   "section": "D",
-   "type": "mcq",
-   "form": "Two spheres touch at one point \\(T\\) (figure): \\((S_#): (x+#)^#+(y+#)^#+z^#=#\\) and \\((S_#)\\) with center \\(J(-#;\\,-#;\\,-#)\\). Find the radius of \\((S_#)\\).",
-   "en": "Two spheres touch at one point \\(T\\) (figure): \\((S_1): (x+1)^2+(y+1)^2+z^2=9\\) and \\((S_2)\\) with center \\(J(-8;\\,-5;\\,-4)\\). Find the radius of \\((S_2)\\).<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
-   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> tiếp xúc nhau tại \\(T\\) (hình vẽ): \\((S_1): (x+1)^2+(y+1)^2+z^2=9\\) và \\((S_2)\\) có tâm \\(J(-8;\\,-5;\\,-4)\\). Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của \\((S_2)\\).<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
-   "options": [
-    "\\(9\\)",
-    "\\(6\\)",
-    "\\(3\\)",
-    "\\(12\\)"
-   ],
-   "answer": "b",
-   "explain_en": "Answer: b. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-3=6\\).",
-   "explain_vi": "Đáp án b. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-3=6\\).",
-   "images": [
-    "img/fig3d/b6f28845e20d2578.svg"
-   ],
-   "id": "16eab483606e",
    "status": "đang dùng",
    "sources": [
     "hiện tại"
@@ -1481,6 +1475,29 @@
    "level": 1,
    "section": "D",
    "type": "mcq",
+   "form": "Find \\(m\\) so that the plane \\((P): x+#y+#z+m=#\\) is tangent to \\((S): (x+#)^#+(y-#)^#+z^#=#\\).",
+   "en": "Find \\(m\\) so that the plane \\((P): x+2y+2z+m=0\\) is tangent to \\((S): (x+2)^2+(y-2)^2+z^2=1\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> \\((P): x+2y+2z+m=0\\) tiếp xúc với \\((S): (x+2)^2+(y-2)^2+z^2=1\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(m=-3\\ \\text{or}\\ m=-1\\)</span><span class=\"vi\">\\(m=-3\\ \\text{hoặc}\\ m=-1\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-1\\ \\text{or}\\ m=5\\)</span><span class=\"vi\">\\(m=-1\\ \\text{hoặc}\\ m=5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-5\\ \\text{or}\\ m=1\\)</span><span class=\"vi\">\\(m=-5\\ \\text{hoặc}\\ m=1\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-11\\ \\text{or}\\ m=7\\)</span><span class=\"vi\">\\(m=-11\\ \\text{hoặc}\\ m=7\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(d(I,(P))=\\dfrac{|2+m|}{3}=1\\Leftrightarrow m=1\\) or \\(m=-5\\).",
+   "explain_vi": "Đáp án c. \\(d(I,(P))=\\dfrac{|2+m|}{3}=1\\Leftrightarrow m=1\\) hoặc \\(m=-5\\).",
+   "images": [],
+   "id": "28a9dce8fbe2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
    "form": "How many common points do the line \\(\\begin{cases}x=#+t\\\\y=#+t\\\\z=#\\end{cases}\\) and the sphere \\(x^#+(y-#)^#+(z+#)^#=#\\) have?",
    "en": "How many common points do the line \\(\\begin{cases}x=2+t\\\\y=1+t\\\\z=0\\end{cases}\\) and the sphere \\(x^2+(y-3)^2+(z+1)^2=9\\) have?",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(\\begin{cases}x=2+t\\\\y=1+t\\\\z=0\\end{cases}\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\(x^2+(y-3)^2+(z+1)^2=9\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common point\">điểm chung</b>?",
@@ -1523,6 +1540,29 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "The point \\(A(#;\\,-#;\\,-#)\\) lies on the sphere \\(x^#+(y-#)^#+(z-#)^#=#\\). The tangent plane to the sphere at \\(A\\) is…",
+   "en": "The point \\(A(2;\\,-8;\\,-10)\\) lies on the sphere \\(x^2+(y-2)^2+(z-1)^2=225\\). The tangent plane to the sphere at \\(A\\) is…",
+   "vi": "Điểm \\(A(2;\\,-8;\\,-10)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\(x^2+(y-2)^2+(z-1)^2=225\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tangent plane\">Tiếp diện</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> tại \\(A\\) là…",
+   "options": [
+    "\\(2x-10y-11z+194=0\\)",
+    "\\(2x-10y-11z+31=0\\)",
+    "\\(2x-10y-11z-194=0\\)",
+    "\\(2x-8y-10z-168=0\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Normal vector \\(\\overrightarrow{IA}=(2;\\,-10;\\,-11)\\), the plane passes through \\(A\\): \\(2x-10y-11z-194=0\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(2;\\,-10;\\,-11)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(2x-10y-11z-194=0\\).",
+   "images": [],
+   "id": "210af16e5cc4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1691,6 +1731,31 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D",
+   "type": "mcq",
+   "form": "Two balls touch each other from outside (figure). The first is \\(x^#+(y+#)^#+(z+#)^#=#\\); the second has center \\(J(-#;\\,-#;\\,#)\\). Its radius is…",
+   "en": "Two balls touch each other from outside (figure). The first is \\(x^2+(y+1)^2+(z+1)^2=1\\); the second has center \\(J(-2;\\,-2;\\,1)\\). Its radius is…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "vi": "Hai quả cầu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"externally tangent\">tiếp xúc ngoài</b> với nhau (hình vẽ). Quả thứ nhất là \\(x^2+(y+1)^2+(z+1)^2=1\\); quả thứ hai có tâm \\(J(-2;\\,-2;\\,1)\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">Bán kính</b> quả thứ hai là…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "options": [
+    "\\(1\\)",
+    "\\(4\\)",
+    "\\(3\\)",
+    "\\(2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(IJ=3=R_1+R_2\\Rightarrow R_2=3-1=2\\).",
+   "explain_vi": "Đáp án d. \\(IJ=3=R_1+R_2\\Rightarrow R_2=3-1=2\\).",
+   "images": [
+    "img/fig3d/b6f28845e20d2578.svg"
+   ],
+   "id": "451727749ef5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -1975,6 +2040,29 @@
    "level": 2,
    "section": "D",
    "type": "mcq",
+   "form": "The plane \\(#x+#y-z+m=#\\) touches the sphere \\((x+#)^#+(y-#)^#+(z-#)^#=#\\) exactly when…",
+   "en": "The plane \\(2x+2y-z+m=0\\) touches the sphere \\((x+2)^2+(y-1)^2+(z-2)^2=9\\) exactly when…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> \\(2x+2y-z+m=0\\) tiếp xúc với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\((x+2)^2+(y-1)^2+(z-2)^2=9\\) khi và chỉ khi…",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(m=1\\ \\text{or}\\ m=7\\)</span><span class=\"vi\">\\(m=1\\ \\text{hoặc}\\ m=7\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-13\\ \\text{or}\\ m=5\\)</span><span class=\"vi\">\\(m=-13\\ \\text{hoặc}\\ m=5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-23\\ \\text{or}\\ m=31\\)</span><span class=\"vi\">\\(m=-23\\ \\text{hoặc}\\ m=31\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-5\\ \\text{or}\\ m=13\\)</span><span class=\"vi\">\\(m=-5\\ \\text{hoặc}\\ m=13\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(d(I,(P))=\\dfrac{|-4+m|}{3}=3\\Leftrightarrow m=13\\) or \\(m=-5\\).",
+   "explain_vi": "Đáp án d. \\(d(I,(P))=\\dfrac{|-4+m|}{3}=3\\Leftrightarrow m=13\\) hoặc \\(m=-5\\).",
+   "images": [],
+   "id": "98a902514986",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
    "form": "The sphere \\((x-#)^#+(y-#)^#+(z-#)^#=#\\) has centre and radius…",
    "en": "The sphere \\((x-3)^2+(y-4)^2+(z-3)^2=4\\) has centre and radius…",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">Mặt cầu</b> \\((x-3)^2+(y-4)^2+(z-3)^2=4\\) có tâm và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> là…",
@@ -2017,6 +2105,31 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "The sphere with center \\(J(-#;\\,-#;\\,#)\\) is tangent externally to \\((S): x^#+(y-#)^#+(z-#)^#=#\\). Its radius is…",
+   "en": "The sphere with center \\(J(-7;\\,-2;\\,5)\\) is tangent externally to \\((S): x^2+(y-2)^2+(z-1)^2=36\\). Its radius is…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">Mặt cầu</b> tâm \\(J(-7;\\,-2;\\,5)\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"externally tangent\">tiếp xúc ngoài</b> với \\((S): x^2+(y-2)^2+(z-1)^2=36\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">Bán kính</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> đó là…<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "options": [
+    "\\(15\\)",
+    "\\(6\\)",
+    "\\(9\\)",
+    "\\(3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-6=3\\).",
+   "explain_vi": "Đáp án d. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-6=3\\).",
+   "images": [
+    "img/fig3d/b6f28845e20d2578.svg"
+   ],
+   "id": "67579e4f5185",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -2185,6 +2298,29 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D",
+   "type": "mcq",
+   "form": "Write the equation of the plane tangent to \\((S): (x+#)^#+(y-#)^#+(z-#)^#=#\\) at \\(A(#;\\,#;\\,#)\\).",
+   "en": "Write the equation of the plane tangent to \\((S): (x+1)^2+(y-1)^2+(z-2)^2=49\\) at \\(A(5;\\,4;\\,4)\\).",
+   "vi": "Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> tiếp xúc với \\((S): (x+1)^2+(y-1)^2+(z-2)^2=49\\) tại \\(A(5;\\,4;\\,4)\\).",
+   "options": [
+    "\\(6x+3y+2z-1=0\\)",
+    "\\(6x+3y+2z-50=0\\)",
+    "\\(5x+4y+4z-57=0\\)",
+    "\\(6x+3y+2z+50=0\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Normal vector \\(\\overrightarrow{IA}=(6;\\,3;\\,2)\\), the plane passes through \\(A\\): \\(6x+3y+2z-50=0\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(6;\\,3;\\,2)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(6x+3y+2z-50=0\\).",
+   "images": [],
+   "id": "b8eff7042a12",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -2373,6 +2509,29 @@
    "level": 3,
    "section": "D",
    "type": "mcq",
+   "form": "For which \\(m\\) is \\((P): x+#y+#z+m=#\\) a tangent plane of \\((x-#)^#+(y+#)^#+z^#=#\\)?",
+   "en": "For which \\(m\\) is \\((P): x+2y+2z+m=0\\) a tangent plane of \\((x-1)^2+(y+1)^2+z^2=9\\)?",
+   "vi": "Với giá trị nào của \\(m\\) thì \\((P): x+2y+2z+m=0\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"tangent plane\">tiếp diện</b> của \\((x-1)^2+(y+1)^2+z^2=9\\)?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(m=-8\\ \\text{or}\\ m=10\\)</span><span class=\"vi\">\\(m=-8\\ \\text{hoặc}\\ m=10\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-26\\ \\text{or}\\ m=28\\)</span><span class=\"vi\">\\(m=-26\\ \\text{hoặc}\\ m=28\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-10\\ \\text{or}\\ m=8\\)</span><span class=\"vi\">\\(m=-10\\ \\text{hoặc}\\ m=8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(m=-2\\ \\text{or}\\ m=4\\)</span><span class=\"vi\">\\(m=-2\\ \\text{hoặc}\\ m=4\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=3\\Leftrightarrow m=10\\) or \\(m=-8\\).",
+   "explain_vi": "Đáp án a. \\(d(I,(P))=\\dfrac{|-1+m|}{3}=3\\Leftrightarrow m=10\\) hoặc \\(m=-8\\).",
+   "images": [],
+   "id": "9d07d5fb1ce2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
    "form": "How many common points do the line \\(\\begin{cases}x=#+t\\\\y=-#+#t\\\\z=-#+#t\\end{cases}\\) and the sphere \\((x-#)^#+(y+#)^#+(z+#)^#=#\\) have?",
    "en": "How many common points do the line \\(\\begin{cases}x=1+t\\\\y=-2+2t\\\\z=-2+2t\\end{cases}\\) and the sphere \\((x-1)^2+(y+2)^2+(z+2)^2=9\\) have?",
    "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(\\begin{cases}x=1+t\\\\y=-2+2t\\\\z=-2+2t\\end{cases}\\) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> \\((x-1)^2+(y+2)^2+(z+2)^2=9\\) có bao nhiêu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common point\">điểm chung</b>?",
@@ -2415,6 +2574,29 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "The plane touching \\((x+#)^#+(y+#)^#+(z+#)^#=#\\) at the point \\(A(#;\\,-#;\\,-#)\\) has the equation…",
+   "en": "The plane touching \\((x+1)^2+(y+1)^2+(z+1)^2=225\\) at the point \\(A(9;\\,-3;\\,-12)\\) has the equation…",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">Mặt phẳng</b> tiếp xúc với \\((x+1)^2+(y+1)^2+(z+1)^2=225\\) tại điểm \\(A(9;\\,-3;\\,-12)\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equation\">phương trình</b>…",
+   "options": [
+    "\\(9x-3y-12z-234=0\\)",
+    "\\(10x-2y-11z-228=0\\)",
+    "\\(10x-2y-11z+228=0\\)",
+    "\\(10x-2y-11z-3=0\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Normal vector \\(\\overrightarrow{IA}=(10;\\,-2;\\,-11)\\), the plane passes through \\(A\\): \\(10x-2y-11z-228=0\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"normal vector\">Vectơ pháp tuyến</b> \\(\\overrightarrow{IA}=(10;\\,-2;\\,-11)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"plane\">mặt phẳng</b> đi qua \\(A\\): \\(10x-2y-11z-228=0\\).",
+   "images": [],
+   "id": "844ca6848c72",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {
@@ -2583,6 +2765,31 @@
    "sources": [
     "hiện tại",
     "9dde968"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D",
+   "type": "mcq",
+   "form": "Two spheres touch at one point \\(T\\) (figure): \\((S_#): (x+#)^#+(y+#)^#+z^#=#\\) and \\((S_#)\\) with center \\(J(-#;\\,-#;\\,-#)\\). Find the radius of \\((S_#)\\).",
+   "en": "Two spheres touch at one point \\(T\\) (figure): \\((S_1): (x+1)^2+(y+1)^2+z^2=9\\) and \\((S_2)\\) with center \\(J(-8;\\,-5;\\,-4)\\). Find the radius of \\((S_2)\\).<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sphere\">mặt cầu</b> tiếp xúc nhau tại \\(T\\) (hình vẽ): \\((S_1): (x+1)^2+(y+1)^2+z^2=9\\) và \\((S_2)\\) có tâm \\(J(-8;\\,-5;\\,-4)\\). Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"radius (pl. radii)\">bán kính</b> của \\((S_2)\\).<img src=\"../../../img/fig3d/b6f28845e20d2578.svg\" alt=\"Two spheres touching at T\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,320px);height:auto\">",
+   "options": [
+    "\\(9\\)",
+    "\\(6\\)",
+    "\\(3\\)",
+    "\\(12\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-3=6\\).",
+   "explain_vi": "Đáp án b. \\(IJ=9=R_1+R_2\\Rightarrow R_2=9-3=6\\).",
+   "images": [
+    "img/fig3d/b6f28845e20d2578.svg"
+   ],
+   "id": "16eab483606e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
    ]
   },
   {

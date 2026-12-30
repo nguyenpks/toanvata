@@ -44,8 +44,8 @@
     "\\(\\dfrac{1}{3}\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. Put \\(A\\) at the origin, \\(AB\\), \\(AD\\), \\(AA'\\) on the axes: \\(\\overrightarrow{AC'}=(8;\\,8;\\,4)\\), \\(\\overrightarrow{DB'}=(8;\\,-8;\\,4)\\), both of length \\(\\sqrt{144}=12\\). \\(\\cos=\\dfrac{16}{144}=\\dfrac{1}{9}\\).",
-   "explain_vi": "Đáp án b. Đặt \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>, \\(AB\\), \\(AD\\), \\(AA'\\) trên các trục: \\(\\overrightarrow{AC'}=(8;\\,8;\\,4)\\), \\(\\overrightarrow{DB'}=(8;\\,-8;\\,4)\\), cùng độ dài \\(\\sqrt{144}=12\\). \\(\\cos=\\dfrac{16}{144}=\\dfrac{1}{9}\\).",
+   "explain_en": "Answer: b. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{DB'}=\\vec a-\\vec b+\\vec c\\), both of length \\(\\sqrt{144}=12\\). The dot product is \\(16\\), so \\(\\cos=\\dfrac{16}{144}=\\dfrac{1}{9}\\).",
+   "explain_vi": "Đáp án b. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{DB'}=\\vec a-\\vec b+\\vec c\\), cùng độ dài \\(\\sqrt{144}=12\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">Tích vô hướng</b> bằng \\(16\\) nên \\(\\cos=\\dfrac{16}{144}=\\dfrac{1}{9}\\).",
    "images": [
     "img/fig3d/9cb1eb184ec2b902.svg"
    ],
@@ -194,8 +194,8 @@
    "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\) (xem hình). Khi đó \\(\\overrightarrow{DC'}\\perp\\overrightarrow{B'C}\\).<img src=\"../../../img/fig3d/ddc568abcd8f511d.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,260px);height:auto\">",
    "options": [],
    "answer": "false",
-   "explain_en": "Take the cube with edge 1 and \\(A\\) at the origin: \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), \\(\\overrightarrow{B'C}=(0;\\,1;\\,-1)\\), dot product \\(-1\\), so the statement is false.",
-   "explain_vi": "Xét <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1, \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>: \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), \\(\\overrightarrow{B'C}=(0;\\,1;\\,-1)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(-1\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
+   "explain_en": "Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), \\(\\overrightarrow{B'C}=\\vec b-\\vec c\\), dot product \\(-1\\), so the statement is false.",
+   "explain_vi": "Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), \\(\\overrightarrow{B'C}=\\vec b-\\vec c\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(-1\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
    "images": [
     "img/fig3d/ddc568abcd8f511d.svg"
    ],
@@ -373,8 +373,8 @@
     "\\(4\\sqrt{6}\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. With \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) as unit directions (length \\(4\\)), the vector is \\(4\\cdot(1;\\,1;\\,1)\\), length \\(4\\sqrt{3}=4\\sqrt{3}\\).",
-   "explain_vi": "Đáp án a. Lấy \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) làm ba hướng (độ dài \\(4\\)), vectơ bằng \\(4\\cdot(1;\\,1;\\,1)\\), độ dài \\(4\\sqrt{3}=4\\sqrt{3}\\).",
+   "explain_en": "Answer: a. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular, length \\(4\\)). The vector is \\(\\vec a+\\vec b+\\vec c\\); its length is \\(4\\sqrt{3}=4\\sqrt{3}\\).",
+   "explain_vi": "Đáp án a. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>, độ dài \\(4\\)). Vectơ cần tìm là \\(\\vec a+\\vec b+\\vec c\\), độ dài \\(4\\sqrt{3}=4\\sqrt{3}\\).",
    "images": [
     "img/fig3d/c2527a675098539d.svg"
    ],
@@ -398,8 +398,8 @@
     "\\(30\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. Put the cube with edge 1 on coordinates: \\(\\overrightarrow{B'C'}=(0;\\,1;\\,0)\\), \\(\\overrightarrow{B'D'}=(-1;\\,1;\\,0)\\), \\(\\cos=\\dfrac{1}{\\sqrt{1}\\cdot\\sqrt{2}}\\), so the angle is \\(45^\\circ\\).",
-   "explain_vi": "Đáp án b. Gắn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1 vào hệ tọa độ: \\(\\overrightarrow{B'C'}=(0;\\,1;\\,0)\\), \\(\\overrightarrow{B'D'}=(-1;\\,1;\\,0)\\), \\(\\cos=\\dfrac{1}{\\sqrt{1}\\cdot\\sqrt{2}}\\), nên góc bằng \\(45^\\circ\\).",
+   "explain_en": "Answer: b. Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{B'C'}=\\vec b\\), \\(\\overrightarrow{B'D'}=-\\vec a+\\vec b\\), \\(\\cos=\\dfrac{1}{\\sqrt{1}\\cdot\\sqrt{2}}\\), so the angle is \\(45^\\circ\\).",
+   "explain_vi": "Đáp án b. Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{B'C'}=\\vec b\\), \\(\\overrightarrow{B'D'}=-\\vec a+\\vec b\\), \\(\\cos=\\dfrac{1}{\\sqrt{1}\\cdot\\sqrt{2}}\\), nên góc bằng \\(45^\\circ\\).",
    "images": [
     "img/fig3d/bd7bbb0cc72416dc.svg"
    ],
@@ -567,8 +567,8 @@
     "\\(1\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Put \\(A\\) at the origin, \\(AB\\), \\(AD\\), \\(AA'\\) on the axes: \\(\\overrightarrow{AC'}=(7;\\,4;\\,4)\\), \\(\\overrightarrow{CA'}=(-7;\\,-4;\\,4)\\), both of length \\(\\sqrt{81}=9\\). \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
-   "explain_vi": "Đáp án a. Đặt \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>, \\(AB\\), \\(AD\\), \\(AA'\\) trên các trục: \\(\\overrightarrow{AC'}=(7;\\,4;\\,4)\\), \\(\\overrightarrow{CA'}=(-7;\\,-4;\\,4)\\), cùng độ dài \\(\\sqrt{81}=9\\). \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
+   "explain_en": "Answer: a. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{CA'}=-\\vec a-\\vec b+\\vec c\\), both of length \\(\\sqrt{81}=9\\). The dot product is \\(-49\\), so \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
+   "explain_vi": "Đáp án a. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{CA'}=-\\vec a-\\vec b+\\vec c\\), cùng độ dài \\(\\sqrt{81}=9\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">Tích vô hướng</b> bằng \\(-49\\) nên \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
    "images": [
     "img/fig3d/de31703b519e0240.svg"
    ],
@@ -610,8 +610,8 @@
    "vi": "Trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\) (hình vẽ), hai vectơ \\(\\overrightarrow{DC'}\\) và \\(\\overrightarrow{C'A'}\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b> với nhau.<img src=\"../../../img/fig3d/e64275e58fb65029.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,260px);height:auto\">",
    "options": [],
    "answer": "false",
-   "explain_en": "Take the cube with edge 1 and \\(A\\) at the origin: \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), \\(\\overrightarrow{C'A'}=(-1;\\,-1;\\,0)\\), dot product \\(-1\\), so the statement is false.",
-   "explain_vi": "Xét <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1, \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>: \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), \\(\\overrightarrow{C'A'}=(-1;\\,-1;\\,0)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(-1\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
+   "explain_en": "Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), \\(\\overrightarrow{C'A'}=-\\vec a-\\vec b\\), dot product \\(-1\\), so the statement is false.",
+   "explain_vi": "Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), \\(\\overrightarrow{C'A'}=-\\vec a-\\vec b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(-1\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
    "images": [
     "img/fig3d/e64275e58fb65029.svg"
    ],
@@ -825,8 +825,8 @@
     "\\(3\\sqrt{5}\\)"
    ],
    "answer": "c",
-   "explain_en": "Answer: c. With \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) as unit directions (length \\(3\\)), the vector is \\(3\\cdot(1;\\,1;\\,-1)\\), length \\(3\\sqrt{3}=3\\sqrt{3}\\).",
-   "explain_vi": "Đáp án c. Lấy \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) làm ba hướng (độ dài \\(3\\)), vectơ bằng \\(3\\cdot(1;\\,1;\\,-1)\\), độ dài \\(3\\sqrt{3}=3\\sqrt{3}\\).",
+   "explain_en": "Answer: c. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular, length \\(3\\)). The vector is \\(\\vec a+\\vec b-\\vec c\\); its length is \\(3\\sqrt{3}=3\\sqrt{3}\\).",
+   "explain_vi": "Đáp án c. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>, độ dài \\(3\\)). Vectơ cần tìm là \\(\\vec a+\\vec b-\\vec c\\), độ dài \\(3\\sqrt{3}=3\\sqrt{3}\\).",
    "images": [
     "img/fig3d/60fc98099e3c5f87.svg"
    ],
@@ -850,8 +850,8 @@
     "\\(135\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Put the cube with edge 1 on coordinates: \\(\\overrightarrow{CB'}=(0;\\,-1;\\,1)\\), \\(\\overrightarrow{CB}=(0;\\,-1;\\,0)\\), \\(\\cos=\\dfrac{1}{\\sqrt{2}\\cdot\\sqrt{1}}\\), so the angle is \\(45^\\circ\\).",
-   "explain_vi": "Đáp án a. Gắn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1 vào hệ tọa độ: \\(\\overrightarrow{CB'}=(0;\\,-1;\\,1)\\), \\(\\overrightarrow{CB}=(0;\\,-1;\\,0)\\), \\(\\cos=\\dfrac{1}{\\sqrt{2}\\cdot\\sqrt{1}}\\), nên góc bằng \\(45^\\circ\\).",
+   "explain_en": "Answer: a. Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{CB'}=-\\vec b+\\vec c\\), \\(\\overrightarrow{CB}=-\\vec b\\), \\(\\cos=\\dfrac{1}{\\sqrt{2}\\cdot\\sqrt{1}}\\), so the angle is \\(45^\\circ\\).",
+   "explain_vi": "Đáp án a. Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{CB'}=-\\vec b+\\vec c\\), \\(\\overrightarrow{CB}=-\\vec b\\), \\(\\cos=\\dfrac{1}{\\sqrt{2}\\cdot\\sqrt{1}}\\), nên góc bằng \\(45^\\circ\\).",
    "images": [
     "img/fig3d/d6acbfa0cc53404f.svg"
    ],
@@ -973,8 +973,8 @@
     "\\(1\\)"
    ],
    "answer": "b",
-   "explain_en": "Answer: b. Put \\(A\\) at the origin, \\(AB\\), \\(AD\\), \\(AA'\\) on the axes: \\(\\overrightarrow{AC'}=(7;\\,4;\\,4)\\), \\(\\overrightarrow{CA'}=(-7;\\,-4;\\,4)\\), both of length \\(\\sqrt{81}=9\\). \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
-   "explain_vi": "Đáp án b. Đặt \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>, \\(AB\\), \\(AD\\), \\(AA'\\) trên các trục: \\(\\overrightarrow{AC'}=(7;\\,4;\\,4)\\), \\(\\overrightarrow{CA'}=(-7;\\,-4;\\,4)\\), cùng độ dài \\(\\sqrt{81}=9\\). \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
+   "explain_en": "Answer: b. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{CA'}=-\\vec a-\\vec b+\\vec c\\), both of length \\(\\sqrt{81}=9\\). The dot product is \\(-49\\), so \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
+   "explain_vi": "Đáp án b. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>). \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{CA'}=-\\vec a-\\vec b+\\vec c\\), cùng độ dài \\(\\sqrt{81}=9\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">Tích vô hướng</b> bằng \\(-49\\) nên \\(\\cos=\\dfrac{-49}{81}=-\\dfrac{49}{81}\\).",
    "images": [
     "img/fig3d/de31703b519e0240.svg"
    ],
@@ -1062,8 +1062,8 @@
    "vi": "Với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> \\(ABCD.A'B'C'D'\\) như hình vẽ: \\(\\overrightarrow{AC'}\\cdot\\overrightarrow{DC'}=0\\).<img src=\"../../../img/fig3d/10a5cb9d298b12ea.svg\" alt=\"Cube\" loading=\"lazy\" style=\"display:block;margin:8px auto;width:min(100%,260px);height:auto\">",
    "options": [],
    "answer": "false",
-   "explain_en": "Take the cube with edge 1 and \\(A\\) at the origin: \\(\\overrightarrow{AC'}=(1;\\,1;\\,1)\\), \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), dot product \\(2\\), so the statement is false.",
-   "explain_vi": "Xét <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1, \\(A\\) ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"origin\">gốc tọa độ</b>: \\(\\overrightarrow{AC'}=(1;\\,1;\\,1)\\), \\(\\overrightarrow{DC'}=(1;\\,0;\\,1)\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(2\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
+   "explain_en": "Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), dot product \\(2\\), so the statement is false.",
+   "explain_vi": "Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{AC'}=\\vec a+\\vec b+\\vec c\\), \\(\\overrightarrow{DC'}=\\vec a+\\vec c\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dot product (scalar product)\">tích vô hướng</b> bằng \\(2\\), nên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"proposition\">mệnh đề</b> sai.",
    "images": [
     "img/fig3d/10a5cb9d298b12ea.svg"
    ],
@@ -1277,8 +1277,8 @@
     "\\(3\\sqrt{3}\\)"
    ],
    "answer": "d",
-   "explain_en": "Answer: d. With \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) as unit directions (length \\(3\\)), the vector is \\(3\\cdot(1;\\,-1;\\,-1)\\), length \\(3\\sqrt{3}=3\\sqrt{3}\\).",
-   "explain_vi": "Đáp án d. Lấy \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA'}\\) làm ba hướng (độ dài \\(3\\)), vectơ bằng \\(3\\cdot(1;\\,-1;\\,-1)\\), độ dài \\(3\\sqrt{3}=3\\sqrt{3}\\).",
+   "explain_en": "Answer: d. Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular, length \\(3\\)). The vector is \\(\\vec a-\\vec b-\\vec c\\); its length is \\(3\\sqrt{3}=3\\sqrt{3}\\).",
+   "explain_vi": "Đáp án d. Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>, độ dài \\(3\\)). Vectơ cần tìm là \\(\\vec a-\\vec b-\\vec c\\), độ dài \\(3\\sqrt{3}=3\\sqrt{3}\\).",
    "images": [
     "img/fig3d/c2527a675098539d.svg"
    ],
@@ -1302,8 +1302,8 @@
     "\\(30\\)"
    ],
    "answer": "a",
-   "explain_en": "Answer: a. Put the cube with edge 1 on coordinates: \\(\\overrightarrow{BD}=(-1;\\,1;\\,0)\\), \\(\\overrightarrow{D'A}=(0;\\,-1;\\,-1)\\), \\(\\cos=\\dfrac{-1}{\\sqrt{2}\\cdot\\sqrt{2}}\\), so the angle is \\(120^\\circ\\).",
-   "explain_vi": "Đáp án a. Gắn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"cube\">hình lập phương</b> cạnh 1 vào hệ tọa độ: \\(\\overrightarrow{BD}=(-1;\\,1;\\,0)\\), \\(\\overrightarrow{D'A}=(0;\\,-1;\\,-1)\\), \\(\\cos=\\dfrac{-1}{\\sqrt{2}\\cdot\\sqrt{2}}\\), nên góc bằng \\(120^\\circ\\).",
+   "explain_en": "Answer: a. Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (pairwise perpendicular): \\(\\overrightarrow{BD}=-\\vec a+\\vec b\\), \\(\\overrightarrow{D'A}=-\\vec b-\\vec c\\), \\(\\cos=\\dfrac{-1}{\\sqrt{2}\\cdot\\sqrt{2}}\\), so the angle is \\(120^\\circ\\).",
+   "explain_vi": "Đáp án a. Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA'}\\) (đôi một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perpendicular\">vuông góc</b>): \\(\\overrightarrow{BD}=-\\vec a+\\vec b\\), \\(\\overrightarrow{D'A}=-\\vec b-\\vec c\\), \\(\\cos=\\dfrac{-1}{\\sqrt{2}\\cdot\\sqrt{2}}\\), nên góc bằng \\(120^\\circ\\).",
    "images": [
     "img/fig3d/cb2a596957edd3d1.svg"
    ],

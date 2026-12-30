@@ -54,7 +54,7 @@ def vr_par(r, lv):
 def vs_cross(r, lv):
     a, b = r.choice([(2, 1), (3, 0), (1, 2), (4, 1)]); L = r.choice([2, 3, 4]); v = F(a * L * L, 2) + b * L
     return dict(en='A solid lies between the planes \\(x=0\\) and \\(x=%d\\). Its cross-section at \\(x\\) has area \\(S(x)=%s\\). Its volume is…' % (L, ('%dx' % a if a != 1 else 'x') + ('+%d' % b if b else '')),
-      vi='Một vật thể nằm giữa hai mặt phẳng \\(x=0\\) và \\(x=%d\\); thiết diện tại \\(x\\) có diện tích \\(S(x)=%s\\). Thể tích vật thể là…' % (L, ('%dx' % a if a != 1 else 'x') + ('+%d' % b if b else '')),
+      vi='Một vật thể nằm giữa hai mặt phẳng \\(x=0\\) và \\(x=%d\\); mặt cắt tại \\(x\\) có diện tích \\(S(x)=%s\\). Thể tích vật thể là…' % (L, ('%dx' % a if a != 1 else 'x') + ('+%d' % b if b else '')),
       opts=pick_opts(r, fr(v), [fr(a * L + b), fr(a * L * L + b * L), pi(v), fr(v + L)]), ans=0, ee='\\(V=\\int_0^{%d}S(x)\\,dx=%s\\).' % (L, fr(v)), ev='\\(V=\\int_0^{%d}S(x)\\,dx=%s\\).' % (L, fr(v)))
 def ap_gate(r, lv):
     w, h = r.choice([(4, 3), (6, 4), (3, 2), (8, 6), (5, 3)]); v = F(2 * w * h, 3)

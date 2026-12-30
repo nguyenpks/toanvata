@@ -511,7 +511,7 @@ def _b15():
         P = add(A, tuple(T * x for x in v))
         oa, ob, oc, od = TF(r), TF(r), TF(r), TF(r)
         sp = math.sqrt(norm2(v))
-        return tf(r'Một flycam bay theo đường thẳng, xuất phát từ \(A%s\) (đơn vị: mét). Sau \(t\) giây nó ở vị trí \(M(t)=A+t\vec v\) với \(\vec v=%s\).' % (P3(A), P3(v)), [
+        return tf(r'Một flycam bay theo đường thẳng, xuất phát từ \(A%s\) (đơn vị: mét). Sau \(t\) giây nó ở vị trí \(M\) thoả mãn \(\overrightarrow{AM}=t\vec v\) với \(\vec v=%s\).' % (P3(A), P3(v)), [
             (r'Vectơ chỉ phương của đường bay là \(%s\).' % P3(v if oa else A), oa, 'NB'),
             (r'Phương trình đường bay là \(%s\).' % param(A, v if ob else (v[0], v[1], -v[2])), ob, 'NB'),
             (r'Sau \(%d\) giây, flycam ở vị trí \(%s\).' % (T, P3(P if oc else add(A, v))), oc, 'TH'),
@@ -564,7 +564,7 @@ def _b15():
         if v < .1:
             return iii5(r)
         return sh(r'Trong không gian \(Oxyz\), tính khoảng cách từ \(A%s\) đến đường thẳng \(d: %s\)' % (P3(A), canon(M, u)), v,
-                  r'Gọi \(H\) là hình chiếu của \(A\) trên \(d\); \(AH=\dfrac{\left|[\overrightarrow{MA},\vec u]\right|}{|\vec u|}=\sqrt{\dfrac{%d}{%d}}\approx %s\).' % (norm2(c), norm2(u), D(v)), 'VD')
+                  r'Gọi \(H\in d\) là hình chiếu của \(A\) trên \(d\): \(\overrightarrow{AH}\cdot\vec u=0\Rightarrow t=%s\) (tham số của \(H\), với \(d\) đi qua \(%s\) và có vectơ chỉ phương \(%s\)); \(AH=\sqrt{%s}\approx %s\).' % (num(F(dot(sub(A, M), u), norm2(u))), P3(M), P3(u), num(F(norm2(c), norm2(u))), D(v)), 'VD')
 
     def iii6(r):
         A = (r.randint(-30, 30), r.randint(-30, 30), r.randint(80, 150)); v = nzv(r, -5, 5)

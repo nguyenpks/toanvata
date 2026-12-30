@@ -228,7 +228,7 @@ def b9_sh_shift(r, lv, ctx):
     sc = pick(ctx, r, lambda s: s['k'] not in ('bulb', 'power')); c = r.choice([2, 3, 4, 5]) if sc['k'] != 'age' else r.choice([1, 2, 3])
     t = mk(r, sc, need=('q3',), cond=lambda t: shortok(Qj(t, 3) + c)); q = Qj(t, 3) + c
     if sc.get('shift'): se, sv = sc['shift'][0][0].format(c=c), sc['shift'][0][1].format(c=c)
-    elif sc['k'] == 'age': se, sv = 'The same employees are surveyed again %d years later.' % c, 'Khảo sát lại chính các nhân viên đó sau %d năm.' % c
+    elif sc['k'] == 'age': se, sv = 'The same employees are surveyed again %d year%s later.' % (c, '' if c == 1 else 's'), 'Khảo sát lại chính các nhân viên đó sau %d năm.' % c
     else: se, sv = 'Suppose every value increases by %d %s.' % (c, sc['unit']), 'Giả sử mọi giá trị đều tăng thêm %d %s.' % (c, sc['uv'])
     qe = V(lv, ['%s Find the new third quartile \\(Q_3\\).', '%s Calculate \\(Q_3\\) of the new data.', '%s What is the third quartile \\(Q_3\\) after the change?'])
     qv = V(lv, ['%s Tìm tứ phân vị thứ ba \\(Q_3\\) mới.', '%s Tính \\(Q_3\\) của số liệu mới.', '%s Tứ phân vị thứ ba \\(Q_3\\) sau khi thay đổi bằng bao nhiêu?'])
@@ -746,15 +746,23 @@ def s17_d_chord(r, lv, ctx):
                 ev='\\(d(I,Ox)=\\sqrt{%d^2+%d^2}\\), \\(MN=2\\sqrt{R^2-d^2}=2\\sqrt{%d-%d}=%d\\).' % (b, c, R2, b * b + c * c, good))
 
 def s17_d_touch(r, lv, ctx):
-    I1 = (r.randint(-2, 2), r.randint(-2, 2), r.randint(-2, 2)); u, d = trip(r); I2 = tuple(i + x for i, x in zip(I1, u)); R1 = r.randint(1, d - 1); R2 = d - R1
-    cfg = {'points': {'I': (0, 0, 0), 'J': (3.2, 0, 0), 'T': (1.4, 0, 0)}, 'spheres': [{'c': 'I', 'R': 1.4, 'fill': '#86e0bd'}, {'c': 'J', 'R': 1.8, 'fill': '#93c5fd'}],
-           'segments': [['I', 'J', {'color': '#c2410c', 'width': 3}]], 'labelpos': {'T': 'above'}, 'px': 320}
-    qe = V(lv, ['Two balls touch each other from outside (figure). The first is \\(%s\\); the second has center \\(J%s\\). Its radius is…', 'The sphere with center \\(J%s\\) is tangent externally to \\((S): %s\\). Its radius is…', 'Two spheres touch at one point \\(T\\) (figure): \\((S_1): %s\\) and \\((S_2)\\) with center \\(J%s\\). Find the radius of \\((S_2)\\).'])
-    qv = V(lv, ['Hai quả cầu tiếp xúc ngoài với nhau (hình vẽ). Quả thứ nhất là \\(%s\\); quả thứ hai có tâm \\(J%s\\). Bán kính quả thứ hai là…', 'Mặt cầu tâm \\(J%s\\) tiếp xúc ngoài với \\((S): %s\\). Bán kính của mặt cầu đó là…', 'Hai mặt cầu tiếp xúc nhau tại \\(T\\) (hình vẽ): \\((S_1): %s\\) và \\((S_2)\\) có tâm \\(J%s\\). Tìm bán kính của \\((S_2)\\).'])
-    if lv == 2: en = qe % (P3(I2), sph(I1, R1 * R1)); vi = qv % (P3(I2), sph(I1, R1 * R1))
-    else: en = qe % (sph(I1, R1 * R1), P3(I2)); vi = qv % (sph(I1, R1 * R1), P3(I2))
-    return dict(en=en, vi=vi, opts=nopts(r, R2, [d, d + R1, R1, d * d - R1 * R1]), fig=Q3D(cfg, 'Two spheres touching at T', px=320),
-                ee='\\(IJ=%d=R_1+R_2\\Rightarrow R_2=%d-%d=%d\\).' % (d, d, R1, R2), ev='\\(IJ=%d=R_1+R_2\\Rightarrow R_2=%d-%d=%d\\).' % (d, d, R1, R2))
+    # 30/12/2026: thay bài hai mặt cầu tiếp xúc ngoài (ngoài yêu cầu cần đạt) bằng bài vùng phủ sóng – điểm trong, ngoài mặt cầu
+    I = (r.randint(-2, 4), r.randint(-2, 4), r.randint(1, 4)); R = r.randint(4, 9); out = lv != 2
+    def pt(inside):
+        for _ in range(400):
+            v = tuple(r.randint(-R - 2, R + 2) for _ in range(3)); d2 = dot3(v, v); P = tuple(i + x for i, x in zip(I, v))
+            if P[2] < 0 or 0 in v: continue
+            if inside and (R - 2) ** 2 < d2 < R * R: return P, d2
+            if not inside and R * R < d2 <= (R + 2) ** 2: return P, d2
+        raise AssertionError
+    good = pt(not out); bads = [pt(out) for _ in range(3)]
+    if len({good[0]} | {b[0] for b in bads}) < 4: raise AssertionError
+    qe = V(lv, ['A mobile phone station at \\(I%s\\) covers every point at most \\(%d\\) km away (unit on each axis: 1 km). Which position is NOT covered?', 'A sound sensor at \\(I%s\\) can detect sounds from at most \\(%d\\) m away (unit: 1 m). From which position can it detect a sound?', 'A drone is controlled from \\(I%s\\); the signal reaches \\(%d\\) hm (unit: 1 hm). At which position is the drone out of range?'])
+    qv = V(lv, ['Một trạm phát sóng điện thoại đặt tại \\(I%s\\) phủ sóng mọi điểm cách nó không quá \\(%d\\) km (đơn vị trên mỗi trục: 1 km). Vị trí nào KHÔNG được phủ sóng?', 'Một cảm biến âm thanh đặt tại \\(I%s\\) thu được âm phát ra cách nó không quá \\(%d\\) m (đơn vị: 1 m). Cảm biến thu được âm phát ra từ vị trí nào?', 'Một flycam được điều khiển từ \\(I%s\\), tín hiệu truyền xa nhất \\(%d\\) hm (đơn vị: 1 hm). Ở vị trí nào thì flycam mất tín hiệu?'])
+    rel = '\\gt' if out else '\\lt'
+    return dict(en=qe % (P3(I), R), vi=qv % (P3(I), R), opts=[M(P3(good[0]))] + [M(P3(b[0])) for b in bads],
+                ee='Compare \\(IM^2\\) with \\(R^2=%d\\): only \\(M%s\\) gives \\(IM^2=%d%s%d\\), so it lies %s the sphere.' % (R * R, P3(good[0]), good[1], rel, R * R, 'outside' if out else 'inside'),
+                ev='So sánh \\(IM^2\\) với \\(R^2=%d\\): chỉ có \\(M%s\\) cho \\(IM^2=%d%s%d\\), tức là nằm %s mặt cầu.' % (R * R, P3(good[0]), good[1], rel, R * R, 'ngoài' if out else 'trong'))
 
 def s17_d_tanplane(r, lv, ctx):
     I = (r.randint(-2, 2), r.randint(-2, 2), r.randint(-2, 2)); u, d = trip(r); A = tuple(i + x for i, x in zip(I, u))
@@ -762,7 +770,7 @@ def s17_d_tanplane(r, lv, ctx):
     O_ = [M(g), M(b1), M(b2), M(b3)]
     if len(set(O_)) < 4: raise AssertionError
     qe = V(lv, ['The point \\(A%s\\) lies on the sphere \\(%s\\). The tangent plane to the sphere at \\(A\\) is…', 'Write the equation of the plane tangent to \\((S): %s\\) at \\(A%s\\).', 'The plane touching \\(%s\\) at the point \\(A%s\\) has the equation…'])
-    qv = V(lv, ['Điểm \\(A%s\\) thuộc mặt cầu \\(%s\\). Tiếp diện của mặt cầu tại \\(A\\) là…', 'Viết phương trình mặt phẳng tiếp xúc với \\((S): %s\\) tại \\(A%s\\).', 'Mặt phẳng tiếp xúc với \\(%s\\) tại điểm \\(A%s\\) có phương trình…'])
+    qv = V(lv, ['Điểm \\(A%s\\) thuộc mặt cầu \\(%s\\). Mặt phẳng tiếp xúc với mặt cầu tại \\(A\\) là…', 'Viết phương trình mặt phẳng tiếp xúc với \\((S): %s\\) tại \\(A%s\\).', 'Mặt phẳng tiếp xúc với \\(%s\\) tại điểm \\(A%s\\) có phương trình…'])
     if lv == 1: en = qe % (P3(A), sph(I, d * d)); vi = qv % (P3(A), sph(I, d * d))
     else: en = qe % (sph(I, d * d), P3(A)); vi = qv % (sph(I, d * d), P3(A))
     return dict(en=en, vi=vi, opts=O_, ee='Normal vector \\(\\overrightarrow{IA}=%s\\), the plane passes through \\(A\\): \\(%s\\).' % (P3(u), g),
@@ -777,8 +785,8 @@ def s17_d_parallel(r, lv, ctx):
     pairs = [(m1, m2), (-k + R, -k - R), (k + 3 * R, k - 3 * R), (-k + 9 * R, -k - 9 * R)]
     if len(set(tuple(sorted(p)) for p in pairs)) < 4: raise AssertionError
     pl = '%s+m=0' % eq(*n, 0)[:-2]
-    qe = V(lv, ['Find \\(m\\) so that the plane \\((P): %s\\) is tangent to \\((S): %s\\).', 'The plane \\(%s\\) touches the sphere \\(%s\\) exactly when…', 'For which \\(m\\) is \\((P): %s\\) a tangent plane of \\(%s\\)?'])
-    qv = V(lv, ['Tìm \\(m\\) để mặt phẳng \\((P): %s\\) tiếp xúc với \\((S): %s\\).', 'Mặt phẳng \\(%s\\) tiếp xúc với mặt cầu \\(%s\\) khi và chỉ khi…', 'Với giá trị nào của \\(m\\) thì \\((P): %s\\) là tiếp diện của \\(%s\\)?'])
+    qe = V(lv, ['Find \\(m\\) so that the plane \\((P): %s\\) is tangent to \\((S): %s\\).', 'The plane \\(%s\\) touches the sphere \\(%s\\) exactly when…', 'For which \\(m\\) does \\((P): %s\\) touch \\(%s\\)?'])
+    qv = V(lv, ['Tìm \\(m\\) để mặt phẳng \\((P): %s\\) tiếp xúc với \\((S): %s\\).', 'Mặt phẳng \\(%s\\) tiếp xúc với mặt cầu \\(%s\\) khi và chỉ khi…', 'Với giá trị nào của \\(m\\) thì \\((P): %s\\) tiếp xúc với \\(%s\\)?'])
     return dict(en=qe % (pl, sph(I, R * R)), vi=qv % (pl, sph(I, R * R)), opts=[tt(pr(*p), prv(*p)) for p in pairs],
                 ee='\\(d(I,(P))=\\dfrac{|%d+m|}{3}=%d\\Leftrightarrow m=%d\\) or \\(m=%d\\).' % (k, R, m1, m2), ev='\\(d(I,(P))=\\dfrac{|%d+m|}{3}=%d\\Leftrightarrow m=%d\\) hoặc \\(m=%d\\).' % (k, R, m1, m2))
 
@@ -967,15 +975,15 @@ def p18_d_three(r, lv, ctx):
          ('Among %d good and %d faulty phones, three are tested one after another (not returned). The probability that all three are good is…', 'Trong %d điện thoại tốt và %d điện thoại lỗi, kiểm tra lần lượt ba chiếc (không trả lại). Xác suất cả ba chiếc đều tốt là…'),
          ('A team of %d boys and %d girls picks three captains one after another. The probability that all three are boys is…', 'Một đội gồm %d nam và %d nữ chọn lần lượt ba đội trưởng. Xác suất cả ba đều là nam là…')][(lv - 1) % 3]
     return dict(en=E[0] % (a, b), vi=E[1] % (a, b), opts=popt(good, [F(a, n) ** 3, F(a, n) * F(a - 1, n - 1), F(a - 2, n - 2), F(3 * a, n * 3) * F(a - 1, n)]),
-                ee='\\(\\frac{%d}{%d}\\cdot\\frac{%d}{%d}\\cdot\\frac{%d}{%d}=%s\\).' % (a, n, a - 1, n - 1, a - 2, n - 2, frt(good)), ev='\\(\\frac{%d}{%d}\\cdot\\frac{%d}{%d}\\cdot\\frac{%d}{%d}=%s\\).' % (a, n, a - 1, n - 1, a - 2, n - 2, frt(good)))
+                ee='After each draw there is one item less: \\(\\dfrac{%d\\cdot%d\\cdot%d}{%d\\cdot%d\\cdot%d}=%s\\) (the same as \\(\\dfrac{C_{%d}^3}{C_{%d}^3}\\)).' % (a, a - 1, a - 2, n, n - 1, n - 2, frt(good), a, n), ev='Sau mỗi lần lấy còn ít đi một phần tử: \\(\\dfrac{%d\\cdot%d\\cdot%d}{%d\\cdot%d\\cdot%d}=%s\\) (cũng bằng \\(\\dfrac{C_{%d}^3}{C_{%d}^3}\\)).' % (a, a - 1, a - 2, n, n - 1, n - 2, frt(good), a, n))
 
 def p18_d_union(r, lv, ctx):
     pa = F(r.choice([2, 3, 4, 5]), 10); x = F(r.choice([1, 2, 3, 4]), 5); pb = F(r.choice([3, 4, 5, 6]), 10); pab = pa * x
     if pab > min(pa, pb) or not dec(pab): raise AssertionError
     good = pa + pb - pab
     E = [('\\(P(A)=%s\\), \\(P(B\\mid A)=%s\\), \\(P(B)=%s\\). Then \\(P(A\\cup B)=\\)…', '\\(P(A)=%s\\), \\(P(B\\mid A)=%s\\), \\(P(B)=%s\\). Khi đó \\(P(A\\cup B)=\\)…'),
-         ('The probability of rain is %s; if it rains, the football match is canceled with probability %s; overall a match is canceled with probability %s. The probability that it rains or the match is canceled is…', 'Xác suất trời mưa là %s; nếu mưa thì trận bóng bị hoãn với xác suất %s; xác suất trận bóng bị hoãn là %s. Xác suất trời mưa hoặc trận bóng bị hoãn là…'),
-         ('A student revises with probability %s; given that he revises, he passes with probability %s; he passes with probability %s. The probability that he revises or passes is…', 'Một học sinh ôn bài với xác suất %s; nếu ôn bài thì đạt với xác suất %s; xác suất đạt là %s. Xác suất học sinh ôn bài hoặc đạt là…')][(lv - 1) % 3]
+         ('The probability of rain is \\(%s\\); if it rains, the football match is canceled with probability \\(%s\\); overall a match is canceled with probability \\(%s\\). The probability that it rains or the match is canceled is…', 'Xác suất trời mưa là \\(%s\\); nếu mưa thì trận bóng bị hoãn với xác suất \\(%s\\); xác suất trận bóng bị hoãn là \\(%s\\). Xác suất trời mưa hoặc trận bóng bị hoãn là…'),
+         ('A student revises with probability \\(%s\\); given that he revises, he passes with probability \\(%s\\); he passes with probability \\(%s\\). The probability that he revises or passes is…', 'Một học sinh ôn bài với xác suất \\(%s\\); nếu ôn bài thì đạt với xác suất \\(%s\\); xác suất đạt là \\(%s\\). Xác suất học sinh ôn bài hoặc đạt là…')][(lv - 1) % 3]
     return dict(en=E[0] % (pe(pa), pe(x), pe(pb)), vi=E[1] % (pv(pa), pv(x), pv(pb)), opts=popt(good, [pa + pb, pa + pb - pa * pb, pab, pa + pb - x, 1 - pab]),
                 ee='\\(P(A\\cap B)=P(A)P(B\\mid A)=%s\\); \\(P(A\\cup B)=%s+%s-%s=%s\\).' % (pe(pab), pe(pa), pe(pb), pe(pab), pe(good)),
                 ev='\\(P(A\\cap B)=P(A)P(B\\mid A)=%s\\); \\(P(A\\cup B)=%s+%s-%s=%s\\).' % (pv(pab), pv(pa), pv(pb), pv(pab), pv(good)))
@@ -994,10 +1002,10 @@ def p18_d_venn(r, lv, ctx):
     (ae, av), (be, bv), la, lb = V18[(lv - 1) % 3]; x, y, z, w = r.randint(4, 15), r.randint(2, 10), r.randint(4, 15), r.randint(2, 10)
     good = F(y, y + z); fn = venn_svg(x, y, z, w, la, lb)
     qe = V(lv, ['The Venn diagram shows the students of a class: \\(%s\\) = %s, \\(%s\\) = %s. A student of the %s is chosen. The probability that the student is also in the %s is…', 'In the Venn diagram (\\(%s\\): %s, \\(%s\\): %s), find the probability that a person who likes %s also likes %s.', 'Using the Venn diagram (\\(%s\\): %s; \\(%s\\): %s), \\(P(%s\\mid %s)=\\)…'])
-    qv = V(lv, ['Biểu đồ Venn mô tả học sinh một lớp: \\(%s\\) là %s, \\(%s\\) là %s. Chọn một học sinh thuộc %s. Xác suất học sinh đó cũng thuộc %s là…', 'Trong biểu đồ Venn (\\(%s\\): %s, \\(%s\\): %s), tính xác suất một người thích %s cũng thích %s.', 'Dựa vào biểu đồ Venn (\\(%s\\): %s; \\(%s\\): %s), \\(P(%s\\mid %s)=\\)…'])
+    qv = V(lv, ['Biểu đồ Ven mô tả học sinh một lớp: \\(%s\\) là %s, \\(%s\\) là %s. Chọn một học sinh thuộc %s. Xác suất học sinh đó cũng thuộc %s là…', 'Trong biểu đồ Ven (\\(%s\\): %s, \\(%s\\): %s), tính xác suất một người thích %s cũng thích %s.', 'Dựa vào biểu đồ Ven (\\(%s\\): %s; \\(%s\\): %s), \\(P(%s\\mid %s)=\\)…'])
     if lv == 3: en = qe % (la, ae, lb, be, la, lb); vi = qv % (la, av, lb, bv, la, lb)
     else: en = qe % (la, ae, lb, be, be if lv == 1 else be.lower(), ae if lv == 1 else ae.lower()); vi = qv % (la, av, lb, bv, bv if lv == 1 else bv.lower(), av if lv == 1 else av.lower())
-    return dict(en=en, vi=vi, opts=popt(good, [F(y, x + y), F(y, x + y + z + w), F(y + z, x + y + z + w), F(z, y + z)]), fig=(G.img(fn, 'Venn diagram', 320), G.img(fn, 'Biểu đồ Venn', 320)),
+    return dict(en=en, vi=vi, opts=popt(good, [F(y, x + y), F(y, x + y + z + w), F(y + z, x + y + z + w), F(z, y + z)]), fig=(G.img(fn, 'Venn diagram', 320), G.img(fn, 'Biểu đồ Ven', 320)),
                 ee='Given \\(%s\\): \\(%d+%d=%d\\) people, \\(%d\\) of them in \\(%s\\): \\(P=%s\\).' % (lb, y, z, y + z, y, la, frt(good)), ev='Khi biết \\(%s\\): có \\(%d+%d=%d\\) người, trong đó \\(%d\\) người thuộc \\(%s\\): \\(P=%s\\).' % (lb, y, z, y + z, y, la, frt(good)))
 
 B18 = dict(A=[p18_tree_and, p18_count, p18_indep], B=[p18_tf_tree], C=[p18_sh_cell],
@@ -1005,18 +1013,20 @@ B18 = dict(A=[p18_tree_and, p18_count, p18_indep], B=[p18_tf_tree], C=[p18_sh_ce
 
 # ---------------- Bài 19
 def p19_post3(r, lv, ctx):
-    for _ in range(200):
-        sh_ = r.choice([(50, 30, 20), (40, 35, 25), (45, 35, 20), (60, 25, 15), (30, 30, 40)]); d = [r.choice([1, 2, 3, 4, 5]) for _ in range(3)]
-        tot = sum(a * b for a, b in zip(sh_, d)); k = r.randrange(3); good = F(sh_[k] * d[k], tot)
-        if len(set(d)) >= 2 and good.denominator <= 60: break
-    names = [('I', 'I'), ('II', 'II'), ('III', 'III')][k]
-    E = [('Three machines I, II, III make %d%%, %d%%, %d%% of the products of a factory; their defect rates are %d%%, %d%%, %d%%. A product is found defective. The probability that it was made by machine %s is…', 'Ba máy I, II, III sản xuất lần lượt %d%%, %d%%, %d%% sản phẩm của nhà máy; tỉ lệ phế phẩm lần lượt %d%%, %d%%, %d%%. Lấy được một phế phẩm. Xác suất phế phẩm đó do máy %s sản xuất là…'),
-         ('Three farms I, II, III supply %d%%, %d%%, %d%% of the oranges of a market; %d%%, %d%%, %d%% of their oranges are spoiled. A spoiled orange is found. The probability that it came from farm %s is…', 'Ba trang trại I, II, III cung cấp %d%%, %d%%, %d%% số cam của một chợ; tỉ lệ cam hỏng lần lượt %d%%, %d%%, %d%%. Phát hiện một quả cam hỏng. Xác suất quả cam đó từ trang trại %s là…'),
-         ('Three bus lines I, II, III carry %d%%, %d%%, %d%% of the students of a school; the late rates are %d%%, %d%%, %d%%. A student arrives late. The probability that the student took line %s is…', 'Ba tuyến xe buýt I, II, III chở %d%%, %d%%, %d%% học sinh của trường; tỉ lệ đến muộn lần lượt %d%%, %d%%, %d%%. Một học sinh đến muộn. Xác suất học sinh đó đi tuyến %s là…')][(lv - 1) % 3]
-    args = tuple(sh_) + tuple(d) + (names[0],)
-    return dict(en=E[0] % args, vi=E[1] % args, opts=fo(good, [F(sh_[k] * d[k], 10000), F(d[k], sum(d)), F(sh_[k], 100), F(sh_[k] * d[k], tot + 100)]),
-                ee='\\(P(A)=%s\\%%\\); \\(P(B_%d\\mid A)=\\dfrac{%d\\cdot%d}{%d}=%s\\).' % (ne(F(tot, 100)), k + 1, sh_[k], d[k], tot, frt(good)),
-                ev='\\(P(A)=%s\\%%\\); \\(P(B_%d\\mid A)=\\dfrac{%d\\cdot%d}{%d}=%s\\).' % (nv(F(tot, 100)), k + 1, sh_[k], d[k], tot, frt(good)))
+    # 30/12/2026: hai nguồn B và B đối (chương trình chỉ yêu cầu công thức với hai biến cố)
+    for _ in range(300):
+        a = r.choice([30, 40, 45, 55, 60, 65, 70, 75]); sh_ = (a, 100 - a); d = r.sample([1, 2, 3, 4, 5], 2)
+        tot = sh_[0] * d[0] + sh_[1] * d[1]; k = r.randrange(2); good = F(sh_[k] * d[k], tot)
+        if good.denominator <= 60 and good != F(1, 2): break
+    else: raise AssertionError
+    nm = ('I', 'II')[k]
+    E = [('Two machines I, II make %d%% and %d%% of the products of a factory; their defect rates are %d%% and %d%%. A product is found defective. The probability that it was made by machine %s is…', 'Hai máy I, II sản xuất lần lượt %d%% và %d%% sản phẩm của nhà máy; tỉ lệ phế phẩm lần lượt là %d%% và %d%%. Lấy được một phế phẩm. Xác suất phế phẩm đó do máy %s sản xuất là…'),
+         ('Two farms I, II supply %d%% and %d%% of the oranges of a market; %d%% and %d%% of their oranges are spoiled. A spoiled orange is found. The probability that it came from farm %s is…', 'Hai trang trại I, II cung cấp lần lượt %d%% và %d%% số cam của một chợ; tỉ lệ cam hỏng lần lượt là %d%% và %d%%. Phát hiện một quả cam hỏng. Xác suất quả cam đó từ trang trại %s là…'),
+         ('Two bus lines I, II carry %d%% and %d%% of the bus passengers of a school; the late rates are %d%% and %d%%. One of these students arrives late. The probability that the student took line %s is…', 'Trong số học sinh đi xe buýt của một trường, %d%% đi tuyến I và %d%% đi tuyến II; tỉ lệ đến muộn lần lượt là %d%% và %d%%. Một học sinh trong số đó đến muộn. Xác suất học sinh đó đi tuyến %s là…')][(lv - 1) % 3]
+    args = sh_ + tuple(d) + (nm,); pr_, qr_ = [F(x, 100) for x in sh_], [F(x, 100) for x in d]; pa = F(tot, 10000)
+    return dict(en=E[0] % args, vi=E[1] % args, opts=fo(good, [1 - good, F(d[k], sum(d)), F(sh_[k], 100), F(sh_[k] * d[k], 10000)]),
+                ee='\\(P(A)=%s\\cdot%s+%s\\cdot%s=%s\\); the required probability is \\(\\dfrac{%s\\cdot%s}{%s}=%s\\).' % (pe(pr_[0]), pe(qr_[0]), pe(pr_[1]), pe(qr_[1]), pe(pa), pe(pr_[k]), pe(qr_[k]), pe(pa), frt(good)),
+                ev='\\(P(A)=%s\\cdot%s+%s\\cdot%s=%s\\); xác suất cần tìm là \\(\\dfrac{%s\\cdot%s}{%s}=%s\\).' % (pv(pr_[0]), pv(qr_[0]), pv(pr_[1]), pv(qr_[1]), pv(pa), pv(pr_[k]), pv(qr_[k]), pv(pa), frt(good)))
 
 def p19_move(r, lv, ctx):
     r1, w1, r2, w2 = r.randint(1, 5), r.randint(1, 5), r.randint(1, 5), r.randint(1, 5); n2 = r2 + w2 + 1
@@ -1081,18 +1091,15 @@ def p19_d_error(r, lv, ctx):
                 ev='\\(P(\\text{bệnh}\\mid+)=\\dfrac{%s}{%s}=%s\\), khác xa \\(%s\\).' % (pv(pb * x), pv(pa), frt(post), pv(x)))
 
 def p19_d_twotests(r, lv, ctx):
-    pb = F(r.choice([1, 2, 5, 10]), 100); x = F(r.choice([8, 9]), 10); y = F(r.choice([1, 2]), 10)
-    one = pb * x / (pb * x + (1 - pb) * y); two = pb * x * x / (pb * x * x + (1 - pb) * y * y)
-    E = [('A disease affects %s%% of people. A test is positive for %s%% of sick and %s%% of healthy people; two tests on the same person are independent given the health status. A person tests positive twice. The probability that the person is sick is…',
-          'Một bệnh có tỉ lệ mắc %s%%. Xét nghiệm dương tính với %s%% người bệnh và %s%% người khỏe; hai lần xét nghiệm trên cùng một người độc lập khi biết tình trạng bệnh. Một người dương tính cả hai lần. Xác suất người đó bị bệnh là…'),
-         ('%s%% of the e-mails are spam. A filter flags %s%% of spam and %s%% of normal e-mails; two different filters of this kind work independently given the type of e-mail. Both flag an e-mail. The probability that it is spam is…',
-          '%s%% thư điện tử là thư rác. Một bộ lọc đánh dấu %s%% thư rác và %s%% thư thường; hai bộ lọc loại này hoạt động độc lập khi biết loại thư. Cả hai cùng đánh dấu một thư. Xác suất thư đó là thư rác là…'),
-         ('A machine is faulty with probability %s%%. A sensor gives an alarm for %s%% of faulty and %s%% of good machines; two sensors work independently given the state. Both sensors alarm. The probability that the machine is faulty is…',
-          'Một máy bị lỗi với xác suất %s%%. Một cảm biến báo động với %s%% máy lỗi và %s%% máy tốt; hai cảm biến hoạt động độc lập khi biết tình trạng máy. Cả hai cùng báo động. Xác suất máy bị lỗi là…')][(lv - 1) % 3]
-    args = (ne(pb * 100), ne(x * 100), ne(y * 100))
-    return dict(en=E[0] % args, vi=E[1] % args, opts=fo(two, [one, x * x, pb * x * x, one * one]),
-                ee='\\(P=\\dfrac{%s\\cdot%s^2}{%s\\cdot%s^2+%s\\cdot%s^2}=%s\\) (after one test only \\(%s\\)).' % (pe(pb), pe(x), pe(pb), pe(x), pe(1 - pb), pe(y), frt(two), frt(one)),
-                ev='\\(P=\\dfrac{%s\\cdot%s^2}{%s\\cdot%s^2+%s\\cdot%s^2}=%s\\) (sau một lần chỉ là \\(%s\\)).' % (pv(pb), pv(x), pv(pb), pv(x), pv(1 - pb), pv(y), frt(two), frt(one)))
+    # 30/12/2026: thay bài hai lần xét nghiệm (độc lập có điều kiện, ngoài yêu cầu cần đạt) bằng bài lấy hai lần không hoàn lại
+    a, b = r.randint(3, 8), r.randint(3, 8); n = a + b; good = F(a - 1, n - 1)
+    E = [('A box has %d red and %d white balls. Two balls are drawn one after the other without replacement. The second ball is red. The probability that the first ball was also red is…', 'Hộp có %d bi đỏ và %d bi trắng. Lấy lần lượt hai bi không hoàn lại. Biết bi thứ hai màu đỏ, xác suất bi thứ nhất cũng màu đỏ là…'),
+         ('A bag has %d winning and %d blank tickets. An draws one ticket and keeps it, then Binh draws one. Binh wins. The probability that An also won is…', 'Túi có %d lá thăm trúng thưởng và %d lá không trúng. An bốc một lá và giữ lại, sau đó Bình bốc một lá. Biết Bình trúng thưởng, xác suất An cũng trúng thưởng là…'),
+         ('A team has %d boys and %d girls. A captain is chosen at random, then a vice-captain from the others. The vice-captain is a boy. The probability that the captain is also a boy is…', 'Một đội có %d nam và %d nữ. Chọn ngẫu nhiên một đội trưởng, rồi chọn một đội phó trong số còn lại. Biết đội phó là nam, xác suất đội trưởng cũng là nam là…')][(lv - 1) % 3]
+    s = '\\dfrac{%d}{%d}\\cdot\\dfrac{%d}{%d}+\\dfrac{%d}{%d}\\cdot\\dfrac{%d}{%d}=%s' % (a, n, a - 1, n - 1, b, n, a, n - 1, frt(F(a, n)))
+    t = '\\dfrac{%d}{%d}\\cdot\\dfrac{%d}{%d}:%s=%s' % (a, n, a - 1, n - 1, frt(F(a, n)), frt(good))
+    return dict(en=E[0] % (a, b), vi=E[1] % (a, b), opts=fo(good, [F(a, n), F(a, n - 1), F(a, n) * F(a - 1, n - 1), 1 - good]),
+                ee='Second draw: \\(P(A)=%s\\). Bayes: \\(P(B\\mid A)=%s\\).' % (s, t), ev='Lần thứ hai: \\(P(A)=%s\\). Theo công thức Bayes: \\(P(B\\mid A)=%s\\).' % (s, t))
 
 def p19_d_prior(r, lv, ctx):
     for _ in range(300):
@@ -1100,8 +1107,8 @@ def p19_d_prior(r, lv, ctx):
         post = pb * x / (pb * x + (1 - pb) * y)
         if post.denominator <= 20: break
     else: raise AssertionError
-    qe = V(lv, ['\\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\) and \\(P(B\\mid A)=%s\\). Then \\(P(B)=\\)…', 'Knowing \\(P(B\\mid A)=%s\\), \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), find the prior probability \\(P(B)\\).', 'Find \\(P(B)\\) if \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), \\(P(B\\mid A)=%s\\).'])
-    qv = V(lv, ['\\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\) và \\(P(B\\mid A)=%s\\). Khi đó \\(P(B)=\\)…', 'Biết \\(P(B\\mid A)=%s\\), \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), tìm xác suất tiên nghiệm \\(P(B)\\).', 'Tìm \\(P(B)\\) nếu \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), \\(P(B\\mid A)=%s\\).'])
+    qe = V(lv, ['\\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\) and \\(P(B\\mid A)=%s\\). Then \\(P(B)=\\)…', 'Knowing \\(P(B\\mid A)=%s\\), \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), find \\(P(B)\\).', 'Find \\(P(B)\\) if \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), \\(P(B\\mid A)=%s\\).'])
+    qv = V(lv, ['\\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\) và \\(P(B\\mid A)=%s\\). Khi đó \\(P(B)=\\)…', 'Biết \\(P(B\\mid A)=%s\\), \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), tìm \\(P(B)\\).', 'Tìm \\(P(B)\\) nếu \\(P(A\\mid B)=%s\\), \\(P(A\\mid\\overline B)=%s\\), \\(P(B\\mid A)=%s\\).'])
     fe = lambda z: frt(z) if not dec(z) else pe(z); fv = lambda z: frt(z) if not dec(z) else pv(z)
     a1 = (fe(post), pe(x), pe(y)) if lv == 2 else (pe(x), pe(y), fe(post)); a2 = (fv(post), pv(x), pv(y)) if lv == 2 else (pv(x), pv(y), fv(post))
     return dict(en=qe % a1, vi=qv % a2, opts=popt(pb, [post, post * y / x, 1 - pb, x * post, post - y]),
@@ -1151,32 +1158,38 @@ def p19_d_expected(r, lv, ctx):
                 ee='Sick and positive: \\(%d\\cdot%s\\cdot%s=%d\\); healthy and positive: \\(%d\\); total positive \\(%d\\).' % (N, pe(pb), pe(x), sickpos, pos - sickpos, pos),
                 ev='Bệnh và dương tính: \\(%d\\cdot%s\\cdot%s=%d\\); khỏe mà dương tính: \\(%d\\); tổng số dương tính \\(%d\\).' % (N, pv(pb), pv(x), sickpos, pos - sickpos, pos))
 
-SYS = [(('\\(B_1\\): "the die shows 1 or 2", \\(B_2\\): "3 or 4", \\(B_3\\): "5 or 6".', '\\(B_1\\): "xúc xắc ra 1 hoặc 2", \\(B_2\\): "ra 3 hoặc 4", \\(B_3\\): "ra 5 hoặc 6".'),
-         (('\\(B_1\\): "an even number", \\(B_2\\): "a number greater than 3".', '\\(B_1\\): "ra số chẵn", \\(B_2\\): "ra số lớn hơn 3".'), ('\\(B_1\\): "1 or 2", \\(B_2\\): "4 or 5".', '\\(B_1\\): "ra 1 hoặc 2", \\(B_2\\): "ra 4 hoặc 5".'), ('\\(B_1\\): "an odd number", \\(B_2\\): "a number less than 4".', '\\(B_1\\): "ra số lẻ", \\(B_2\\): "ra số nhỏ hơn 4".'))),
-       (('\\(B_1\\): "the student is in grade 10", \\(B_2\\): "grade 11", \\(B_3\\): "grade 12" (a high school student is chosen).', '\\(B_1\\): "học sinh lớp 10", \\(B_2\\): "lớp 11", \\(B_3\\): "lớp 12" (chọn một học sinh THPT).'),
-         (('\\(B_1\\): "the student is a girl", \\(B_2\\): "the student is in grade 10".', '\\(B_1\\): "học sinh là nữ", \\(B_2\\): "học sinh lớp 10".'), ('\\(B_1\\): "grade 10", \\(B_2\\): "grade 11".', '\\(B_1\\): "lớp 10", \\(B_2\\): "lớp 11".'), ('\\(B_1\\): "the student likes Math", \\(B_2\\): "the student likes Physics".', '\\(B_1\\): "học sinh thích Toán", \\(B_2\\): "học sinh thích Vật lí".'))),
-       (('\\(B\\): "it rains tomorrow", \\(\\overline B\\): "it does not rain tomorrow".', '\\(B\\): "ngày mai mưa", \\(\\overline B\\): "ngày mai không mưa".'),
-         (('\\(B_1\\): "it rains tomorrow", \\(B_2\\): "it is windy tomorrow".', '\\(B_1\\): "ngày mai mưa", \\(B_2\\): "ngày mai có gió".'), ('\\(B_1\\): "it rains tomorrow", \\(B_2\\): "it is sunny all day tomorrow".', '\\(B_1\\): "ngày mai mưa", \\(B_2\\): "ngày mai nắng cả ngày".'), ('\\(B_1\\): "the temperature is above 30°C", \\(B_2\\): "it rains".', '\\(B_1\\): "nhiệt độ trên 30°C", \\(B_2\\): "trời mưa".')))]
 def p19_d_system(r, lv, ctx):
-    good, bads = SYS[(lv - 1) % 3]
-    qe = V(lv, ['A die is rolled. Which family of events forms a complete system (exclusive and covering all outcomes)?', 'Which of the following is a complete system of events?', 'For the law of total probability we need a complete system. Which one is it?'])
-    qv = V(lv, ['Gieo một con xúc xắc. Nhóm biến cố nào là một hệ đầy đủ (xung khắc từng đôi và phủ mọi kết quả)?', 'Nhóm biến cố nào sau đây là một hệ đầy đủ?', 'Công thức xác suất toàn phần cần một hệ đầy đủ các biến cố. Đó là nhóm nào?'])
-    return dict(en=qe, vi=qv, opts=[tt(*good)] + [tt(*b) for b in bads], ee='Only this family is pairwise exclusive and its events cover all cases.', ev='Chỉ nhóm này xung khắc từng đôi và các biến cố phủ hết mọi trường hợp.')
+    # 30/12/2026: thay câu "hệ đầy đủ n biến cố" bằng câu nhận ra dữ kiện còn thiếu trong công thức toàn phần (hai biến cố)
+    pb, x = F(r.choice([2, 3, 4, 6, 7]), 10), F(r.choice([5, 6, 8, 9]), 10); k = (lv - 1) % 3
+    if pb == x: raise AssertionError
+    S = [('\\(P(A\\mid\\overline B)\\)', '\\(P(A\\mid\\overline B)\\)'), ('\\(P(\\overline B)\\)', '\\(P(\\overline B)\\)'), ('\\(P(\\overline A\\mid B)\\)', '\\(P(\\overline A\\mid B)\\)'), ('\\(P(A\\cap B)\\)', '\\(P(A\\cap B)\\)')]
+    qe = ['We know \\(P(B)=%s\\) and \\(P(A\\mid B)=%s\\). Which other probability do we need in order to find \\(P(A)\\) with the law of total probability?', 'In a problem \\(P(B)=%s\\), \\(P(A\\mid B)=%s\\) are given. Which extra information makes it possible to compute \\(P(A)\\)?', 'Knowing \\(P(B)=%s\\) and \\(P(A\\mid B)=%s\\), we still cannot find \\(P(A)\\). What is missing?'][k]
+    qv = ['Biết \\(P(B)=%s\\) và \\(P(A\\mid B)=%s\\). Để tính \\(P(A)\\) bằng công thức xác suất toàn phần, cần biết thêm xác suất nào?', 'Một bài toán cho \\(P(B)=%s\\), \\(P(A\\mid B)=%s\\). Thêm dữ kiện nào thì tính được \\(P(A)\\)?', 'Biết \\(P(B)=%s\\) và \\(P(A\\mid B)=%s\\) vẫn chưa tính được \\(P(A)\\). Còn thiếu dữ kiện nào?'][k]
+    return dict(en=qe % (pe(pb), pe(x)), vi=qv % (pv(pb), pv(x)), opts=[tt(*z) for z in S],
+                ee='\\(P(A)=P(B)P(A\\mid B)+P(\\overline B)P(A\\mid\\overline B)\\). The other three can already be found: \\(P(\\overline B)=%s\\), \\(P(\\overline A\\mid B)=%s\\), \\(P(A\\cap B)=%s\\).' % (pe(1 - pb), pe(1 - x), pe(pb * x)),
+                ev='\\(P(A)=P(B)P(A\\mid B)+P(\\overline B)P(A\\mid\\overline B)\\). Ba xác suất kia đã tính được từ dữ kiện: \\(P(\\overline B)=%s\\), \\(P(\\overline A\\mid B)=%s\\), \\(P(A\\cap B)=%s\\).' % (pv(1 - pb), pv(1 - x), pv(pb * x)))
 
 def p19_d_argmax(r, lv, ctx):
-    for _ in range(300):
-        pr = r.choice([(F(1, 2), F(1, 3), F(1, 6)), (F(1, 3), F(1, 3), F(1, 3)), (F(1, 4), F(1, 4), F(1, 2)), (F(1, 5), F(2, 5), F(2, 5))])
-        balls = [(r.randint(1, 6), r.randint(1, 6)) for _ in range(3)]
-        w = [p * F(a, a + b) for p, (a, b) in zip(pr, balls)]
-        if len(set(w)) == 3: break
-    k = max(range(3), key=lambda i: w[i]); tot = sum(w)
-    desc_e = '; '.join('box %d (chosen with probability \\(%s\\)) has %d red and %d white balls' % (i + 1, frt(pr[i]), a, b) for i, (a, b) in enumerate(balls))
-    desc_v = '; '.join('hộp %d (được chọn với xác suất \\(%s\\)) có %d bi đỏ, %d bi trắng' % (i + 1, frt(pr[i]), a, b) for i, (a, b) in enumerate(balls))
-    qe = V(lv, ['A box is chosen, then one ball is drawn: %s. The ball is red. From which box did it most probably come?', 'Three boxes: %s. A red ball was drawn. Which box is the most likely source?', 'Given that the ball drawn is red (%s), the box with the largest posterior probability is…'])
-    qv = V(lv, ['Chọn một hộp rồi lấy một bi: %s. Bi lấy được màu đỏ. Bi đó nhiều khả năng nhất là của hộp nào?', 'Ba hộp: %s. Lấy được một bi đỏ. Hộp nào có khả năng cao nhất?', 'Biết bi lấy được màu đỏ (%s), hộp có xác suất hậu nghiệm lớn nhất là…'])
-    opts = [tt('Box %d' % (k + 1), 'Hộp %d' % (k + 1))] + [tt('Box %d' % (i + 1), 'Hộp %d' % (i + 1)) for i in range(3) if i != k] + [tt('All boxes are equally likely', 'Ba hộp có khả năng như nhau')]
-    post = [x / tot for x in w]
-    return dict(en=qe % desc_e, vi=qv % desc_v, opts=opts, ee='Posterior probabilities: %s.' % ', '.join('\\(%s\\)' % frt(p) for p in post), ev='Các xác suất hậu nghiệm: %s.' % ', '.join('\\(%s\\)' % frt(p) for p in post))
+    # 30/12/2026: hai hộp thay cho ba hộp
+    for _ in range(400):
+        p = r.choice([F(1, 3), F(1, 4), F(2, 5), F(2, 3), F(3, 4), F(3, 5)]); (a, b), (c, d) = [(r.randint(1, 6), r.randint(1, 6)) for _ in range(2)]
+        w1, w2 = p * F(a, a + b), (1 - p) * F(c, c + d); post = w1 / (w1 + w2)
+        if w1 != w2 and post.denominator <= 60 and (w1 > w2) != (p > F(1, 2)): break      # kết luận ngược với xác suất ban đầu
+    else: raise AssertionError
+    k = 0 if w1 > w2 else 1
+    de = 'box 1 (chosen with probability \\(%s\\)) has %d red and %d white balls; box 2 (chosen with probability \\(%s\\)) has %d red and %d white balls' % (frt(p), a, b, frt(1 - p), c, d)
+    dv = 'hộp 1 (được chọn với xác suất \\(%s\\)) có %d bi đỏ, %d bi trắng; hộp 2 (được chọn với xác suất \\(%s\\)) có %d bi đỏ, %d bi trắng' % (frt(p), a, b, frt(1 - p), c, d)
+    qe = V(lv, ['A box is chosen, then one ball is drawn: %s. The ball is red. Which statement is correct?', 'Two boxes: %s. A red ball was drawn. Which conclusion is right?', 'The ball drawn is red, where %s. Choose the true statement.'])
+    qv = V(lv, ['Chọn một hộp rồi lấy một bi: %s. Bi lấy được màu đỏ. Khẳng định nào đúng?', 'Có hai hộp: %s. Lấy được một bi đỏ. Kết luận nào đúng?', 'Biết bi lấy được màu đỏ, trong đó %s. Chọn khẳng định đúng.'])
+    pk = post if k == 0 else 1 - post
+    S = [('It more likely came from box %d, with probability \\(%s\\).' % (k + 1, frt(pk)), 'Bi đó nhiều khả năng của hộp %d hơn, với xác suất \\(%s\\).' % (k + 1, frt(pk))),
+         ('It more likely came from box %d, with probability \\(%s\\).' % (2 - k, frt(max(p, 1 - p))), 'Bi đó nhiều khả năng của hộp %d hơn, với xác suất \\(%s\\).' % (2 - k, frt(max(p, 1 - p)))),
+         ('It more likely came from box %d, with probability \\(%s\\).' % (2 - k, frt(pk)), 'Bi đó nhiều khả năng của hộp %d hơn, với xác suất \\(%s\\).' % (2 - k, frt(pk))),
+         ('Both boxes are equally likely.', 'Hai hộp có khả năng như nhau.')]
+    if len(set(S)) < 4: raise AssertionError
+    return dict(en=qe % de, vi=qv % dv, opts=[tt(*z) for z in S],
+                ee='\\(P(\\text{red})=%s\\cdot%s+%s\\cdot%s=%s\\); given red, box 1 has probability \\(%s\\), box 2 has \\(%s\\).' % (frt(p), frt(F(a, a + b)), frt(1 - p), frt(F(c, c + d)), frt(w1 + w2), frt(post), frt(1 - post)),
+                ev='\\(P(\\text{đỏ})=%s\\cdot%s+%s\\cdot%s=%s\\); khi biết bi đỏ, xác suất của hộp 1 là \\(%s\\), của hộp 2 là \\(%s\\).' % (frt(p), frt(F(a, a + b)), frt(1 - p), frt(F(c, c + d)), frt(w1 + w2), frt(post), frt(1 - post)))
 
 B19 = dict(A=[p19_post3, p19_move, p19_tree_post], B=[p19_tf_update], C=[p19_sh_branch],
            D=[p19_d_error, p19_d_twotests, p19_d_prior, p19_d_compare, p19_d_seeds, p19_d_expected, p19_d_system, p19_d_argmax])

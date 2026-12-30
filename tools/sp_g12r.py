@@ -116,7 +116,7 @@ def o5_drug(r, lv, ctx):
     b = r.choice([1, 4, 9, 16]); rb = math.isqrt(b); m = r.choice([1, 2, 3, F(1, 2), F(3, 2)]); a = 2 * rb * m
     if a.denominator != 1 if isinstance(a, F) else False: raise AssertionError
     a = int(a); cm = F(a, 2 * rb)
-    fx = 'C(t)=\\dfrac{%dt}{t^2+%d}' % (a, b)
+    fx = 'C(t)=\\dfrac{%st}{t^2+%d}' % ('' if a == 1 else a, b)
     if lv == 1:
         return dict(en='After an injection, the concentration of a drug in the blood is \\(%s\\) (mg/l), \\(t\\) in hours. After how many hours is the concentration highest?' % fx,
                     vi='Sau khi tiêm, nồng độ thuốc trong máu là \\(%s\\) (mg/l), \\(t\\) tính bằng giờ. Sau bao nhiêu giờ thì nồng độ cao nhất?' % fx,
@@ -216,9 +216,17 @@ def v6_cube_angle(r, lv, ctx):
     return dict(en='\\(ABCD.A′B′C′D′\\) is a cube. What is the angle (in degrees) between \\(%s\\) and \\(%s\\)?' % (vv(a, b), vv(c_, d)),
                 vi='Cho hình lập phương \\(ABCD.A′B′C′D′\\). Góc (độ) giữa hai vectơ \\(%s\\) và \\(%s\\) bằng bao nhiêu?' % (vv(a, b), vv(c_, d)),
                 opts=opts, fig=Q3D(cfg, 'Cube'),
-                ee='Put the cube with edge 1 on coordinates: \\(%s=%s\\), \\(%s=%s\\), \\(\\cos=\\dfrac{%d}{\\sqrt{%d}\\cdot\\sqrt{%d}}\\), so the angle is \\(%d^\\circ\\).' % (vv(a, b), V3(u), vv(c_, d), V3(w), dot(u, w), n2(u), n2(w), ang),
-                ev='Gắn hình lập phương cạnh 1 vào hệ tọa độ: \\(%s=%s\\), \\(%s=%s\\), \\(\\cos=\\dfrac{%d}{\\sqrt{%d}\\cdot\\sqrt{%d}}\\), nên góc bằng \\(%d^\\circ\\).' % (vv(a, b), V3(u), vv(c_, d), V3(w), dot(u, w), n2(u), n2(w), ang))
+                ee='Take edge 1 and \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (pairwise perpendicular): \\(%s=%s\\), \\(%s=%s\\), \\(\\cos=\\dfrac{%d}{\\sqrt{%d}\\cdot\\sqrt{%d}}\\), so the angle is \\(%d^\\circ\\).' % (vv(a, b), BAS(u), vv(c_, d), BAS(w), dot(u, w), n2(u), n2(w), ang),
+                ev='Lấy cạnh bằng 1, đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (đôi một vuông góc): \\(%s=%s\\), \\(%s=%s\\), \\(\\cos=\\dfrac{%d}{\\sqrt{%d}\\cdot\\sqrt{%d}}\\), nên góc bằng \\(%d^\\circ\\).' % (vv(a, b), BAS(u), vv(c_, d), BAS(w), dot(u, w), n2(u), n2(w), ang))
 
+def sg3(u): return tuple((x > 0) - (x < 0) for x in u)
+def BAS(u):
+    """Bài 6 chưa học tọa độ: viết vectơ theo ba vectơ cạnh a, b, c."""
+    o = ''
+    for x, n in zip(u, 'abc'):
+        x = int(x)
+        if x: o += ('-' if x < 0 else ('+' if o else '')) + ('' if abs(x) == 1 else str(abs(x))) + '\\vec ' + n
+    return o or '\\vec 0'
 TETF = {'A': (F(-1, 5), F(3, 10), F(17, 5)), 'B': (F(-13, 5), 0, 0), 'C': (F(4, 5), -2, 0), 'D': (F(14, 5), F(8, 5), 0)}
 def v6_centroid(r, lv, ctx):
     kind = r.choice(['tet', 'face'])
@@ -286,8 +294,8 @@ def v6_cube_len(r, lv, ctx):
     return dict(en='\\(ABCD.A′B′C′D′\\) is a cube with edge \\(%d\\). Find \\(\\left|%s\\right|\\).' % (a, expr),
                 vi='Cho hình lập phương \\(ABCD.A′B′C′D′\\) cạnh \\(%d\\). Tính \\(\\left|%s\\right|\\).' % (a, expr),
                 opts=fo(good, pool), fig=Q3D(cfg, 'Cube'),
-                ee='With \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA′}\\) as unit directions (length \\(%d\\)), the vector is \\(%d\\cdot%s\\), length \\(%d\\sqrt{%d}=%s\\).' % (a, a, V3(tot), a, n, good),
-                ev='Lấy \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AD}\\), \\(\\overrightarrow{AA′}\\) làm ba hướng (độ dài \\(%d\\)), vectơ bằng \\(%d\\cdot%s\\), độ dài \\(%d\\sqrt{%d}=%s\\).' % (a, a, V3(tot), a, n, good))
+                ee='Put \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (pairwise perpendicular, length \\(%d\\)). The vector is \\(%s\\); its length is \\(%d\\sqrt{%d}=%s\\).' % (a, BAS(tot), a, n, good),
+                ev='Đặt \\(\\vec a=\\overrightarrow{AB}\\), \\(\\vec b=\\overrightarrow{AD}\\), \\(\\vec c=\\overrightarrow{AA′}\\) (đôi một vuông góc, độ dài \\(%d\\)). Vectơ cần tìm là \\(%s\\), độ dài \\(%d\\sqrt{%d}=%s\\).' % (a, BAS(tot), a, n, good))
 
 def v6_work(r, lv, ctx):
     Fm = r.choice([50, 80, 100, 120, 150, 200]); d = r.choice([5, 10, 12, 20, 25]); ang, cs = r.choice([(60, F(1, 2)), (0, F(1)), (90, F(0)), (120, F(-1, 2))]) if lv > 1 else (60, F(1, 2))
@@ -465,8 +473,8 @@ def c7_divide(r, lv, ctx):
     return dict(en='\\(A%s\\), \\(B%s\\). \\(M\\) lies on segment \\(AB\\) with \\(MA=%s\\,MB\\). The coordinates of \\(M\\) are…' % (V3(A), V3(B), ks),
                 vi='Cho \\(A%s\\), \\(B%s\\). Điểm \\(M\\) thuộc đoạn \\(AB\\) sao cho \\(MA=%s\\,MB\\). Tọa độ của \\(M\\) là…' % (V3(A), V3(B), ks),
                 opts=fo(V3(Mp), [V3(alt), V3(mid), V3(ext_), V3(tuple(x + 1 for x in Mp))]),
-                ee='\\(\\overrightarrow{AM}=%s\\overrightarrow{MB}\\Rightarrow M=\\dfrac{A+%s B}{1+%s}=%s\\).' % (ks, ks, ks, V3(Mp)),
-                ev='\\(\\overrightarrow{AM}=%s\\overrightarrow{MB}\\Rightarrow M=\\dfrac{A+%s B}{1+%s}=%s\\).' % (ks, ks, ks, V3(Mp)))
+                ee='\\(\\overrightarrow{AM}=%s\\overrightarrow{MB}\\Rightarrow x_M=\\dfrac{x_A+%s x_B}{1+%s}\\), similarly for \\(y_M\\), \\(z_M\\): \\(M%s\\).' % (ks, ks, ks, V3(Mp)),
+                ev='\\(\\overrightarrow{AM}=%s\\overrightarrow{MB}\\Rightarrow x_M=\\dfrac{x_A+%s x_B}{1+%s}\\), tương tự với \\(y_M\\), \\(z_M\\): \\(M%s\\).' % (ks, ks, ks, V3(Mp)))
 
 D7 = [c7_box, c7_sym_plane, c7_dist_axis, c7_ijk, c7_on_axis, c7_room, c7_right, c7_divide]
 
@@ -660,8 +668,8 @@ def i11_second(r, lv, ctx):
     ftex = poly_tex(0, a, b) if b else '%dx' % a
     return dict(en='\\(f\'\'(x)=%s\\), \\(f\'(0)=%d\\) and \\(f(0)=%d\\). Then \\(f(1)=\\)…' % (ftex, p, q), vi='Cho \\(f\'\'(x)=%s\\), \\(f\'(0)=%d\\) và \\(f(0)=%d\\). Khi đó \\(f(1)=\\)…' % (ftex, p, q),
                 opts=nopts(r, v, [F(a, 2) + b + p + q, F(a, 6) + F(b, 2) + q, F(a, 6) + F(b, 2) + p, v + 1]),
-                ee='\\(f\'(x)=%s+%d\\), \\(f(x)=%s+%d x+%d\\), so \\(f(1)=%s\\).' % (poly_tex(F(a, 2), b, 0), p, ('\\dfrac{%d}{6}x^3' % a) + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else ''), p, q, ne(v)),
-                ev='\\(f\'(x)=%s+%d\\), \\(f(x)=%s+%d x+%d\\), nên \\(f(1)=%s\\).' % (poly_tex(F(a, 2), b, 0), p, ('\\dfrac{%d}{6}x^3' % a) + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else ''), p, q, nv(v)))
+                ee='\\(f\'(x)=%s\\), \\(f(x)=%s\\), so \\(f(1)=%s\\).' % (poly_tex(F(a, 2), b, p), (cf(F(a, 6), 'x^3') + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else '') + (lambda s: s if s.startswith('-') else '+' + s)(poly_tex(0, p, q)) if (p or q) else cf(F(a, 6), 'x^3') + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else '')), ne(v)),
+                ev='\\(f\'(x)=%s\\), \\(f(x)=%s\\), nên \\(f(1)=%s\\).' % (poly_tex(F(a, 2), b, p), (cf(F(a, 6), 'x^3') + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else '') + (lambda s: s if s.startswith('-') else '+' + s)(poly_tex(0, p, q)) if (p or q) else cf(F(a, 6), 'x^3') + (('+' if b > 0 else '-') + cf(F(abs(b), 2), 'x^2') if b else '')), nv(v)))
 
 ST_T = [('\\displaystyle\\int kf(x)\\,dx=k\\int f(x)\\,dx\\) for every constant \\(k\\ne0', '\\displaystyle\\int kf(x)\\,dx=k\\int f(x)\\,dx\\) với mọi hằng số \\(k\\ne0'),
         ('\\displaystyle\\int f\'(x)\\,dx=f(x)+C', '\\displaystyle\\int f\'(x)\\,dx=f(x)+C'),

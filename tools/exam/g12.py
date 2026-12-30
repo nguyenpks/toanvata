@@ -148,7 +148,7 @@ def _b1():
                  'Hàm số %s biến trên \\(\\mathbb{R}\\).' % ('đồng' if det > 0 else 'nghịch'),
                  'Hàm số %s biến trên mỗi khoảng %s và %s.' % ('đồng' if det > 0 else 'nghịch', m(iv('-inf', -x0)), m(iv(-x0, 'inf')))]
         return mcq(r, 'Khẳng định nào sau đây đúng về hàm số \\(y=%s\\)?' % f, good, wrong,
-                   "\\(y'=\\dfrac{%d}{(%s)^2}\\) %s 0 với mọi \\(x\\neq %d\\)." % (det, poly([c, d]), '>' if det > 0 else '<', x0), 'NB')
+                   "\\(y'=\\dfrac{%d}{(%s)^2} %s 0\\) với mọi \\(x\\neq %d\\)." % (det, poly([c, d]), '>' if det > 0 else '<', x0), 'NB')
 
     def i9(r):     # TH: khoảng nghịch biến của hàm bậc ba
         c, p, q, a = cubic(r)

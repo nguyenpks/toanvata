@@ -223,7 +223,7 @@ def _b2():
         # h(t)=h0 + v0 t - 5 t^2 ; max tại t=v0/10, hmax = h0 + v0^2/20
         hm = F(h0) + F(v0 * v0, 20)
         return short('Một vật được ném thẳng đứng lên từ độ cao \\(%d\\) m, độ cao của vật sau \\(t\\) giây là \\(h(t)=%s\\) (m). Độ cao lớn nhất của vật là bao nhiêu mét (làm tròn đến hàng phần chục)?' % (h0, poly([-5, v0, h0], 't')),
-                     float(hm), "\\(h'(t)=%s=0\\Leftrightarrow t=%s\\); \\(h_{\\max}=%s\\approx %s\\)." % (poly([-10, v0], 't'), num(F(v0, 10)), num(hm), ans_text(float(hm), 1)), 'TH')
+                     float(hm), "\\(h'(t)=%s=0\\Leftrightarrow t=%s\\); \\(h_{\\max}=%s\\)." % (poly([-10, v0], 't'), num(F(v0, 10)), num(hm) if hm.denominator == 1 else num(hm) + '=' + ans_text(float(hm), 2).replace(',', '{,}')), 'TH')
 
     def iii4(r):  # TH: M*m của phân thức
         a, b, d = nz(r, -3, 3), r.randint(-4, 4), r.randint(1, 3)
@@ -254,7 +254,7 @@ def _b2():
             return iii6(r)
         price = F(p0) - F(x0, 10)
         return short('Một khu nghỉ dưỡng có \\(%d\\) lượt khách mỗi tháng với giá \\(%d\\) triệu đồng/người/ngày. Cứ giảm giá \\(100\\) nghìn đồng thì có thêm \\(%d\\) lượt khách. Để doanh thu lớn nhất, giá mỗi ngày nên là bao nhiêu triệu đồng?' % (n0, p0, dn),
-                     float(price), "Giảm \\(x\\) lần: \\(R(x)=(%d-0{,}1x)(%d+%dx)\\); \\(R'(x)=0\\Leftrightarrow x=%s\\). Giá \\(%s\\) triệu đồng." % (p0, n0, dn, num(x0), ans_text(float(price))), 'VD')
+                     float(price), "Giảm \\(x\\) lần: \\(R(x)=(%d-0{,}1x)(%d+%dx)\\); \\(R'(x)=0\\Leftrightarrow x=%s\\). Giá \\(%s\\) triệu đồng." % (p0, n0, dn, num(x0), ans_text(float(price)).replace(',', '{,}')), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -280,7 +280,7 @@ def _b3():
         x0 = F(-d, c)
         return mcq(r, 'Tiệm cận đứng của đồ thị hàm số \\(y=%s\\) là đường thẳng' % frac1(a, b, c, d), '\\(x=%s\\)' % num(x0),
                    ['\\(x=%s\\)' % num(-x0), '\\(y=%s\\)' % num(x0), '\\(x=%s\\)' % num(F(a, c)), '\\(y=%s\\)' % num(F(a, c))],
-                   '\\(\\lim\\limits_{x\\to %s}y=\\infty\\) nên tiệm cận đứng là \\(x=%s\\).' % (num(x0), num(x0)), 'NB')
+                   '\\(\\lim\\limits_{x\\to \\left(%s\\right)^{+}}y=%s\\infty\\) nên tiệm cận đứng là \\(x=%s\\).' % (num(x0), '+' if (a * x0 + b) * c > 0 else '-', num(x0)), 'NB')
 
     def i2(r):   # NB: tiệm cận ngang
         a, b, c, d = hv(r)
@@ -456,8 +456,8 @@ def _b3():
         # y = x + k/x ... dùng y = (x+1)/(x-1)? tổng quát y = a + k/(x - b): d1=|x-b|, d2=|k|/|x-b| ≥ 2√k
         b, a = r.randint(-3, 3), r.randint(-3, 3)
         v = 2 * math.isqrt(k)
-        return short('Cho hàm số \\(y=%s+\\dfrac{%d}{%s}\\) có đồ thị \\((C)\\). Tổng khoảng cách nhỏ nhất từ một điểm \\(M\\in(C)\\) đến hai đường tiệm cận của \\((C)\\) bằng bao nhiêu?' % (num(a), k, poly([1, -b])),
-                     v, 'Với \\(M(x;y)\\): \\(d_1=|x%s|,\\ d_2=\\dfrac{%d}{|x%s|}\\), \\(d_1+d_2\\ge 2\\sqrt{%d}=%d\\).' % (num_sgn(-b), k, num_sgn(-b), k, v), 'VD')
+        return short('Cho hàm số \\(y=%s\\dfrac{%d}{%s}\\) có đồ thị \\((C)\\). Tổng khoảng cách nhỏ nhất từ một điểm \\(M\\in(C)\\) đến hai đường tiệm cận của \\((C)\\) bằng bao nhiêu?' % (num(a) + '+' if a else '', k, poly([1, -b])),
+                     v, 'Đặt \\(t=|%s|>0\\) thì tổng khoảng cách là \\(g(t)=t+\\dfrac{%d}{t}\\); \\(g\'(t)=1-\\dfrac{%d}{t^2}=0\\Leftrightarrow t=%d\\). Giá trị nhỏ nhất là \\(g(%d)=%d\\).' % (poly([1, -b]), k, k, v // 2, v // 2, v), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -550,11 +550,18 @@ def _b4():
         return mnum(r, n, [x for x in (0, 1, 2, 3) if x != n], 'Số giao điểm của đồ thị hàm số \\(y=%s\\) với đường thẳng \\(y=%s\\) là' % (poly(c), num(k)),
                     '\\(y_{CĐ}=%s,\\ y_{CT}=%s\\); đường thẳng \\(y=%s\\) cắt đồ thị tại \\(%d\\) điểm.' % (num(ycd), num(yct), num(k), n), 'TH')
 
-    def i11(r):  # TH: tiếp tuyến có hệ số góc nhỏ nhất (a>0) tại điểm uốn
-        c, p, q, a = cubic(r, a=1)
-        x0 = F(p + q, 2); k = peval(deriv(c), x0)
-        return mnum(r, k, [peval(deriv(c), p), k - 3, -k if k else 2, peval(c, x0)], 'Trong các tiếp tuyến của đồ thị hàm số \\(y=%s\\), tiếp tuyến có hệ số góc nhỏ nhất có hệ số góc bằng' % poly(c),
-                    "\\(y'=%s\\) nhỏ nhất tại \\(x=%s\\), giá trị \\(%s\\)." % (poly(deriv(c)), num(x0), num(k)), 'TH')
+    def quad_lin(r, ext=False):
+        """y = (x² + bx + c)/(x − p) = x + n + k/(x − p); ext: có hai điểm cực trị x = p ± √k (k chính phương)."""
+        p, n = r.randint(-4, 4), r.randint(-4, 4)
+        k = pick(r, [1, 4, 9, 16]) if ext else nz(r, -6, 6)
+        return p, n, k, '\\dfrac{%s}{%s}' % (poly([1, n - p, k - n * p]), poly([1, -p]))
+
+    def i11(r):  # TH: tâm đối xứng của đồ thị hàm bậc hai trên bậc nhất
+        p, n, k, fx = quad_lin(r)
+        P = lambda u, v: '\\(I(%d;%d)\\)' % (u, v)
+        good = (p, p + n); w = [q for q in ((p, n), (-p, n - p), (p, -(p + n)), (-p, p + n), (p + n, p), (p, p + n + 1), (p + 1, p + n)) if q != good]
+        return mcq(r, 'Tâm đối xứng của đồ thị hàm số \\(y=%s\\) là' % fx, P(*good), [P(*q) for q in w],
+                   '\\(y=%s%s\\dfrac{%d}{%s}\\): tiệm cận đứng \\(x=%d\\), tiệm cận xiên \\(y=%s\\); hai đường này cắt nhau tại \\(I(%d;%d)\\).' % (poly([1, n]), '+' if k > 0 else '-', abs(k), poly([1, -p]), p, poly([1, n]), p, p + n), 'TH')
 
     def i12(r):  # TH: ném vật – độ cao lớn nhất
         v0 = pick(r, [10, 20, 30]); h0 = r.randint(1, 10)
@@ -624,11 +631,10 @@ def _b4():
         return short('Tính tổng hoành độ các giao điểm của đồ thị hàm số \\(y=%s\\) với trục hoành.' % poly(c), sum(rts),
                      'Nghiệm \\(%s\\), tổng \\(%d\\).' % (', '.join(map(str, rts)), sum(rts)), 'TH')
 
-    def iii2(r):  # TH: hệ số góc tiếp tuyến tại x0
-        c, p, q, a = cubic(r)
-        x0 = r.randint(-3, 3)
-        return short('Tính hệ số góc của tiếp tuyến với đồ thị hàm số \\(y=%s\\) tại điểm có hoành độ \\(x_0=%d\\).' % (poly(c), x0), peval(deriv(c), x0),
-                     "\\(y'(%d)=%s\\)." % (x0, num(peval(deriv(c), x0))), 'TH')
+    def iii2(r):  # TH: tổng giá trị cực đại và cực tiểu của hàm bậc hai trên bậc nhất
+        p, n, k, fx = quad_lin(r, True); s = math.isqrt(k); y1, y2 = p - s + n - s, p + s + n + s
+        return short('Tính tổng giá trị cực đại và giá trị cực tiểu của hàm số \\(y=%s\\).' % fx, y1 + y2,
+                     "\\(y=%s+\\dfrac{%d}{%s}\\), \\(y'=1-\\dfrac{%d}{(%s)^2}=0\\Leftrightarrow x=%d\\) hoặc \\(x=%d\\); \\(y_{CĐ}=y(%d)=%d\\), \\(y_{CT}=y(%d)=%d\\), tổng \\(%d\\)." % (poly([1, n]), k, poly([1, -p]), k, poly([1, -p]), p - s, p + s, p - s, y1, p + s, y2, y1 + y2), 'TH')
 
     def iii3(r):  # TH: y_CĐ + y_CT từ khảo sát
         c, p, q, a = cubic(r)
@@ -650,16 +656,11 @@ def _b4():
         return short('Có bao nhiêu giá trị nguyên của \\(m\\) để phương trình \\(%s=m\\) có ba nghiệm phân biệt?' % poly(c), cnt,
                      '\\(y_{CĐ}=%s,\\ y_{CT}=%s\\); cần \\(%s<m<%s\\): \\(%d\\) giá trị.' % (num(ycd), num(yct), num(yct), num(ycd), cnt), 'VD')
 
-    def iii6(r):  # VD: tiếp tuyến song song với đường thẳng y = kx + b → số tiếp tuyến
-        c, p, q, a = cubic(r, a=1)
-        x1 = r.randint(-3, 3)
-        k = peval(deriv(c), x1)
-        # y'=k có nghiệm x1 và x2 = (p+q) - x1 ; nếu x1 == x2 chỉ 1
-        x2 = p + q - x1
-        n = 1 if x1 == x2 else 2
-        # loại tiếp tuyến trùng đường thẳng: bỏ qua (chọn b khác)
-        return short('Có bao nhiêu tiếp tuyến của đồ thị hàm số \\(y=%s\\) song song với đường thẳng \\(y=%s\\)?' % (poly(c), poly([k, 100])), n,
-                     "\\(y'=%s=%s\\) có nghiệm \\(x=%d\\)%s." % (poly(deriv(c)), num(k), x1, '' if n == 1 else ' và \\(x=%d\\)' % x2), 'VD')
+    def iii6(r):  # VD: số giá trị nguyên m để đường thẳng y = m không cắt đồ thị hàm bậc hai trên bậc nhất
+        p, n, k, fx = quad_lin(r, True); s = math.isqrt(k); lo, hi = p + n - 2 * s, p + n + 2 * s
+        cnt = hi - lo - 1
+        return short('Có bao nhiêu giá trị nguyên của \\(m\\) để đường thẳng \\(y=m\\) không cắt đồ thị hàm số \\(y=%s\\)?' % fx, cnt,
+                     '\\(y_{CĐ}=y(%d)=%d\\), \\(y_{CT}=y(%d)=%d\\). Từ bảng biến thiên, đường thẳng \\(y=m\\) không cắt đồ thị khi và chỉ khi \\(%d<m<%d\\): \\(%d\\) giá trị.' % (p - s, lo, p + s, hi, lo, hi, cnt), 'VD')
 
     return [i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, ii1, ii2, ii3, ii4, iii1, iii2, iii3, iii4, iii5, iii6]
 
@@ -803,8 +804,8 @@ def _b5():
         S = F(v0 * v0, 2 * a)
         if S.denominator > 4:
             return iii2(r)
-        return short('Ô tô đang chạy với vận tốc \\(%d\\) m/s thì hãm phanh, vận tốc sau đó là \\(v(t)=%d-%dt\\) (m/s). Quãng đường ô tô đi thêm đến khi dừng hẳn là bao nhiêu mét?' % (v0, v0, a),
-                     S, '\\(s(t)=%dt-%s t^2\\), dừng tại \\(t=%s\\): \\(s=%s\\) m.' % (v0, num(F(a, 2)), num(F(v0, a)), num(S)), 'TH')
+        return short('Ô tô đang chạy với vận tốc \\(%d\\) m/s thì hãm phanh; quãng đường ô tô đi thêm sau \\(t\\) giây kể từ lúc hãm phanh là \\(s(t)=%s\\) (m). Tính đến khi dừng hẳn, ô tô đi thêm được bao nhiêu mét?' % (v0, poly([F(-a, 2), v0, 0], 't')),
+                     S, "\\(v(t)=s'(t)=%s=0\\Leftrightarrow t=%s\\); \\(s=%s\\) m." % (poly([-a, v0], 't'), num(F(v0, a)), num(S)), 'TH')
 
     def iii3(r):  # TH: diện tích lớn nhất rào 3 cạnh
         L = r.randrange(20, 200, 4)
@@ -823,7 +824,7 @@ def _b5():
                      '\\(R=p(%d-%dp)\\) lớn nhất khi \\(p=%s\\).' % (a, b, num(p0)), 'TH')
 
     def iii5(r):  # VD: hộp chữ nhật đáy vuông có thể tích cho trước, diện tích vật liệu nhỏ nhất (không nắp)
-        x = r.randint(2, 16)                     # S = x^2 + 4V/x, S' = 0 ⇔ x^3 = 2V
+        x = r.randrange(2, 21, 2)                # S = x^2 + 4V/x, S' = 0 ⇔ x^3 = 2V
         Vv = F(x ** 3, 2)
         S = x * x + 4 * Vv / x
         return short('Một chiếc hộp không nắp đáy là hình vuông, thể tích \\(%s\\) dm\\(^3\\). Diện tích vật liệu (đáy và bốn mặt bên) nhỏ nhất là bao nhiêu dm\\(^2\\)?' % num(Vv), S,

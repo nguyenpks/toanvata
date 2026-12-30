@@ -3,10 +3,23 @@
 Dạng câu hỏi tham khảo cấu trúc bộ đề ôn tập theo bài (GV Ngô Đức Tài); số liệu, bối cảnh do máy tự sinh."""
 from fractions import Fraction as F
 from itertools import product
-from core import num, m, mcq, tf, short, pick, nz, fit4
+import core
+from core import num, m, pick, nz, fit4
 from g12 import lesson
 
 TF = lambda r: r.random() < .5
+
+
+def _eq(x):
+    """D2/D3 đánh dấu ¤ khi giá trị đúng bằng số thập phân (không phải làm tròn): '≈ ¤0,4' → '= 0,4'."""
+    if isinstance(x, str):
+        return x.replace('\\approx ¤', '=').replace('¤', '')
+    if isinstance(x, (list, tuple)):
+        return type(x)(_eq(y) for y in x)
+    return x
+
+
+mcq, tf, short = [(lambda f: (lambda *a: f(*[_eq(x) for x in a])))(f) for f in (core.mcq, core.tf, core.short)]
 
 
 def pv(x):
@@ -43,6 +56,17 @@ TABLES = [  # (đối tượng, hàng A / không A, cột B / không B)
     ('khách hàng', ('Mua hàng', 'Không mua'), ('Dưới 30 tuổi', 'Từ 30 tuổi'), 'mua hàng', 'dưới 30 tuổi'),
     ('sản phẩm', ('Đạt chuẩn', 'Không đạt'), ('Máy I', 'Máy II'), 'đạt chuẩn', 'do máy I sản xuất'),
 ]
+
+
+
+def OB(t):
+    """Danh từ chỉ đối tượng khảo sát: sản phẩm không gọi là người."""
+    return 'sản phẩm' if t[0] == 'sản phẩm' else 'người'
+
+
+def one(o):
+    """'viên bi trắng' → 'viên'; 'sản phẩm tốt' → 'sản phẩm'."""
+    return 'sản phẩm' if o.startswith('sản phẩm') else o.split()[0]
 
 
 def table2(r):
@@ -85,13 +109,13 @@ def _b18():
     def i5(r):
         t, (a, b, c, d), html = table2(r)
         v = F(a, a + c)
-        return mp(r, v, [F(a, a + b + c + d), F(a, a + b), F(c, a + c)], r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một người trong nhóm. Biết người đó %s, xác suất người đó %s là' % (t[0], html, t[4], t[3]),
-                  r'Trong \(%d\) người thoả mãn điều kiện, có \(%d\) người %s: \(\dfrac{%d}{%d}\).' % (a + c, a, t[3], a, a + c), 'NB')
+        return mp(r, v, [F(a, a + b + c + d), F(a, a + b), F(c, a + c)], r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một %s trong nhóm. Biết %s đó %s, xác suất %s đó %s là' % (t[0], html, OB(t), OB(t), t[4], OB(t), t[3]),
+                  r'Trong \(%d\) %s thoả mãn điều kiện, có \(%d\) %s %s: \(\dfrac{%d}{%d}\).' % (a + c, OB(t), a, OB(t), t[3], a, a + c), 'NB')
 
     def i6(r):
         x, y = r.randint(3, 9), r.randint(3, 9); o = r.choice(BALLS)
         v = F(x - 1, x + y - 1)
-        return mp(r, v, [F(x, x + y), F(x - 1, x + y), F(x, x + y - 1)], r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt hai lần, mỗi lần một %s, không hoàn lại. Biết lần thứ nhất lấy được %s, xác suất lần thứ hai cũng lấy được %s là' % (x, o[0], y, o[1], o[0].split()[0], o[0], o[0]),
+        return mp(r, v, [F(x, x + y), F(x - 1, x + y), F(x, x + y - 1)], r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt hai lần, mỗi lần một %s, không hoàn lại. Biết lần thứ nhất lấy được %s, xác suất lần thứ hai cũng lấy được %s là' % (x, o[0], y, o[1], one(o[0]), o[0], o[0]),
                   r'Sau lần thứ nhất còn \(%d\) %s trong \(%d\): \(\dfrac{%d}{%d}\).' % (x - 1, o[0], x + y - 1, x - 1, x + y - 1), 'NB')
 
     def dice(cond, ev):
@@ -126,13 +150,13 @@ def _b18():
     def i9(r):
         t, (a, b, c, d), html = table2(r)
         v = F(a, a + b)
-        return mp(r, v, [F(a, a + c), F(a, a + b + c + d), F(b, a + b)], r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một người. Biết người đó %s, xác suất người đó %s là' % (t[0], html, t[3], t[4]),
-                  r'Có \(%d\) người %s, trong đó \(%d\) người %s: \(\dfrac{%d}{%d}\).' % (a + b, t[3], a, t[4], a, a + b), 'TH')
+        return mp(r, v, [F(a, a + c), F(a, a + b + c + d), F(b, a + b)], r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một %s. Biết %s đó %s, xác suất %s đó %s là' % (t[0], html, OB(t), OB(t), t[3], OB(t), t[4]),
+                  r'Có \(%d\) %s %s, trong đó \(%d\) %s %s: \(\dfrac{%d}{%d}\).' % (a + b, OB(t), t[3], a, OB(t), t[4], a, a + b), 'TH')
 
     def i10(r):
         x, y = r.randint(3, 9), r.randint(3, 9); o = r.choice(BALLS)
         v = F(x, x + y) * F(x - 1, x + y - 1)
-        return mp(r, v, [F(x, x + y) ** 2, F(x - 1, x + y - 1), F(x, x + y) * F(x - 1, x + y)], r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại hai lần, mỗi lần một %s. Xác suất cả hai lần đều lấy được %s là' % (x, o[0], y, o[1], o[0].split()[0], o[0]),
+        return mp(r, v, [F(x, x + y) ** 2, F(x - 1, x + y - 1), F(x, x + y) * F(x - 1, x + y)], r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại hai lần, mỗi lần một %s. Xác suất cả hai lần đều lấy được %s là' % (x, o[0], y, o[1], one(o[0]), o[0]),
                   r'\(P=\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}=%s\).' % (x, x + y, x - 1, x + y - 1, pv(v)), 'TH')
 
     def i11(r):
@@ -164,17 +188,17 @@ def _b18():
         t, (a, b, c, d), html = table2(r)
         N = a + b + c + d
         oa, ob, oc, od = TF(r), TF(r), TF(r), TF(r)
-        return tf(r'Khảo sát \(%d\) %s, kết quả cho bởi bảng sau. Chọn ngẫu nhiên một người.%s' % (N, t[0], html), [
-            (r'Xác suất chọn được người %s là \(%s\).' % (t[3], num(F(a + b, N)) if oa else num(F(a + c, N))), oa or a + b == a + c, 'NB'),
-            (r'Xác suất chọn được người %s là \(%s\).' % (t[4], num(F(a + c, N)) if ob else num(F(a, N))), ob, 'NB'),
-            (r'Xác suất người được chọn %s, biết người đó %s, là \(%s\).' % (t[3], t[4], num(F(a, a + c)) if oc else num(F(a, a + b))), oc or a + c == a + b, 'TH'),
-            (r'Xác suất người được chọn %s, biết người đó %s, là \(%s\).' % (t[4], t[3], num(F(a, a + b)) if od else num(F(a, N))), od, 'VD')],
+        return tf(r'Khảo sát \(%d\) %s, kết quả cho bởi bảng sau. Chọn ngẫu nhiên một %s.%s' % (N, t[0], OB(t), html), [
+            (r'Xác suất chọn được %s %s là \(%s\).' % (OB(t), t[3], num(F(a + b, N)) if oa else num(F(a + c, N))), oa or a + b == a + c, 'NB'),
+            (r'Xác suất chọn được %s %s là \(%s\).' % (OB(t), t[4], num(F(a + c, N)) if ob else num(F(a, N))), ob, 'NB'),
+            (r'Xác suất %s được chọn %s, biết %s đó %s, là \(%s\).' % (OB(t), t[3], OB(t), t[4], num(F(a, a + c)) if oc else num(F(a, a + b))), oc or a + c == a + b, 'TH'),
+            (r'Xác suất %s được chọn %s, biết %s đó %s, là \(%s\).' % (OB(t), t[4], OB(t), t[3], num(F(a, a + b)) if od else num(F(a, N))), od, 'VD')],
             r'\(P(A)=\dfrac{%d}{%d}\), \(P(B)=\dfrac{%d}{%d}\), \(P(A|B)=\dfrac{%d}{%d}\), \(P(B|A)=\dfrac{%d}{%d}\).' % (a + b, N, a + c, N, a, a + c, a, a + b))
 
     def ii3(r):
         pa, pb = P(r.randrange(20, 80, 5)), P(r.randrange(20, 80, 5)); pa_b = P(r.randrange(10, 90, 5))
         pab = pb * pa_b
-        if pab > pa:
+        if pab > pa or pa + pb - pab > 1:
             return ii3(r)
         indep = pab == pa * pb
         oa, ob, oc, od = TF(r), TF(r), TF(r), TF(r)
@@ -202,13 +226,13 @@ def _b18():
     def iii1(r):
         t, (a, b, c, d), html = table2(r)
         v = F(a, a + c)
-        return sh(r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một người. Biết người đó %s, tính xác suất người đó %s' % (t[0], html, t[4], t[3]), v,
+        return sh(r'Kết quả khảo sát một nhóm %s cho bởi bảng sau:%sChọn ngẫu nhiên một %s. Biết %s đó %s, tính xác suất %s đó %s' % (t[0], html, OB(t), OB(t), t[4], OB(t), t[3]), v,
                   r'\(\dfrac{%d}{%d}\approx %s\).' % (a, a + c, D2(v)), 'TH')
 
     def iii2(r):
         x, y = r.randint(4, 12), r.randint(4, 12); o = r.choice(BALLS)
         v = F(y, x + y - 1)
-        return sh(r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại hai lần, mỗi lần một %s. Biết lần thứ nhất lấy được %s, tính xác suất lần thứ hai lấy được %s' % (x, o[0], y, o[1], o[0].split()[0], o[0], o[1]), v,
+        return sh(r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại hai lần, mỗi lần một %s. Biết lần thứ nhất lấy được %s, tính xác suất lần thứ hai lấy được %s' % (x, o[0], y, o[1], one(o[0]), o[0], o[1]), v,
                   r'\(\dfrac{%d}{%d}\approx %s\).' % (y, x + y - 1, D2(v)), 'TH')
 
     def iii3(r):
@@ -239,7 +263,7 @@ def _b18():
     def iii5(r):
         x, y = r.randint(4, 10), r.randint(3, 8); o = r.choice(BALLS)
         v = F(x, x + y) * F(x - 1, x + y - 1) * F(y, x + y - 2)
-        return sh(r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại ba lần, mỗi lần một %s. Tính xác suất hai lần đầu lấy được %s và lần thứ ba lấy được %s' % (x, o[0], y, o[1], o[0].split()[0], o[0], o[1]), v,
+        return sh(r'Một hộp có \(%d\) %s và \(%d\) %s. Lấy lần lượt không hoàn lại ba lần, mỗi lần một %s. Tính xác suất hai lần đầu lấy được %s và lần thứ ba lấy được %s' % (x, o[0], y, o[1], one(o[0]), o[0], o[1]), v,
                   r'\(\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}\approx %s\).' % (x, x + y, x - 1, x + y - 1, y, x + y - 2, D2(v)), 'VD')
 
     def iii6(r):
@@ -257,14 +281,14 @@ def D2(x):
     d = Decimal(x.numerator) / Decimal(x.denominator) if isinstance(x, F) else Decimal(repr(float(x)))
     t = format(d.quantize(Decimal('0.01'), rounding=ROUND_HALF_UP), 'f')
     t = t.rstrip('0').rstrip('.') if '.' in t else t
-    return t.replace('.', '{,}')
+    return ('¤' if isinstance(x, F) and F(t) == x else '') + t.replace('.', '{,}')
 
 
 # =====================================================================
 # Bài 19. Công thức xác suất toàn phần và công thức Bayes
 # =====================================================================
-FACT = [('nhà máy', 'phân xưởng I', 'phân xưởng II', 'phế phẩm'), ('cửa hàng', 'nhà cung cấp A', 'nhà cung cấp B', 'hỏng'),
-        ('kho hạt giống', 'lô thứ nhất', 'lô thứ hai', 'không nảy mầm')]
+FACT = [('nhà máy', 'phân xưởng I', 'phân xưởng II', 'lỗi'), ('cửa hàng', 'nhà cung cấp A', 'nhà cung cấp B', 'hỏng'),
+        ('xí nghiệp', 'dây chuyền I', 'dây chuyền II', 'không đạt chuẩn')]
 
 
 @lesson('g12-prob-02')
@@ -288,7 +312,7 @@ def _b19():
     def i4(r):
         pb, p1, pa = P(r.randrange(10, 95, 5)), P(r.randrange(5, 100, 5)), None
         pa = P(r.randrange(5, 100, 5))
-        if pb * p1 > pa:
+        if pb * p1 > pa or pa - pb * p1 > 1 - pb:          # 0 ≤ P(A∩B̄) ≤ P(B̄)
             return i4(r)
         v = pb * p1 / pa
         return mcq(r, r'Cho \(P(A)=%s\), \(P(B)=%s\), \(P(A|B)=%s\). Khi đó \(P(B|A)\) bằng' % (pv(pa), pv(pb), pv(p1)), r'\(%s\)' % pv(v),
@@ -296,7 +320,7 @@ def _b19():
 
     def i5(r):
         f = r.choice(FACT); x = P(r.randrange(20, 80, 5)); d1, d2 = P(r.randrange(1, 10)), P(r.randrange(1, 10))
-        return mp(r, x * d1, [d1, x * d2, (1 - x) * d1], r'Trong một %s, %s sản xuất \(%s\) sản phẩm, %s sản xuất phần còn lại. Tỉ lệ sản phẩm %s của %s là \(%s\). Chọn ngẫu nhiên một sản phẩm. Xác suất sản phẩm đó do %s sản xuất và bị %s là' % (f[0], f[1], pct(x), f[2], f[3], f[1], pct(d1), f[1], f[3]),
+        return mp(r, x * d1, [d1, x * d2, (1 - x) * d1], r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại. Tỉ lệ sản phẩm %s của %s là \(%s\). Chọn ngẫu nhiên một sản phẩm. Xác suất sản phẩm đó của %s và là sản phẩm %s là' % (f[0], f[1], pct(x), f[2], f[3], f[1], pct(d1), f[1], f[3]),
                   r'\(P=%s\cdot %s=%s\).' % (pv(x), pv(d1), pv(x * d1)), 'NB')
 
     def i6(r):
@@ -304,7 +328,7 @@ def _b19():
         v = x * d1 + (1 - x) * d2
         if d1 == d2:
             return i6(r)
-        return mp(r, v, [d1 + d2, (d1 + d2) / 2, x * d2 + (1 - x) * d1], r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại. Tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm, xác suất sản phẩm đó bị %s là' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[3]),
+        return mp(r, v, [d1 + d2, (d1 + d2) / 2, x * d2 + (1 - x) * d1], r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại. Tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm, xác suất đó là sản phẩm %s là' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[3]),
                   r'\(P=%s\cdot %s+%s\cdot %s=%s\).' % (pv(x), pv(d1), pv(1 - x), pv(d2), pv(v)), 'NB')
 
     def i7(r):
@@ -331,7 +355,7 @@ def _b19():
         if d1 == d2:
             return i10(r)
         pa = x * d1 + (1 - x) * d2; v = x * d1 / pa
-        return mcq(r, r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại; tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm thấy nó bị %s. Xác suất sản phẩm đó của %s xấp xỉ' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[3], f[1]),
+        return mcq(r, r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại; tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm, được sản phẩm %s. Xác suất sản phẩm đó của %s xấp xỉ' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[3], f[1]),
                    r'\(%s\)' % D2(v), [r'\(%s\)' % D2(y) for y in (1 - v, x * d1, x)], r'\(P(A)=%s\); \(P=\dfrac{%s}{%s}\approx %s\).' % (pv(pa), pv(x * d1), pv(pa), D2(v)), 'TH')
 
     def i11(r):
@@ -352,7 +376,7 @@ def _b19():
             return ii1(r)
         pa = x * d1 + (1 - x) * d2; post = x * d1 / pa
         oa, ob, oc, od = TF(r), TF(r), TF(r), TF(r)
-        return tf(r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại; tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm. Gọi \(B\): "sản phẩm của %s", \(A\): "sản phẩm bị %s".' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[1], f[3]), [
+        return tf(r'Trong một %s, %s cung cấp \(%s\) sản phẩm, %s cung cấp phần còn lại; tỉ lệ sản phẩm %s tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm. Gọi \(B\): "sản phẩm của %s", \(A\): "chọn được sản phẩm %s".' % (f[0], f[1], pct(x), f[2], f[3], pct(d1), pct(d2), f[1], f[3]), [
             (r'\(P(B)=%s\).' % pv(x if oa else 1 - x), oa or x == 1 - x, 'NB'),
             (r'\(P(A|\overline B)=%s\).' % pv(d2 if ob else d1), ob, 'NB'),
             (r'\(P(A)=%s\).' % pv(pa if oc else d1 + d2), oc, 'TH'),
@@ -412,23 +436,27 @@ def _b19():
         return sh(r'Hộp I có \(%d\) bi (\(%d\) bi đỏ), hộp II có \(%d\) bi (\(%d\) bi đỏ). Chọn hộp I với xác suất \(%s\), hộp II với xác suất \(%s\), rồi lấy ngẫu nhiên một bi từ hộp đã chọn. Tính xác suất lấy được bi đỏ' % (n1, k1, n2, k2, num(q), num(1 - q)), v,
                   r'\(%s\cdot\dfrac{%d}{%d}+%s\cdot\dfrac{%d}{%d}\approx %s\).' % (num(q), k1, n1, num(1 - q), k2, n2, D2(v)), 'TH')
 
-    def iii4(r):
-        a, b = r.randrange(20, 50, 5), r.randrange(20, 50, 5); c = 100 - a - b
-        if c <= 0:
+    def iii4(r):  # 30/12/2026: hai phân xưởng (chương trình chỉ yêu cầu hai biến cố B và B đối)
+        a = r.randrange(20, 85, 5); b = 100 - a
+        d1, d2 = [P(x) for x in r.sample(range(1, 9), 2)]
+        if a == b:
             return iii4(r)
-        d = [P(r.randint(1, 8)) for _ in range(3)]
-        v = P(a) * d[0] + P(b) * d[1] + P(c) * d[2]
-        return sh(r'Ba phân xưởng sản xuất lần lượt \(%d\%%\), \(%d\%%\), \(%d\%%\) sản phẩm của một nhà máy, với tỉ lệ phế phẩm tương ứng \(%s\), \(%s\), \(%s\). Chọn ngẫu nhiên một sản phẩm. Tính xác suất sản phẩm đó là phế phẩm (viết dưới dạng phần trăm, ví dụ 0,052 ghi là 5,2)' % (a, b, c, pct(d[0]), pct(d[1]), pct(d[2])), v * 100,
-                  r'\(P=%s\), tức là \(%s\%%\).' % (pv(v), pv(v * 100)), 'TH')
+        v = P(a) * d1 + P(b) * d2
+        return sh(r'Hai phân xưởng sản xuất lần lượt \(%d\%%\) và \(%d\%%\) sản phẩm của một nhà máy, với tỉ lệ phế phẩm tương ứng là \(%s\) và \(%s\). Chọn ngẫu nhiên một sản phẩm. Tính xác suất sản phẩm đó là phế phẩm (viết dưới dạng phần trăm, ví dụ 0,052 ghi là 5,2)' % (a, b, pct(d1), pct(d2)), v * 100,
+                  r'\(P=%s\cdot %s+%s\cdot %s=%s\), tức là \(%s\%%\).' % (pv(P(a)), pv(d1), pv(P(b)), pv(d2), pv(v), pv(v * 100)), 'TH')
 
-    def iii5(r):
-        a, b = r.randrange(20, 50, 5), r.randrange(20, 50, 5); c = 100 - a - b
-        if c <= 0:
-            return iii5(r)
-        d = [P(r.randint(1, 8)) for _ in range(3)]
-        pa = P(a) * d[0] + P(b) * d[1] + P(c) * d[2]; v = P(c) * d[2] / pa
-        return sh(r'Ba phân xưởng sản xuất lần lượt \(%d\%%\), \(%d\%%\), \(%d\%%\) sản phẩm, tỉ lệ phế phẩm tương ứng \(%s\), \(%s\), \(%s\). Chọn ngẫu nhiên một sản phẩm thấy là phế phẩm. Tính xác suất sản phẩm đó do phân xưởng thứ ba sản xuất' % (a, b, c, pct(d[0]), pct(d[1]), pct(d[2])), v,
-                  r'\(P(A)=%s\); \(P=\dfrac{%s}{%s}\approx %s\).' % (pv(pa), pv(P(c) * d[2]), pv(pa), D2(v)), 'VD')
+    def iii5(r):  # VD: bốc thăm không hoàn lại – toàn phần rồi Bayes
+        x, y = r.randint(3, 9), r.randint(3, 12); n = x + y; k = r.randint(0, 2)
+        win = r'Một hộp có \(%d\) lá thăm, trong đó có \(%d\) lá trúng thưởng. An bốc ngẫu nhiên một lá và không trả lại, sau đó Bình bốc một lá. ' % (n, x)
+        if k == 0:       # biết Bình trúng, An cũng trúng
+            v = F(x - 1, n - 1); q = 'Biết Bình trúng thưởng, tính xác suất An cũng trúng thưởng'; s = (x, x - 1)
+        elif k == 1:     # biết Bình trúng, An không trúng
+            v = F(y, n - 1); q = 'Biết Bình trúng thưởng, tính xác suất An không trúng thưởng'; s = (y, x)
+        else:            # biết Bình không trúng, An trúng
+            v = F(x, n - 1); q = 'Biết Bình không trúng thưởng, tính xác suất An trúng thưởng'; s = (x, y)
+        pa = F(x, n) if k < 2 else F(y, n); g = (x, x - 1, y, x) if k < 2 else (x, y, y, y - 1)
+        return sh(win + q, v, r'Gọi \(A\): "%s". \(P(A)=\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}+\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}=%s\); xác suất cần tìm là \(\dfrac{%d}{%d}\cdot\dfrac{%d}{%d}:%s=%s\approx %s\).' % (
+            'Bình trúng thưởng' if k < 2 else 'Bình không trúng thưởng', g[0], n, g[1], n - 1, g[2], n, g[3], n - 1, num(pa), s[0], n, s[1], n - 1, num(pa), num(v), D2(v)), 'VD')
 
     def iii6(r):
         n1, n2 = r.randint(5, 9), r.randint(5, 9); k1, k2 = r.randint(1, n1 - 1), r.randint(1, n2 - 1)
@@ -444,4 +472,4 @@ def D3(x):
     from decimal import Decimal, ROUND_HALF_UP
     d = Decimal(x.numerator) / Decimal(x.denominator)
     t = format(d.quantize(Decimal('0.001'), rounding=ROUND_HALF_UP), 'f').rstrip('0').rstrip('.')
-    return t.replace('.', '{,}')
+    return ('¤' if F(t) == x else '') + t.replace('.', '{,}')

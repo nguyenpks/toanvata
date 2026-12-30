@@ -569,7 +569,7 @@ def _b13():
     def i6(r):
         k = r.randint(1, 5); h = r.randint(1, 6)
         V = F(k * h ** 3, 3)
-        return mnum(r, V, [k * h ** 3, F(k * h * h, 2), V * 3 if False else k * h * h, V + k], r'Một vật thể nằm giữa hai mặt phẳng \(x=0\) và \(x=%d\). Thiết diện của vật thể khi cắt bởi mặt phẳng vuông góc với \(Ox\) tại điểm có hoành độ \(x\) có diện tích \(S(x)=%sx^2\). Thể tích vật thể bằng' % (h, '' if k == 1 else k),
+        return mnum(r, V, [k * h ** 3, F(k * h * h, 2), V * 3 if False else k * h * h, V + k], r'Một vật thể nằm giữa hai mặt phẳng \(x=0\) và \(x=%d\). Mặt cắt của vật thể khi cắt bởi mặt phẳng vuông góc với \(Ox\) tại điểm có hoành độ \(x\) có diện tích \(S(x)=%sx^2\). Thể tích vật thể bằng' % (h, '' if k == 1 else k),
                     r'\(V=%s=%s\).' % (I(0, h, 'S(x)'), num(V)), 'NB')
 
     def i7(r):
@@ -686,7 +686,7 @@ def _b13():
         h = r.randint(2, 9); k = pick(r, [F(1, 2), 1, 2, 3])
         # thiết diện là hình vuông cạnh kx → S = k²x²
         V = k * k * F(h ** 3, 3)
-        return sh(r'Một vật thể nằm giữa hai mặt phẳng \(x=0\), \(x=%d\). Thiết diện vuông góc với \(Ox\) tại điểm có hoành độ \(x\) là hình vuông cạnh \(%sx\). Tính thể tích vật thể' % (h, num(k) if k != 1 else ''), V,
+        return sh(r'Một vật thể nằm giữa hai mặt phẳng \(x=0\), \(x=%d\). Mặt cắt vuông góc với \(Ox\) tại điểm có hoành độ \(x\) là hình vuông cạnh \(%sx\). Tính thể tích vật thể' % (h, num(k) if k != 1 else ''), V,
                   r'\(S(x)=%sx^2\), \(V=%s=%s\).' % (num(k * k) if k != 1 else '', I(0, h, 'S(x)'), num(V)), 'TH')
 
     def iii5(r):

@@ -58,7 +58,7 @@ vocab = [
  ('<b>numerator</b> and <b>denominator</b> – the top and the bottom of a fraction.', '[[Tử số]] và [[mẫu số]] – phần trên và phần dưới của phân số.'),
  ('<b>degree</b> – the highest power of \\(x\\) in a polynomial.', '[[Bậc]] – số mũ cao nhất của \\(x\\) trong đa thức.'),
  ('<b>quotient</b> and <b>remainder</b> – the results of polynomial division.', '[[Thương]] và [[số dư]] – kết quả của [[phép chia đa thức]].'),
- ('<b>hole</b> – a single missing point on a graph (a removable discontinuity).', '[[Điểm hổng]] – một điểm bị thiếu trên [[đồ thị]] (gián đoạn có thể khử được).'),
+ ('<b>hole</b> – a single missing point on a graph.', '[[Điểm hổng]] – một điểm bị thiếu trên [[đồ thị]].'),
 ]
 
 phrases = [
@@ -126,15 +126,15 @@ examples += EXAMPLE(1, ('Basic', 'Cơ bản'), ('One vertical and one horizontal
     [T('Domain: \\(x\\ne 3\\). At \\(x=3\\) the numerator is \\(7\\ne 0\\).', 'Tập xác định: \\(x\\ne 3\\). Tại \\(x=3\\), tử số bằng \\(7\\ne 0\\).'),
      T('\\(\\displaystyle\\lim_{x\\to3^{+}}\\frac{2x+1}{x-3}=+\\infty\\) and \\(\\displaystyle\\lim_{x\\to3^{-}}\\frac{2x+1}{x-3}=-\\infty\\). So \\(x=3\\) is a vertical asymptote.', '\\(\\displaystyle\\lim_{x\\to3^{+}}\\frac{2x+1}{x-3}=+\\infty\\) và \\(\\displaystyle\\lim_{x\\to3^{-}}\\frac{2x+1}{x-3}=-\\infty\\). Vậy \\(x=3\\) là [[tiệm cận đứng]].'),
      T('\\(\\displaystyle\\lim_{x\\to\\pm\\infty}\\frac{2x+1}{x-3}=\\lim_{x\\to\\pm\\infty}\\frac{2+\\frac1x}{1-\\frac3x}=2\\). So \\(y=2\\) is a horizontal asymptote.', '\\(\\displaystyle\\lim_{x\\to\\pm\\infty}\\frac{2x+1}{x-3}=\\lim_{x\\to\\pm\\infty}\\frac{2+\\frac1x}{1-\\frac3x}=2\\). Vậy \\(y=2\\) là [[tiệm cận ngang]].')],
-    '\\(x=3\\) (vertical), \\(y=2\\) (horizontal)')
+    T('\\(x=3\\) (vertical), \\(y=2\\) (horizontal)', '\\(x=3\\) (tiệm cận đứng), \\(y=2\\) (tiệm cận ngang)'))
 examples += EXAMPLE(2, ('Intermediate', 'Trung bình'), ('A common factor', 'Có nhân tử chung'),
     T('Find all asymptotes of the graph of \\(f(x)=\\dfrac{x^2-1}{x^2-3x+2}\\).', 'Tìm tất cả các đường tiệm cận của đồ thị hàm số \\(f(x)=\\dfrac{x^2-1}{x^2-3x+2}\\).'),
     ('Factor first. A factor that cancels does not give a vertical asymptote.', 'Hãy phân tích thành nhân tử trước. Nhân tử được rút gọn thì không cho tiệm cận đứng.'),
     [T('Factor: \\(f(x)=\\dfrac{(x-1)(x+1)}{(x-1)(x-2)}=\\dfrac{x+1}{x-2}\\) for \\(x\\ne1,\\ x\\ne2\\).', 'Phân tích: \\(f(x)=\\dfrac{(x-1)(x+1)}{(x-1)(x-2)}=\\dfrac{x+1}{x-2}\\) với \\(x\\ne1,\\ x\\ne2\\).'),
      T('At \\(x=2\\): \\(\\displaystyle\\lim_{x\\to2^{+}}\\frac{x+1}{x-2}=+\\infty\\). So \\(x=2\\) is a vertical asymptote.', 'Tại \\(x=2\\): \\(\\displaystyle\\lim_{x\\to2^{+}}\\frac{x+1}{x-2}=+\\infty\\). Vậy \\(x=2\\) là tiệm cận đứng.'),
-     T('At \\(x=1\\): \\(\\displaystyle\\lim_{x\\to1}\\frac{x+1}{x-2}=-2\\), a finite number. So \\(x=1\\) is not an asymptote; the graph has a hole at \\((1,-2)\\).', 'Tại \\(x=1\\): \\(\\displaystyle\\lim_{x\\to1}\\frac{x+1}{x-2}=-2\\) là một số hữu hạn. Vậy \\(x=1\\) không phải tiệm cận; [[đồ thị]] có [[điểm hổng]] tại \\((1,-2)\\).'),
+     T('At \\(x=1\\): \\(\\displaystyle\\lim_{x\\to1}\\frac{x+1}{x-2}=-2\\), a finite number. So \\(x=1\\) is not an asymptote; the graph has a hole at \\((1;-2)\\).', 'Tại \\(x=1\\): \\(\\displaystyle\\lim_{x\\to1}\\frac{x+1}{x-2}=-2\\) là một số hữu hạn. Vậy \\(x=1\\) không phải tiệm cận; [[đồ thị]] có [[điểm hổng]] tại \\((1;-2)\\).'),
      T('\\(\\displaystyle\\lim_{x\\to\\pm\\infty}\\frac{x+1}{x-2}=1\\). So \\(y=1\\) is a horizontal asymptote.', '\\(\\displaystyle\\lim_{x\\to\\pm\\infty}\\frac{x+1}{x-2}=1\\). Vậy \\(y=1\\) là tiệm cận ngang.')],
-    '\\(x=2\\) (vertical), \\(y=1\\) (horizontal)')
+    T('\\(x=2\\) (vertical), \\(y=1\\) (horizontal)', '\\(x=2\\) (tiệm cận đứng), \\(y=1\\) (tiệm cận ngang)'))
 examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('An oblique asymptote', 'Tiệm cận xiên'),
     T('Find all asymptotes of the graph of \\(f(x)=\\dfrac{x^2-3x+1}{x-2}\\).', 'Tìm tất cả các đường tiệm cận của đồ thị hàm số \\(f(x)=\\dfrac{x^2-3x+1}{x-2}\\).'),
     ('The degree of the numerator is one more than the degree of the denominator, so use polynomial division.', '[[Bậc]] của tử số lớn hơn bậc của mẫu số đúng một đơn vị, nên dùng [[phép chia đa thức]].'),
@@ -142,14 +142,14 @@ examples += EXAMPLE(3, ('Intermediate', 'Trung bình'), ('An oblique asymptote',
      T('So \\(f(x)=x-1-\\dfrac{1}{x-2}\\).', 'Do đó \\(f(x)=x-1-\\dfrac{1}{x-2}\\).'),
      T('\\(f(x)-(x-1)=-\\dfrac1{x-2}\\to0\\) as \\(x\\to\\pm\\infty\\). So \\(y=x-1\\) is an oblique asymptote.', '\\(f(x)-(x-1)=-\\dfrac1{x-2}\\to0\\) khi \\(x\\to\\pm\\infty\\). Vậy \\(y=x-1\\) là tiệm cận xiên.'),
      T('At \\(x=2\\) the numerator is \\(-1\\ne0\\), so \\(x=2\\) is a vertical asymptote. There is no horizontal asymptote because \\(f(x)\\to\\pm\\infty\\) as \\(x\\to\\pm\\infty\\).', 'Tại \\(x=2\\) tử số bằng \\(-1\\ne0\\), nên \\(x=2\\) là tiệm cận đứng. Không có tiệm cận ngang vì \\(f(x)\\to\\pm\\infty\\) khi \\(x\\to\\pm\\infty\\).')],
-    '\\(x=2\\) (vertical), \\(y=x-1\\) (oblique)')
+    T('\\(x=2\\) (vertical), \\(y=x-1\\) (oblique)', '\\(x=2\\) (tiệm cận đứng), \\(y=x-1\\) (tiệm cận xiên)'))
 examples += EXAMPLE(4, ('Advanced', 'Nâng cao'), ('Counting asymptotes', 'Đếm số đường tiệm cận'),
     T('How many asymptotes does the graph of \\(f(x)=\\dfrac{3x-1}{x^2-4}\\) have? Name them.', 'Đồ thị hàm số \\(f(x)=\\dfrac{3x-1}{x^2-4}\\) có bao nhiêu đường tiệm cận? Hãy nêu tên chúng.'),
     ('Look at the zeros of the denominator, then compare the degrees.', 'Xét các nghiệm của mẫu số, rồi so sánh bậc.'),
     [T('\\(x^2-4=0\\) gives \\(x=2\\) and \\(x=-2\\).', '\\(x^2-4=0\\) cho \\(x=2\\) và \\(x=-2\\).'),
      T('The numerator \\(3x-1\\) equals \\(5\\) at \\(x=2\\) and \\(-7\\) at \\(x=-2\\); both are non-zero. So \\(x=2\\) and \\(x=-2\\) are vertical asymptotes.', 'Tử số \\(3x-1\\) bằng \\(5\\) tại \\(x=2\\) và bằng \\(-7\\) tại \\(x=-2\\); cả hai đều khác 0. Vậy \\(x=2\\) và \\(x=-2\\) là các tiệm cận đứng.'),
      T('\\(\\deg(3x-1)=1<2=\\deg(x^2-4)\\), so \\(y=0\\) is a horizontal asymptote.', '\\(\\deg(3x-1)=1<2=\\deg(x^2-4)\\), nên \\(y=0\\) là tiệm cận ngang.')],
-    '3 asymptotes: \\(x=2\\), \\(x=-2\\), \\(y=0\\)')
+    T('3 asymptotes: \\(x=2\\), \\(x=-2\\), \\(y=0\\)', 'Có 3 đường tiệm cận: \\(x=2\\), \\(x=-2\\), \\(y=0\\)'))
 mc = [
  MCQ(1, ('Which line is a vertical asymptote of \\(y=\\dfrac{x+2}{x-5}\\)?', 'Đường thẳng nào là tiệm cận đứng của đồ thị \\(y=\\dfrac{x+2}{x-5}\\)?'),
      ['x=-2', 'x=5', 'y=1', 'y=5'], 'b',
@@ -166,7 +166,7 @@ mc = [
 ]
 tf = [
  TF(5, ('True or false: the graph of \\(f(x)=\\dfrac{x^2-4}{x-2}\\) has the vertical asymptote \\(x=2\\).', 'Đúng hay sai: đồ thị hàm số \\(f(x)=\\dfrac{x^2-4}{x-2}\\) có tiệm cận đứng \\(x=2\\).'), 'false',
-    ('False. For \\(x\\ne2\\), \\(f(x)=x+2\\), so \\(f(x)\\to4\\) as \\(x\\to2\\). The graph has a hole at \\((2,4)\\), not an asymptote.', 'Sai. Với \\(x\\ne2\\), \\(f(x)=x+2\\) nên \\(f(x)\\to4\\) khi \\(x\\to2\\). [[Đồ thị]] có [[điểm hổng]] tại \\((2,4)\\) chứ không có tiệm cận.')),
+    ('False. For \\(x\\ne2\\), \\(f(x)=x+2\\), so \\(f(x)\\to4\\) as \\(x\\to2\\). The graph has a hole at \\((2;4)\\), not an asymptote.', 'Sai. Với \\(x\\ne2\\), \\(f(x)=x+2\\) nên \\(f(x)\\to4\\) khi \\(x\\to2\\). [[Đồ thị]] có [[điểm hổng]] tại \\((2;4)\\) chứ không có tiệm cận.')),
  TF(6, ('True or false: the graph of a function can cross its horizontal asymptote.', 'Đúng hay sai: đồ thị hàm số có thể cắt tiệm cận ngang của nó.'), 'true',
     ('True. For \\(f(x)=\\dfrac{2x}{x^2+1}\\), the line \\(y=0\\) is a horizontal asymptote, and the graph passes through the origin.', 'Đúng. Với \\(f(x)=\\dfrac{2x}{x^2+1}\\), đường \\(y=0\\) là tiệm cận ngang và đồ thị đi qua gốc tọa độ.')),
 ]
@@ -195,7 +195,7 @@ S2 = [
   _m(4, r'Which of these functions has \(y=0\) as a horizontal asymptote?§Hàm số nào dưới đây nhận \(y=0\) làm tiệm cận ngang?', [r'\frac{x-1}{x}', r'\frac{x^2}{x-1}', r'\frac{x}{x^2+1}', 'x^2-1'], 'c',
       r'Only in \(\dfrac{x}{x^2+1}\) is the degree of the numerator smaller than the degree of the denominator.§Chỉ ở \(\dfrac{x}{x^2+1}\) bậc của tử số nhỏ hơn bậc của mẫu số.')],
  [_t(5, r'True or false: the graph of \(f(x)=\dfrac{x^2-9}{x-3}\) has the vertical asymptote \(x=3\).§Đúng hay sai: đồ thị hàm số \(f(x)=\dfrac{x^2-9}{x-3}\) có tiệm cận đứng \(x=3\).', 'false',
-      r'For \(x\ne3\), \(f(x)=x+3\), so \(f(x)\to6\) as \(x\to3\). The graph has a hole at \((3,6)\), not an asymptote.§Với \(x\ne3\), \(f(x)=x+3\) nên \(f(x)\to6\) khi \(x\to3\). Đồ thị có điểm hổng tại \((3,6)\) chứ không có tiệm cận.'),
+      r'For \(x\ne3\), \(f(x)=x+3\), so \(f(x)\to6\) as \(x\to3\). The graph has a hole at \((3;6)\), not an asymptote.§Với \(x\ne3\), \(f(x)=x+3\) nên \(f(x)\to6\) khi \(x\to3\). Đồ thị có điểm hổng tại \((3;6)\) chứ không có tiệm cận.'),
   _t(6, r'True or false: the graph of \(f(x)=\dfrac{x-1}{x^2+1}\) has the horizontal asymptote \(y=0\) and meets this line at \(x=1\).§Đúng hay sai: đồ thị hàm số \(f(x)=\dfrac{x-1}{x^2+1}\) có tiệm cận ngang \(y=0\) và cắt đường thẳng này tại \(x=1\).', 'true',
       r'The numerator has smaller degree, so \(y=0\) is a horizontal asymptote, and \(f(1)=0\). A graph can cross its horizontal asymptote.§Tử số có bậc nhỏ hơn nên \(y=0\) là tiệm cận ngang, và \(f(1)=0\). Đồ thị có thể cắt tiệm cận ngang.')],
  [_s(7, r'How many vertical asymptotes does the graph of \(y=\dfrac{x-1}{x^2-4}\) have?§Đồ thị hàm số \(y=\dfrac{x-1}{x^2-4}\) có bao nhiêu tiệm cận đứng?', '2', '2', 'w',
@@ -216,9 +216,9 @@ S3 = [
   _m(4, r'The graph of which function has the line \(y=0\) as a horizontal asymptote?§Đồ thị hàm số nào nhận đường thẳng \(y=0\) làm tiệm cận ngang?', [r'\frac{2x+1}{x-3}', r'\frac{x^2+1}{x}', r'\frac{3}{x^2-1}', 'x^3'], 'c',
       r'Only in \(\dfrac{3}{x^2-1}\) is the degree of the numerator smaller than the degree of the denominator.§Chỉ ở \(\dfrac{3}{x^2-1}\) bậc của tử số nhỏ hơn bậc của mẫu số.')],
  [_t(5, r'True or false: the graph of \(f(x)=\dfrac{x^2-x}{x-1}\) has the vertical asymptote \(x=1\).§Đúng hay sai: đồ thị hàm số \(f(x)=\dfrac{x^2-x}{x-1}\) có tiệm cận đứng \(x=1\).', 'false',
-      r'For \(x\ne1\), \(f(x)=\dfrac{x(x-1)}{x-1}=x\), so \(f(x)\to1\) as \(x\to1\). The graph has a hole at \((1,1)\), not an asymptote.§Với \(x\ne1\), \(f(x)=\dfrac{x(x-1)}{x-1}=x\) nên \(f(x)\to1\) khi \(x\to1\). Đồ thị có điểm hổng tại \((1,1)\) chứ không có tiệm cận.'),
+      r'For \(x\ne1\), \(f(x)=\dfrac{x(x-1)}{x-1}=x\), so \(f(x)\to1\) as \(x\to1\). The graph has a hole at \((1;1)\), not an asymptote.§Với \(x\ne1\), \(f(x)=\dfrac{x(x-1)}{x-1}=x\) nên \(f(x)\to1\) khi \(x\to1\). Đồ thị có điểm hổng tại \((1;1)\) chứ không có tiệm cận.'),
   _t(6, r'True or false: the graph of a function can have two different horizontal asymptotes.§Đúng hay sai: đồ thị hàm số có thể có hai tiệm cận ngang khác nhau.', 'true',
-      r'For \(y=\arctan x\), the line \(y=\dfrac\pi2\) is an asymptote as \(x\to+\infty\) and \(y=-\dfrac\pi2\) is an asymptote as \(x\to-\infty\).§Với \(y=\arctan x\), đường \(y=\dfrac\pi2\) là tiệm cận khi \(x\to+\infty\) và \(y=-\dfrac\pi2\) là tiệm cận khi \(x\to-\infty\).')],
+      r'For \(y=\dfrac{x}{\sqrt{x^2+1}}\), the line \(y=1\) is an asymptote as \(x\to+\infty\) and \(y=-1\) is an asymptote as \(x\to-\infty\).§Với \(y=\dfrac{x}{\sqrt{x^2+1}}\), đường \(y=1\) là tiệm cận khi \(x\to+\infty\) và \(y=-1\) là tiệm cận khi \(x\to-\infty\).')],
  [_s(7, r'How many vertical asymptotes does the graph of \(y=\dfrac{x+3}{x^2+9}\) have?§Đồ thị hàm số \(y=\dfrac{x+3}{x^2+9}\) có bao nhiêu tiệm cận đứng?', '0', '0', 'w',
       r'The denominator \(x^2+9\ge9\) is never zero, so there is no vertical asymptote.§Mẫu số \(x^2+9\ge9\) không bao giờ bằng 0 nên không có tiệm cận đứng.'),
   _s(8, r'The graph of \(y=\dfrac{6x+1}{9-2x}\) has a horizontal asymptote \(y=b\). Find \(b\).§Đồ thị \(y=\dfrac{6x+1}{9-2x}\) có tiệm cận ngang \(y=b\). Tìm \(b\).', '-3', r'\(-3\)', 'n',
@@ -232,7 +232,7 @@ S1 = [g for _, g in practice]
 practice = LEVEL_PRACTICE(_T, {1: S1, 2: S2, 3: S3})
 
 mistakes = [('<b>Forgetting to simplify.</b> A canceled factor such as \\(x-1\\) gives a hole, not a vertical asymptote.', '<b>Quên rút gọn.</b> Nhân tử đã được rút gọn như \\(x-1\\) chỉ cho [[điểm hổng]], không cho tiệm cận đứng.'),
-        ('<b>Checking only one end.</b> A horizontal asymptote must be checked at \\(+\\infty\\) and at \\(-\\infty\\). The graph of \\(y=\\arctan x\\) has two different ones.', '<b>Chỉ xét một phía.</b> Phải xét [[tiệm cận ngang]] cả khi \\(x\\to+\\infty\\) và \\(x\\to-\\infty\\). Đồ thị \\(y=\\arctan x\\) có hai tiệm cận ngang khác nhau.'),
+        ('<b>Checking only one end.</b> A horizontal asymptote must be checked at \\(+\\infty\\) and at \\(-\\infty\\). The graph of \\(y=\\dfrac{x}{\\sqrt{x^2+1}}\\) has two different ones.', '<b>Chỉ xét một phía.</b> Phải xét [[tiệm cận ngang]] cả khi \\(x\\to+\\infty\\) và \\(x\\to-\\infty\\). Đồ thị \\(y=\\dfrac{x}{\\sqrt{x^2+1}}\\) có hai tiệm cận ngang khác nhau.'),
         ('<b>Mixing up \\(x=a\\) and \\(y=b\\).</b> Vertical asymptotes are lines \\(x=a\\) (zeros of the denominator). Horizontal asymptotes are lines \\(y=b\\) (limits at infinity).', '<b>Nhầm \\(x=a\\) với \\(y=b\\).</b> Tiệm cận đứng có dạng \\(x=a\\) (nghiệm của mẫu số). Tiệm cận ngang có dạng \\(y=b\\) (giới hạn tại vô cực).'),
         ('<b>Looking for an oblique asymptote at the wrong time.</b> For a rational function it exists only when \\(\\deg P=\\deg Q+1\\).', '<b>Tìm tiệm cận xiên sai lúc.</b> Với hàm phân thức, tiệm cận xiên chỉ có khi \\(\\deg P=\\deg Q+1\\).')]
 summary = [

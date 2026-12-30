@@ -71,10 +71,15 @@ examples += EXAMPLE(5, ('Advanced', 'Nâng cao'), ('A lamp under a sloping roof'
    T('Roof: \\(1(x-0)-3(z-3)=0\\iff x-3z+9=0\\).', 'Mái: \\(1(x-0)-3(z-3)=0\\iff x-3z+9=0\\).'), T('\\(d=\\dfrac{|3-3+9|}{\\sqrt{1+9}}=\\dfrac{9}{\\sqrt{10}}\\approx2.85\\).', '\\(d=\\dfrac{|3-3+9|}{\\sqrt{1+9}}=\\dfrac{9}{\\sqrt{10}}\\approx2{,}85\\).')],
   T('\\(x-3z+9=0\\); about 2.85 m (the roof does not depend on \\(y\\): it slopes only in the \\(x\\)-direction).', '\\(x-3z+9=0\\); khoảng 2,85 m (phương trình mái không chứa \\(y\\): mái chỉ dốc theo hướng \\(Ox\\)).'))
 
+def _pt(n, M):
+    o = ''
+    for k, m0, v in zip(n, M, 'xyz'):
+        if k: o += ('-' if k < 0 else ('+' if o else '')) + ('' if abs(k) == 1 else str(abs(k))) + ('%s' % v if m0 == 0 else '(%s%+d)' % (v, -m0))
+    return '\\(%s=0\\).' % o
 def lvl(P):
     M, n = P['pn']; Dd = -dot(n, M)
     o1 = M4(1, 'The plane through \\(M%s\\) with normal vector \\(\\vec n=%s\\) is…' % (V3(M), V3(n)), 'Mặt phẳng qua \\(M%s\\), có vectơ pháp tuyến \\(\\vec n=%s\\) có phương trình…' % (V3(M), V3(n)), eq(*n, Dd), [eq(*n, -Dd), eq(*M, -dot(n, M)), eq(n[0], n[1], n[2], Dd + 2)],
-            '\\(%d(x%+d)%+d(y%+d)%+d(z%+d)=0\\).' % (n[0], -M[0], n[1], -M[1], n[2], -M[2]), '\\(%d(x%+d)%+d(y%+d)%+d(z%+d)=0\\).' % (n[0], -M[0], n[1], -M[1], n[2], -M[2]))
+            _pt(n, M), _pt(n, M))
     A, B, C = P['three']; nn = cross(sub(B, A), sub(C, A)); g = math.gcd(math.gcd(abs(nn[0]), abs(nn[1])), abs(nn[2])); nn = tuple(x // g for x in nn); D2 = -dot(nn, A)
     assert dot(nn, B) + D2 == 0 and dot(nn, C) + D2 == 0
     o2 = M4(2, 'A solar panel is a flat plate through the corners \\(A%s\\), \\(B%s\\), \\(C%s\\). The equation of its plane is…' % (V3(A), V3(B), V3(C)), 'Một tấm pin mặt trời phẳng đi qua ba góc \\(A%s\\), \\(B%s\\), \\(C%s\\). Phương trình mặt phẳng chứa tấm pin là…' % (V3(A), V3(B), V3(C)),

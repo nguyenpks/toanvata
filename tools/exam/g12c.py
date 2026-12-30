@@ -721,7 +721,7 @@ def _b8():
         D = sub(add(A, C), B)
         return mcq(r, r'Trong không gian \(Oxyz\), cho \(A%s\), \(B%s\), \(C%s\). Toạ độ điểm \(D\) để \(ABCD\) là hình bình hành là' % (P3(A), P3(B), P3(C)), r'\(%s\)' % P3(D),
                    [r'\(%s\)' % P3(x) for x in (sub(add(A, B), C), sub(add(B, C), A), add(add(A, B), C), sub(B, add(A, C)))],
-                   r'\(\overrightarrow{AD}=\overrightarrow{BC}\Rightarrow D=A+C-B=%s\).' % P3(D), 'TH')
+                   r'\(\overrightarrow{AD}=\overrightarrow{BC}\Rightarrow D(x_A+x_C-x_B;\,y_A+y_C-y_B;\,z_A+z_C-z_B)\), tức là \(D%s\).' % P3(D), 'TH')
 
     def i12(r):
         while True:
@@ -764,8 +764,8 @@ def _b8():
             r'\(\overrightarrow{AB}=%s,\ \overrightarrow{AC}=%s\), tích vô hướng \(%d\) nên góc \(A\) %s.' % (P3(AB), P3(AC), d, kind))
 
     def ii3(r):
-        A = rp(r, -20, 20)
-        u, L = qvec(r, pick(r, [1, 2, 3]))
+        A = rp(r, -20, 20); A = (A[0], A[1], r.randint(0, 2))          # mặt đất z = 0
+        u, L = qvec(r, pick(r, [1, 2, 3])); u = (u[0], u[1], abs(u[2]))
         B = add(A, u)
         R = pick(r, [L - 1, L, L + 3])
         oa, ob, oc, od = TF(r), TF(r), TF(r), TF(r)
@@ -776,7 +776,7 @@ def _b8():
             (r'Trung điểm của đoạn \(AB\) là \(%s\).' % P3(Mm if ob else add(A, B)), ob, 'NB'),
             (r'Khoảng cách từ trạm rađa đến máy bay là \(%d\) km.' % (L if oc else L + 1), oc, 'TH'),
             ('Rađa %s máy bay.' % ('phát hiện được' if ok == od else 'không phát hiện được'), od, 'VD')],
-            r'\(AB=\sqrt{%d}=%d\) km %s \(%d\) km nên rađa %s máy bay.' % (dot(u, u), L, '≤' if ok else '>', R, 'phát hiện được' if ok else 'không phát hiện được'))
+            r'\(AB=\sqrt{%d}=%d%s%d\) (km) nên rađa %s máy bay.' % (dot(u, u), L, '\\le ' if ok else '>', R, 'phát hiện được' if ok else 'không phát hiện được'))
 
     def ii4(r):
         A, B, C = rp(r), rp(r), rp(r)
@@ -792,7 +792,7 @@ def _b8():
             (r'Điểm \(E%s\) thẳng hàng với \(A\) và \(B\).' % P3(E if ob else add(E, (0, 0, 1))), ob, 'NB'),
             (r'\(ABCD\) là hình bình hành khi \(D%s\).' % P3(D if oc else sub(add(B, C), A)), oc, 'TH'),
             (r'\(AC=%s\).' % (rad(dot(AC, AC)) if od else rad(dot(AC, AC) + 2)), od, 'VD')],
-            r'\(\overrightarrow{AE}=%d\overrightarrow{AB}\) khi \(E%s\); \(D=A+C-B=%s\); \(AC=\sqrt{%d}\).' % (k, P3(E), P3(D), dot(AC, AC)))
+            r'\(\overrightarrow{AE}=%d\overrightarrow{AB}\) khi \(E%s\); \(\overrightarrow{AD}=\overrightarrow{BC}\) khi \(D%s\); \(AC=\sqrt{%d}\).' % (k, P3(E), P3(D), dot(AC, AC)))
 
     def iii1(r):
         u, v = rp(r, -9, 9), rp(r, -9, 9)
@@ -835,7 +835,7 @@ def _b8():
 
     def iii6(r):
         while True:
-            A, B, C = rp(r, -5, 5), rp(r, -5, 5), rp(r, -5, 5)
+            A, B, C = [(q[0], q[1], abs(q[2]) + 1) for q in (rp(r, -5, 5), rp(r, -5, 5), rp(r, -5, 5))]     # độ cao dương
             u, v = sub(B, A), sub(C, A)
             if dot(u, u) and dot(v, v):
                 g = deg(u, v)

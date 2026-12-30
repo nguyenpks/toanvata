@@ -181,8 +181,8 @@ def m1_param(r, lv):
     return dict(en='Find \\(m\\) so that \\(f(x)=%s\\) has a local %s at \\(x=%d\\).' % (ft_gen, 'minimum' if typ == 'min' else 'maximum', x0),
                 vi='Tìm \\(m\\) để hàm số \\(f(x)=%s\\) đạt cực %s tại \\(x=%d\\).' % (ft_gen, 'tiểu' if typ == 'min' else 'đại', x0),
                 opts=nopts(r, m, [other, x0, -m if -m != m else m + 3, m + 2 if m + 2 != other else m - 2]),
-                ee="\\(f'(x)=3(x-m+1)(x-m-1)\\): local maximum at \\(x=m-1\\), local minimum at \\(x=m+1\\). So \\(%s=%d\\Rightarrow m=%d\\) (check: \\(f''(%d)%s0\\))." % ('m+1' if typ == 'min' else 'm-1', x0, m, x0, '\\gt' if typ == 'min' else '\\lt'),
-                ev="\\(f'(x)=3(x-m+1)(x-m-1)\\): cực đại tại \\(x=m-1\\), cực tiểu tại \\(x=m+1\\). Vậy \\(%s=%d\\Rightarrow m=%d\\) (thử lại: \\(f''(%d)%s0\\))." % ('m+1' if typ == 'min' else 'm-1', x0, m, x0, '\\gt' if typ == 'min' else '\\lt'))
+                ee="\\(f'(x)=3(x-m+1)(x-m-1)\\): local maximum at \\(x=m-1\\), local minimum at \\(x=m+1\\). So \\(%s=%d\\Rightarrow m=%d\\) (\\(f'\\) changes from \\(%s\\) to \\(%s\\) at \\(x=%d\\))." % ('m+1' if typ == 'min' else 'm-1', x0, m, '-' if typ == 'min' else '+', '+' if typ == 'min' else '-', x0),
+                ev="\\(f'(x)=3(x-m+1)(x-m-1)\\): cực đại tại \\(x=m-1\\), cực tiểu tại \\(x=m+1\\). Vậy \\(%s=%d\\Rightarrow m=%d\\) (khi đó \\(f'\\) đổi dấu từ \\(%s\\) sang \\(%s\\) tại \\(x=%d\\))." % ('m+1' if typ == 'min' else 'm-1', x0, m, '-' if typ == 'min' else '+', '+' if typ == 'min' else '-', x0))
 
 def m1_sales(r, lv):
     a = r.choice([2, 3, 4, 5]); T = 2 * a + r.choice([2, 3, 4]); c = r.choice([10, 20, 50])
@@ -225,8 +225,8 @@ def m2_graph(r, lv):
     return dict(en='The figure shows the graph of \\(y=f(x)\\) on \\([%d;\\,%d]\\). The %s value of \\(f\\) on \\([%d;\\,%d]\\) is…' % (a, b, 'largest' if ask == 'max' else 'smallest', a, b),
                 vi='Hình vẽ là đồ thị của hàm số \\(y=f(x)\\) trên đoạn \\([%d;\\,%d]\\). Giá trị %s của \\(f\\) trên đoạn \\([%d;\\,%d]\\) là' % (a, b, 'lớn nhất' if ask == 'max' else 'nhỏ nhất', a, b),
                 opts=nopts(r, good, [x for x in loc + list(vals.values()) if x != good] + [good + 1]), fig=G.FIG(img, 'Graph on a closed interval', 'Đồ thị trên một đoạn', 320),
-                ee='Compare the heights at the ends and at the turning points: \\(%s\\); the %s is \\(%s\\).' % (', '.join('f(%d)=%s' % (x, frt(v)) for x, v in vals.items()), 'largest' if ask == 'max' else 'smallest', frt(good)),
-                ev='So sánh độ cao tại hai đầu mút và các điểm cực trị: \\(%s\\); giá trị %s là \\(%s\\).' % (', '.join('f(%d)=%s' % (x, frt(v)) for x, v in vals.items()), 'lớn nhất' if ask == 'max' else 'nhỏ nhất', frt(good)))
+                ee='Compare the heights at the ends and at the turning points: \\(%s\\); the %s is \\(%s\\).' % (';\\ '.join('f(%d)=%s' % (x, frt(v)) for x, v in vals.items()), 'largest' if ask == 'max' else 'smallest', frt(good)),
+                ev='So sánh độ cao tại hai đầu mút và các điểm cực trị: \\(%s\\); giá trị %s là \\(%s\\).' % (';\\ '.join('f(%d)=%s' % (x, frt(v)) for x, v in vals.items()), 'lớn nhất' if ask == 'max' else 'nhỏ nhất', frt(good)))
 
 def m2_vt(r, lv):
     for _ in range(500):
@@ -241,16 +241,20 @@ def m2_vt(r, lv):
     return dict(en='The variation table of \\(y=f(x)\\) on \\([%d;\\,%d]\\) is shown. The %s value of \\(f\\) on this interval is…' % (a, b, 'largest' if ask == 'max' else 'smallest'),
                 vi='Cho bảng biến thiên của hàm số \\(y=f(x)\\) trên đoạn \\([%d;\\,%d]\\). Giá trị %s của \\(f\\) trên đoạn này là' % (a, b, 'lớn nhất' if ask == 'max' else 'nhỏ nhất'),
                 opts=nopts(r, good, [v for v in vals if v != good] + [a, b]), fig=VTFIG(pts, sg),
-                ee='Compare all the values in the bottom row: \\(%s\\).' % ', '.join(frt(v) for v in vals), ev='So sánh mọi giá trị ở hàng cuối: \\(%s\\).' % ', '.join(frt(v) for v in vals))
+                ee='Compare all the values in the bottom row: \\(%s\\).' % ';\\ '.join(frt(v) for v in vals), ev='So sánh mọi giá trị ở hàng cuối: \\(%s\\).' % ';\\ '.join(frt(v) for v in vals))
 
-TRG = [('y=3\\sin x+4\\cos x', 'max', '5', ['7', '1', '4']), ('y=3\\sin x+4\\cos x', 'min', '-5', ['-7', '-1', '-4']), ('y=\\sin x+\\sqrt3\\cos x', 'max', '2', ['1+\\sqrt3', '\\sqrt3', '1']),
+TRG = [('y=2\\cos^2x+4\\cos x-1', 'max', '5', ['-3', '3', '1']), ('y=2\\cos^2x+4\\cos x-1', 'min', '-3', ['5', '-1', '-7']),
        ('y=\\cos 2x+2\\sin x', 'max', '\\dfrac32', ['3', '1', '2']), ('y=\\sin^2x-4\\sin x+3', 'max', '8', ['3', '0', '4']), ('y=\\sin^2x-4\\sin x+3', 'min', '0', ['-1', '3', '2']),
-       ('y=2\\sin^2x+\\cos 2x', 'max', '1', ['3', '2', '0']), ('y=\\sin x\\cos x', 'max', '\\dfrac12', ['1', '2', '\\dfrac14'])]
+       ('y=2\\sin^2x+\\cos 2x', 'max', '1', ['3', '2', '0']), ('y=\\sin x\\cos x', 'max', '\\dfrac12', ['1', '2', '\\dfrac14']), ('y=\\cos^2x-2\\cos x', 'max', '3', ['1', '-1', '2'])]
+TRX = {'y=2\\cos^2x+4\\cos x-1': 't=\\cos x', 'y=\\cos^2x-2\\cos x': 't=\\cos x', 'y=\\cos 2x+2\\sin x': 't=\\sin x', 'y=\\sin^2x-4\\sin x+3': 't=\\sin x'}
 def m2_trig(r, lv):
     fx, typ, g, b = r.choice(TRG)
+    if fx in TRX:
+        he = 'Let \\(%s\\), \\(t\\in[-1;1]\\), write \\(y\\) as a function of \\(t\\) and compare its values on \\([-1;1]\\).' % TRX[fx]; hv = 'Đặt \\(%s\\), \\(t\\in[-1;1]\\), viết \\(y\\) theo \\(t\\) rồi so sánh các giá trị trên đoạn \\([-1;1]\\).' % TRX[fx]
+    elif 'cos 2x' in fx: he, hv = 'Since \\(\\cos2x=1-2\\sin^2x\\), \\(y=1\\) for every \\(x\\).', 'Vì \\(\\cos2x=1-2\\sin^2x\\) nên \\(y=1\\) với mọi \\(x\\).'
+    else: he, hv = '\\(y=\\dfrac12\\sin2x\\) and \\(-1\\le\\sin2x\\le1\\).', '\\(y=\\dfrac12\\sin2x\\) và \\(-1\\le\\sin2x\\le1\\).'
     return dict(en='The %s value of \\(%s\\) on \\(\\mathbb R\\) is…' % ('largest' if typ == 'max' else 'smallest', fx), vi='Giá trị %s của hàm số \\(%s\\) trên \\(\\mathbb R\\) là' % ('lớn nhất' if typ == 'max' else 'nhỏ nhất', fx),
-                opts=[g] + b, ee='Write \\(y\\) in terms of one quantity (for example \\(t=\\sin x\\in[-1;1]\\), or \\(a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi)\\)) and study it on its range. Answer: \\(%s\\).' % g,
-                ev='Đưa \\(y\\) về một đại lượng (chẳng hạn \\(t=\\sin x\\in[-1;1]\\), hoặc \\(a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi)\\)) rồi khảo sát trên miền giá trị của nó. Đáp số: \\(%s\\).' % g)
+                opts=[g] + b, ee=he + ' Answer: \\(%s\\).' % g, ev=hv + ' Đáp số: \\(%s\\).' % g)
 
 SQ = [('y=x+\\sqrt{4-x^2}', 'max', '2\\sqrt2', ['2', '4', '\\sqrt2']), ('y=x+\\sqrt{4-x^2}', 'min', '-2', ['0', '-2\\sqrt2', '2']), ('y=\\sqrt x+\\sqrt{4-x}', 'max', '2\\sqrt2', ['4', '2', '\\sqrt2']),
       ('y=\\sqrt x+\\sqrt{4-x}', 'min', '2', ['0', '\\sqrt2', '2\\sqrt2']), ('y=x\\sqrt{4-x^2}', 'max', '2', ['4', '\\sqrt2', '2\\sqrt2']), ('y=x+\\sqrt{2-x^2}', 'max', '2', ['\\sqrt2', '2\\sqrt2', '1'])]
@@ -270,8 +274,8 @@ def m2_param(r, lv):
                    'Find \\(m\\) so that the %s value of \\(f(x)=x^2-2x+m\\) on \\([0;\\,%d]\\) equals \\(%d\\).' % ('smallest' if ask == 'min' else 'largest', b, T),
                 vi='Tìm \\(m\\) để giá trị %s của hàm số \\(f(x)=x^2-%sx+m\\) trên đoạn \\([0;\\,%d]\\) bằng \\(%d\\).' % ('nhỏ nhất' if ask == 'min' else 'lớn nhất', '2' if c == 1 else '%d' % (2 * c), b, T),
                 opts=nopts(r, m, [T, T - c * c if ask == 'min' else T + c * c, T + max(0, b * b - 2 * c * b) if ask == 'min' else T - c * c, m + 1]),
-                ee='On \\([0;%d]\\): smallest \\(f(%d)=m-%d\\), largest \\(f(%d)=m+%d\\). Setting the %s equal to \\(%d\\) gives \\(m=%d\\).' % (b, c, c * c, b if b * b - 2 * c * b > 0 else 0, max(0, b * b - 2 * c * b), 'smallest' if ask == 'min' else 'largest', T, m),
-                ev='Trên \\([0;%d]\\): nhỏ nhất \\(f(%d)=m-%d\\), lớn nhất \\(f(%d)=m+%d\\). Cho giá trị %s bằng \\(%d\\) được \\(m=%d\\).' % (b, c, c * c, b if b * b - 2 * c * b > 0 else 0, max(0, b * b - 2 * c * b), 'nhỏ nhất' if ask == 'min' else 'lớn nhất', T, m))
+                ee='On \\([0;%d]\\): smallest \\(f(%d)=m-%d\\), largest \\(f(%d)=m%s\\). Setting the %s equal to \\(%d\\) gives \\(m=%d\\).' % (b, c, c * c, b if b * b - 2 * c * b > 0 else 0, ('+%d' % (b * b - 2 * c * b)) if b * b - 2 * c * b > 0 else '', 'smallest' if ask == 'min' else 'largest', T, m),
+                ev='Trên \\([0;%d]\\): nhỏ nhất \\(f(%d)=m-%d\\), lớn nhất \\(f(%d)=m%s\\). Cho giá trị %s bằng \\(%d\\) được \\(m=%d\\).' % (b, c, c * c, b if b * b - 2 * c * b > 0 else 0, ('+%d' % (b * b - 2 * c * b)) if b * b - 2 * c * b > 0 else '', 'nhỏ nhất' if ask == 'min' else 'lớn nhất', T, m))
 
 EXM = [('y=xe^{-x}', '[0;\\,2]', 'max', '\\dfrac1e', ['\\dfrac{2}{e^2}', '0', 'e']), ('y=x-\\ln x', '\\left[\\dfrac12;\\,e\\right]', 'min', '1', ['\\dfrac12+\\ln2', 'e-1', '0']),
        ('y=\\dfrac{\\ln x}{x}', '[1;\\,e^2]', 'max', '\\dfrac1e', ['\\dfrac{2}{e^2}', '0', 'e']), ('y=e^x-x', '[-1;\\,1]', 'min', '1', ['0', 'e-1', '\\dfrac1e+1']),
@@ -486,13 +490,17 @@ def s4_count(r, lv):
                 ev='\\(%s\\Leftrightarrow f(x)=%s\\); đường thẳng \\(y=%s\\) cắt đồ thị tại \\(%d\\) điểm.' % (eq, frt(t), frt(t), n))
 
 def s4_quartic(r, lv):
-    a = r.choice([1, 2, 3]); c = r.randint(-3, 4)
-    fx = 'y=x^4-%dx^2%s' % (2 * a * a, ('+%d' % c) if c > 0 else (str(c) if c else ''))
-    S = a ** 5
-    return dict(en='The three extreme points of the graph of \\(%s\\) form a triangle. Its area is…' % fx, vi='Ba điểm cực trị của đồ thị hàm số \\(%s\\) tạo thành một tam giác. Diện tích tam giác đó là' % fx,
-                opts=nopts(r, S, [2 * S, a ** 4, a ** 3, S + a * a]),
-                ee="\\(y'=4x(x^2-%d)\\): points \\((0;%d)\\), \\((\\pm%d;%d)\\). Base \\(%d\\), height \\(%d\\): area \\(\\dfrac12\\cdot%d\\cdot%d=%d\\)." % (a * a, c, a, c - a ** 4, 2 * a, a ** 4, 2 * a, a ** 4, S),
-                ev="\\(y'=4x(x^2-%d)\\): các điểm \\((0;%d)\\), \\((\\pm%d;%d)\\). Đáy \\(%d\\), chiều cao \\(%d\\): diện tích \\(\\dfrac12\\cdot%d\\cdot%d=%d\\)." % (a * a, c, a, c - a ** 4, 2 * a, a ** 4, 2 * a, a ** 4, S))
+    # 30/12/2026: thay hàm trùng phương (ngoài yêu cầu cần đạt) bằng hàm bậc hai trên bậc nhất – tâm đối xứng
+    p = r.choice([-3, -2, -1, 1, 2, 3]); m = r.choice([x for x in range(-3, 4) if x != 0]); k = r.choice([-4, -3, -2, 2, 3, 4])
+    b, c = m - p, k - m * p                                   # (x−p)(x+m)+k = x² + (m−p)x + (k−mp)
+    fx = 'y=\\dfrac{%s}{%s}' % (poly_tex(1, b, c), poly_tex(0, 1, -p)); yI = p + m
+    ob = 'y=' + poly_tex(0, 1, m); pt = lambda u, v: '(%d;\\,%d)' % (u, v)
+    opts = [pt(p, yI)]
+    for q in (pt(-p, m - p), pt(p, m), pt(p, -yI), pt(-p, yI), pt(yI, p), pt(p, yI + 1)):
+        if q not in opts: opts.append(q)
+    return dict(en='The center of symmetry of the graph of \\(%s\\) is the point…' % fx, vi='Tâm đối xứng của đồ thị hàm số \\(%s\\) là điểm' % fx, opts=opts[:4],
+                ee='\\(y=%s%s\\): asymptotes \\(x=%d\\) and \\(%s\\). They meet at \\(%s\\), the center of symmetry.' % (poly_tex(0, 1, m), ('+' if k > 0 else '-') + '\\dfrac{%d}{%s}' % (abs(k), poly_tex(0, 1, -p)), p, ob, pt(p, yI)),
+                ev='\\(y=%s%s\\): các tiệm cận là \\(x=%d\\) và \\(%s\\). Chúng cắt nhau tại \\(%s\\), đó là tâm đối xứng.' % (poly_tex(0, 1, m), ('+' if k > 0 else '-') + '\\dfrac{%d}{%s}' % (abs(k), poly_tex(0, 1, -p)), p, ob, pt(p, yI)))
 
 def s4_vt_identify(r, lv):
     C = cubic_from(r); p, q, s, f, d = C['p'], C['q'], C['s'], C['f'], C['d']
@@ -519,8 +527,8 @@ def s4_intersect(r, lv):
     curve = 'y=' + poly_tex3(1, -S, 0, 0); line = 'y=' + poly_tex(0, -P2, P3)
     return dict(en='How many points do the graphs of \\(%s\\) and \\(%s\\) have in common?' % (curve, line), vi='Đồ thị hàm số \\(%s\\) và đường thẳng \\(%s\\) có bao nhiêu điểm chung?' % (curve, line),
                 opts=nopts(r, n, [3, 2, 1, 0]),
-                ee='Solve \\(%s=%s\\Leftrightarrow %s=0\\), whose roots are \\(%s\\): \\(%d\\) common point(s).' % (poly_tex3(1, -S, 0, 0), poly_tex(0, -P2, P3), poly_tex3(1, -S, P2, -P3), ', '.join(str(x) for x in sorted(set(roots))), n),
-                ev='Giải \\(%s=%s\\Leftrightarrow %s=0\\), có nghiệm \\(%s\\): \\(%d\\) điểm chung.' % (poly_tex3(1, -S, 0, 0), poly_tex(0, -P2, P3), poly_tex3(1, -S, P2, -P3), ', '.join(str(x) for x in sorted(set(roots))), n))
+                ee='Solve \\(%s=%s\\Leftrightarrow %s=0\\), whose roots are \\(%s\\): \\(%d\\) common point(s).' % (poly_tex3(1, -S, 0, 0), poly_tex(0, -P2, P3), poly_tex3(1, -S, P2, -P3), ';\\ '.join(str(x) for x in sorted(set(roots))), n),
+                ev='Giải \\(%s=%s\\Leftrightarrow %s=0\\), có nghiệm \\(%s\\): \\(%d\\) điểm chung.' % (poly_tex3(1, -S, 0, 0), poly_tex(0, -P2, P3), poly_tex3(1, -S, P2, -P3), ';\\ '.join(str(x) for x in sorted(set(roots))), n))
 
 D4 = [s4_identify, s4_rational, s4_signs, s4_mrange, s4_count, s4_quartic, s4_vt_identify, s4_intersect]
 
