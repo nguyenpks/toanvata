@@ -1,5 +1,1426 @@
 [
   {
+    "id": "g6-natural-01",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Tập hợp",
+    "description": "Bài 1 – Tập hợp, phần tử, kí hiệu ∈, ∉; liệt kê phần tử, chỉ ra tính chất đặc trưng; số phần tử.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade6/natural-numbers/sets.html",
+    "tags": [
+      "tập hợp",
+      "phần tử"
+    ],
+    "no": 1
+  },
+  {
+    "id": "g6-natural-02",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Cách ghi số tự nhiên",
+    "description": "Bài 2 – Hệ thập phân, hàng và giá trị của chữ số, dạng tổng; số La Mã không quá 30.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-01"
+    ],
+    "path": "lessons/grade6/natural-numbers/natural-numbers.html",
+    "tags": [
+      "chữ số",
+      "số La Mã"
+    ],
+    "no": 2
+  },
+  {
+    "id": "g6-natural-03",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Thứ tự trong tập hợp các số tự nhiên",
+    "description": "Bài 3 – So sánh số tự nhiên, tia số, số liền trước, số liền sau, số tự nhiên liên tiếp, sắp xếp, tính chất bắc cầu.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-02"
+    ],
+    "path": "lessons/grade6/natural-numbers/ordering.html",
+    "tags": [
+      "so sánh",
+      "tia số"
+    ],
+    "no": 3
+  },
+  {
+    "id": "g6-natural-04",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Phép cộng và phép trừ số tự nhiên",
+    "description": "Bài 4 – Số hạng, tổng, số bị trừ, số trừ, hiệu; tính chất giao hoán, kết hợp; tính nhanh; tìm x; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-03"
+    ],
+    "path": "lessons/grade6/natural-numbers/add-subtract.html",
+    "tags": [
+      "phép cộng",
+      "phép trừ"
+    ],
+    "no": 4
+  },
+  {
+    "id": "g6-natural-05",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Phép nhân và phép chia số tự nhiên",
+    "description": "Bài 5 – Thừa số, tích, số bị chia, số chia, thương, số dư; tính chất của phép nhân; phép chia có dư; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-04"
+    ],
+    "path": "lessons/grade6/natural-numbers/multiply-divide.html",
+    "tags": [
+      "phép nhân",
+      "phép chia"
+    ],
+    "no": 5
+  },
+  {
+    "id": "g6-natural-06",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Lũy thừa với số mũ tự nhiên",
+    "description": "Bài 6 – Lũy thừa, cơ số, số mũ; bình phương, lập phương; nhân, chia hai lũy thừa cùng cơ số; lũy thừa của 10.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-05"
+    ],
+    "path": "lessons/grade6/natural-numbers/powers.html",
+    "tags": [
+      "lũy thừa",
+      "số mũ"
+    ],
+    "no": 6
+  },
+  {
+    "id": "g6-natural-07",
+    "grade": 6,
+    "category": "Tập hợp các số tự nhiên",
+    "title": "Thứ tự thực hiện các phép tính",
+    "description": "Bài 7 – Thứ tự thực hiện các phép tính trong biểu thức không có và có dấu ngoặc; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-06"
+    ],
+    "path": "lessons/grade6/natural-numbers/order-of-operations.html",
+    "tags": [
+      "thứ tự thực hiện phép tính",
+      "biểu thức"
+    ],
+    "no": 7
+  },
+  {
+    "id": "g6-divisibility-01",
+    "grade": 6,
+    "category": "Tính chia hết trong tập hợp các số tự nhiên",
+    "title": "Quan hệ chia hết và tính chất",
+    "description": "Bài 8 – Quan hệ chia hết, ước và bội; tính chất chia hết của một tổng, một hiệu.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-natural-07"
+    ],
+    "path": "lessons/grade6/divisibility/divisibility.html",
+    "tags": [
+      "ước",
+      "bội",
+      "chia hết"
+    ],
+    "no": 8
+  },
+  {
+    "id": "g6-divisibility-02",
+    "grade": 6,
+    "category": "Tính chia hết trong tập hợp các số tự nhiên",
+    "title": "Dấu hiệu chia hết",
+    "description": "Bài 9 – Dấu hiệu chia hết cho 2, 5, 3, 9; tìm chữ số; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-divisibility-01"
+    ],
+    "path": "lessons/grade6/divisibility/divisibility-rules.html",
+    "tags": [
+      "dấu hiệu chia hết"
+    ],
+    "no": 9
+  },
+  {
+    "id": "g6-divisibility-03",
+    "grade": 6,
+    "category": "Tính chia hết trong tập hợp các số tự nhiên",
+    "title": "Số nguyên tố",
+    "description": "Bài 10 – Số nguyên tố, hợp số; phân tích một số ra thừa số nguyên tố (sơ đồ cây, cột dọc).",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-divisibility-02"
+    ],
+    "path": "lessons/grade6/divisibility/prime-numbers.html",
+    "tags": [
+      "số nguyên tố",
+      "hợp số"
+    ],
+    "no": 10
+  },
+  {
+    "id": "g6-divisibility-04",
+    "grade": 6,
+    "category": "Tính chia hết trong tập hợp các số tự nhiên",
+    "title": "Ước chung. Ước chung lớn nhất",
+    "description": "Bài 11 – Ước chung, ƯCLN (liệt kê, phân tích ra thừa số nguyên tố); hai số nguyên tố cùng nhau; phân số tối giản; bài toán chia đều.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-divisibility-03"
+    ],
+    "path": "lessons/grade6/divisibility/gcf.html",
+    "tags": [
+      "ước chung",
+      "ƯCLN"
+    ],
+    "no": 11
+  },
+  {
+    "id": "g6-divisibility-05",
+    "grade": 6,
+    "category": "Tính chia hết trong tập hợp các số tự nhiên",
+    "title": "Bội chung. Bội chung nhỏ nhất",
+    "description": "Bài 12 – Bội chung, BCNN (liệt kê, phân tích ra thừa số nguyên tố); mẫu chung nhỏ nhất; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-divisibility-04"
+    ],
+    "path": "lessons/grade6/divisibility/lcm.html",
+    "tags": [
+      "bội chung",
+      "BCNN"
+    ],
+    "no": 12
+  },
+  {
+    "id": "g6-integers-01",
+    "grade": 6,
+    "category": "Số nguyên",
+    "title": "Tập hợp các số nguyên",
+    "description": "Bài 13 – Số nguyên dương, số nguyên âm, tập hợp ℤ; trục số; số đối; so sánh, sắp xếp số nguyên.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-divisibility-05"
+    ],
+    "path": "lessons/grade6/integers/set-of-integers.html",
+    "tags": [
+      "số nguyên",
+      "trục số"
+    ],
+    "no": 13
+  },
+  {
+    "id": "g6-integers-02",
+    "grade": 6,
+    "category": "Số nguyên",
+    "title": "Phép cộng và phép trừ số nguyên",
+    "description": "Bài 14 – Cộng hai số nguyên cùng dấu, khác dấu; trừ là cộng với số đối; tính chất; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-integers-01"
+    ],
+    "path": "lessons/grade6/integers/add-subtract-integers.html",
+    "tags": [
+      "cộng số nguyên",
+      "trừ số nguyên"
+    ],
+    "no": 14
+  },
+  {
+    "id": "g6-integers-03",
+    "grade": 6,
+    "category": "Số nguyên",
+    "title": "Quy tắc dấu ngoặc",
+    "description": "Bài 15 – Quy tắc dấu ngoặc; tổng đại số, nhóm số hạng; tính nhanh; tìm x.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-integers-02"
+    ],
+    "path": "lessons/grade6/integers/bracket-rules.html",
+    "tags": [
+      "quy tắc dấu ngoặc"
+    ],
+    "no": 15
+  },
+  {
+    "id": "g6-integers-04",
+    "grade": 6,
+    "category": "Số nguyên",
+    "title": "Phép nhân số nguyên",
+    "description": "Bài 16 – Nhân hai số nguyên, quy tắc dấu, tính chất của phép nhân; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-integers-03"
+    ],
+    "path": "lessons/grade6/integers/multiply-integers.html",
+    "tags": [
+      "nhân số nguyên"
+    ],
+    "no": 16
+  },
+  {
+    "id": "g6-integers-05",
+    "grade": 6,
+    "category": "Số nguyên",
+    "title": "Phép chia hết. Ước và bội của một số nguyên",
+    "description": "Bài 17 – Phép chia hết hai số nguyên, dấu của thương; ước và bội của một số nguyên.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-integers-04"
+    ],
+    "path": "lessons/grade6/integers/divisors-multiples.html",
+    "tags": [
+      "ước",
+      "bội",
+      "số nguyên"
+    ],
+    "no": 17
+  },
+  {
+    "id": "g6-shapes-01",
+    "grade": 6,
+    "category": "Một số hình phẳng trong thực tiễn",
+    "title": "Hình tam giác đều. Hình vuông. Hình lục giác đều",
+    "description": "Bài 18 – Tam giác đều, hình vuông, lục giác đều: cạnh, góc, đường chéo; vẽ hình; chu vi, ghép hình.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-integers-05"
+    ],
+    "path": "lessons/grade6/plane-shapes/triangle-square-hexagon.html",
+    "tags": [
+      "tam giác đều",
+      "hình vuông",
+      "lục giác đều"
+    ],
+    "no": 18
+  },
+  {
+    "id": "g6-shapes-02",
+    "grade": 6,
+    "category": "Một số hình phẳng trong thực tiễn",
+    "title": "Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+    "description": "Bài 19 – Hình chữ nhật, hình thoi, hình bình hành, hình thang cân: cạnh, góc, đường chéo; vẽ hình.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-shapes-01"
+    ],
+    "path": "lessons/grade6/plane-shapes/quadrilaterals.html",
+    "tags": [
+      "hình chữ nhật",
+      "hình thoi",
+      "hình bình hành",
+      "hình thang cân"
+    ],
+    "no": 19
+  },
+  {
+    "id": "g6-shapes-03",
+    "grade": 6,
+    "category": "Một số hình phẳng trong thực tiễn",
+    "title": "Chu vi và diện tích của một số tứ giác đã học",
+    "description": "Bài 20 – Chu vi, diện tích hình vuông, hình chữ nhật, hình bình hành, hình thoi, hình thang cân; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-shapes-02"
+    ],
+    "path": "lessons/grade6/plane-shapes/perimeter-area.html",
+    "tags": [
+      "chu vi",
+      "diện tích"
+    ],
+    "no": 20
+  },
+  {
+    "id": "g6-symmetry-01",
+    "grade": 6,
+    "category": "Tính đối xứng của hình phẳng trong tự nhiên",
+    "title": "Hình có trục đối xứng",
+    "description": "Bài 21 – Trục đối xứng của các hình phẳng, chữ cái, hình trong tự nhiên; kiểm tra bằng gấp giấy; vẽ hoàn thiện hình đối xứng.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-shapes-03"
+    ],
+    "path": "lessons/grade6/symmetry/line-symmetry.html",
+    "tags": [
+      "trục đối xứng"
+    ],
+    "no": 21
+  },
+  {
+    "id": "g6-symmetry-02",
+    "grade": 6,
+    "category": "Tính đối xứng của hình phẳng trong tự nhiên",
+    "title": "Hình có tâm đối xứng",
+    "description": "Bài 22 – Tâm đối xứng; phép quay nửa vòng; các hình, chữ cái có tâm đối xứng; vẽ hoàn thiện hình.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-symmetry-01"
+    ],
+    "path": "lessons/grade6/symmetry/point-symmetry.html",
+    "tags": [
+      "tâm đối xứng"
+    ],
+    "no": 22
+  },
+  {
+    "id": "g6-fractions-01",
+    "grade": 6,
+    "category": "Phân số",
+    "title": "Mở rộng phân số. Phân số bằng nhau",
+    "description": "Bài 23 – Phân số với tử, mẫu là số nguyên; phân số bằng nhau; tích chéo; tính chất cơ bản, rút gọn.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-symmetry-02"
+    ],
+    "path": "lessons/grade6/fractions/equivalent-fractions.html",
+    "tags": [
+      "phân số",
+      "phân số bằng nhau"
+    ],
+    "no": 23
+  },
+  {
+    "id": "g6-fractions-02",
+    "grade": 6,
+    "category": "Phân số",
+    "title": "So sánh phân số. Hỗn số dương",
+    "description": "Bài 24 – So sánh, sắp xếp phân số; quy đồng mẫu; số trung gian; hỗn số dương.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-fractions-01"
+    ],
+    "path": "lessons/grade6/fractions/compare-mixed.html",
+    "tags": [
+      "so sánh phân số",
+      "hỗn số"
+    ],
+    "no": 24
+  },
+  {
+    "id": "g6-fractions-03",
+    "grade": 6,
+    "category": "Phân số",
+    "title": "Phép cộng và phép trừ phân số",
+    "description": "Bài 25 – Cộng, trừ phân số; số đối; tính chất của phép cộng; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-fractions-02"
+    ],
+    "path": "lessons/grade6/fractions/add-subtract-fractions.html",
+    "tags": [
+      "cộng phân số",
+      "trừ phân số"
+    ],
+    "no": 25
+  },
+  {
+    "id": "g6-fractions-04",
+    "grade": 6,
+    "category": "Phân số",
+    "title": "Phép nhân và phép chia phân số",
+    "description": "Bài 26 – Nhân phân số; số nghịch đảo; chia phân số; tính chất của phép nhân; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-fractions-03"
+    ],
+    "path": "lessons/grade6/fractions/multiply-divide-fractions.html",
+    "tags": [
+      "nhân phân số",
+      "chia phân số"
+    ],
+    "no": 26
+  },
+  {
+    "id": "g6-fractions-05",
+    "grade": 6,
+    "category": "Phân số",
+    "title": "Hai bài toán về phân số",
+    "description": "Bài 27 – Tìm giá trị phân số của một số; tìm một số biết giá trị một phân số của nó; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-fractions-04"
+    ],
+    "path": "lessons/grade6/fractions/fraction-problems.html",
+    "tags": [
+      "bài toán về phân số"
+    ],
+    "no": 27
+  },
+  {
+    "id": "g6-decimals-01",
+    "grade": 6,
+    "category": "Số thập phân",
+    "title": "Số thập phân",
+    "description": "Bài 28 – Phân số thập phân, số thập phân (kể cả số âm); các hàng; số đối; so sánh, sắp xếp số thập phân.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-fractions-05"
+    ],
+    "path": "lessons/grade6/decimals/decimals.html",
+    "tags": [
+      "số thập phân"
+    ],
+    "no": 28
+  },
+  {
+    "id": "g6-decimals-02",
+    "grade": 6,
+    "category": "Số thập phân",
+    "title": "Tính toán với số thập phân",
+    "description": "Bài 29 – Cộng, trừ, nhân, chia số thập phân (kể cả số âm); thứ tự thực hiện phép tính; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-decimals-01"
+    ],
+    "path": "lessons/grade6/decimals/operations-decimals.html",
+    "tags": [
+      "tính toán số thập phân"
+    ],
+    "no": 29
+  },
+  {
+    "id": "g6-decimals-03",
+    "grade": 6,
+    "category": "Số thập phân",
+    "title": "Làm tròn và ước lượng",
+    "description": "Bài 30 – Làm tròn số nguyên, số thập phân; ước lượng kết quả phép tính; số đúng và số gần đúng.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-decimals-02"
+    ],
+    "path": "lessons/grade6/decimals/rounding-estimating.html",
+    "tags": [
+      "làm tròn",
+      "ước lượng"
+    ],
+    "no": 30
+  },
+  {
+    "id": "g6-decimals-04",
+    "grade": 6,
+    "category": "Số thập phân",
+    "title": "Một số bài toán về tỉ số và tỉ số phần trăm",
+    "description": "Bài 31 – Tỉ số, tỉ số phần trăm; tìm giá trị phần trăm của một số; tìm một số biết giá trị phần trăm; giảm giá, lãi suất.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-decimals-03"
+    ],
+    "path": "lessons/grade6/decimals/ratios-percentages.html",
+    "tags": [
+      "tỉ số",
+      "tỉ số phần trăm"
+    ],
+    "no": 31
+  },
+  {
+    "id": "g6-geometry-01",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Điểm và đường thẳng",
+    "description": "Bài 32 – Điểm, đường thẳng; ba điểm thẳng hàng; hai đường thẳng song song, cắt nhau, trùng nhau.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-decimals-04"
+    ],
+    "path": "lessons/grade6/basic-geometry/points-lines.html",
+    "tags": [
+      "điểm",
+      "đường thẳng"
+    ],
+    "no": 32
+  },
+  {
+    "id": "g6-geometry-02",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Điểm nằm giữa hai điểm. Tia",
+    "description": "Bài 33 – Điểm nằm giữa hai điểm; cùng phía, khác phía; tia, hai tia đối nhau.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-geometry-01"
+    ],
+    "path": "lessons/grade6/basic-geometry/between-rays.html",
+    "tags": [
+      "tia",
+      "nằm giữa"
+    ],
+    "no": 33
+  },
+  {
+    "id": "g6-geometry-03",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Đoạn thẳng. Độ dài đoạn thẳng",
+    "description": "Bài 34 – Đoạn thẳng, đầu mút; độ dài, khoảng cách; so sánh đoạn thẳng; AM + MB = AB.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-geometry-02"
+    ],
+    "path": "lessons/grade6/basic-geometry/segments.html",
+    "tags": [
+      "đoạn thẳng",
+      "độ dài"
+    ],
+    "no": 34
+  },
+  {
+    "id": "g6-geometry-04",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Trung điểm của đoạn thẳng",
+    "description": "Bài 35 – Trung điểm của đoạn thẳng; MA = MB = AB/2; tìm trung điểm trong thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-geometry-03"
+    ],
+    "path": "lessons/grade6/basic-geometry/midpoint.html",
+    "tags": [
+      "trung điểm"
+    ],
+    "no": 35
+  },
+  {
+    "id": "g6-geometry-05",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Góc",
+    "description": "Bài 36 – Góc: đỉnh, cạnh; gọi tên góc; góc bẹt; điểm nằm trong góc.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-geometry-04"
+    ],
+    "path": "lessons/grade6/basic-geometry/angles.html",
+    "tags": [
+      "góc"
+    ],
+    "no": 36
+  },
+  {
+    "id": "g6-geometry-06",
+    "grade": 6,
+    "category": "Những hình hình học cơ bản",
+    "title": "Số đo góc",
+    "description": "Bài 37 – Đo góc bằng thước đo góc; góc nhọn, góc vuông, góc tù, góc bẹt; góc trên đồng hồ.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-geometry-05"
+    ],
+    "path": "lessons/grade6/basic-geometry/angle-measure.html",
+    "tags": [
+      "số đo góc"
+    ],
+    "no": 37
+  },
+  {
+    "id": "g6-data-01",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Dữ liệu và thu thập dữ liệu",
+    "description": "Bài 38 – Dữ liệu là số, không phải là số; cách thu thập dữ liệu; phân loại; tính hợp lí của dữ liệu.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-geometry-06"
+    ],
+    "path": "lessons/grade6/data-probability/data-collection.html",
+    "tags": [
+      "dữ liệu",
+      "thu thập dữ liệu"
+    ],
+    "no": 38
+  },
+  {
+    "id": "g6-data-02",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Bảng thống kê và biểu đồ tranh",
+    "description": "Bài 39 – Bảng thống kê; đọc và vẽ biểu đồ tranh có chú giải.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-data-01"
+    ],
+    "path": "lessons/grade6/data-probability/tables-pictograms.html",
+    "tags": [
+      "bảng thống kê",
+      "biểu đồ tranh"
+    ],
+    "no": 39
+  },
+  {
+    "id": "g6-data-03",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Biểu đồ cột",
+    "description": "Bài 40 – Đọc, vẽ và phân tích biểu đồ cột; chọn thang chia.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-data-02"
+    ],
+    "path": "lessons/grade6/data-probability/bar-charts.html",
+    "tags": [
+      "biểu đồ cột"
+    ],
+    "no": 40
+  },
+  {
+    "id": "g6-data-04",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Biểu đồ cột kép",
+    "description": "Bài 41 – Đọc, vẽ, phân tích biểu đồ cột kép; so sánh hai bộ dữ liệu.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-data-03"
+    ],
+    "path": "lessons/grade6/data-probability/double-bar-charts.html",
+    "tags": [
+      "biểu đồ cột kép"
+    ],
+    "no": 41
+  },
+  {
+    "id": "g6-data-05",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Kết quả có thể và sự kiện trong trò chơi, thí nghiệm",
+    "description": "Bài 42 – Kết quả có thể của trò chơi, thí nghiệm; sự kiện và các kết quả làm sự kiện xảy ra.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g6-data-04"
+    ],
+    "path": "lessons/grade6/data-probability/outcomes-events.html",
+    "tags": [
+      "kết quả có thể",
+      "sự kiện"
+    ],
+    "no": 42
+  },
+  {
+    "id": "g6-data-06",
+    "grade": 6,
+    "category": "Dữ liệu và xác suất thực nghiệm",
+    "title": "Xác suất thực nghiệm",
+    "description": "Bài 43 – Xác suất thực nghiệm của một sự kiện; dùng để ước lượng, so sánh.",
+    "level": "Basic",
+    "estimatedMinutes": 90,
+    "prerequisites": [
+      "g6-data-05"
+    ],
+    "path": "lessons/grade6/data-probability/experimental-probability.html",
+    "tags": [
+      "xác suất thực nghiệm"
+    ],
+    "no": 43
+  },
+  {
+    "id": "g7-rational-01",
+    "grade": 7,
+    "category": "Số hữu tỉ",
+    "title": "Tập hợp các số hữu tỉ",
+    "description": "Bài 1 – Số hữu tỉ, tập hợp Q, số đối, biểu diễn trên trục số, so sánh số hữu tỉ.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade7/rational-numbers/set-of-rational-numbers.html",
+    "tags": [
+      "số hữu tỉ",
+      "trục số",
+      "so sánh"
+    ],
+    "no": 1
+  },
+  {
+    "id": "g7-rational-02",
+    "grade": 7,
+    "category": "Số hữu tỉ",
+    "title": "Cộng, trừ, nhân, chia số hữu tỉ",
+    "description": "Bài 2 – Cộng, trừ, nhân, chia số hữu tỉ; tính chất của phép toán; quy tắc dấu ngoặc.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-rational-01"
+    ],
+    "path": "lessons/grade7/rational-numbers/operations.html",
+    "tags": [
+      "số hữu tỉ",
+      "phép tính"
+    ],
+    "no": 2
+  },
+  {
+    "id": "g7-rational-03",
+    "grade": 7,
+    "category": "Số hữu tỉ",
+    "title": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+    "description": "Bài 3 – Lũy thừa với số mũ tự nhiên của số hữu tỉ; nhân, chia lũy thừa cùng cơ số; kí hiệu khoa học.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-rational-02"
+    ],
+    "path": "lessons/grade7/rational-numbers/powers.html",
+    "tags": [
+      "lũy thừa",
+      "số hữu tỉ"
+    ],
+    "no": 3
+  },
+  {
+    "id": "g7-rational-04",
+    "grade": 7,
+    "category": "Số hữu tỉ",
+    "title": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+    "description": "Bài 4 – Thứ tự thực hiện các phép tính; quy tắc chuyển vế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-rational-03"
+    ],
+    "path": "lessons/grade7/rational-numbers/order-of-operations.html",
+    "tags": [
+      "thứ tự phép tính",
+      "chuyển vế"
+    ],
+    "no": 4
+  },
+  {
+    "id": "g7-real-01",
+    "grade": 7,
+    "category": "Số thực",
+    "title": "Làm quen với số thập phân vô hạn tuần hoàn",
+    "description": "Bài 5 – Số thập phân hữu hạn, vô hạn tuần hoàn, chu kì; làm tròn số theo độ chính xác.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-rational-04"
+    ],
+    "path": "lessons/grade7/real-numbers/repeating-decimals.html",
+    "tags": [
+      "số thập phân",
+      "làm tròn"
+    ],
+    "no": 5
+  },
+  {
+    "id": "g7-real-02",
+    "grade": 7,
+    "category": "Số thực",
+    "title": "Số vô tỉ. Căn bậc hai số học",
+    "description": "Bài 6 – Số vô tỉ; căn bậc hai số học; ước lượng, so sánh căn bậc hai.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-real-01"
+    ],
+    "path": "lessons/grade7/real-numbers/irrational-numbers.html",
+    "tags": [
+      "số vô tỉ",
+      "căn bậc hai"
+    ],
+    "no": 6
+  },
+  {
+    "id": "g7-real-03",
+    "grade": 7,
+    "category": "Số thực",
+    "title": "Tập hợp các số thực",
+    "description": "Bài 7 – Số thực, tập hợp R, số đối, giá trị tuyệt đối, so sánh số thực.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-real-02"
+    ],
+    "path": "lessons/grade7/real-numbers/set-of-real-numbers.html",
+    "tags": [
+      "số thực",
+      "giá trị tuyệt đối"
+    ],
+    "no": 7
+  },
+  {
+    "id": "g7-parallel-01",
+    "grade": 7,
+    "category": "Góc và đường thẳng song song",
+    "title": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+    "description": "Bài 8 – Hai góc kề bù, hai góc đối đỉnh, tia phân giác của một góc.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade7/angles-parallel-lines/special-angles.html",
+    "tags": [
+      "góc kề bù",
+      "góc đối đỉnh",
+      "tia phân giác"
+    ],
+    "no": 8
+  },
+  {
+    "id": "g7-parallel-02",
+    "grade": 7,
+    "category": "Góc và đường thẳng song song",
+    "title": "Hai đường thẳng song song và dấu hiệu nhận biết",
+    "description": "Bài 9 – Góc so le trong, đồng vị, trong cùng phía; dấu hiệu nhận biết hai đường thẳng song song.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-parallel-01"
+    ],
+    "path": "lessons/grade7/angles-parallel-lines/parallel-lines.html",
+    "tags": [
+      "đường thẳng song song",
+      "góc so le trong"
+    ],
+    "no": 9
+  },
+  {
+    "id": "g7-parallel-03",
+    "grade": 7,
+    "category": "Góc và đường thẳng song song",
+    "title": "Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+    "description": "Bài 10 – Tiên đề Euclid; tính chất của hai đường thẳng song song.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-parallel-02"
+    ],
+    "path": "lessons/grade7/angles-parallel-lines/euclid-postulate.html",
+    "tags": [
+      "tiên đề Euclid",
+      "đường thẳng song song"
+    ],
+    "no": 10
+  },
+  {
+    "id": "g7-parallel-04",
+    "grade": 7,
+    "category": "Góc và đường thẳng song song",
+    "title": "Định lí và chứng minh định lí",
+    "description": "Bài 11 – Định lí, giả thiết, kết luận; chứng minh định lí; phản ví dụ.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-parallel-03"
+    ],
+    "path": "lessons/grade7/angles-parallel-lines/theorems-proofs.html",
+    "tags": [
+      "định lí",
+      "chứng minh"
+    ],
+    "no": 11
+  },
+  {
+    "id": "g7-congruent-01",
+    "grade": 7,
+    "category": "Tam giác bằng nhau",
+    "title": "Tổng các góc trong một tam giác",
+    "description": "Bài 12 – Định lí tổng ba góc của tam giác; tam giác nhọn, vuông, tù; góc ngoài.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-parallel-03"
+    ],
+    "path": "lessons/grade7/congruent-triangles/angle-sum.html",
+    "tags": [
+      "tổng ba góc",
+      "tam giác"
+    ],
+    "no": 12
+  },
+  {
+    "id": "g7-congruent-02",
+    "grade": 7,
+    "category": "Tam giác bằng nhau",
+    "title": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+    "description": "Bài 13 – Hai tam giác bằng nhau; trường hợp cạnh – cạnh – cạnh.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-01"
+    ],
+    "path": "lessons/grade7/congruent-triangles/congruent-sss.html",
+    "tags": [
+      "tam giác bằng nhau",
+      "c.c.c"
+    ],
+    "no": 13
+  },
+  {
+    "id": "g7-congruent-03",
+    "grade": 7,
+    "category": "Tam giác bằng nhau",
+    "title": "Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+    "description": "Bài 14 – Trường hợp cạnh – góc – cạnh và góc – cạnh – góc.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-02"
+    ],
+    "path": "lessons/grade7/congruent-triangles/sas-asa.html",
+    "tags": [
+      "tam giác bằng nhau",
+      "c.g.c",
+      "g.c.g"
+    ],
+    "no": 14
+  },
+  {
+    "id": "g7-congruent-04",
+    "grade": 7,
+    "category": "Tam giác bằng nhau",
+    "title": "Các trường hợp bằng nhau của tam giác vuông",
+    "description": "Bài 15 – Các trường hợp bằng nhau của tam giác vuông; cạnh huyền – cạnh góc vuông.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-03"
+    ],
+    "path": "lessons/grade7/congruent-triangles/right-triangles.html",
+    "tags": [
+      "tam giác vuông",
+      "tam giác bằng nhau"
+    ],
+    "no": 15
+  },
+  {
+    "id": "g7-congruent-05",
+    "grade": 7,
+    "category": "Tam giác bằng nhau",
+    "title": "Tam giác cân. Đường trung trực của đoạn thẳng",
+    "description": "Bài 16 – Tam giác cân, tam giác đều; đường trung trực của đoạn thẳng.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-04"
+    ],
+    "path": "lessons/grade7/congruent-triangles/isosceles-perpendicular-bisector.html",
+    "tags": [
+      "tam giác cân",
+      "đường trung trực"
+    ],
+    "no": 16
+  },
+  {
+    "id": "g7-data-01",
+    "grade": 7,
+    "category": "Thu thập và biểu diễn dữ liệu",
+    "title": "Thu thập và phân loại dữ liệu",
+    "description": "Bài 17 – Cách thu thập dữ liệu; số liệu và dữ liệu không là số; tính hợp lí, tính đại diện của dữ liệu.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-05"
+    ],
+    "path": "lessons/grade7/data/data-collection.html",
+    "tags": [
+      "thu thập dữ liệu",
+      "phân loại dữ liệu"
+    ],
+    "no": 17
+  },
+  {
+    "id": "g7-data-02",
+    "grade": 7,
+    "category": "Thu thập và biểu diễn dữ liệu",
+    "title": "Biểu đồ hình quạt tròn",
+    "description": "Bài 18 – Đọc biểu đồ hình quạt tròn; tính số lượng từ tỉ lệ phần trăm; lập tỉ lệ từ bảng thống kê.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-data-01"
+    ],
+    "path": "lessons/grade7/data/pie-charts.html",
+    "tags": [
+      "biểu đồ hình quạt tròn",
+      "tỉ lệ phần trăm"
+    ],
+    "no": 18
+  },
+  {
+    "id": "g7-data-03",
+    "grade": 7,
+    "category": "Thu thập và biểu diễn dữ liệu",
+    "title": "Biểu đồ đoạn thẳng",
+    "description": "Bài 19 – Đọc biểu đồ đoạn thẳng; giá trị lớn nhất, nhỏ nhất; tăng, giảm, xu hướng; vẽ biểu đồ từ bảng.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-data-02"
+    ],
+    "path": "lessons/grade7/data/line-graphs.html",
+    "tags": [
+      "biểu đồ đoạn thẳng",
+      "xu hướng"
+    ],
+    "no": 19
+  },
+  {
+    "id": "g7-proportion-01",
+    "grade": 7,
+    "category": "Tỉ lệ thức và đại lượng tỉ lệ",
+    "title": "Tỉ lệ thức",
+    "description": "Bài 20 – Tỉ lệ thức, ngoại tỉ, trung tỉ; tính chất tích chéo; tìm số hạng chưa biết; bài toán tỉ số.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-data-03"
+    ],
+    "path": "lessons/grade7/proportions/proportions.html",
+    "tags": [
+      "tỉ lệ thức",
+      "tỉ số"
+    ],
+    "no": 20
+  },
+  {
+    "id": "g7-proportion-02",
+    "grade": 7,
+    "category": "Tỉ lệ thức và đại lượng tỉ lệ",
+    "title": "Tính chất của dãy tỉ số bằng nhau",
+    "description": "Bài 21 – Tính chất dãy tỉ số bằng nhau; tìm các số biết tổng, hiệu và tỉ số; chia theo tỉ lệ.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-proportion-01"
+    ],
+    "path": "lessons/grade7/proportions/equivalent-ratios.html",
+    "tags": [
+      "dãy tỉ số bằng nhau",
+      "chia tỉ lệ"
+    ],
+    "no": 21
+  },
+  {
+    "id": "g7-proportion-03",
+    "grade": 7,
+    "category": "Tỉ lệ thức và đại lượng tỉ lệ",
+    "title": "Đại lượng tỉ lệ thuận",
+    "description": "Bài 22 – Đại lượng tỉ lệ thuận y = kx; hệ số tỉ lệ; tính chất; bài toán tỉ lệ thuận.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-proportion-02"
+    ],
+    "path": "lessons/grade7/proportions/direct-proportion.html",
+    "tags": [
+      "tỉ lệ thuận",
+      "hệ số tỉ lệ"
+    ],
+    "no": 22
+  },
+  {
+    "id": "g7-proportion-04",
+    "grade": 7,
+    "category": "Tỉ lệ thức và đại lượng tỉ lệ",
+    "title": "Đại lượng tỉ lệ nghịch",
+    "description": "Bài 23 – Đại lượng tỉ lệ nghịch y = a/x; hệ số tỉ lệ; tính chất; bài toán số người – thời gian, vận tốc – thời gian.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-proportion-03"
+    ],
+    "path": "lessons/grade7/proportions/inverse-proportion.html",
+    "tags": [
+      "tỉ lệ nghịch",
+      "hệ số tỉ lệ"
+    ],
+    "no": 23
+  },
+  {
+    "id": "g7-polynomials-01",
+    "grade": 7,
+    "category": "Biểu thức đại số và đa thức một biến",
+    "title": "Biểu thức đại số",
+    "description": "Bài 24 – Biểu thức số, biểu thức đại số, biến; viết biểu thức từ lời; tính giá trị của biểu thức đại số.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-rational-04"
+    ],
+    "path": "lessons/grade7/polynomials/algebraic-expressions.html",
+    "tags": [
+      "biểu thức đại số",
+      "giá trị biểu thức"
+    ],
+    "no": 24
+  },
+  {
+    "id": "g7-polynomials-02",
+    "grade": 7,
+    "category": "Biểu thức đại số và đa thức một biến",
+    "title": "Đa thức một biến",
+    "description": "Bài 25 – Đơn thức, đa thức một biến; thu gọn, sắp xếp; bậc, hệ số cao nhất, hệ số tự do; giá trị và nghiệm của đa thức.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-polynomials-01"
+    ],
+    "path": "lessons/grade7/polynomials/polynomials-one-variable.html",
+    "tags": [
+      "đa thức một biến",
+      "nghiệm của đa thức"
+    ],
+    "no": 25
+  },
+  {
+    "id": "g7-polynomials-03",
+    "grade": 7,
+    "category": "Biểu thức đại số và đa thức một biến",
+    "title": "Phép cộng và phép trừ đa thức một biến",
+    "description": "Bài 26 – Cộng, trừ đa thức một biến: bỏ ngoặc, đặt tính theo cột; tìm đa thức chưa biết.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-polynomials-02"
+    ],
+    "path": "lessons/grade7/polynomials/add-subtract.html",
+    "tags": [
+      "cộng đa thức",
+      "trừ đa thức"
+    ],
+    "no": 26
+  },
+  {
+    "id": "g7-polynomials-04",
+    "grade": 7,
+    "category": "Biểu thức đại số và đa thức một biến",
+    "title": "Phép nhân đa thức một biến",
+    "description": "Bài 27 – Nhân đơn thức với đa thức, nhân hai đa thức; rút gọn; diện tích, thể tích theo x.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-polynomials-03"
+    ],
+    "path": "lessons/grade7/polynomials/multiplication.html",
+    "tags": [
+      "nhân đa thức"
+    ],
+    "no": 27
+  },
+  {
+    "id": "g7-polynomials-05",
+    "grade": 7,
+    "category": "Biểu thức đại số và đa thức một biến",
+    "title": "Phép chia đa thức một biến",
+    "description": "Bài 28 – Chia đơn thức, chia đa thức cho đơn thức; đặt tính chia đa thức cho đa thức; chia hết và chia có dư.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-polynomials-04"
+    ],
+    "path": "lessons/grade7/polynomials/division.html",
+    "tags": [
+      "chia đa thức"
+    ],
+    "no": 28
+  },
+  {
+    "id": "g7-probability-01",
+    "grade": 7,
+    "category": "Làm quen với biến cố và xác suất của biến cố",
+    "title": "Làm quen với biến cố",
+    "description": "Bài 29 – Biến cố chắc chắn, không thể, ngẫu nhiên; kết quả làm biến cố xảy ra; trò chơi công bằng.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-polynomials-05"
+    ],
+    "path": "lessons/grade7/probability/events.html",
+    "tags": [
+      "biến cố"
+    ],
+    "no": 29
+  },
+  {
+    "id": "g7-probability-02",
+    "grade": 7,
+    "category": "Làm quen với biến cố và xác suất của biến cố",
+    "title": "Làm quen với xác suất của biến cố",
+    "description": "Bài 30 – Xác suất là số từ 0 đến 1; xác suất của biến cố chắc chắn, không thể; các biến cố đồng khả năng; so sánh khả năng.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-probability-01"
+    ],
+    "path": "lessons/grade7/probability/probability.html",
+    "tags": [
+      "xác suất"
+    ],
+    "no": 30
+  },
+  {
+    "id": "g7-triangles-01",
+    "grade": 7,
+    "category": "Quan hệ giữa các yếu tố trong một tam giác",
+    "title": "Quan hệ giữa góc và cạnh đối diện trong một tam giác",
+    "description": "Bài 31 – Trong tam giác, cạnh lớn hơn đối diện góc lớn hơn và ngược lại; sắp xếp cạnh, góc.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-congruent-05"
+    ],
+    "path": "lessons/grade7/triangles/angles-opposite-sides.html",
+    "tags": [
+      "góc và cạnh đối diện"
+    ],
+    "no": 31
+  },
+  {
+    "id": "g7-triangles-02",
+    "grade": 7,
+    "category": "Quan hệ giữa các yếu tố trong một tam giác",
+    "title": "Quan hệ giữa đường vuông góc và đường xiên",
+    "description": "Bài 32 – Đường vuông góc, đường xiên; đường vuông góc ngắn nhất; khoảng cách từ điểm đến đường thẳng; so sánh đường xiên.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-triangles-01"
+    ],
+    "path": "lessons/grade7/triangles/perpendicular-oblique.html",
+    "tags": [
+      "đường vuông góc",
+      "đường xiên"
+    ],
+    "no": 32
+  },
+  {
+    "id": "g7-triangles-03",
+    "grade": 7,
+    "category": "Quan hệ giữa các yếu tố trong một tam giác",
+    "title": "Quan hệ giữa ba cạnh của một tam giác",
+    "description": "Bài 33 – Bất đẳng thức tam giác; kiểm tra ba độ dài; khoảng giá trị cạnh thứ ba; tam giác cân.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-triangles-02"
+    ],
+    "path": "lessons/grade7/triangles/triangle-inequality.html",
+    "tags": [
+      "bất đẳng thức tam giác"
+    ],
+    "no": 33
+  },
+  {
+    "id": "g7-triangles-04",
+    "grade": 7,
+    "category": "Quan hệ giữa các yếu tố trong một tam giác",
+    "title": "Ba đường trung tuyến, ba đường phân giác",
+    "description": "Bài 34 – Đường trung tuyến, trọng tâm (tỉ số 2 : 1); đường phân giác và giao điểm cách đều ba cạnh.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-triangles-03"
+    ],
+    "path": "lessons/grade7/triangles/medians-bisectors.html",
+    "tags": [
+      "trọng tâm",
+      "đường phân giác"
+    ],
+    "no": 34
+  },
+  {
+    "id": "g7-triangles-05",
+    "grade": 7,
+    "category": "Quan hệ giữa các yếu tố trong một tam giác",
+    "title": "Ba đường trung trực, ba đường cao",
+    "description": "Bài 35 – Ba đường trung trực đồng quy tại điểm cách đều ba đỉnh; đường cao, trực tâm; vị trí trong tam giác nhọn, vuông, tù.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-triangles-04"
+    ],
+    "path": "lessons/grade7/triangles/perpendicular-bisectors-altitudes.html",
+    "tags": [
+      "đường trung trực",
+      "trực tâm"
+    ],
+    "no": 35
+  },
+  {
+    "id": "g7-solids-01",
+    "grade": 7,
+    "category": "Một số hình khối trong thực tiễn",
+    "title": "Hình hộp chữ nhật và hình lập phương",
+    "description": "Bài 36 – Đỉnh, cạnh, mặt, đường chéo của hình hộp chữ nhật, hình lập phương; diện tích xung quanh, thể tích; bài toán thực tế.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-triangles-05"
+    ],
+    "path": "lessons/grade7/solids/cuboids-cubes.html",
+    "tags": [
+      "hình hộp chữ nhật",
+      "hình lập phương"
+    ],
+    "no": 36
+  },
+  {
+    "id": "g7-solids-02",
+    "grade": 7,
+    "category": "Một số hình khối trong thực tiễn",
+    "title": "Hình lăng trụ đứng tam giác, tứ giác",
+    "description": "Bài 37 – Hình lăng trụ đứng tam giác, tứ giác: đáy, mặt bên, cạnh bên; diện tích xung quanh C·h, thể tích S·h; lều, máng, khối bê tông.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g7-solids-01"
+    ],
+    "path": "lessons/grade7/solids/right-prisms.html",
+    "tags": [
+      "hình lăng trụ đứng"
+    ],
+    "no": 37
+  },
+  {
     "id": "g8-polynomials-01",
     "grade": 8,
     "category": "Đa thức",
@@ -319,6 +1740,401 @@
       "định lí Thalès"
     ],
     "no": 17
+  },
+  {
+    "id": "g8-data-01",
+    "grade": 8,
+    "category": "Dữ liệu và biểu đồ",
+    "title": "Thu thập và phân loại dữ liệu",
+    "description": "Bài 18 – Thu thập dữ liệu trực tiếp, gián tiếp; số liệu rời rạc, liên tục; dữ liệu không là số; tính đại diện của mẫu.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade8/data/collecting-classifying.html",
+    "tags": [
+      "thu thập dữ liệu",
+      "phân loại dữ liệu",
+      "số liệu"
+    ],
+    "no": 18
+  },
+  {
+    "id": "g8-data-02",
+    "grade": 8,
+    "category": "Dữ liệu và biểu đồ",
+    "title": "Biểu diễn dữ liệu bằng bảng, biểu đồ",
+    "description": "Bài 19 – Bảng thống kê; biểu đồ tranh, cột, cột kép, đoạn thẳng, hình quạt tròn; chọn biểu đồ phù hợp.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-data-01"
+    ],
+    "path": "lessons/grade8/data/tables-charts.html",
+    "tags": [
+      "biểu đồ",
+      "bảng thống kê",
+      "biểu đồ cột kép"
+    ],
+    "no": 19
+  },
+  {
+    "id": "g8-data-03",
+    "grade": 8,
+    "category": "Dữ liệu và biểu đồ",
+    "title": "Phân tích số liệu thống kê dựa vào biểu đồ",
+    "description": "Bài 20 – Đọc và phân tích biểu đồ: xu hướng, so sánh, tỉ lệ tăng giảm; biểu đồ gây hiểu nhầm.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-data-02"
+    ],
+    "path": "lessons/grade8/data/analyzing-charts.html",
+    "tags": [
+      "phân tích biểu đồ",
+      "xu hướng",
+      "tỉ lệ phần trăm"
+    ],
+    "no": 20
+  },
+  {
+    "id": "g8-algfrac-01",
+    "grade": 8,
+    "category": "Phân thức đại số",
+    "title": "Phân thức đại số",
+    "description": "Bài 21 – Phân thức đại số: tử thức, mẫu thức, điều kiện xác định, giá trị, hai phân thức bằng nhau.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-polynomials-05"
+    ],
+    "path": "lessons/grade8/algebraic-fractions/algebraic-fractions.html",
+    "tags": [
+      "phân thức đại số",
+      "điều kiện xác định"
+    ],
+    "no": 21
+  },
+  {
+    "id": "g8-algfrac-02",
+    "grade": 8,
+    "category": "Phân thức đại số",
+    "title": "Tính chất cơ bản của phân thức đại số",
+    "description": "Bài 22 – Tính chất cơ bản, quy tắc đổi dấu; rút gọn phân thức; quy đồng mẫu thức.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-algfrac-01",
+      "g8-identities-04"
+    ],
+    "path": "lessons/grade8/algebraic-fractions/fundamental-property.html",
+    "tags": [
+      "rút gọn phân thức",
+      "quy đồng mẫu thức"
+    ],
+    "no": 22
+  },
+  {
+    "id": "g8-algfrac-03",
+    "grade": 8,
+    "category": "Phân thức đại số",
+    "title": "Phép cộng và phép trừ phân thức đại số",
+    "description": "Bài 23 – Cộng, trừ phân thức cùng mẫu, khác mẫu; phân thức đối; rút gọn biểu thức.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-algfrac-02"
+    ],
+    "path": "lessons/grade8/algebraic-fractions/adding-subtracting.html",
+    "tags": [
+      "cộng phân thức",
+      "trừ phân thức"
+    ],
+    "no": 23
+  },
+  {
+    "id": "g8-algfrac-04",
+    "grade": 8,
+    "category": "Phân thức đại số",
+    "title": "Phép nhân và phép chia phân thức đại số",
+    "description": "Bài 24 – Nhân, chia phân thức; phân thức nghịch đảo; biểu thức nhiều phép tính.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-algfrac-03"
+    ],
+    "path": "lessons/grade8/algebraic-fractions/multiplying-dividing.html",
+    "tags": [
+      "nhân phân thức",
+      "chia phân thức"
+    ],
+    "no": 24
+  },
+  {
+    "id": "g8-lineq-01",
+    "grade": 8,
+    "category": "Phương trình bậc nhất và hàm số bậc nhất",
+    "title": "Phương trình bậc nhất một ẩn",
+    "description": "Bài 25 – Phương trình bậc nhất một ẩn; quy tắc chuyển vế, quy tắc nhân; phương trình đưa về dạng ax + b = 0.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade8/linear-equations/linear-equations.html",
+    "tags": [
+      "phương trình bậc nhất",
+      "chuyển vế"
+    ],
+    "no": 25
+  },
+  {
+    "id": "g8-lineq-02",
+    "grade": 8,
+    "category": "Phương trình bậc nhất và hàm số bậc nhất",
+    "title": "Giải bài toán bằng cách lập phương trình",
+    "description": "Bài 26 – Các bước giải bài toán bằng cách lập phương trình; bài toán số, hình học, chuyển động, năng suất, pha trộn.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-lineq-01"
+    ],
+    "path": "lessons/grade8/linear-equations/word-problems.html",
+    "tags": [
+      "lập phương trình",
+      "bài toán thực tế"
+    ],
+    "no": 26
+  },
+  {
+    "id": "g8-linfunc-01",
+    "grade": 8,
+    "category": "Phương trình bậc nhất và hàm số bậc nhất",
+    "title": "Khái niệm hàm số và đồ thị của hàm số",
+    "description": "Bài 27 – Khái niệm hàm số, giá trị của hàm số; mặt phẳng tọa độ, góc phần tư; đồ thị hàm số.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade8/linear-functions/functions-graphs.html",
+    "tags": [
+      "hàm số",
+      "mặt phẳng tọa độ",
+      "đồ thị"
+    ],
+    "no": 27
+  },
+  {
+    "id": "g8-linfunc-02",
+    "grade": 8,
+    "category": "Phương trình bậc nhất và hàm số bậc nhất",
+    "title": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+    "description": "Bài 28 – Hàm số bậc nhất y = ax + b; đồ thị là đường thẳng; tìm tham số; ứng dụng thực tế.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-linfunc-01"
+    ],
+    "path": "lessons/grade8/linear-functions/linear-function-graph.html",
+    "tags": [
+      "hàm số bậc nhất",
+      "đồ thị"
+    ],
+    "no": 28
+  },
+  {
+    "id": "g8-linfunc-03",
+    "grade": 8,
+    "category": "Phương trình bậc nhất và hàm số bậc nhất",
+    "title": "Hệ số góc của đường thẳng",
+    "description": "Bài 29 – Hệ số góc; góc tạo bởi đường thẳng và trục Ox; vị trí tương đối của hai đường thẳng.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-linfunc-02"
+    ],
+    "path": "lessons/grade8/linear-functions/slope.html",
+    "tags": [
+      "hệ số góc",
+      "vị trí tương đối"
+    ],
+    "no": 29
+  },
+  {
+    "id": "g8-probability-01",
+    "grade": 8,
+    "category": "Mở đầu về tính xác suất của biến cố",
+    "title": "Kết quả có thể và kết quả thuận lợi",
+    "description": "Bài 30 – Kết quả có thể, kết quả đồng khả năng; kết quả thuận lợi cho một biến cố.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade8/probability/outcomes.html",
+    "tags": [
+      "kết quả có thể",
+      "kết quả thuận lợi"
+    ],
+    "no": 30
+  },
+  {
+    "id": "g8-probability-02",
+    "grade": 8,
+    "category": "Mở đầu về tính xác suất của biến cố",
+    "title": "Cách tính xác suất của biến cố bằng tỉ số",
+    "description": "Bài 31 – Xác suất của biến cố bằng tỉ số giữa số kết quả thuận lợi và số kết quả có thể.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-probability-01"
+    ],
+    "path": "lessons/grade8/probability/probability-ratio.html",
+    "tags": [
+      "xác suất",
+      "tỉ số"
+    ],
+    "no": 31
+  },
+  {
+    "id": "g8-probability-03",
+    "grade": 8,
+    "category": "Mở đầu về tính xác suất của biến cố",
+    "title": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+    "description": "Bài 32 – Xác suất thực nghiệm; mối liên hệ với xác suất; ước lượng, dự đoán.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-probability-02"
+    ],
+    "path": "lessons/grade8/probability/experimental-probability.html",
+    "tags": [
+      "xác suất thực nghiệm",
+      "ước lượng"
+    ],
+    "no": 32
+  },
+  {
+    "id": "g8-similar-01",
+    "grade": 8,
+    "category": "Tam giác đồng dạng",
+    "title": "Hai tam giác đồng dạng",
+    "description": "Bài 33 – Định nghĩa hai tam giác đồng dạng, tỉ số đồng dạng; định lí về đường thẳng song song với một cạnh.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-thales-01"
+    ],
+    "path": "lessons/grade8/similar-triangles/similar-triangles.html",
+    "tags": [
+      "tam giác đồng dạng",
+      "tỉ số đồng dạng"
+    ],
+    "no": 33
+  },
+  {
+    "id": "g8-similar-02",
+    "grade": 8,
+    "category": "Tam giác đồng dạng",
+    "title": "Ba trường hợp đồng dạng của hai tam giác",
+    "description": "Bài 34 – Ba trường hợp đồng dạng c.c.c, c.g.c, g.g; đo chiều cao bằng gương.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-similar-01"
+    ],
+    "path": "lessons/grade8/similar-triangles/similarity-criteria.html",
+    "tags": [
+      "tam giác đồng dạng",
+      "c.c.c",
+      "c.g.c",
+      "g.g"
+    ],
+    "no": 34
+  },
+  {
+    "id": "g8-similar-03",
+    "grade": 8,
+    "category": "Tam giác đồng dạng",
+    "title": "Định lí Pythagore và ứng dụng",
+    "description": "Bài 35 – Định lí Pythagore, định lí đảo; tính cạnh; ứng dụng trong hình học và thực tế.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [],
+    "path": "lessons/grade8/similar-triangles/pythagorean-theorem.html",
+    "tags": [
+      "định lí Pythagore",
+      "tam giác vuông"
+    ],
+    "no": 35
+  },
+  {
+    "id": "g8-similar-04",
+    "grade": 8,
+    "category": "Tam giác đồng dạng",
+    "title": "Các trường hợp đồng dạng của hai tam giác vuông",
+    "description": "Bài 36 – Các trường hợp đồng dạng của tam giác vuông; hệ thức với đường cao; đo chiều cao nhờ bóng nắng.",
+    "level": "Intermediate",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-similar-02",
+      "g8-similar-03"
+    ],
+    "path": "lessons/grade8/similar-triangles/right-triangles.html",
+    "tags": [
+      "tam giác vuông",
+      "đồng dạng"
+    ],
+    "no": 36
+  },
+  {
+    "id": "g8-similar-05",
+    "grade": 8,
+    "category": "Tam giác đồng dạng",
+    "title": "Hình đồng dạng",
+    "description": "Bài 37 – Hình đồng dạng phối cảnh (tâm, tỉ số); hình đồng dạng; phóng to, thu nhỏ; bản đồ, mô hình.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-similar-01"
+    ],
+    "path": "lessons/grade8/similar-triangles/similar-figures.html",
+    "tags": [
+      "hình đồng dạng",
+      "phóng to",
+      "thu nhỏ"
+    ],
+    "no": 37
+  },
+  {
+    "id": "g8-pyramids-01",
+    "grade": 8,
+    "category": "Một số hình khối trong thực tiễn",
+    "title": "Hình chóp tam giác đều",
+    "description": "Bài 38 – Hình chóp tam giác đều: các yếu tố, diện tích xung quanh, thể tích.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-similar-03"
+    ],
+    "path": "lessons/grade8/pyramids/triangular-pyramids.html",
+    "tags": [
+      "hình chóp tam giác đều",
+      "thể tích"
+    ],
+    "no": 38
+  },
+  {
+    "id": "g8-pyramids-02",
+    "grade": 8,
+    "category": "Một số hình khối trong thực tiễn",
+    "title": "Hình chóp tứ giác đều",
+    "description": "Bài 39 – Hình chóp tứ giác đều: các yếu tố, diện tích xung quanh, toàn phần, thể tích; thiết kế hộp quà.",
+    "level": "Basic",
+    "estimatedMinutes": 45,
+    "prerequisites": [
+      "g8-pyramids-01"
+    ],
+    "path": "lessons/grade8/pyramids/square-pyramids.html",
+    "tags": [
+      "hình chóp tứ giác đều",
+      "thể tích"
+    ],
+    "no": 39
   },
   {
     "id": "g9-systems-01",

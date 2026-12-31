@@ -1,0 +1,1260 @@
+{
+ "lesson": "g7-triangles-03",
+ "grade": 7,
+ "no": 33,
+ "title": "Quan hệ giữa ba cạnh của một tam giác",
+ "path": "lessons/grade7/triangles/triangle-inequality.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Tuan has four sets of three sticks. Which set can NOT form a triangle?",
+   "en": "Tuan has four sets of three sticks. Which set can NOT form a triangle?",
+   "vi": "Bạn Tuan có bốn bộ, mỗi bộ ba que tính. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(7\\text{ cm}, 10\\text{ cm}, 11\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 11\\text{ cm}, 14\\text{ cm}\\)",
+    "\\(4\\text{ cm}, 14\\text{ cm}, 17\\text{ cm}\\)",
+    "\\(9\\text{ cm}, 12\\text{ cm}, 16\\text{ cm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Check: the longest side must be less than the sum of the other two: \\(14\\) vs \\(3+11\\).",
+   "explain_vi": "Đáp án b. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(14\\) và \\(3+11\\).",
+   "images": [],
+   "id": "74bc6eaf7fdc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Tuan has four sets of three straws. Which set can NOT form a triangle?",
+   "en": "Tuan has four sets of three straws. Which set can NOT form a triangle?",
+   "vi": "Bạn Tuan có bốn bộ, mỗi bộ ba ống hút. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(13\\text{ cm}, 14\\text{ cm}, 16\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 12\\text{ cm}, 15\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 13\\text{ cm}, 15\\text{ cm}\\)",
+    "\\(7\\text{ cm}, 9\\text{ cm}, 23\\text{ cm}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Check: the longest side must be less than the sum of the other two: \\(23\\) vs \\(7+9\\).",
+   "explain_vi": "Đáp án d. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(23\\) và \\(7+9\\).",
+   "images": [],
+   "id": "c590d821ddc8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 11 cm and 9 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 11 cm và 9 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(9\\lt x\\lt 11\\)",
+    "\\(0\\lt x\\lt 20\\)",
+    "\\(2\\lt x\\lt 20\\)",
+    "\\(2\\le x\\le 20\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Difference < third side < sum: \\(11-9\\lt x\\lt 11+9\\).",
+   "explain_vi": "Đáp án c. Hiệu < cạnh thứ ba < tổng: \\(11-9\\lt x\\lt 11+9\\).",
+   "images": [],
+   "id": "dca0e9ad4664",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The lengths # cm, # cm, # cm are the sides of a triangle.",
+   "en": "The lengths 6 cm, 12 cm, 16 cm are the sides of a triangle.",
+   "vi": "Ba độ dài 6 cm, 12 cm, 16 cm là độ dài ba cạnh của một tam giác.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(6+12=18\\) \\(\\gt\\) \\(16\\).",
+   "explain_vi": "Đúng. \\(6+12=18\\) \\(\\gt\\) \\(16\\).",
+   "images": [],
+   "id": "d2dc9208255f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The lengths # cm, # cm, # cm are the sides of an isosceles triangle.",
+   "en": "The lengths 8 cm, 8 cm, 16 cm are the sides of an isosceles triangle.",
+   "vi": "Ba độ dài 8 cm, 8 cm, 16 cm là độ dài ba cạnh của một tam giác cân.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "023c99a59ca4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter? (in cm)",
+   "en": "An isosceles triangle has two sides of 3 cm and 7 cm. What is its perimeter? (in cm)",
+   "vi": "Một tam giác cân có hai cạnh dài 3 cm và 7 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu? (đơn vị cm)",
+   "options": [],
+   "answer": "17",
+   "explain_en": "Answer: 17. If the legs were 3 cm: \\(3+3\\le 7\\), impossible. So the legs are 7 cm: \\(P=7+7+3=17\\).",
+   "explain_vi": "Đáp số: 17. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 3 cm thì \\(3+3\\le 7\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 7 cm: \\(P=7+7+3=17\\).",
+   "images": [],
+   "id": "2c916ab83000",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Two sides of a triangle are # cm and # cm. How many whole-number values (cm) can the third side take?",
+   "en": "Two sides of a triangle are 16 cm and 12 cm. How many whole-number values (cm) can the third side take?",
+   "vi": "Hai cạnh của một tam giác dài 16 cm và 12 cm. Cạnh thứ ba có thể nhận bao nhiêu giá trị là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b> (cm)?",
+   "options": [],
+   "answer": "23",
+   "explain_en": "Answer: 23. \\(4\\lt x\\lt 28\\): from 5 to 27, that is 23 values.",
+   "explain_vi": "Đáp số: 23. \\(4\\lt x\\lt 28\\): từ 5 đến 27, có 23 giá trị.",
+   "images": [],
+   "id": "17da8359d0e7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Linh has four sets of three wooden bars. Which set can form a triangle?",
+   "en": "Linh has four sets of three wooden bars. Which set can form a triangle?",
+   "vi": "Bạn Linh có bốn bộ, mỗi bộ ba thanh gỗ. Bộ nào có thể ghép thành một tam giác?",
+   "options": [
+    "\\(4\\text{ cm}, 8\\text{ cm}, 11\\text{ cm}\\)",
+    "\\(5\\text{ cm}, 14\\text{ cm}, 19\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 3\\text{ cm}, 23\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 11\\text{ cm}, 14\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Check: the longest side must be less than the sum of the other two: \\(11\\) vs \\(4+8\\).",
+   "explain_vi": "Đáp án a. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(11\\) và \\(4+8\\).",
+   "images": [],
+   "id": "aa94e3e14ec8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Nam has four sets of three sticks. Which set can form a triangle?",
+   "en": "Nam has four sets of three sticks. Which set can form a triangle?",
+   "vi": "Bạn Nam có bốn bộ, mỗi bộ ba que tính. Bộ nào có thể ghép thành một tam giác?",
+   "options": [
+    "\\(14\\text{ cm}, 14\\text{ cm}, 17\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 11\\text{ cm}, 13\\text{ cm}\\)",
+    "\\(12\\text{ cm}, 15\\text{ cm}, 27\\text{ cm}\\)",
+    "\\(13\\text{ cm}, 14\\text{ cm}, 27\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Check: the longest side must be less than the sum of the other two: \\(17\\) vs \\(14+14\\).",
+   "explain_vi": "Đáp án a. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(17\\) và \\(14+14\\).",
+   "images": [],
+   "id": "4a21edd1d7c1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 5 cm and 4 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 5 cm và 4 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(1\\le x\\le 9\\)",
+    "\\(4\\lt x\\lt 5\\)",
+    "\\(0\\lt x\\lt 9\\)",
+    "\\(1\\lt x\\lt 9\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Difference < third side < sum: \\(5-4\\lt x\\lt 5+4\\).",
+   "explain_vi": "Đáp án d. Hiệu < cạnh thứ ba < tổng: \\(5-4\\lt x\\lt 5+4\\).",
+   "images": [],
+   "id": "b3e84f0530c3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 4 cm and 14 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 4 cm và 14 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(32\\text{ cm}\\)",
+    "\\(22\\text{ cm}\\)",
+    "\\(23\\text{ cm}\\)",
+    "\\(18\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. If the legs were 4 cm: \\(4+4\\le 14\\), impossible. So the legs are 14 cm: \\(P=14+14+4=32\\).",
+   "explain_vi": "Đáp án a. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 4 cm thì \\(4+4\\le 14\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 14 cm: \\(P=14+14+4=32\\).",
+   "images": [],
+   "id": "428f3957a2d8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 20 cm and 65 cm are joined at one end. Can a third bar of 85 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 20 cm và 65 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 85 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 85 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 85 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, because 85 is not between 45 and 85</span><span class=\"vi\">Có, vì 85 không nằm giữa 45 và 85</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 85 is not between 45 and 85</span><span class=\"vi\">Không, vì 85 không nằm giữa 45 và 85</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The third bar must satisfy \\(45\\lt x\\lt 85\\).",
+   "explain_vi": "Đáp án d. Thanh thứ ba phải thỏa mãn \\(45\\lt x\\lt 85\\).",
+   "images": [],
+   "id": "49f2b398d79c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 15 cm and 16 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 15 cm và 16 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(0\\lt x\\lt 31\\)",
+    "\\(15\\lt x\\lt 16\\)",
+    "\\(1\\le x\\le 31\\)",
+    "\\(1\\lt x\\lt 31\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Difference < third side < sum: \\(16-15\\lt x\\lt 15+16\\).",
+   "explain_vi": "Đáp án d. Hiệu < cạnh thứ ba < tổng: \\(16-15\\lt x\\lt 15+16\\).",
+   "images": [],
+   "id": "656447948edb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the smallest possible perimeter?",
+   "en": "A triangle has sides 13 cm, 12 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the smallest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 13 cm, 12 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> nhỏ nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(50\\text{ cm}\\)",
+    "\\(49\\text{ cm}\\)",
+    "\\(26\\text{ cm}\\)",
+    "\\(27\\text{ cm}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(1\\lt x\\lt 25\\), so \\(x=2\\) and \\(P=27\\).",
+   "explain_vi": "Đáp án d. \\(1\\lt x\\lt 25\\) nên \\(x=2\\), \\(P=27\\).",
+   "images": [],
+   "id": "747e765514b3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 12 cm and 6 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 12 cm và 6 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(25\\text{ cm}\\)",
+    "\\(24\\text{ cm}\\)",
+    "\\(30\\text{ cm}\\)",
+    "\\(18\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If the legs were 6 cm: \\(6+6\\le 12\\), impossible. So the legs are 12 cm: \\(P=12+12+6=30\\).",
+   "explain_vi": "Đáp án c. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 6 cm thì \\(6+6\\le 12\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 12 cm: \\(P=12+12+6=30\\).",
+   "images": [],
+   "id": "05fa0bd56978",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 25 cm and 40 cm are joined at one end. Can a third bar of 10 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 25 cm và 40 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 10 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 65 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 65 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 10 is not between 15 and 65</span><span class=\"vi\">Không, vì 10 không nằm giữa 15 và 65</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, because 10 is not between 15 and 65</span><span class=\"vi\">Có, vì 10 không nằm giữa 15 và 65</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The third bar must satisfy \\(15\\lt x\\lt 65\\).",
+   "explain_vi": "Đáp án b. Thanh thứ ba phải thỏa mãn \\(15\\lt x\\lt 65\\).",
+   "images": [],
+   "id": "75ebfdfbc45f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "en": "A triangle has sides 9 cm, 10 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 9 cm, 10 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> lớn nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(21\\text{ cm}\\)",
+    "\\(38\\text{ cm}\\)",
+    "\\(20\\text{ cm}\\)",
+    "\\(37\\text{ cm}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(1\\lt x\\lt 19\\), so \\(x=18\\) and \\(P=37\\).",
+   "explain_vi": "Đáp án d. \\(1\\lt x\\lt 19\\) nên \\(x=18\\), \\(P=37\\).",
+   "images": [],
+   "id": "c7f6f295f452",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 15 cm and 3 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 15 cm và 3 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(18\\text{ cm}\\)",
+    "\\(21\\text{ cm}\\)",
+    "\\(22\\text{ cm}\\)",
+    "\\(33\\text{ cm}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If the legs were 3 cm: \\(3+3\\le 15\\), impossible. So the legs are 15 cm: \\(P=15+15+3=33\\).",
+   "explain_vi": "Đáp án d. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 3 cm thì \\(3+3\\le 15\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 15 cm: \\(P=15+15+3=33\\).",
+   "images": [],
+   "id": "fa49e9fffc0c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 60 cm and 20 cm are joined at one end. Can a third bar of 43 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 60 cm và 20 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 43 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 80 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 80 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, because 40 \\(\\lt\\) 43 \\(\\lt\\) 80</span><span class=\"vi\">Có, vì 40 \\(\\lt\\) 43 \\(\\lt\\) 80</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 40 \\(\\lt\\) 43 \\(\\lt\\) 80</span><span class=\"vi\">Không, vì 40 \\(\\lt\\) 43 \\(\\lt\\) 80</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The third bar must satisfy \\(40\\lt x\\lt 80\\).",
+   "explain_vi": "Đáp án b. Thanh thứ ba phải thỏa mãn \\(40\\lt x\\lt 80\\).",
+   "images": [],
+   "id": "bff1d6be827d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Minh has four sets of three wooden bars. Which set can NOT form a triangle?",
+   "en": "Minh has four sets of three wooden bars. Which set can NOT form a triangle?",
+   "vi": "Bạn Minh có bốn bộ, mỗi bộ ba thanh gỗ. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(5\\text{ cm}, 13\\text{ cm}, 25\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 9\\text{ cm}, 12\\text{ cm}\\)",
+    "\\(9\\text{ cm}, 9\\text{ cm}, 15\\text{ cm}\\)",
+    "\\(5\\text{ cm}, 10\\text{ cm}, 13\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Check: the longest side must be less than the sum of the other two: \\(25\\) vs \\(5+13\\).",
+   "explain_vi": "Đáp án a. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(25\\) và \\(5+13\\).",
+   "images": [],
+   "id": "83c84b845557",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Minh has four sets of three wooden bars. Which set can form a triangle?",
+   "en": "Minh has four sets of three wooden bars. Which set can form a triangle?",
+   "vi": "Bạn Minh có bốn bộ, mỗi bộ ba thanh gỗ. Bộ nào có thể ghép thành một tam giác?",
+   "options": [
+    "\\(3\\text{ cm}, 6\\text{ cm}, 9\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 6\\text{ cm}, 8\\text{ cm}\\)",
+    "\\(13\\text{ cm}, 14\\text{ cm}, 20\\text{ cm}\\)",
+    "\\(8\\text{ cm}, 14\\text{ cm}, 22\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Check: the longest side must be less than the sum of the other two: \\(20\\) vs \\(13+14\\).",
+   "explain_vi": "Đáp án c. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(20\\) và \\(13+14\\).",
+   "images": [],
+   "id": "81d9c8836dcf",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 16 cm and 11 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 16 cm và 11 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(5\\lt x\\lt 27\\)",
+    "\\(11\\lt x\\lt 16\\)",
+    "\\(0\\lt x\\lt 27\\)",
+    "\\(5\\le x\\le 27\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Difference < third side < sum: \\(16-11\\lt x\\lt 16+11\\).",
+   "explain_vi": "Đáp án a. Hiệu < cạnh thứ ba < tổng: \\(16-11\\lt x\\lt 16+11\\).",
+   "images": [],
+   "id": "9042652fc00d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "In any triangle, each side is greater than the difference of the other two sides.",
+   "en": "In any triangle, each side is greater than the difference of the other two sides.",
+   "vi": "Trong một tam giác, mỗi cạnh lớn hơn hiệu hai cạnh còn lại.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "83feaef6ab12",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The lengths # cm, # cm, # cm are the sides of a triangle.",
+   "en": "The lengths 6 cm, 14 cm, 15 cm are the sides of a triangle.",
+   "vi": "Ba độ dài 6 cm, 14 cm, 15 cm là độ dài ba cạnh của một tam giác.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(6+14=20\\) \\(\\gt\\) \\(15\\).",
+   "explain_vi": "Đúng. \\(6+14=20\\) \\(\\gt\\) \\(15\\).",
+   "images": [],
+   "id": "fb26c1bc6fb4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter? (in cm)",
+   "en": "An isosceles triangle has two sides of 4 cm and 9 cm. What is its perimeter? (in cm)",
+   "vi": "Một tam giác cân có hai cạnh dài 4 cm và 9 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu? (đơn vị cm)",
+   "options": [],
+   "answer": "22",
+   "explain_en": "Answer: 22. If the legs were 4 cm: \\(4+4\\le 9\\), impossible. So the legs are 9 cm: \\(P=9+9+4=22\\).",
+   "explain_vi": "Đáp số: 22. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 4 cm thì \\(4+4\\le 9\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 9 cm: \\(P=9+9+4=22\\).",
+   "images": [],
+   "id": "953c97d0311c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Two sides of a triangle are # cm and # cm. How many whole-number values (cm) can the third side take?",
+   "en": "Two sides of a triangle are 11 cm and 10 cm. How many whole-number values (cm) can the third side take?",
+   "vi": "Hai cạnh của một tam giác dài 11 cm và 10 cm. Cạnh thứ ba có thể nhận bao nhiêu giá trị là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b> (cm)?",
+   "options": [],
+   "answer": "19",
+   "explain_en": "Answer: 19. \\(1\\lt x\\lt 21\\): from 2 to 20, that is 19 values.",
+   "explain_vi": "Đáp số: 19. \\(1\\lt x\\lt 21\\): từ 2 đến 20, có 19 giá trị.",
+   "images": [],
+   "id": "f729f7cf23e6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Hoa has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "en": "Hoa has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "vi": "Bạn Hoa có bốn bộ, mỗi bộ ba đoạn dây thép. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(8\\text{ cm}, 12\\text{ cm}, 13\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 4\\text{ cm}, 5\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 2\\text{ cm}, 8\\text{ cm}\\)",
+    "\\(13\\text{ cm}, 13\\text{ cm}, 24\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Check: the longest side must be less than the sum of the other two: \\(8\\) vs \\(2+2\\).",
+   "explain_vi": "Đáp án c. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(8\\) và \\(2+2\\).",
+   "images": [],
+   "id": "ad2e93c38e94",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Lan has four sets of three straws. Which set can NOT form a triangle?",
+   "en": "Lan has four sets of three straws. Which set can NOT form a triangle?",
+   "vi": "Bạn Lan có bốn bộ, mỗi bộ ba ống hút. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(6\\text{ cm}, 9\\text{ cm}, 13\\text{ cm}\\)",
+    "\\(10\\text{ cm}, 11\\text{ cm}, 12\\text{ cm}\\)",
+    "\\(4\\text{ cm}, 14\\text{ cm}, 18\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 4\\text{ cm}, 5\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Check: the longest side must be less than the sum of the other two: \\(18\\) vs \\(4+14\\).",
+   "explain_vi": "Đáp án c. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(18\\) và \\(4+14\\).",
+   "images": [],
+   "id": "f0afd064edcd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 16 cm and 19 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 16 cm và 19 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(16\\lt x\\lt 19\\)",
+    "\\(0\\lt x\\lt 35\\)",
+    "\\(3\\le x\\le 35\\)",
+    "\\(3\\lt x\\lt 35\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Difference < third side < sum: \\(19-16\\lt x\\lt 16+19\\).",
+   "explain_vi": "Đáp án d. Hiệu < cạnh thứ ba < tổng: \\(19-16\\lt x\\lt 16+19\\).",
+   "images": [],
+   "id": "a35646c3ad63",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 4 cm and 13 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 4 cm và 13 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(30\\text{ cm}\\)",
+    "\\(21\\text{ cm}\\)",
+    "\\(17\\text{ cm}\\)",
+    "\\(22\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. If the legs were 4 cm: \\(4+4\\le 13\\), impossible. So the legs are 13 cm: \\(P=13+13+4=30\\).",
+   "explain_vi": "Đáp án a. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 4 cm thì \\(4+4\\le 13\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 13 cm: \\(P=13+13+4=30\\).",
+   "images": [],
+   "id": "17f1b37ffe04",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 60 cm and 45 cm are joined at one end. Can a third bar of 15 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 60 cm và 45 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 15 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">No, because 15 is not between 15 and 105</span><span class=\"vi\">Không, vì 15 không nằm giữa 15 và 105</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, because 15 is not between 15 and 105</span><span class=\"vi\">Có, vì 15 không nằm giữa 15 và 105</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 105 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 105 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The third bar must satisfy \\(15\\lt x\\lt 105\\).",
+   "explain_vi": "Đáp án a. Thanh thứ ba phải thỏa mãn \\(15\\lt x\\lt 105\\).",
+   "images": [],
+   "id": "0be23f284894",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 14 cm and 9 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 14 cm và 9 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(0\\lt x\\lt 23\\)",
+    "\\(5\\le x\\le 23\\)",
+    "\\(5\\lt x\\lt 23\\)",
+    "\\(9\\lt x\\lt 14\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Difference < third side < sum: \\(14-9\\lt x\\lt 14+9\\).",
+   "explain_vi": "Đáp án c. Hiệu < cạnh thứ ba < tổng: \\(14-9\\lt x\\lt 14+9\\).",
+   "images": [],
+   "id": "4c58debb885d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "en": "A triangle has sides 12 cm, 6 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 12 cm, 6 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> lớn nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(35\\text{ cm}\\)",
+    "\\(36\\text{ cm}\\)",
+    "\\(25\\text{ cm}\\)",
+    "\\(24\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(6\\lt x\\lt 18\\), so \\(x=17\\) and \\(P=35\\).",
+   "explain_vi": "Đáp án a. \\(6\\lt x\\lt 18\\) nên \\(x=17\\), \\(P=35\\).",
+   "images": [],
+   "id": "0b21be083c8a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 2 cm and 10 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 2 cm và 10 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(15\\text{ cm}\\)",
+    "\\(14\\text{ cm}\\)",
+    "\\(12\\text{ cm}\\)",
+    "\\(22\\text{ cm}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If the legs were 2 cm: \\(2+2\\le 10\\), impossible. So the legs are 10 cm: \\(P=10+10+2=22\\).",
+   "explain_vi": "Đáp án d. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 2 cm thì \\(2+2\\le 10\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 10 cm: \\(P=10+10+2=22\\).",
+   "images": [],
+   "id": "5e2dfbde75da",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 50 cm and 25 cm are joined at one end. Can a third bar of 25 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 50 cm và 25 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 25 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 75 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 75 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 25 is not between 25 and 75</span><span class=\"vi\">Không, vì 25 không nằm giữa 25 và 75</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, because 25 is not between 25 and 75</span><span class=\"vi\">Có, vì 25 không nằm giữa 25 và 75</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The third bar must satisfy \\(25\\lt x\\lt 75\\).",
+   "explain_vi": "Đáp án c. Thanh thứ ba phải thỏa mãn \\(25\\lt x\\lt 75\\).",
+   "images": [],
+   "id": "d96d23d027b6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "en": "A triangle has sides 7 cm, 14 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 7 cm, 14 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> lớn nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(42\\text{ cm}\\)",
+    "\\(28\\text{ cm}\\)",
+    "\\(41\\text{ cm}\\)",
+    "\\(29\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(7\\lt x\\lt 21\\), so \\(x=20\\) and \\(P=41\\).",
+   "explain_vi": "Đáp án c. \\(7\\lt x\\lt 21\\) nên \\(x=20\\), \\(P=41\\).",
+   "images": [],
+   "id": "2693a742a0df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 9 cm and 2 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 9 cm và 2 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(13\\text{ cm}\\)",
+    "\\(14\\text{ cm}\\)",
+    "\\(20\\text{ cm}\\)",
+    "\\(11\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If the legs were 2 cm: \\(2+2\\le 9\\), impossible. So the legs are 9 cm: \\(P=9+9+2=20\\).",
+   "explain_vi": "Đáp án c. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 2 cm thì \\(2+2\\le 9\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 9 cm: \\(P=9+9+2=20\\).",
+   "images": [],
+   "id": "0fb752617766",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 45 cm and 35 cm are joined at one end. Can a third bar of 10 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 45 cm và 35 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 10 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Yes, because 10 is not between 10 and 80</span><span class=\"vi\">Có, vì 10 không nằm giữa 10 và 80</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 80 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 80 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 10 is not between 10 and 80</span><span class=\"vi\">Không, vì 10 không nằm giữa 10 và 80</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The third bar must satisfy \\(10\\lt x\\lt 80\\).",
+   "explain_vi": "Đáp án d. Thanh thứ ba phải thỏa mãn \\(10\\lt x\\lt 80\\).",
+   "images": [],
+   "id": "9fe4dfaeb22e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Binh has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "en": "Binh has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "vi": "Bạn Binh có bốn bộ, mỗi bộ ba đoạn dây thép. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(5\\text{ cm}, 9\\text{ cm}, 9\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 10\\text{ cm}, 25\\text{ cm}\\)",
+    "\\(8\\text{ cm}, 10\\text{ cm}, 11\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 3\\text{ cm}, 4\\text{ cm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Check: the longest side must be less than the sum of the other two: \\(25\\) vs \\(6+10\\).",
+   "explain_vi": "Đáp án b. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(25\\) và \\(6+10\\).",
+   "images": [],
+   "id": "e3bb0ef3a348",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Linh has four sets of three sticks. Which set can form a triangle?",
+   "en": "Linh has four sets of three sticks. Which set can form a triangle?",
+   "vi": "Bạn Linh có bốn bộ, mỗi bộ ba que tính. Bộ nào có thể ghép thành một tam giác?",
+   "options": [
+    "\\(10\\text{ cm}, 11\\text{ cm}, 22\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 8\\text{ cm}, 10\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 13\\text{ cm}, 19\\text{ cm}\\)",
+    "\\(3\\text{ cm}, 9\\text{ cm}, 19\\text{ cm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Check: the longest side must be less than the sum of the other two: \\(10\\) vs \\(3+8\\).",
+   "explain_vi": "Đáp án b. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(10\\) và \\(3+8\\).",
+   "images": [],
+   "id": "5f94a689f9ff",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 10 cm and 3 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 10 cm và 3 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(7\\le x\\le 13\\)",
+    "\\(7\\lt x\\lt 13\\)",
+    "\\(3\\lt x\\lt 10\\)",
+    "\\(0\\lt x\\lt 13\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Difference < third side < sum: \\(10-3\\lt x\\lt 10+3\\).",
+   "explain_vi": "Đáp án b. Hiệu < cạnh thứ ba < tổng: \\(10-3\\lt x\\lt 10+3\\).",
+   "images": [],
+   "id": "d7dc37edacf5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The lengths # cm, # cm, # cm are the sides of a triangle.",
+   "en": "The lengths 12 cm, 14 cm, 23 cm are the sides of a triangle.",
+   "vi": "Ba độ dài 12 cm, 14 cm, 23 cm là độ dài ba cạnh của một tam giác.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(12+14=26\\) \\(\\gt\\) \\(23\\).",
+   "explain_vi": "Đúng. \\(12+14=26\\) \\(\\gt\\) \\(23\\).",
+   "images": [],
+   "id": "a2c3af8e45e4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "To check three lengths, it is enough to compare the longest one with the sum of the other two.",
+   "en": "To check three lengths, it is enough to compare the longest one with the sum of the other two.",
+   "vi": "Để kiểm tra ba độ dài, chỉ cần <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> độ dài lớn nhất với tổng hai độ dài còn lại.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "677419b689c8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter? (in cm)",
+   "en": "An isosceles triangle has two sides of 3 cm and 15 cm. What is its perimeter? (in cm)",
+   "vi": "Một tam giác cân có hai cạnh dài 3 cm và 15 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu? (đơn vị cm)",
+   "options": [],
+   "answer": "33",
+   "explain_en": "Answer: 33. If the legs were 3 cm: \\(3+3\\le 15\\), impossible. So the legs are 15 cm: \\(P=15+15+3=33\\).",
+   "explain_vi": "Đáp số: 33. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 3 cm thì \\(3+3\\le 15\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 15 cm: \\(P=15+15+3=33\\).",
+   "images": [],
+   "id": "48d3609f8268",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Two sides of a triangle are # cm and # cm. How many whole-number values (cm) can the third side take?",
+   "en": "Two sides of a triangle are 13 cm and 19 cm. How many whole-number values (cm) can the third side take?",
+   "vi": "Hai cạnh của một tam giác dài 13 cm và 19 cm. Cạnh thứ ba có thể nhận bao nhiêu giá trị là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b> (cm)?",
+   "options": [],
+   "answer": "25",
+   "explain_en": "Answer: 25. \\(6\\lt x\\lt 32\\): from 7 to 31, that is 25 values.",
+   "explain_vi": "Đáp số: 25. \\(6\\lt x\\lt 32\\): từ 7 đến 31, có 25 giá trị.",
+   "images": [],
+   "id": "df6d4063d99a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Linh has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "en": "Linh has four sets of three pieces of wire. Which set can NOT form a triangle?",
+   "vi": "Bạn Linh có bốn bộ, mỗi bộ ba đoạn dây thép. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(12\\text{ cm}, 13\\text{ cm}, 21\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 9\\text{ cm}, 15\\text{ cm}\\)",
+    "\\(2\\text{ cm}, 12\\text{ cm}, 13\\text{ cm}\\)",
+    "\\(6\\text{ cm}, 13\\text{ cm}, 13\\text{ cm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Check: the longest side must be less than the sum of the other two: \\(15\\) vs \\(6+9\\).",
+   "explain_vi": "Đáp án b. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(15\\) và \\(6+9\\).",
+   "images": [],
+   "id": "754206c87389",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Linh has four sets of three sticks. Which set can NOT form a triangle?",
+   "en": "Linh has four sets of three sticks. Which set can NOT form a triangle?",
+   "vi": "Bạn Linh có bốn bộ, mỗi bộ ba que tính. Bộ nào KHÔNG thể ghép thành một tam giác?",
+   "options": [
+    "\\(9\\text{ cm}, 12\\text{ cm}, 13\\text{ cm}\\)",
+    "\\(13\\text{ cm}, 14\\text{ cm}, 14\\text{ cm}\\)",
+    "\\(4\\text{ cm}, 5\\text{ cm}, 11\\text{ cm}\\)",
+    "\\(11\\text{ cm}, 13\\text{ cm}, 15\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Check: the longest side must be less than the sum of the other two: \\(11\\) vs \\(4+5\\).",
+   "explain_vi": "Đáp án c. Kiểm tra: cạnh lớn nhất phải nhỏ hơn tổng hai cạnh kia: \\(11\\) và \\(4+5\\).",
+   "images": [],
+   "id": "55e1e1ef23d4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 8 cm and 11 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 8 cm và 11 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(3\\lt x\\lt 19\\)",
+    "\\(0\\lt x\\lt 19\\)",
+    "\\(3\\le x\\le 19\\)",
+    "\\(8\\lt x\\lt 11\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Difference < third side < sum: \\(11-8\\lt x\\lt 8+11\\).",
+   "explain_vi": "Đáp án a. Hiệu < cạnh thứ ba < tổng: \\(11-8\\lt x\\lt 8+11\\).",
+   "images": [],
+   "id": "3476dd10beca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 15 cm and 5 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 15 cm và 5 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(26\\text{ cm}\\)",
+    "\\(25\\text{ cm}\\)",
+    "\\(35\\text{ cm}\\)",
+    "\\(20\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If the legs were 5 cm: \\(5+5\\le 15\\), impossible. So the legs are 15 cm: \\(P=15+15+5=35\\).",
+   "explain_vi": "Đáp án c. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 5 cm thì \\(5+5\\le 15\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 15 cm: \\(P=15+15+5=35\\).",
+   "images": [],
+   "id": "ce23cfdbbba2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 25 cm and 60 cm are joined at one end. Can a third bar of 30 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 25 cm và 60 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 30 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Yes, because 30 is not between 35 and 85</span><span class=\"vi\">Có, vì 30 không nằm giữa 35 và 85</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 85 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 85 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 30 is not between 35 and 85</span><span class=\"vi\">Không, vì 30 không nằm giữa 35 và 85</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The third bar must satisfy \\(35\\lt x\\lt 85\\).",
+   "explain_vi": "Đáp án d. Thanh thứ ba phải thỏa mãn \\(35\\lt x\\lt 85\\).",
+   "images": [],
+   "id": "92974d69031f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two sides of a triangle are # cm and # cm. The third side \\(x\\) (cm) satisfies",
+   "en": "Two sides of a triangle are 5 cm and 3 cm. The third side \\(x\\) (cm) satisfies",
+   "vi": "Hai cạnh của một tam giác dài 5 cm và 3 cm. Cạnh thứ ba \\(x\\) (cm) thỏa mãn",
+   "options": [
+    "\\(2\\lt x\\lt 8\\)",
+    "\\(3\\lt x\\lt 5\\)",
+    "\\(0\\lt x\\lt 8\\)",
+    "\\(2\\le x\\le 8\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Difference < third side < sum: \\(5-3\\lt x\\lt 5+3\\).",
+   "explain_vi": "Đáp án a. Hiệu < cạnh thứ ba < tổng: \\(5-3\\lt x\\lt 5+3\\).",
+   "images": [],
+   "id": "cd3f7e7b2dd8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the smallest possible perimeter?",
+   "en": "A triangle has sides 10 cm, 3 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the smallest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 10 cm, 3 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> nhỏ nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(25\\text{ cm}\\)",
+    "\\(26\\text{ cm}\\)",
+    "\\(21\\text{ cm}\\)",
+    "\\(20\\text{ cm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(7\\lt x\\lt 13\\), so \\(x=8\\) and \\(P=21\\).",
+   "explain_vi": "Đáp án c. \\(7\\lt x\\lt 13\\) nên \\(x=8\\), \\(P=21\\).",
+   "images": [],
+   "id": "65c0b2533ad5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 5 cm and 13 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 5 cm và 13 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(31\\text{ cm}\\)",
+    "\\(24\\text{ cm}\\)",
+    "\\(18\\text{ cm}\\)",
+    "\\(23\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. If the legs were 5 cm: \\(5+5\\le 13\\), impossible. So the legs are 13 cm: \\(P=13+13+5=31\\).",
+   "explain_vi": "Đáp án a. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 5 cm thì \\(5+5\\le 13\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 13 cm: \\(P=13+13+5=31\\).",
+   "images": [],
+   "id": "f53ddd36db81",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 20 cm and 60 cm are joined at one end. Can a third bar of 68 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 20 cm và 60 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 68 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Yes, because 40 \\(\\lt\\) 68 \\(\\lt\\) 80</span><span class=\"vi\">Có, vì 40 \\(\\lt\\) 68 \\(\\lt\\) 80</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 40 \\(\\lt\\) 68 \\(\\lt\\) 80</span><span class=\"vi\">Không, vì 40 \\(\\lt\\) 68 \\(\\lt\\) 80</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 80 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 80 cm</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The third bar must satisfy \\(40\\lt x\\lt 80\\).",
+   "explain_vi": "Đáp án a. Thanh thứ ba phải thỏa mãn \\(40\\lt x\\lt 80\\).",
+   "images": [],
+   "id": "a7e4996ace25",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A triangle has sides # cm, # cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "en": "A triangle has sides 11 cm, 5 cm and \\(x\\) cm, where \\(x\\) is a whole number. What is the greatest possible perimeter?",
+   "vi": "Một tam giác có ba cạnh 11 cm, 5 cm và \\(x\\) cm, với \\(x\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> lớn nhất có thể là bao nhiêu?",
+   "options": [
+    "\\(31\\text{ cm}\\)",
+    "\\(22\\text{ cm}\\)",
+    "\\(23\\text{ cm}\\)",
+    "\\(32\\text{ cm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(6\\lt x\\lt 16\\), so \\(x=15\\) and \\(P=31\\).",
+   "explain_vi": "Đáp án a. \\(6\\lt x\\lt 16\\) nên \\(x=15\\), \\(P=31\\).",
+   "images": [],
+   "id": "f852a734794b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "An isosceles triangle has two sides of # cm and # cm. What is its perimeter?",
+   "en": "An isosceles triangle has two sides of 4 cm and 8 cm. What is its perimeter?",
+   "vi": "Một tam giác cân có hai cạnh dài 4 cm và 8 cm. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perimeter\">Chu vi</b> của tam giác đó là bao nhiêu?",
+   "options": [
+    "\\(16\\text{ cm}\\)",
+    "\\(20\\text{ cm}\\)",
+    "\\(12\\text{ cm}\\)",
+    "\\(17\\text{ cm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. If the legs were 4 cm: \\(4+4\\le 8\\), impossible. So the legs are 8 cm: \\(P=8+8+4=20\\).",
+   "explain_vi": "Đáp án b. Nếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 4 cm thì \\(4+4\\le 8\\), vô lí. Vậy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"lateral edge\">cạnh bên</b> là 8 cm: \\(P=8+8+4=20\\).",
+   "images": [],
+   "id": "4d7218d106ef",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Two rigid bars of # cm and # cm are joined at one end. Can a third bar of # cm close them into a triangular frame?",
+   "en": "Two rigid bars of 35 cm and 70 cm are joined at one end. Can a third bar of 105 cm close them into a triangular frame?",
+   "vi": "Hai thanh cứng dài 35 cm và 70 cm được nối ở một đầu. Có thể dùng thanh thứ ba dài 105 cm để tạo thành khung tam giác không?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Yes, because 105 is not between 35 and 105</span><span class=\"vi\">Có, vì 105 không nằm giữa 35 và 105</span></span>",
+    "<span class=\"txi\"><span class=\"en\">No, because 105 is not between 35 and 105</span><span class=\"vi\">Không, vì 105 không nằm giữa 35 và 105</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Only if the bar is longer than 105 cm</span><span class=\"vi\">Chỉ khi thanh dài hơn 105 cm</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Yes, any bar can be used</span><span class=\"vi\">Có, thanh nào cũng dùng được</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The third bar must satisfy \\(35\\lt x\\lt 105\\).",
+   "explain_vi": "Đáp án b. Thanh thứ ba phải thỏa mãn \\(35\\lt x\\lt 105\\).",
+   "images": [],
+   "id": "5c271cb31a0f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

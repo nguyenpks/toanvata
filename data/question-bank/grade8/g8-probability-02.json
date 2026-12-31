@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-probability-02",
+ "grade": 8,
+ "no": 31,
+ "title": "Cách tính xác suất của biến cố bằng tỉ số",
+ "path": "lessons/grade8/probability/probability-ratio.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag has # blue, # yellow, # red balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "en": "A bag has 3 blue, 8 yellow, 2 red balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "vi": "Một túi có 3 bóng xanh, 8 bóng vàng, 2 bóng đỏ; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh.",
+   "options": [
+    "\\(\\dfrac{3}{10}\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{3}{13}\\)",
+    "\\(\\dfrac{10}{13}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(P=\\dfrac{3}{13}=\\dfrac{3}{13}\\).",
+   "explain_vi": "Đáp án c. \\(P=\\dfrac{3}{13}=\\dfrac{3}{13}\\).",
+   "images": [],
+   "id": "0b14dda4c488",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a number greater than #.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a number greater than 3.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số lớn hơn 3”.",
+   "options": [
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Favorable outcomes 4, 5, 6: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 4, 5, 6: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "f384f016abe7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at a number less than #.",
+   "en": "A spinner is divided into 8 equal sectors numbered 1 to 8. Find the probability that the arrow stops at a number less than 2.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 8 hình quạt bằng nhau, đánh số từ 1 đến 8. Tính xác suất mũi tên dừng ở hình quạt ghi số nhỏ hơn 2.",
+   "options": [
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(\\dfrac{1}{7}\\)",
+    "\\(\\dfrac{7}{8}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Favorable: 1; \\(P=\\dfrac{1}{8}=\\dfrac{1}{8}\\).",
+   "explain_vi": "Đáp án b. Thuận lợi: 1; \\(P=\\dfrac{1}{8}=\\dfrac{1}{8}\\).",
+   "images": [],
+   "id": "d0be45ad3e2e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "If the outcomes are equally likely, \\(P(A)\\) = number of favorable outcomes ÷ number of possible outcomes.",
+   "en": "If the outcomes are equally likely, \\(P(A)\\) = number of favorable outcomes ÷ number of possible outcomes.",
+   "vi": "Nếu các kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> thì \\(P(A)\\) = số <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">kết quả thuận lợi</b> : số <b class=\"mbl-term\" tabindex=\"0\" data-en=\"possible outcome\">kết quả có thể</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(0\\le P(A)\\le 1\\); use the ratio only when outcomes are equally likely.",
+   "explain_vi": "Đúng. \\(0\\le P(A)\\le 1\\); chỉ dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> khi các kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>.",
+   "images": [],
+   "id": "7646a2af1453",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "When a fair die is rolled, the probability of a number greater than # is \\(\\dfrac{#}{#}\\).",
+   "en": "When a fair die is rolled, the probability of a number greater than 3 is \\(\\dfrac{1}{2}\\).",
+   "vi": "Gieo một con xúc xắc cân đối, xác suất ra số lớn hơn 3 là \\(\\dfrac{1}{2}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đúng. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "3e05d1958f9f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A bag has # white balls and some green balls. The probability of taking a white ball is \\(\\dfrac{#}{#}\\). How many green balls are there?",
+   "en": "A bag has 6 white balls and some green balls. The probability of taking a white ball is \\(\\dfrac{1}{4}\\). How many green balls are there?",
+   "vi": "Một túi có 6 bóng trắng và một số bóng xanh lá. Xác suất lấy được bóng trắng là \\(\\dfrac{1}{4}\\). Có bao nhiêu bóng xanh lá?",
+   "options": [],
+   "answer": "18",
+   "explain_en": "Answer: 18. Total \\(=6:\\dfrac{1}{4}=24\\); \\(24-6=18\\).",
+   "explain_vi": "Đáp số: 18. Tổng số bóng \\(=6:\\dfrac{1}{4}=24\\); \\(24-6=18\\).",
+   "images": [],
+   "id": "95b01cb25b6b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Cards are numbered # to #. One card is drawn at random. Find the probability (as a decimal) that its number is a multiple of #.",
+   "en": "Cards are numbered 1 to 20. One card is drawn at random. Find the probability (as a decimal) that its number is a multiple of 4.",
+   "vi": "Các thẻ đánh số 1 đến 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất (viết dạng số thập phân) để số trên thẻ là bội của 4.",
+   "options": [],
+   "answer": "0.25",
+   "explain_en": "Answer: 0.25. \\(P=\\dfrac{5}{20}=0.25\\).",
+   "explain_vi": "Đáp số: 0,25. \\(P=\\dfrac{5}{20}=0{,}25\\).",
+   "images": [],
+   "id": "fda86c8f408b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # blue, # white, # red balls of the same size. One ball is taken at random. Find the probability that it is red.",
+   "en": "A bag has 8 blue, 3 white, 4 red balls of the same size. One ball is taken at random. Find the probability that it is red.",
+   "vi": "Một túi có 8 bóng xanh, 3 bóng trắng, 4 bóng đỏ; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng đỏ.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{11}{15}\\)",
+    "\\(\\dfrac{4}{11}\\)",
+    "\\(\\dfrac{4}{15}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(P=\\dfrac{4}{15}=\\dfrac{4}{15}\\).",
+   "explain_vi": "Đáp án d. \\(P=\\dfrac{4}{15}=\\dfrac{4}{15}\\).",
+   "images": [],
+   "id": "3317daff6db8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a perfect square.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a perfect square.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perfect square\">số chính phương</b>”.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{2}{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Favorable outcomes 1, 4: \\(P=\\dfrac{2}{6}=\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 1, 4: \\(P=\\dfrac{2}{6}=\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "6b0e2ee91302",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is an even number.",
+   "en": "A fair die is rolled. Find the probability that the number shown is an even number.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số chẵn”.",
+   "options": [
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Favorable outcomes 2, 4, 6: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 2, 4, 6: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "8c765d9f6716",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A bag has # blue, # yellow, # green balls of the same size. One ball is taken at random. Find the probability that it is green.",
+   "en": "A bag has 5 blue, 4 yellow, 8 green balls of the same size. One ball is taken at random. Find the probability that it is green.",
+   "vi": "Một túi có 5 bóng xanh, 4 bóng vàng, 8 bóng xanh lá; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh lá.",
+   "options": [
+    "\\(\\dfrac{8}{9}\\)",
+    "\\(\\dfrac{8}{17}\\)",
+    "\\(\\dfrac{9}{17}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(P=\\dfrac{8}{17}=\\dfrac{8}{17}\\).",
+   "explain_vi": "Đáp án b. \\(P=\\dfrac{8}{17}=\\dfrac{8}{17}\\).",
+   "images": [],
+   "id": "77289cbe462e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a prime number.",
+   "en": "A box has 17 cards numbered 15, 16, …, 31. One card is drawn at random. Find the probability that its number is a prime number.",
+   "vi": "Một hộp có 17 tấm thẻ đánh số 15, 16, …, 31. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố.",
+   "options": [
+    "\\(\\dfrac{5}{17}\\)",
+    "\\(\\dfrac{5}{16}\\)",
+    "\\(\\dfrac{5}{31}\\)",
+    "\\(\\dfrac{12}{17}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are \\(31-15+1=17\\) cards; favorable: 17, 19, 23, 29, 31; \\(P=\\dfrac{5}{17}\\).",
+   "explain_vi": "Đáp án a. Có \\(31-15+1=17\\) thẻ; thuận lợi: 17, 19, 23, 29, 31; \\(P=\\dfrac{5}{17}\\).",
+   "images": [],
+   "id": "622df62f182e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at a multiple of #.",
+   "en": "A spinner is divided into 8 equal sectors numbered 1 to 8. Find the probability that the arrow stops at a multiple of 4.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 8 hình quạt bằng nhau, đánh số từ 1 đến 8. Tính xác suất mũi tên dừng ở hình quạt ghi bội của 4.",
+   "options": [
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{2}{7}\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(\\dfrac{1}{4}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Favorable: 4, 8; \\(P=\\dfrac{2}{8}=\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án d. Thuận lợi: 4, 8; \\(P=\\dfrac{2}{8}=\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "3a2b7224c1a8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a number less than #.",
+   "en": "A box has 15 cards numbered 7, 8, …, 21. One card is drawn at random. Find the probability that its number is a number less than 13.",
+   "vi": "Một hộp có 15 tấm thẻ đánh số 7, 8, …, 21. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là số nhỏ hơn 13.",
+   "options": [
+    "\\(\\dfrac{3}{7}\\)",
+    "\\(\\dfrac{2}{7}\\)",
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{2}{5}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are \\(21-7+1=15\\) cards; favorable: 7, 8, 9, 10, 11, 12; \\(P=\\dfrac{2}{5}\\).",
+   "explain_vi": "Đáp án d. Có \\(21-7+1=15\\) thẻ; thuận lợi: 7, 8, 9, 10, 11, 12; \\(P=\\dfrac{2}{5}\\).",
+   "images": [],
+   "id": "109a460bd6cd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a perfect square.",
+   "en": "A box has 14 cards numbered 6, 7, …, 19. One card is drawn at random. Find the probability that its number is a perfect square.",
+   "vi": "Một hộp có 14 tấm thẻ đánh số 6, 7, …, 19. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perfect square\">số chính phương</b>.",
+   "options": [
+    "\\(\\dfrac{1}{7}\\)",
+    "\\(\\dfrac{2}{13}\\)",
+    "\\(\\dfrac{6}{7}\\)",
+    "\\(\\dfrac{2}{19}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are \\(19-6+1=14\\) cards; favorable: 9, 16; \\(P=\\dfrac{1}{7}\\).",
+   "explain_vi": "Đáp án a. Có \\(19-6+1=14\\) thẻ; thuận lợi: 9, 16; \\(P=\\dfrac{1}{7}\\).",
+   "images": [],
+   "id": "a1a2a0250391",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A lucky wheel has # equal sectors with the points shown. Find the probability of scoring at least # points in one spin.",
+   "en": "A lucky wheel has 8 equal sectors with the points shown. Find the probability of scoring at least 20 points in one spin.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">Vòng quay</b> may mắn có 8 hình quạt bằng nhau ghi số điểm như hình. Tính xác suất quay một lần được ít nhất 20 điểm.",
+   "options": [
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{6}{7}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 6 of the 8 sectors have at least 20 points: \\(P=\\dfrac{3}{4}\\).",
+   "explain_vi": "Đáp án b. Có 6 trong 8 hình quạt ghi từ 20 điểm trở lên: \\(P=\\dfrac{3}{4}\\).",
+   "images": [],
+   "id": "00dccbb9a8b3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # green balls, # red balls, # white balls. Minh says: “There are # colors, so the probability of a green ball is \\(\\dfrac{#}{#}\\).” Which statement is correct?",
+   "en": "A bag has 3 green balls, 5 red balls, 8 white balls. Minh says: “There are 3 colors, so the probability of a green ball is \\(\\dfrac{1}{3}\\).” Which statement is correct?",
+   "vi": "Một túi có 3 bóng xanh lá, 5 bóng đỏ, 8 bóng trắng. Minh nói: “Có 3 màu nên xác suất lấy được bóng xanh lá là \\(\\dfrac{1}{3}\\).” Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: the colors are not equally likely; \\(P=\\dfrac{3}{16}\\)</span><span class=\"vi\">Minh sai: các màu không đồng khả năng; \\(P=\\dfrac{3}{16}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{1}{16}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{1}{16}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{3}{13}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{3}{13}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is right</span><span class=\"vi\">Minh đúng</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The outcomes are the 16 balls, not the 3 colors: \\(P=\\dfrac{3}{16}\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"possible outcome\">kết quả có thể</b> là 16 quả bóng chứ không phải 3 màu: \\(P=\\dfrac{3}{16}\\).",
+   "images": [],
+   "id": "a6d2116724f0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 6 of which are comics. After 5 more comics are added, the probability of taking a comic at random is \\(\\dfrac{1}{2}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 6 cuốn truyện tranh. Sau khi thêm 5 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{1}{2}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(12\\)",
+    "\\(22\\)",
+    "\\(18\\)",
+    "\\(17\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{11}{x+5}=\\dfrac{1}{2}\\Rightarrow x=17\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{11}{x+5}=\\dfrac{1}{2}\\Rightarrow x=17\\).",
+   "images": [],
+   "id": "620ad0370925",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 5 of which are comics. After 2 more comics are added, the probability of taking a comic at random is \\(\\dfrac{1}{2}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 5 cuốn truyện tranh. Sau khi thêm 2 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{1}{2}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(13\\)",
+    "\\(12\\)",
+    "\\(14\\)",
+    "\\(10\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{7}{x+2}=\\dfrac{1}{2}\\Rightarrow x=12\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{7}{x+2}=\\dfrac{1}{2}\\Rightarrow x=12\\).",
+   "images": [],
+   "id": "4d40cda1194d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag has # white, # blue, # red balls of the same size. One ball is taken at random. Find the probability that it is white.",
+   "en": "A bag has 6 white, 6 blue, 4 red balls of the same size. One ball is taken at random. Find the probability that it is white.",
+   "vi": "Một túi có 6 bóng trắng, 6 bóng xanh, 4 bóng đỏ; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng trắng.",
+   "options": [
+    "\\(\\dfrac{5}{8}\\)",
+    "\\(\\dfrac{3}{8}\\)",
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(P=\\dfrac{6}{16}=\\dfrac{3}{8}\\).",
+   "explain_vi": "Đáp án b. \\(P=\\dfrac{6}{16}=\\dfrac{3}{8}\\).",
+   "images": [],
+   "id": "bffa7ca88d8d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a multiple of #.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a multiple of 4.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là bội của 4”.",
+   "options": [
+    "\\(\\dfrac{5}{6}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Favorable outcomes 4: \\(P=\\dfrac{1}{6}=\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 4: \\(P=\\dfrac{1}{6}=\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "6d75096c2dc0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at a prime number.",
+   "en": "A spinner is divided into 10 equal sectors numbered 1 to 10. Find the probability that the arrow stops at a prime number.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 10 hình quạt bằng nhau, đánh số từ 1 đến 10. Tính xác suất mũi tên dừng ở hình quạt ghi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố.",
+   "options": [
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{4}{9}\\)",
+    "\\(\\dfrac{1}{10}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Favorable: 2, 3, 5, 7; \\(P=\\dfrac{4}{10}=\\dfrac{2}{5}\\).",
+   "explain_vi": "Đáp án b. Thuận lợi: 2, 3, 5, 7; \\(P=\\dfrac{4}{10}=\\dfrac{2}{5}\\).",
+   "images": [],
+   "id": "7cfc8d70126c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The probability of an impossible event is #.",
+   "en": "The probability of an impossible event is 1.",
+   "vi": "Xác suất của biến cố không thể là 1.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(0\\le P(A)\\le 1\\); use the ratio only when outcomes are equally likely.",
+   "explain_vi": "Sai. \\(0\\le P(A)\\le 1\\); chỉ dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> khi các kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>.",
+   "images": [],
+   "id": "6306c0c36461",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "When a fair die is rolled, the probability of an odd number is \\(\\dfrac{#}{#}\\).",
+   "en": "When a fair die is rolled, the probability of an odd number is \\(\\dfrac{1}{6}\\).",
+   "vi": "Gieo một con xúc xắc cân đối, xác suất ra số lẻ là \\(\\dfrac{1}{6}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Sai. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "4e0e5973b117",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "A bag has # blue balls and some red balls. The probability of taking a blue ball is \\(\\dfrac{#}{#}\\). How many red balls are there?",
+   "en": "A bag has 7 blue balls and some red balls. The probability of taking a blue ball is \\(\\dfrac{1}{4}\\). How many red balls are there?",
+   "vi": "Một túi có 7 bóng xanh và một số bóng đỏ. Xác suất lấy được bóng xanh là \\(\\dfrac{1}{4}\\). Có bao nhiêu bóng đỏ?",
+   "options": [],
+   "answer": "21",
+   "explain_en": "Answer: 21. Total \\(=7:\\dfrac{1}{4}=28\\); \\(28-7=21\\).",
+   "explain_vi": "Đáp số: 21. Tổng số bóng \\(=7:\\dfrac{1}{4}=28\\); \\(28-7=21\\).",
+   "images": [],
+   "id": "4d144d8c09dc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Cards are numbered # to #. One card is drawn at random. Find the probability (as a decimal) that its number is a perfect square.",
+   "en": "Cards are numbered 1 to 20. One card is drawn at random. Find the probability (as a decimal) that its number is a perfect square.",
+   "vi": "Các thẻ đánh số 1 đến 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất (viết dạng số thập phân) để số trên thẻ là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perfect square\">số chính phương</b>.",
+   "options": [],
+   "answer": "0.2",
+   "explain_en": "Answer: 0.2. \\(P=\\dfrac{4}{20}=0.2\\).",
+   "explain_vi": "Đáp số: 0,2. \\(P=\\dfrac{4}{20}=0{,}2\\).",
+   "images": [],
+   "id": "6e8fbb5e5a0d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # yellow, # blue, # white balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "en": "A bag has 8 yellow, 3 blue, 5 white balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "vi": "Một túi có 8 bóng vàng, 3 bóng xanh, 5 bóng trắng; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh.",
+   "options": [
+    "\\(\\dfrac{13}{16}\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{3}{13}\\)",
+    "\\(\\dfrac{3}{16}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(P=\\dfrac{3}{16}=\\dfrac{3}{16}\\).",
+   "explain_vi": "Đáp án d. \\(P=\\dfrac{3}{16}=\\dfrac{3}{16}\\).",
+   "images": [],
+   "id": "55f94106ff2f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a number greater than #.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a number greater than 2.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số lớn hơn 2”.",
+   "options": [
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{4}{5}\\)",
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Favorable outcomes 3, 4, 5, 6: \\(P=\\dfrac{4}{6}=\\dfrac{2}{3}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 3, 4, 5, 6: \\(P=\\dfrac{4}{6}=\\dfrac{2}{3}\\).",
+   "images": [],
+   "id": "0ac70efa48c5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a prime number.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a prime number.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố”.",
+   "options": [
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Favorable outcomes 2, 3, 5: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 2, 3, 5: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "93454fb62a83",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A bag has # green, # blue, # yellow balls of the same size. One ball is taken at random. Find the probability that it is green.",
+   "en": "A bag has 5 green, 3 blue, 8 yellow balls of the same size. One ball is taken at random. Find the probability that it is green.",
+   "vi": "Một túi có 5 bóng xanh lá, 3 bóng xanh, 8 bóng vàng; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh lá.",
+   "options": [
+    "\\(\\dfrac{5}{16}\\)",
+    "\\(\\dfrac{5}{11}\\)",
+    "\\(\\dfrac{11}{16}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(P=\\dfrac{5}{16}=\\dfrac{5}{16}\\).",
+   "explain_vi": "Đáp án a. \\(P=\\dfrac{5}{16}=\\dfrac{5}{16}\\).",
+   "images": [],
+   "id": "9c8b60ee45b8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is an even number.",
+   "en": "A box has 17 cards numbered 14, 15, …, 30. One card is drawn at random. Find the probability that its number is an even number.",
+   "vi": "Một hộp có 17 tấm thẻ đánh số 14, 15, …, 30. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là số chẵn.",
+   "options": [
+    "\\(\\dfrac{9}{16}\\)",
+    "\\(\\dfrac{9}{17}\\)",
+    "\\(\\dfrac{8}{17}\\)",
+    "\\(\\dfrac{3}{10}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are \\(30-14+1=17\\) cards; favorable: 14, 16, 18, 20, 22, 24, 26, 28, 30; \\(P=\\dfrac{9}{17}\\).",
+   "explain_vi": "Đáp án b. Có \\(30-14+1=17\\) thẻ; thuận lợi: 14, 16, 18, 20, 22, 24, 26, 28, 30; \\(P=\\dfrac{9}{17}\\).",
+   "images": [],
+   "id": "8d5b813ea248",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at a number less than #.",
+   "en": "A spinner is divided into 8 equal sectors numbered 1 to 8. Find the probability that the arrow stops at a number less than 5.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 8 hình quạt bằng nhau, đánh số từ 1 đến 8. Tính xác suất mũi tên dừng ở hình quạt ghi số nhỏ hơn 5.",
+   "options": [
+    "\\(\\dfrac{5}{8}\\)",
+    "\\(\\dfrac{4}{7}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{8}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Favorable: 1, 2, 3, 4; \\(P=\\dfrac{4}{8}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Thuận lợi: 1, 2, 3, 4; \\(P=\\dfrac{4}{8}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "bc7ca129a29a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a number greater than #.",
+   "en": "A box has 15 cards numbered 15, 16, …, 29. One card is drawn at random. Find the probability that its number is a number greater than 16.",
+   "vi": "Một hộp có 15 tấm thẻ đánh số 15, 16, …, 29. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là số lớn hơn 16.",
+   "options": [
+    "\\(\\dfrac{2}{15}\\)",
+    "\\(\\dfrac{13}{14}\\)",
+    "\\(\\dfrac{13}{15}\\)",
+    "\\(\\dfrac{13}{29}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are \\(29-15+1=15\\) cards; favorable: 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29; \\(P=\\dfrac{13}{15}\\).",
+   "explain_vi": "Đáp án c. Có \\(29-15+1=15\\) thẻ; thuận lợi: 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29; \\(P=\\dfrac{13}{15}\\).",
+   "images": [],
+   "id": "7badfde4b329",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is an odd number.",
+   "en": "A box has 16 cards numbered 5, 6, …, 20. One card is drawn at random. Find the probability that its number is an odd number.",
+   "vi": "Một hộp có 16 tấm thẻ đánh số 5, 6, …, 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là số lẻ.",
+   "options": [
+    "\\(\\dfrac{8}{15}\\)",
+    "\\(\\dfrac{9}{16}\\)",
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are \\(20-5+1=16\\) cards; favorable: 5, 7, 9, 11, 13, 15, 17, 19; \\(P=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. Có \\(20-5+1=16\\) thẻ; thuận lợi: 5, 7, 9, 11, 13, 15, 17, 19; \\(P=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "d8b58bf36ae7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A lucky wheel has # equal sectors with the points shown. Find the probability of scoring at least # points in one spin.",
+   "en": "A lucky wheel has 8 equal sectors with the points shown. Find the probability of scoring at least 50 points in one spin.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">Vòng quay</b> may mắn có 8 hình quạt bằng nhau ghi số điểm như hình. Tính xác suất quay một lần được ít nhất 50 điểm.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{2}{7}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 2 of the 8 sectors have at least 50 points: \\(P=\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án b. Có 2 trong 8 hình quạt ghi từ 50 điểm trở lên: \\(P=\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "4ea014e9b5f4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # white balls, # red balls, # yellow balls. Minh says: “There are # colors, so the probability of a white ball is \\(\\dfrac{#}{#}\\).” Which statement is correct?",
+   "en": "A bag has 3 white balls, 2 red balls, 8 yellow balls. Minh says: “There are 3 colors, so the probability of a white ball is \\(\\dfrac{1}{3}\\).” Which statement is correct?",
+   "vi": "Một túi có 3 bóng trắng, 2 bóng đỏ, 8 bóng vàng. Minh nói: “Có 3 màu nên xác suất lấy được bóng trắng là \\(\\dfrac{1}{3}\\).” Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{1}{13}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{1}{13}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is right</span><span class=\"vi\">Minh đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: the colors are not equally likely; \\(P=\\dfrac{3}{13}\\)</span><span class=\"vi\">Minh sai: các màu không đồng khả năng; \\(P=\\dfrac{3}{13}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{3}{10}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{3}{10}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The outcomes are the 13 balls, not the 3 colors: \\(P=\\dfrac{3}{13}\\).",
+   "explain_vi": "Đáp án c. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"possible outcome\">kết quả có thể</b> là 13 quả bóng chứ không phải 3 màu: \\(P=\\dfrac{3}{13}\\).",
+   "images": [],
+   "id": "3bd3b4c4924d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 5 of which are comics. After 2 more comics are added, the probability of taking a comic at random is \\(\\dfrac{1}{3}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 5 cuốn truyện tranh. Sau khi thêm 2 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{1}{3}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(21\\)",
+    "\\(20\\)",
+    "\\(17\\)",
+    "\\(19\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{7}{x+2}=\\dfrac{1}{3}\\Rightarrow x=19\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{7}{x+2}=\\dfrac{1}{3}\\Rightarrow x=19\\).",
+   "images": [],
+   "id": "3967225ebf2b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 4 of which are comics. After 3 more comics are added, the probability of taking a comic at random is \\(\\dfrac{1}{3}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 4 cuốn truyện tranh. Sau khi thêm 3 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{1}{3}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(15\\)",
+    "\\(18\\)",
+    "\\(21\\)",
+    "\\(19\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{7}{x+3}=\\dfrac{1}{3}\\Rightarrow x=18\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{7}{x+3}=\\dfrac{1}{3}\\Rightarrow x=18\\).",
+   "images": [],
+   "id": "4d08d11211cd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag has # yellow, # blue, # white balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "en": "A bag has 2 yellow, 3 blue, 8 white balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "vi": "Một túi có 2 bóng vàng, 3 bóng xanh, 8 bóng trắng; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{10}{13}\\)",
+    "\\(\\dfrac{3}{10}\\)",
+    "\\(\\dfrac{3}{13}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(P=\\dfrac{3}{13}=\\dfrac{3}{13}\\).",
+   "explain_vi": "Đáp án d. \\(P=\\dfrac{3}{13}=\\dfrac{3}{13}\\).",
+   "images": [],
+   "id": "f33bfa330e19",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is an odd number.",
+   "en": "A fair die is rolled. Find the probability that the number shown is an odd number.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số lẻ”.",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{3}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{2}{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Favorable outcomes 1, 3, 5: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 1, 3, 5: \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "3de2589766cc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at an odd number.",
+   "en": "A spinner is divided into 12 equal sectors numbered 1 to 12. Find the probability that the arrow stops at an odd number.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 12 hình quạt bằng nhau, đánh số từ 1 đến 12. Tính xác suất mũi tên dừng ở hình quạt ghi số lẻ.",
+   "options": [
+    "\\(\\dfrac{1}{12}\\)",
+    "\\(\\dfrac{6}{11}\\)",
+    "\\(\\dfrac{7}{12}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Favorable: 1, 3, 5, 7, 9, 11; \\(P=\\dfrac{6}{12}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. Thuận lợi: 1, 3, 5, 7, 9, 11; \\(P=\\dfrac{6}{12}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "5e4c8573e043",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "A bag with # red and # blue ball: the probability of red is \\(\\dfrac{#}{#}\\) because there are two colors.",
+   "en": "A bag with 5 red and 1 blue ball: the probability of red is \\(\\dfrac{1}{2}\\) because there are two colors.",
+   "vi": "Túi có 5 bóng đỏ và 1 bóng xanh: xác suất lấy được bóng đỏ là \\(\\dfrac{1}{2}\\) vì có hai màu.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(0\\le P(A)\\le 1\\); use the ratio only when outcomes are equally likely.",
+   "explain_vi": "Sai. \\(0\\le P(A)\\le 1\\); chỉ dùng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> khi các kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>.",
+   "images": [],
+   "id": "353f2616c1f1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "When a fair die is rolled, the probability of an even number is \\(\\dfrac{#}{#}\\).",
+   "en": "When a fair die is rolled, the probability of an even number is \\(\\dfrac{1}{2}\\).",
+   "vi": "Gieo một con xúc xắc cân đối, xác suất ra số chẵn là \\(\\dfrac{1}{2}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đúng. \\(P=\\dfrac{3}{6}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "541b19a8f772",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "A bag has # yellow balls and some red balls. The probability of taking a yellow ball is \\(\\dfrac{#}{#}\\). How many red balls are there?",
+   "en": "A bag has 4 yellow balls and some red balls. The probability of taking a yellow ball is \\(\\dfrac{2}{5}\\). How many red balls are there?",
+   "vi": "Một túi có 4 bóng vàng và một số bóng đỏ. Xác suất lấy được bóng vàng là \\(\\dfrac{2}{5}\\). Có bao nhiêu bóng đỏ?",
+   "options": [],
+   "answer": "6",
+   "explain_en": "Answer: 6. Total \\(=4:\\dfrac{2}{5}=10\\); \\(10-4=6\\).",
+   "explain_vi": "Đáp số: 6. Tổng số bóng \\(=4:\\dfrac{2}{5}=10\\); \\(10-4=6\\).",
+   "images": [],
+   "id": "9b0a3b8b594e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Cards are numbered # to #. One card is drawn at random. Find the probability (as a decimal) that its number is an even number.",
+   "en": "Cards are numbered 1 to 20. One card is drawn at random. Find the probability (as a decimal) that its number is an even number.",
+   "vi": "Các thẻ đánh số 1 đến 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất (viết dạng số thập phân) để số trên thẻ là số chẵn.",
+   "options": [],
+   "answer": "0.5",
+   "explain_en": "Answer: 0.5. \\(P=\\dfrac{10}{20}=0.5\\).",
+   "explain_vi": "Đáp số: 0,5. \\(P=\\dfrac{10}{20}=0{,}5\\).",
+   "images": [],
+   "id": "45961a35bf43",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # yellow, # red, # white balls of the same size. One ball is taken at random. Find the probability that it is white.",
+   "en": "A bag has 2 yellow, 9 red, 2 white balls of the same size. One ball is taken at random. Find the probability that it is white.",
+   "vi": "Một túi có 2 bóng vàng, 9 bóng đỏ, 2 bóng trắng; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng trắng.",
+   "options": [
+    "\\(\\dfrac{2}{11}\\)",
+    "\\(\\dfrac{2}{13}\\)",
+    "\\(\\dfrac{11}{13}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(P=\\dfrac{2}{13}=\\dfrac{2}{13}\\).",
+   "explain_vi": "Đáp án b. \\(P=\\dfrac{2}{13}=\\dfrac{2}{13}\\).",
+   "images": [],
+   "id": "1225e515f8f7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a number greater than #.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a number greater than 4.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số lớn hơn 4”.",
+   "options": [
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Favorable outcomes 5, 6: \\(P=\\dfrac{2}{6}=\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 5, 6: \\(P=\\dfrac{2}{6}=\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "0b2196ac0952",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled. Find the probability that the number shown is a number less than #.",
+   "en": "A fair die is rolled. Find the probability that the number shown is a number less than 2.",
+   "vi": "Gieo một con xúc xắc cân đối. Tính xác suất của biến cố “số chấm xuất hiện là số nhỏ hơn 2”.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{5}{6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Favorable outcomes 1: \\(P=\\dfrac{1}{6}=\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"favorable outcome\">Kết quả thuận lợi</b> 1: \\(P=\\dfrac{1}{6}=\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "ebfee0212140",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A bag has # blue, # white, # red balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "en": "A bag has 5 blue, 3 white, 4 red balls of the same size. One ball is taken at random. Find the probability that it is blue.",
+   "vi": "Một túi có 5 bóng xanh, 3 bóng trắng, 4 bóng đỏ; các quả bóng cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Tính xác suất lấy được bóng xanh.",
+   "options": [
+    "\\(\\dfrac{7}{12}\\)",
+    "\\(\\dfrac{5}{12}\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{5}{7}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(P=\\dfrac{5}{12}=\\dfrac{5}{12}\\).",
+   "explain_vi": "Đáp án b. \\(P=\\dfrac{5}{12}=\\dfrac{5}{12}\\).",
+   "images": [],
+   "id": "d741ef5bef28",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a multiple of #.",
+   "en": "A box has 11 cards numbered 11, 12, …, 21. One card is drawn at random. Find the probability that its number is a multiple of 3.",
+   "vi": "Một hộp có 11 tấm thẻ đánh số 11, 12, …, 21. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là bội của 3.",
+   "options": [
+    "\\(\\dfrac{7}{11}\\)",
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{4}{21}\\)",
+    "\\(\\dfrac{4}{11}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are \\(21-11+1=11\\) cards; favorable: 12, 15, 18, 21; \\(P=\\dfrac{4}{11}\\).",
+   "explain_vi": "Đáp án d. Có \\(21-11+1=11\\) thẻ; thuận lợi: 12, 15, 18, 21; \\(P=\\dfrac{4}{11}\\).",
+   "images": [],
+   "id": "0b0c4b923848",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. Find the probability that the arrow stops at a number less than #.",
+   "en": "A spinner is divided into 12 equal sectors numbered 1 to 12. Find the probability that the arrow stops at a number less than 7.",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 12 hình quạt bằng nhau, đánh số từ 1 đến 12. Tính xác suất mũi tên dừng ở hình quạt ghi số nhỏ hơn 7.",
+   "options": [
+    "\\(\\dfrac{1}{12}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{6}{11}\\)",
+    "\\(\\dfrac{7}{12}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Favorable: 1, 2, 3, 4, 5, 6; \\(P=\\dfrac{6}{12}=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án b. Thuận lợi: 1, 2, 3, 4, 5, 6; \\(P=\\dfrac{6}{12}=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "2ab835f7d0ac",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a perfect square.",
+   "en": "A box has 11 cards numbered 10, 11, …, 20. One card is drawn at random. Find the probability that its number is a perfect square.",
+   "vi": "Một hộp có 11 tấm thẻ đánh số 10, 11, …, 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perfect square\">số chính phương</b>.",
+   "options": [
+    "\\(\\dfrac{1}{11}\\)",
+    "\\(\\dfrac{10}{11}\\)",
+    "\\(\\dfrac{1}{10}\\)",
+    "\\(\\dfrac{1}{20}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are \\(20-10+1=11\\) cards; favorable: 16; \\(P=\\dfrac{1}{11}\\).",
+   "explain_vi": "Đáp án a. Có \\(20-10+1=11\\) thẻ; thuận lợi: 16; \\(P=\\dfrac{1}{11}\\).",
+   "images": [],
+   "id": "e2d58a5b9c5d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A box has # cards numbered #, #, …, #. One card is drawn at random. Find the probability that its number is a prime number.",
+   "en": "A box has 13 cards numbered 6, 7, …, 18. One card is drawn at random. Find the probability that its number is a prime number.",
+   "vi": "Một hộp có 13 tấm thẻ đánh số 6, 7, …, 18. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Tính xác suất số trên thẻ là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố.",
+   "options": [
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{2}{9}\\)",
+    "\\(\\dfrac{4}{13}\\)",
+    "\\(\\dfrac{9}{13}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are \\(18-6+1=13\\) cards; favorable: 7, 11, 13, 17; \\(P=\\dfrac{4}{13}\\).",
+   "explain_vi": "Đáp án c. Có \\(18-6+1=13\\) thẻ; thuận lợi: 7, 11, 13, 17; \\(P=\\dfrac{4}{13}\\).",
+   "images": [],
+   "id": "6010f247bae1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A lucky wheel has # equal sectors with the points shown. Find the probability of scoring at least # points in one spin.",
+   "en": "A lucky wheel has 8 equal sectors with the points shown. Find the probability of scoring at least 10 points in one spin.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">Vòng quay</b> may mắn có 8 hình quạt bằng nhau ghi số điểm như hình. Tính xác suất quay một lần được ít nhất 10 điểm.",
+   "options": [
+    "\\(\\dfrac{6}{7}\\)",
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{4}{5}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 6 of the 8 sectors have at least 10 points: \\(P=\\dfrac{3}{4}\\).",
+   "explain_vi": "Đáp án b. Có 6 trong 8 hình quạt ghi từ 10 điểm trở lên: \\(P=\\dfrac{3}{4}\\).",
+   "images": [],
+   "id": "074d2b4125bc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # yellow balls, # blue balls, # white balls. Minh says: “There are # colors, so the probability of a yellow ball is \\(\\dfrac{#}{#}\\).” Which statement is correct?",
+   "en": "A bag has 4 yellow balls, 3 blue balls, 8 white balls. Minh says: “There are 3 colors, so the probability of a yellow ball is \\(\\dfrac{1}{3}\\).” Which statement is correct?",
+   "vi": "Một túi có 4 bóng vàng, 3 bóng xanh, 8 bóng trắng. Minh nói: “Có 3 màu nên xác suất lấy được bóng vàng là \\(\\dfrac{1}{3}\\).” Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{1}{15}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{1}{15}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: the colors are not equally likely; \\(P=\\dfrac{4}{15}\\)</span><span class=\"vi\">Minh sai: các màu không đồng khả năng; \\(P=\\dfrac{4}{15}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is wrong: \\(P=\\dfrac{4}{11}\\)</span><span class=\"vi\">Minh sai: \\(P=\\dfrac{4}{11}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh is right</span><span class=\"vi\">Minh đúng</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The outcomes are the 15 balls, not the 3 colors: \\(P=\\dfrac{4}{15}\\).",
+   "explain_vi": "Đáp án b. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"possible outcome\">kết quả có thể</b> là 15 quả bóng chứ không phải 3 màu: \\(P=\\dfrac{4}{15}\\).",
+   "images": [],
+   "id": "7ff23add54e4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 8 of which are comics. After 2 more comics are added, the probability of taking a comic at random is \\(\\dfrac{1}{3}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 8 cuốn truyện tranh. Sau khi thêm 2 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{1}{3}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(28\\)",
+    "\\(26\\)",
+    "\\(29\\)",
+    "\\(30\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{10}{x+2}=\\dfrac{1}{3}\\Rightarrow x=28\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{10}{x+2}=\\dfrac{1}{3}\\Rightarrow x=28\\).",
+   "images": [],
+   "id": "f5d85d031841",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A shelf has some books, # of which are comics. After # more comics are added, the probability of taking a comic at random is \\(\\dfrac{#}{#}\\). How many books were there at first?",
+   "en": "A shelf has some books, 5 of which are comics. After 5 more comics are added, the probability of taking a comic at random is \\(\\dfrac{2}{5}\\). How many books were there at first?",
+   "vi": "Một giá sách có một số cuốn, trong đó 5 cuốn truyện tranh. Sau khi thêm 5 cuốn truyện tranh, xác suất lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> được truyện tranh là \\(\\dfrac{2}{5}\\). Lúc đầu giá có bao nhiêu cuốn sách?",
+   "options": [
+    "\\(15\\)",
+    "\\(25\\)",
+    "\\(21\\)",
+    "\\(20\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{10}{x+5}=\\dfrac{2}{5}\\Rightarrow x=20\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{10}{x+5}=\\dfrac{2}{5}\\Rightarrow x=20\\).",
+   "images": [],
+   "id": "0a9f92d28bed",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

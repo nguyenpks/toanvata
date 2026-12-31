@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-algfrac-01",
+ "grade": 8,
+ "no": 21,
+ "title": "Phân thức đại số",
+ "path": "lessons/grade8/algebraic-fractions/algebraic-fractions.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{#x-#}{x-#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{2x-5}{x-3}\\) at \\(x=2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{2x-5}{x-3}\\) tại \\(x=2\\).",
+   "options": [
+    "\\(1\\)",
+    "\\(-1\\)",
+    "\\(2\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(1.8\\)</span><span class=\"vi\">\\(1{,}8\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{-1}{-1}=1\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{-1}{-1}=1\\).",
+   "images": [],
+   "id": "6709aea16930",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{-#x-#}{x-#}\\), the denominator is",
+   "en": "In the algebraic fraction \\(\\dfrac{-4x-2}{x-4}\\), the denominator is",
+   "vi": "Trong phân thức \\(\\dfrac{-4x-2}{x-4}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b> là",
+   "options": [
+    "\\(-4x-2\\)",
+    "\\(\\dfrac{x-4}{-4x-2}\\)",
+    "\\(x-4\\)",
+    "\\((-4x-2)+(x-4)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án c. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "0762284773fc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{x+#}{#x-#}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{x+1}{2x-4}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{x+1}{2x-4}\\) là",
+   "options": [
+    "\\(x=2\\)",
+    "\\(x\\ne 2\\)",
+    "\\(x\\ne -4\\)",
+    "\\(x\\ne -2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(2x-4\\ne 0\\Leftrightarrow x\\ne 2\\).",
+   "explain_vi": "Đáp án b. \\(2x-4\\ne 0\\Leftrightarrow x\\ne 2\\).",
+   "images": [],
+   "id": "dc03471cd3db",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The fraction \\(\\dfrac{x-#}{#x+#}\\) is defined at \\(x=#\\).",
+   "en": "The fraction \\(\\dfrac{x-4}{3x+6}\\) is defined at \\(x=1\\).",
+   "vi": "Phân thức \\(\\dfrac{x-4}{3x+6}\\) xác định tại \\(x=1\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. The denominator is 0 only at \\(x=-2\\).",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">Mẫu thức</b> bằng 0 chỉ khi \\(x=-2\\).",
+   "images": [],
+   "id": "7301bf974e7e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x-#}{x^#-#}=\\dfrac{#}{x-#}\\) (for the values of \\(x\\) where both are defined).",
+   "en": "\\(\\dfrac{x-4}{x^2-16}=\\dfrac{1}{x-4}\\) (for the values of \\(x\\) where both are defined).",
+   "vi": "\\(\\dfrac{x-4}{x^2-16}=\\dfrac{1}{x-4}\\) (với các giá trị của \\(x\\) làm hai phân thức xác định).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Cross products: \\((x-4)(x+4)=x^2-16\\), so \\(\\dfrac{x-4}{x^2-16}=\\dfrac{1}{x+4}\\).",
+   "explain_vi": "Sai. Nhân chéo: \\((x-4)(x+4)=x^2-16\\) nên \\(\\dfrac{x-4}{x^2-16}=\\dfrac{1}{x+4}\\).",
+   "images": [],
+   "id": "f7661ede9b2a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{x+#}{x+#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{x+4}{x+1}\\) at \\(x=-4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{x+4}{x+1}\\) tại \\(x=-4\\).",
+   "options": [],
+   "answer": "0",
+   "explain_en": "Answer: 0. \\(\\dfrac{0}{-3}=0\\).",
+   "explain_vi": "Đáp số: 0. \\(\\dfrac{0}{-3}=0\\).",
+   "images": [],
+   "id": "aee41db1d7c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "For which value of \\(x\\) is the fraction \\(\\dfrac{x+#}{#x-#}\\) not defined?",
+   "en": "For which value of \\(x\\) is the fraction \\(\\dfrac{x+4}{5x-10}\\) not defined?",
+   "vi": "Phân thức \\(\\dfrac{x+4}{5x-10}\\) không xác định tại giá trị nào của \\(x\\)?",
+   "options": [],
+   "answer": "2",
+   "explain_en": "Answer: 2. \\(5x-10=0\\Leftrightarrow x=2\\).",
+   "explain_vi": "Đáp số: 2. \\(5x-10=0\\Leftrightarrow x=2\\).",
+   "images": [],
+   "id": "dbd547485e78",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{#x+#}{x-#}\\), the denominator is",
+   "en": "In the algebraic fraction \\(\\dfrac{4x+1}{x-4}\\), the denominator is",
+   "vi": "Trong phân thức \\(\\dfrac{4x+1}{x-4}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b> là",
+   "options": [
+    "\\(\\dfrac{x-4}{4x+1}\\)",
+    "\\((4x+1)+(x-4)\\)",
+    "\\(x-4\\)",
+    "\\(4x+1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án c. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "22c7cd022623",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{#x-#}{x(x-#)}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{2x-1}{x(x-4)}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{2x-1}{x(x-4)}\\) là",
+   "options": [
+    "\\(x\\ne 0\\)",
+    "\\(x\\ne 0,\\ x\\ne -4\\)",
+    "\\(x\\ne 0,\\ x\\ne 4\\)",
+    "\\(x\\ne 4\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x(x-4)\\ne 0\\Leftrightarrow x\\ne 0\\) and \\(x\\ne 4\\).",
+   "explain_vi": "Đáp án c. \\(x(x-4)\\ne 0\\Leftrightarrow x\\ne 0\\) và \\(x\\ne 4\\).",
+   "images": [],
+   "id": "897b6cc3f50f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{-x-#}{#x}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{-x-6}{5x}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{-x-6}{5x}\\) là",
+   "options": [
+    "\\(x>0\\)",
+    "\\(x\\ne 1\\)",
+    "\\(x\\ne 0\\)",
+    "\\(x\\ne 5\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(5x\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "explain_vi": "Đáp án c. \\(5x\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "images": [],
+   "id": "8265cd216479",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{#x+#}{x^#+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{2x+6}{x^2+3}\\) at \\(x=3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{2x+6}{x^2+3}\\) tại \\(x=3\\).",
+   "options": [
+    "\\(2\\)",
+    "\\(-1\\)",
+    "\\(12\\)",
+    "\\(1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{12}{12}=1\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{12}{12}=1\\).",
+   "images": [],
+   "id": "4572273f97c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{x+#}{x^#-#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{x+1}{x^2-5}\\) at \\(x=-1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{x+1}{x^2-5}\\) tại \\(x=-1\\).",
+   "options": [
+    "\\(1\\)",
+    "\\(0\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.5\\)</span><span class=\"vi\">\\(-0{,}5\\)</span></span>",
+    "\\(-4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{0}{-4}=0\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{0}{-4}=0\\).",
+   "images": [],
+   "id": "b27eb7482fb1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{x}{x+#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{x}{x+4}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{x}{x+4}\\)?",
+   "options": [
+    "\\(\\dfrac{x^2+3x}{x+4}\\)",
+    "\\(\\dfrac{x}{x^2+7x+12}\\)",
+    "\\(\\dfrac{x^2+3x}{x^2+7x+12}\\)",
+    "\\(\\dfrac{2x+3}{2x+7}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Multiply the numerator and the denominator by the same polynomial \\(x+3\\); check: \\(x\\cdot (x^2+7x+12)=(x+4)\\cdot (x^2+3x)\\).",
+   "explain_vi": "Đáp án c. Nhân cả tử và mẫu với cùng đa thức \\(x+3\\); kiểm tra: \\(x\\cdot (x^2+7x+12)=(x+4)\\cdot (x^2+3x)\\).",
+   "images": [],
+   "id": "481950744785",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{x+#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{x+1}{x-2}=\\dfrac{M}{x^2-4}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{x+1}{x-2}=\\dfrac{M}{x^2-4}\\).",
+   "options": [
+    "\\(x^2+3x+2\\)",
+    "\\(x^2-x-2\\)",
+    "\\(2x+2\\)",
+    "\\(2x+3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(x^2-4=(x-2)(x+2)\\), so the denominator was multiplied by \\(x+2\\): \\(M=(x+1)\\cdot (x+2)=x^2+3x+2\\).",
+   "explain_vi": "Đáp án a. \\(x^2-4=(x-2)(x+2)\\) nên mẫu đã nhân với \\(x+2\\): \\(M=(x+1)\\cdot (x+2)=x^2+3x+2\\).",
+   "images": [],
+   "id": "78a5a2b7c92f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{x+#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{x+3}{x-6}=\\dfrac{M}{x^2-36}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{x+3}{x-6}=\\dfrac{M}{x^2-36}\\).",
+   "options": [
+    "\\(x^2-3x-18\\)",
+    "\\(2x+9\\)",
+    "\\(x^2+9x+18\\)",
+    "\\(6x+18\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x^2-36=(x-6)(x+6)\\), so the denominator was multiplied by \\(x+6\\): \\(M=(x+3)\\cdot (x+6)=x^2+9x+18\\).",
+   "explain_vi": "Đáp án c. \\(x^2-36=(x-6)(x+6)\\) nên mẫu đã nhân với \\(x+6\\): \\(M=(x+3)\\cdot (x+6)=x^2+9x+18\\).",
+   "images": [],
+   "id": "173f5828d0e9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{#}{x+#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{5}{x+2}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{5}{x+2}\\)?",
+   "options": [
+    "\\(\\dfrac{5x+20}{x^2+6x+8}\\)",
+    "\\(\\dfrac{5}{x^2+6x+8}\\)",
+    "\\(\\dfrac{x+9}{2x+6}\\)",
+    "\\(\\dfrac{5x+20}{x+2}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Multiply the numerator and the denominator by the same polynomial \\(x+4\\); check: \\(5\\cdot (x^2+6x+8)=(x+2)\\cdot (5x+20)\\).",
+   "explain_vi": "Đáp án a. Nhân cả tử và mẫu với cùng đa thức \\(x+4\\); kiểm tra: \\(5\\cdot (x^2+6x+8)=(x+2)\\cdot (5x+20)\\).",
+   "images": [],
+   "id": "db0eb33225d6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A class spends # thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=#\\)?",
+   "en": "A class spends 180 thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=10\\)?",
+   "vi": "Một lớp mua \\(x\\) quyển vở cùng giá hết 180 nghìn đồng. Phân thức nào biểu thị giá một quyển vở (nghìn đồng) và giá đó bằng bao nhiêu khi \\(x=10\\)?",
+   "options": [
+    "\\(\\dfrac{180}{x};\\ 20\\)",
+    "\\(180x;\\ 1800\\)",
+    "\\(\\dfrac{180}{x};\\ 18\\)",
+    "\\(\\dfrac{x}{180};\\ 18\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. price \\(=\\dfrac{180}{x}\\); \\(\\dfrac{180}{10}=18\\) thousand dong.",
+   "explain_vi": "Đáp án c. giá \\(=\\dfrac{180}{x}\\); \\(\\dfrac{180}{10}=18\\) nghìn đồng.",
+   "images": [],
+   "id": "b80e860ee970",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 60 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=12\\).",
+   "vi": "Một người đi xe đạp quãng đường 60 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=12\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{60}{x}\\) h; 5 h</span><span class=\"vi\">\\(\\dfrac{60}{x}\\) giờ; 5 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{60}{x}\\) h; 6 h</span><span class=\"vi\">\\(\\dfrac{60}{x}\\) giờ; 6 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{60}\\) h; 0.2 h</span><span class=\"vi\">\\(\\dfrac{x}{60}\\) giờ; 0,2 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(60x\\) h; 720 h</span><span class=\"vi\">\\(60x\\) giờ; 720 giờ</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. time = distance ÷ speed \\(=\\dfrac{60}{x}\\); at \\(x=12\\): \\(\\dfrac{60}{12}=5\\) h.",
+   "explain_vi": "Đáp án a. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{60}{x}\\); khi \\(x=12\\): \\(\\dfrac{60}{12}=5\\) giờ.",
+   "images": [],
+   "id": "4bb5578d4f68",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 24 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=12\\).",
+   "vi": "Một người đi xe đạp quãng đường 24 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=12\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{24}{x}\\) h; 2 h</span><span class=\"vi\">\\(\\dfrac{24}{x}\\) giờ; 2 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{24}\\) h; 0.5 h</span><span class=\"vi\">\\(\\dfrac{x}{24}\\) giờ; 0,5 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(24x\\) h; 288 h</span><span class=\"vi\">\\(24x\\) giờ; 288 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{24}{x}\\) h; 3 h</span><span class=\"vi\">\\(\\dfrac{24}{x}\\) giờ; 3 giờ</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. time = distance ÷ speed \\(=\\dfrac{24}{x}\\); at \\(x=12\\): \\(\\dfrac{24}{12}=2\\) h.",
+   "explain_vi": "Đáp án a. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{24}{x}\\); khi \\(x=12\\): \\(\\dfrac{24}{12}=2\\) giờ.",
+   "images": [],
+   "id": "301ca6025ae8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{x-#}{x-#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{x-3}{x-3}\\) at \\(x=-2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{x-3}{x-3}\\) tại \\(x=-2\\).",
+   "options": [
+    "\\(2\\)",
+    "\\(-1\\)",
+    "\\(1\\)",
+    "\\(-5\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{-5}{-5}=1\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{-5}{-5}=1\\).",
+   "images": [],
+   "id": "1da913b22237",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{#x-#}{#x-#}\\), the numerator is",
+   "en": "In the algebraic fraction \\(\\dfrac{5x-3}{3x-3}\\), the numerator is",
+   "vi": "Trong phân thức \\(\\dfrac{5x-3}{3x-3}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> là",
+   "options": [
+    "\\(\\dfrac{3x-3}{5x-3}\\)",
+    "\\(3x-3\\)",
+    "\\(5x-3\\)",
+    "\\((5x-3)+(3x-3)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án c. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "e411cf2733df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{-x+#}{#x}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{-x+1}{4x}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{-x+1}{4x}\\) là",
+   "options": [
+    "\\(x>0\\)",
+    "\\(x\\ne 1\\)",
+    "\\(x\\ne 4\\)",
+    "\\(x\\ne 0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(4x\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "explain_vi": "Đáp án d. \\(4x\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "images": [],
+   "id": "35a26eccf210",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The fraction \\(\\dfrac{x+#}{#x+#}\\) is defined at \\(x=-#\\).",
+   "en": "The fraction \\(\\dfrac{x+2}{3x+9}\\) is defined at \\(x=-3\\).",
+   "vi": "Phân thức \\(\\dfrac{x+2}{3x+9}\\) xác định tại \\(x=-3\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. The denominator is 0 only at \\(x=-3\\).",
+   "explain_vi": "Sai. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">Mẫu thức</b> bằng 0 chỉ khi \\(x=-3\\).",
+   "images": [],
+   "id": "f06d25813888",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x-#}{x^#-#}=\\dfrac{#}{x+#}\\) (for the values of \\(x\\) where both are defined).",
+   "en": "\\(\\dfrac{x-6}{x^2-36}=\\dfrac{1}{x+6}\\) (for the values of \\(x\\) where both are defined).",
+   "vi": "\\(\\dfrac{x-6}{x^2-36}=\\dfrac{1}{x+6}\\) (với các giá trị của \\(x\\) làm hai phân thức xác định).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Cross products: \\((x-6)(x+6)=x^2-36\\), so \\(\\dfrac{x-6}{x^2-36}=\\dfrac{1}{x+6}\\).",
+   "explain_vi": "Đúng. Nhân chéo: \\((x-6)(x+6)=x^2-36\\) nên \\(\\dfrac{x-6}{x^2-36}=\\dfrac{1}{x+6}\\).",
+   "images": [],
+   "id": "7498bd6f9dde",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{#x-#}{x+#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{3x-1}{x+1}\\) at \\(x=-5\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{3x-1}{x+1}\\) tại \\(x=-5\\).",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. \\(\\dfrac{-16}{-4}=4\\).",
+   "explain_vi": "Đáp số: 4. \\(\\dfrac{-16}{-4}=4\\).",
+   "images": [],
+   "id": "87bd82187627",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "For which value of \\(x\\) is the fraction \\(\\dfrac{x-#}{#x-#}\\) not defined?",
+   "en": "For which value of \\(x\\) is the fraction \\(\\dfrac{x-5}{3x-3}\\) not defined?",
+   "vi": "Phân thức \\(\\dfrac{x-5}{3x-3}\\) không xác định tại giá trị nào của \\(x\\)?",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Answer: 1. \\(3x-3=0\\Leftrightarrow x=1\\).",
+   "explain_vi": "Đáp số: 1. \\(3x-3=0\\Leftrightarrow x=1\\).",
+   "images": [],
+   "id": "ed4c22928826",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{#x+#}{#x+#}\\), the numerator is",
+   "en": "In the algebraic fraction \\(\\dfrac{6x+5}{4x+3}\\), the numerator is",
+   "vi": "Trong phân thức \\(\\dfrac{6x+5}{4x+3}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> là",
+   "options": [
+    "\\(4x+3\\)",
+    "\\((6x+5)+(4x+3)\\)",
+    "\\(6x+5\\)",
+    "\\(\\dfrac{4x+3}{6x+5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án c. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "8f15a4c11d57",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{#x+#}{#x^#}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{3x+5}{5x^3}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{3x+5}{5x^3}\\) là",
+   "options": [
+    "\\(x\\ne 5\\)",
+    "\\(x\\ne 1\\)",
+    "\\(x>0\\)",
+    "\\(x\\ne 0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(5x^3\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "explain_vi": "Đáp án d. \\(5x^3\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "images": [],
+   "id": "293d0045ca30",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{-#x+#}{#x+#}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{-2x+5}{4x+24}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{-2x+5}{4x+24}\\) là",
+   "options": [
+    "\\(x=-6\\)",
+    "\\(x\\ne 6\\)",
+    "\\(x\\ne -6\\)",
+    "\\(x\\ne 24\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(4x+24\\ne 0\\Leftrightarrow x\\ne -6\\).",
+   "explain_vi": "Đáp án c. \\(4x+24\\ne 0\\Leftrightarrow x\\ne -6\\).",
+   "images": [],
+   "id": "d7669e6f9a3e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{-#x-#}{x+#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{-3x-3}{x+6}\\) at \\(x=-2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{-3x-3}{x+6}\\) tại \\(x=-2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(1.75\\)</span><span class=\"vi\">\\(1{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.75\\)</span><span class=\"vi\">\\(0{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.75\\)</span><span class=\"vi\">\\(-0{,}75\\)</span></span>",
+    "\\(3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{3}{4}=0.75\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{3}{4}=0{,}75\\).",
+   "images": [],
+   "id": "abc5295b40d2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{-#x-#}{x-#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{-2x-6}{x-6}\\) at \\(x=-4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{-2x-6}{x-6}\\) tại \\(x=-4\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.8\\)</span><span class=\"vi\">\\(0{,}8\\)</span></span>",
+    "\\(2\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.2\\)</span><span class=\"vi\">\\(-0{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.2\\)</span><span class=\"vi\">\\(0{,}2\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{2}{-10}=-0.2\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{2}{-10}=-0{,}2\\).",
+   "images": [],
+   "id": "5c6c5eff0ebd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{x}{x-#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{x}{x-1}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{x}{x-1}\\)?",
+   "options": [
+    "\\(\\dfrac{x}{x^2-6x+5}\\)",
+    "\\(\\dfrac{x^2-5x}{x^2-6x+5}\\)",
+    "\\(\\dfrac{2x-5}{2x-6}\\)",
+    "\\(\\dfrac{x^2-5x}{x-1}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Multiply the numerator and the denominator by the same polynomial \\(x-5\\); check: \\(x\\cdot (x^2-6x+5)=(x-1)\\cdot (x^2-5x)\\).",
+   "explain_vi": "Đáp án b. Nhân cả tử và mẫu với cùng đa thức \\(x-5\\); kiểm tra: \\(x\\cdot (x^2-6x+5)=(x-1)\\cdot (x^2-5x)\\).",
+   "images": [],
+   "id": "15ab95762300",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{5}{x-1}=\\dfrac{M}{x^2-1}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{5}{x-1}=\\dfrac{M}{x^2-1}\\).",
+   "options": [
+    "\\(5x-5\\)",
+    "\\(5x+5\\)",
+    "\\(5\\)",
+    "\\(x+6\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(x^2-1=(x-1)(x+1)\\), so the denominator was multiplied by \\(x+1\\): \\(M=5\\cdot (x+1)=5x+5\\).",
+   "explain_vi": "Đáp án b. \\(x^2-1=(x-1)(x+1)\\) nên mẫu đã nhân với \\(x+1\\): \\(M=5\\cdot (x+1)=5x+5\\).",
+   "images": [],
+   "id": "12ffde3f82a8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{x-#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{x-1}{x-4}=\\dfrac{M}{x^2-16}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{x-1}{x-4}=\\dfrac{M}{x^2-16}\\).",
+   "options": [
+    "\\(4x-4\\)",
+    "\\(2x+3\\)",
+    "\\(x^2-5x+4\\)",
+    "\\(x^2+3x-4\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(x^2-16=(x-4)(x+4)\\), so the denominator was multiplied by \\(x+4\\): \\(M=(x-1)\\cdot (x+4)=x^2+3x-4\\).",
+   "explain_vi": "Đáp án d. \\(x^2-16=(x-4)(x+4)\\) nên mẫu đã nhân với \\(x+4\\): \\(M=(x-1)\\cdot (x+4)=x^2+3x-4\\).",
+   "images": [],
+   "id": "4ef7a51465c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{#}{x+#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{5}{x+1}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{5}{x+1}\\)?",
+   "options": [
+    "\\(\\dfrac{5x+15}{x^2+4x+3}\\)",
+    "\\(\\dfrac{x+8}{2x+4}\\)",
+    "\\(\\dfrac{5}{x^2+4x+3}\\)",
+    "\\(\\dfrac{5x+15}{x+1}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Multiply the numerator and the denominator by the same polynomial \\(x+3\\); check: \\(5\\cdot (x^2+4x+3)=(x+1)\\cdot (5x+15)\\).",
+   "explain_vi": "Đáp án a. Nhân cả tử và mẫu với cùng đa thức \\(x+3\\); kiểm tra: \\(5\\cdot (x^2+4x+3)=(x+1)\\cdot (5x+15)\\).",
+   "images": [],
+   "id": "3fb439ca0f6d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A class spends # thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=#\\)?",
+   "en": "A class spends 150 thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=15\\)?",
+   "vi": "Một lớp mua \\(x\\) quyển vở cùng giá hết 150 nghìn đồng. Phân thức nào biểu thị giá một quyển vở (nghìn đồng) và giá đó bằng bao nhiêu khi \\(x=15\\)?",
+   "options": [
+    "\\(\\dfrac{x}{150};\\ 10\\)",
+    "\\(\\dfrac{150}{x};\\ 12\\)",
+    "\\(\\dfrac{150}{x};\\ 10\\)",
+    "\\(150x;\\ 2250\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. price \\(=\\dfrac{150}{x}\\); \\(\\dfrac{150}{15}=10\\) thousand dong.",
+   "explain_vi": "Đáp án c. giá \\(=\\dfrac{150}{x}\\); \\(\\dfrac{150}{15}=10\\) nghìn đồng.",
+   "images": [],
+   "id": "a837cdbe0f78",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 48 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=6\\).",
+   "vi": "Một người đi xe đạp quãng đường 48 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=6\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(48x\\) h; 288 h</span><span class=\"vi\">\\(48x\\) giờ; 288 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{48}{x}\\) h; 9 h</span><span class=\"vi\">\\(\\dfrac{48}{x}\\) giờ; 9 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{48}\\) h; 0.125 h</span><span class=\"vi\">\\(\\dfrac{x}{48}\\) giờ; 0,125 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{48}{x}\\) h; 8 h</span><span class=\"vi\">\\(\\dfrac{48}{x}\\) giờ; 8 giờ</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. time = distance ÷ speed \\(=\\dfrac{48}{x}\\); at \\(x=6\\): \\(\\dfrac{48}{6}=8\\) h.",
+   "explain_vi": "Đáp án d. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{48}{x}\\); khi \\(x=6\\): \\(\\dfrac{48}{6}=8\\) giờ.",
+   "images": [],
+   "id": "87f714b2b240",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 30 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=6\\).",
+   "vi": "Một người đi xe đạp quãng đường 30 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=6\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{30}{x}\\) h; 6 h</span><span class=\"vi\">\\(\\dfrac{30}{x}\\) giờ; 6 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(30x\\) h; 180 h</span><span class=\"vi\">\\(30x\\) giờ; 180 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{30}\\) h; 0.2 h</span><span class=\"vi\">\\(\\dfrac{x}{30}\\) giờ; 0,2 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{30}{x}\\) h; 5 h</span><span class=\"vi\">\\(\\dfrac{30}{x}\\) giờ; 5 giờ</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. time = distance ÷ speed \\(=\\dfrac{30}{x}\\); at \\(x=6\\): \\(\\dfrac{30}{6}=5\\) h.",
+   "explain_vi": "Đáp án d. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{30}{x}\\); khi \\(x=6\\): \\(\\dfrac{30}{6}=5\\) giờ.",
+   "images": [],
+   "id": "fff7c719cb9f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{#x-#}{x-#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{2x-2}{x-4}\\) at \\(x=1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{2x-2}{x-4}\\) tại \\(x=1\\).",
+   "options": [
+    "\\(1\\)",
+    "\\(-3\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.8\\)</span><span class=\"vi\">\\(0{,}8\\)</span></span>",
+    "\\(0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{0}{-3}=0\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{0}{-3}=0\\).",
+   "images": [],
+   "id": "8be8eeedceca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{-#x+#}{#x+#}\\), the denominator is",
+   "en": "In the algebraic fraction \\(\\dfrac{-6x+2}{2x+1}\\), the denominator is",
+   "vi": "Trong phân thức \\(\\dfrac{-6x+2}{2x+1}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b> là",
+   "options": [
+    "\\((-6x+2)+(2x+1)\\)",
+    "\\(-6x+2\\)",
+    "\\(2x+1\\)",
+    "\\(\\dfrac{2x+1}{-6x+2}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án c. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "d7ebe1e010d5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{x-#}{#x^#}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{x-4}{6x^2}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{x-4}{6x^2}\\) là",
+   "options": [
+    "\\(x>0\\)",
+    "\\(x\\ne 1\\)",
+    "\\(x\\ne 6\\)",
+    "\\(x\\ne 0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(6x^2\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "explain_vi": "Đáp án d. \\(6x^2\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "images": [],
+   "id": "d3555cf5ad6e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The fraction \\(\\dfrac{x-#}{x+#}\\) is defined at \\(x=-#\\).",
+   "en": "The fraction \\(\\dfrac{x-6}{x+4}\\) is defined at \\(x=-3\\).",
+   "vi": "Phân thức \\(\\dfrac{x-6}{x+4}\\) xác định tại \\(x=-3\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. The denominator is 0 only at \\(x=-4\\).",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">Mẫu thức</b> bằng 0 chỉ khi \\(x=-4\\).",
+   "images": [],
+   "id": "82fc63795fc4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x-#}{x^#-#}=\\dfrac{#}{x+#}\\) (for the values of \\(x\\) where both are defined).",
+   "en": "\\(\\dfrac{x-5}{x^2-25}=\\dfrac{1}{x+5}\\) (for the values of \\(x\\) where both are defined).",
+   "vi": "\\(\\dfrac{x-5}{x^2-25}=\\dfrac{1}{x+5}\\) (với các giá trị của \\(x\\) làm hai phân thức xác định).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Cross products: \\((x-5)(x+5)=x^2-25\\), so \\(\\dfrac{x-5}{x^2-25}=\\dfrac{1}{x+5}\\).",
+   "explain_vi": "Đúng. Nhân chéo: \\((x-5)(x+5)=x^2-25\\) nên \\(\\dfrac{x-5}{x^2-25}=\\dfrac{1}{x+5}\\).",
+   "images": [],
+   "id": "f4985b406202",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{-#x+#}{x-#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{-3x+2}{x-4}\\) at \\(x=5\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{-3x+2}{x-4}\\) tại \\(x=5\\).",
+   "options": [],
+   "answer": "-13",
+   "explain_en": "Answer: -13. \\(\\dfrac{-13}{1}=-13\\).",
+   "explain_vi": "Đáp số: -13. \\(\\dfrac{-13}{1}=-13\\).",
+   "images": [],
+   "id": "23d3fcbc044f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "For which value of \\(x\\) is the fraction \\(\\dfrac{x+#}{#x-#}\\) not defined?",
+   "en": "For which value of \\(x\\) is the fraction \\(\\dfrac{x+4}{4x-12}\\) not defined?",
+   "vi": "Phân thức \\(\\dfrac{x+4}{4x-12}\\) không xác định tại giá trị nào của \\(x\\)?",
+   "options": [],
+   "answer": "3",
+   "explain_en": "Answer: 3. \\(4x-12=0\\Leftrightarrow x=3\\).",
+   "explain_vi": "Đáp số: 3. \\(4x-12=0\\Leftrightarrow x=3\\).",
+   "images": [],
+   "id": "ba1544aaa46d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the algebraic fraction \\(\\dfrac{#x-#}{x+#}\\), the denominator is",
+   "en": "In the algebraic fraction \\(\\dfrac{3x-3}{x+6}\\), the denominator is",
+   "vi": "Trong phân thức \\(\\dfrac{3x-3}{x+6}\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b> là",
+   "options": [
+    "\\(3x-3\\)",
+    "\\(x+6\\)",
+    "\\((3x-3)+(x+6)\\)",
+    "\\(\\dfrac{x+6}{3x-3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. In \\(\\dfrac{A}{B}\\), \\(A\\) is the numerator and \\(B\\) the denominator.",
+   "explain_vi": "Đáp án b. Trong \\(\\dfrac{A}{B}\\), \\(A\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, \\(B\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "images": [],
+   "id": "7e93922164f9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{#x-#}{x(x-#)}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{2x-5}{x(x-2)}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{2x-5}{x(x-2)}\\) là",
+   "options": [
+    "\\(x\\ne 0,\\ x\\ne -2\\)",
+    "\\(x\\ne 0\\)",
+    "\\(x\\ne 2\\)",
+    "\\(x\\ne 0,\\ x\\ne 2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(x(x-2)\\ne 0\\Leftrightarrow x\\ne 0\\) and \\(x\\ne 2\\).",
+   "explain_vi": "Đáp án d. \\(x(x-2)\\ne 0\\Leftrightarrow x\\ne 0\\) và \\(x\\ne 2\\).",
+   "images": [],
+   "id": "46da92ce8c2f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The algebraic fraction \\(\\dfrac{-#x+#}{#x^#}\\) is defined when",
+   "en": "The algebraic fraction \\(\\dfrac{-3x+3}{6x^3}\\) is defined when",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"condition for the equation to be defined (restriction)\">Điều kiện xác định</b> của phân thức \\(\\dfrac{-3x+3}{6x^3}\\) là",
+   "options": [
+    "\\(x\\ne 0\\)",
+    "\\(x\\ne 1\\)",
+    "\\(x>0\\)",
+    "\\(x\\ne 6\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(6x^3\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "explain_vi": "Đáp án a. \\(6x^3\\ne 0\\Leftrightarrow x\\ne 0\\).",
+   "images": [],
+   "id": "91ed02431c28",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{-#x+#}{x^#+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{-3x+1}{x^2+4}\\) at \\(x=1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{-3x+1}{x^2+4}\\) tại \\(x=1\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.6\\)</span><span class=\"vi\">\\(0{,}6\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.4\\)</span><span class=\"vi\">\\(0{,}4\\)</span></span>",
+    "\\(-2\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.4\\)</span><span class=\"vi\">\\(-0{,}4\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{-2}{5}=-0.4\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{-2}{5}=-0{,}4\\).",
+   "images": [],
+   "id": "d272dd6e1b2f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find the value of \\(\\dfrac{-#x-#}{x-#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{-3x-5}{x-2}\\) at \\(x=-2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của phân thức \\(\\dfrac{-3x-5}{x-2}\\) tại \\(x=-2\\).",
+   "options": [
+    "\\(1\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.25\\)</span><span class=\"vi\">\\(0{,}25\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.25\\)</span><span class=\"vi\">\\(-0{,}25\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.75\\)</span><span class=\"vi\">\\(0{,}75\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{-4}=-0.25\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{-4}=-0{,}25\\).",
+   "images": [],
+   "id": "c9c41a66241a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{#}{x+#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{3}{x+4}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{3}{x+4}\\)?",
+   "options": [
+    "\\(\\dfrac{3}{x^2+2x-8}\\)",
+    "\\(\\dfrac{3x-6}{x^2+2x-8}\\)",
+    "\\(\\dfrac{3x-6}{x+4}\\)",
+    "\\(\\dfrac{x+1}{2x+2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Multiply the numerator and the denominator by the same polynomial \\(x-2\\); check: \\(3\\cdot (x^2+2x-8)=(x+4)\\cdot (3x-6)\\).",
+   "explain_vi": "Đáp án b. Nhân cả tử và mẫu với cùng đa thức \\(x-2\\); kiểm tra: \\(3\\cdot (x^2+2x-8)=(x+4)\\cdot (3x-6)\\).",
+   "images": [],
+   "id": "3efa691e0b20",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{2}{x-1}=\\dfrac{M}{x^2-1}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{2}{x-1}=\\dfrac{M}{x^2-1}\\).",
+   "options": [
+    "\\(2x-2\\)",
+    "\\(2x+2\\)",
+    "\\(2\\)",
+    "\\(x+3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(x^2-1=(x-1)(x+1)\\), so the denominator was multiplied by \\(x+1\\): \\(M=2\\cdot (x+1)=2x+2\\).",
+   "explain_vi": "Đáp án b. \\(x^2-1=(x-1)(x+1)\\) nên mẫu đã nhân với \\(x+1\\): \\(M=2\\cdot (x+1)=2x+2\\).",
+   "images": [],
+   "id": "8916f518b68f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the polynomial \\(M\\) such that \\(\\dfrac{#}{x-#}=\\dfrac{M}{x^#-#}\\).",
+   "en": "Find the polynomial \\(M\\) such that \\(\\dfrac{2}{x-5}=\\dfrac{M}{x^2-25}\\).",
+   "vi": "Tìm đa thức \\(M\\) sao cho \\(\\dfrac{2}{x-5}=\\dfrac{M}{x^2-25}\\).",
+   "options": [
+    "\\(2x+10\\)",
+    "\\(2x-10\\)",
+    "\\(10\\)",
+    "\\(x+7\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(x^2-25=(x-5)(x+5)\\), so the denominator was multiplied by \\(x+5\\): \\(M=2\\cdot (x+5)=2x+10\\).",
+   "explain_vi": "Đáp án a. \\(x^2-25=(x-5)(x+5)\\) nên mẫu đã nhân với \\(x+5\\): \\(M=2\\cdot (x+5)=2x+10\\).",
+   "images": [],
+   "id": "4b61a072bd8d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which algebraic fraction is equal to \\(\\dfrac{x}{x+#}\\)?",
+   "en": "Which algebraic fraction is equal to \\(\\dfrac{x}{x+2}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{x}{x+2}\\)?",
+   "options": [
+    "\\(\\dfrac{x}{x^2-3x-10}\\)",
+    "\\(\\dfrac{x^2-5x}{x+2}\\)",
+    "\\(\\dfrac{x^2-5x}{x^2-3x-10}\\)",
+    "\\(\\dfrac{2x-5}{2x-3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Multiply the numerator and the denominator by the same polynomial \\(x-5\\); check: \\(x\\cdot (x^2-3x-10)=(x+2)\\cdot (x^2-5x)\\).",
+   "explain_vi": "Đáp án c. Nhân cả tử và mẫu với cùng đa thức \\(x-5\\); kiểm tra: \\(x\\cdot (x^2-3x-10)=(x+2)\\cdot (x^2-5x)\\).",
+   "images": [],
+   "id": "0d1bf53c620e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A class spends # thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=#\\)?",
+   "en": "A class spends 240 thousand dong on \\(x\\) notebooks of the same price. Which fraction gives the price of one notebook (thousand dong), and what is it when \\(x=8\\)?",
+   "vi": "Một lớp mua \\(x\\) quyển vở cùng giá hết 240 nghìn đồng. Phân thức nào biểu thị giá một quyển vở (nghìn đồng) và giá đó bằng bao nhiêu khi \\(x=8\\)?",
+   "options": [
+    "\\(\\dfrac{x}{240};\\ 30\\)",
+    "\\(\\dfrac{240}{x};\\ 30\\)",
+    "\\(\\dfrac{240}{x};\\ 32\\)",
+    "\\(240x;\\ 1920\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. price \\(=\\dfrac{240}{x}\\); \\(\\dfrac{240}{8}=30\\) thousand dong.",
+   "explain_vi": "Đáp án b. giá \\(=\\dfrac{240}{x}\\); \\(\\dfrac{240}{8}=30\\) nghìn đồng.",
+   "images": [],
+   "id": "b75423a79ffd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 48 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=12\\).",
+   "vi": "Một người đi xe đạp quãng đường 48 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=12\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{48}\\) h; 0.25 h</span><span class=\"vi\">\\(\\dfrac{x}{48}\\) giờ; 0,25 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{48}{x}\\) h; 4 h</span><span class=\"vi\">\\(\\dfrac{48}{x}\\) giờ; 4 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(48x\\) h; 576 h</span><span class=\"vi\">\\(48x\\) giờ; 576 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{48}{x}\\) h; 5 h</span><span class=\"vi\">\\(\\dfrac{48}{x}\\) giờ; 5 giờ</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. time = distance ÷ speed \\(=\\dfrac{48}{x}\\); at \\(x=12\\): \\(\\dfrac{48}{12}=4\\) h.",
+   "explain_vi": "Đáp án b. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{48}{x}\\); khi \\(x=12\\): \\(\\dfrac{48}{12}=4\\) giờ.",
+   "images": [],
+   "id": "f52ac9306d61",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist travels # km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=#\\).",
+   "en": "A cyclist travels 30 km at a speed of \\(x\\) km/h. Write the travel time as an algebraic fraction and find it when \\(x=15\\).",
+   "vi": "Một người đi xe đạp quãng đường 30 km với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(x\\) km/h. Viết thời gian đi dưới dạng phân thức và tính thời gian đó khi \\(x=15\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(30x\\) h; 450 h</span><span class=\"vi\">\\(30x\\) giờ; 450 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{30}{x}\\) h; 2 h</span><span class=\"vi\">\\(\\dfrac{30}{x}\\) giờ; 2 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{30}{x}\\) h; 3 h</span><span class=\"vi\">\\(\\dfrac{30}{x}\\) giờ; 3 giờ</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{x}{30}\\) h; 0.5 h</span><span class=\"vi\">\\(\\dfrac{x}{30}\\) giờ; 0,5 giờ</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. time = distance ÷ speed \\(=\\dfrac{30}{x}\\); at \\(x=15\\): \\(\\dfrac{30}{15}=2\\) h.",
+   "explain_vi": "Đáp án b. thời gian = quãng đường : <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> \\(=\\dfrac{30}{x}\\); khi \\(x=15\\): \\(\\dfrac{30}{15}=2\\) giờ.",
+   "images": [],
+   "id": "19c079081a5e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

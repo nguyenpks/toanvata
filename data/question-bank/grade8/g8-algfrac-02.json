@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-algfrac-02",
+ "grade": 8,
+ "no": 22,
+ "title": "Tính chất cơ bản của phân thức đại số",
+ "path": "lessons/grade8/algebraic-fractions/fundamental-property.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{2x+8}{x^2+4x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{2x+8}{x^2+4x}\\).",
+   "options": [
+    "\\(\\dfrac{2}{x+4}\\)",
+    "\\(\\dfrac{-2}{x}\\)",
+    "\\(\\dfrac{2}{x}\\)",
+    "\\(\\dfrac{x}{2}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize: \\(2x+8=2(x+4),\\ x^2+4x=x(x+4)\\); cancel the common factor.",
+   "explain_vi": "Đáp án c. Phân tích: \\(2x+8=2(x+4),\\ x^2+4x=x(x+4)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "289e27a8ef44",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x^#y^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{2x^3y^2}{10x^2y^4}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{2x^3y^2}{10x^2y^4}\\).",
+   "options": [
+    "\\(\\dfrac{5x}{y^2}\\)",
+    "\\(\\dfrac{x}{5y^2}\\)",
+    "\\(\\dfrac{y^2}{5x}\\)",
+    "\\(\\dfrac{2x}{5y^2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and the denominator by the common factor \\(2x^2y^2\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(2x^2y^2\\).",
+   "images": [],
+   "id": "6f34d23799fd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+1}{x-5}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+1}{x-5}\\)?",
+   "options": [
+    "\\(\\dfrac{x+1}{x-5}\\)",
+    "\\(-\\dfrac{x-1}{x-5}\\)",
+    "\\(-\\dfrac{x+1}{x-5}\\)",
+    "\\(\\dfrac{x-1}{x-5}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+1)=x-1\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+1)=x-1\\).",
+   "images": [],
+   "id": "64ccbae6517a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x^#-#}{x+#}=x+#\\) (for \\(x\\ne -#\\)).",
+   "en": "\\(\\dfrac{x^2-4}{x+2}=x+2\\) (for \\(x\\ne -2\\)).",
+   "vi": "\\(\\dfrac{x^2-4}{x+2}=x+2\\) (với \\(x\\ne -2\\)).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Use the fundamental property and the sign rule; cancel only common factors.",
+   "explain_vi": "Sai. Dùng tính chất cơ bản và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">quy tắc đổi dấu</b>; chỉ chia cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "2450b05bad23",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x^#-#}{x^#+#x}=\\dfrac{x-#}{x}\\).",
+   "en": "\\(\\dfrac{x^2-36}{x^2+6x}=\\dfrac{x-6}{x}\\).",
+   "vi": "\\(\\dfrac{x^2-36}{x^2+6x}=\\dfrac{x-6}{x}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(x^2-36=(x-6)(x+6),\\ x^2+6x=x(x+6)\\); the simplified fraction is \\(\\dfrac{x-6}{x}\\).",
+   "explain_vi": "Đúng. \\(x^2-36=(x-6)(x+6),\\ x^2+6x=x(x+6)\\); phân thức <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b> là \\(\\dfrac{x-6}{x}\\).",
+   "images": [],
+   "id": "a137deccf196",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "After simplifying, \\(\\dfrac{#x^#}{#x}=\\dfrac{a x^{#}}{#}\\). Find \\(a\\).",
+   "en": "After simplifying, \\(\\dfrac{6x^3}{24x}=\\dfrac{a x^{2}}{4}\\). Find \\(a\\).",
+   "vi": "Sau khi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b>, \\(\\dfrac{6x^3}{24x}=\\dfrac{a x^{2}}{4}\\). Tìm \\(a\\).",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Answer: 1. Divide by \\(6x\\): \\(\\dfrac{x^2}{4}\\).",
+   "explain_vi": "Đáp số: 1. Chia cả tử và mẫu cho \\(6x\\): \\(\\dfrac{x^2}{4}\\).",
+   "images": [],
+   "id": "f00c5c4eb058",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+#x}\\), then find its value at \\(x=-#\\).",
+   "en": "Simplify \\(\\dfrac{5x+15}{x^2+3x}\\), then find its value at \\(x=-5\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b> của phân thức \\(\\dfrac{5x+15}{x^2+3x}\\) tại \\(x=-5\\).",
+   "options": [],
+   "answer": "-1",
+   "explain_en": "Answer: -1. \\(\\dfrac{5x+15}{x^2+3x}=\\dfrac{5}{x}\\); at \\(x=-5\\): \\(-1\\).",
+   "explain_vi": "Đáp số: -1. \\(\\dfrac{5x+15}{x^2+3x}=\\dfrac{5}{x}\\); tại \\(x=-5\\): \\(-1\\).",
+   "images": [],
+   "id": "72dfdbcdc8fa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#xy^#}{#x^#y}\\).",
+   "en": "Simplify \\(\\dfrac{18xy^4}{30x^2y}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{18xy^4}{30x^2y}\\).",
+   "options": [
+    "\\(\\dfrac{18y^3}{5x}\\)",
+    "\\(\\dfrac{3x}{5y^3}\\)",
+    "\\(\\dfrac{3y^3}{5x}\\)",
+    "\\(\\dfrac{5y^3}{3x}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the numerator and the denominator by the common factor \\(6xy\\).",
+   "explain_vi": "Đáp án c. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(6xy\\).",
+   "images": [],
+   "id": "ab39a32d6963",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x+#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+6}{x+3}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+6}{x+3}\\)?",
+   "options": [
+    "\\(\\dfrac{x+6}{x+3}\\)",
+    "\\(-\\dfrac{x+6}{x+3}\\)",
+    "\\(\\dfrac{x-6}{x+3}\\)",
+    "\\(-\\dfrac{x-6}{x+3}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+6)=x-6\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+6)=x-6\\).",
+   "images": [],
+   "id": "2d67c25b83db",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+1}{x-6}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+1}{x-6}\\)?",
+   "options": [
+    "\\(-\\dfrac{x-1}{x-6}\\)",
+    "\\(\\dfrac{x+1}{x-6}\\)",
+    "\\(\\dfrac{x-1}{x-6}\\)",
+    "\\(-\\dfrac{x+1}{x-6}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+1)=x-1\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+1)=x-1\\).",
+   "images": [],
+   "id": "2a2260d8a61b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{3x+18}{x^2+6x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{3x+18}{x^2+6x}\\).",
+   "options": [
+    "\\(\\dfrac{x}{3}\\)",
+    "\\(\\dfrac{3}{x+6}\\)",
+    "\\(\\dfrac{-3}{x}\\)",
+    "\\(\\dfrac{3}{x}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize: \\(3x+18=3(x+6),\\ x^2+6x=x(x+6)\\); cancel the common factor.",
+   "explain_vi": "Đáp án d. Phân tích: \\(3x+18=3(x+6),\\ x^2+6x=x(x+6)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "cb9a1167f40e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+x}\\).",
+   "en": "Simplify \\(\\dfrac{3x+3}{x^2+x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{3x+3}{x^2+x}\\).",
+   "options": [
+    "\\(\\dfrac{3}{x+1}\\)",
+    "\\(\\dfrac{x}{3}\\)",
+    "\\(\\dfrac{3}{x}\\)",
+    "\\(\\dfrac{-3}{x}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize: \\(3x+3=3(x+1),\\ x^2+x=x(x+1)\\); cancel the common factor.",
+   "explain_vi": "Đáp án c. Phân tích: \\(3x+3=3(x+1),\\ x^2+x=x(x+1)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "8f41fcf9f124",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x^#y^#}{#xy^#}\\).",
+   "en": "Simplify \\(\\dfrac{10x^3y^4}{4xy^3}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{10x^3y^4}{4xy^3}\\).",
+   "options": [
+    "\\(\\dfrac{5x^3y}{2x^2y}\\)",
+    "\\(\\dfrac{5x^2y}{2}\\)",
+    "\\(\\dfrac{10x^2y}{2}\\)",
+    "\\(\\dfrac{2x^2y}{5}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and the denominator by the common factor \\(2xy^3\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(2xy^3\\).",
+   "images": [],
+   "id": "3aa7bf1c4600",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{#}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{2}{x+4}=\\dfrac{\\ldots}{x^2-16}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{2}{x+4}=\\dfrac{\\ldots}{x^2-16}\\).",
+   "options": [
+    "\\(x-2\\)",
+    "\\(2x-8\\)",
+    "\\(2x+8\\)",
+    "\\(8\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(x^2-16=(x+4)(x-4)\\): multiply the numerator by \\(x-4\\) too.",
+   "explain_vi": "Đáp án b. \\(x^2-16=(x+4)(x-4)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-4\\).",
+   "images": [],
+   "id": "af54f7531881",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{#x^#}\\) and \\(\\dfrac{#}{#x^#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{3x^2}\\) and \\(\\dfrac{1}{5x^3}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{3x^2}\\) và \\(\\dfrac{1}{5x^3}\\).",
+   "options": [
+    "\\(15x^3\\)",
+    "\\(8x^3\\)",
+    "\\(15x^5\\)",
+    "\\(15x^2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. LCM of the coefficients: 15; highest power: \\(x^3\\).",
+   "explain_vi": "Đáp án a. BCNN của các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>: 15; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> cao nhất: \\(x^3\\).",
+   "images": [],
+   "id": "d4445132144c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{x^#-#}\\) and \\(\\dfrac{#}{x+#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{x^2-16}\\) and \\(\\dfrac{3}{x+4}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{x^2-16}\\) và \\(\\dfrac{3}{x+4}\\).",
+   "options": [
+    "\\((x^2-16)(x+4)\\)",
+    "\\(x+4\\)",
+    "\\((x-4)(x+4)\\)",
+    "\\((x-4)(x+4)(x+4)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x^2-16=(x-4)(x+4)\\) already contains \\(x+4\\).",
+   "explain_vi": "Đáp án c. \\(x^2-16=(x-4)(x+4)\\) đã chứa \\(x+4\\).",
+   "images": [],
+   "id": "256ea5ab35c4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+4x}{4x^3+4x}=\\dfrac{1}{4x}\\) by crossing out \\(x^2\\) and \\(4x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+4x}{4x^3+4x}=\\dfrac{1}{4x}\\) bằng cách gạch \\(x^2\\) và \\(4x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{4x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{4x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+4}{4x^2+4}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+4}{4x^2+4}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{x(x+4)}{x(4x^2+4)}=\\dfrac{x+4}{4x^2+4}\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{x(x+4)}{x(4x^2+4)}=\\dfrac{x+4}{4x^2+4}\\).",
+   "images": [],
+   "id": "ec885008cc5c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+4x}{6x^3+4x}=\\dfrac{1}{6x}\\) by crossing out \\(x^2\\) and \\(4x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+4x}{6x^3+4x}=\\dfrac{1}{6x}\\) bằng cách gạch \\(x^2\\) và \\(4x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+4}{6x^2+4}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+4}{6x^2+4}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{6x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{6x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{x(x+4)}{x(6x^2+4)}=\\dfrac{x+4}{6x^2+4}\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{x(x+4)}{x(6x^2+4)}=\\dfrac{x+4}{6x^2+4}\\).",
+   "images": [],
+   "id": "f72564863163",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{x-#}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{x-3}{x+1}=\\dfrac{\\ldots}{x^2-1}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{x-3}{x+1}=\\dfrac{\\ldots}{x^2-1}\\).",
+   "options": [
+    "\\(2x-4\\)",
+    "\\(x-3\\)",
+    "\\(x^2-2x-3\\)",
+    "\\(x^2-4x+3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(x^2-1=(x+1)(x-1)\\): multiply the numerator by \\(x-1\\) too.",
+   "explain_vi": "Đáp án d. \\(x^2-1=(x+1)(x-1)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-1\\).",
+   "images": [],
+   "id": "01767dd18fe2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{5x+20}{x^2+4x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{5x+20}{x^2+4x}\\).",
+   "options": [
+    "\\(\\dfrac{5}{x+4}\\)",
+    "\\(\\dfrac{x}{5}\\)",
+    "\\(\\dfrac{-5}{x}\\)",
+    "\\(\\dfrac{5}{x}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize: \\(5x+20=5(x+4),\\ x^2+4x=x(x+4)\\); cancel the common factor.",
+   "explain_vi": "Đáp án d. Phân tích: \\(5x+20=5(x+4),\\ x^2+4x=x(x+4)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "fd93e3c0b4ec",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x^#y^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{5x^2y^4}{15x^3y^3}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{5x^2y^4}{15x^3y^3}\\).",
+   "options": [
+    "\\(\\dfrac{3y}{x}\\)",
+    "\\(\\dfrac{x}{3y}\\)",
+    "\\(\\dfrac{5y}{3x}\\)",
+    "\\(\\dfrac{y}{3x}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the numerator and the denominator by the common factor \\(5x^2y^3\\).",
+   "explain_vi": "Đáp án d. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(5x^2y^3\\).",
+   "images": [],
+   "id": "5299d7a327c1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+2}{x-4}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+2}{x-4}\\)?",
+   "options": [
+    "\\(\\dfrac{x-2}{x-4}\\)",
+    "\\(-\\dfrac{x+2}{x-4}\\)",
+    "\\(-\\dfrac{x-2}{x-4}\\)",
+    "\\(\\dfrac{x+2}{x-4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+2)=x-2\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+2)=x-2\\).",
+   "images": [],
+   "id": "0a6a3e9f0fb6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x+#}{x+#}=\\dfrac{#}{#}\\) because we can cross out \\(x\\).",
+   "en": "\\(\\dfrac{x+3}{x+5}=\\dfrac{3}{5}\\) because we can cross out \\(x\\).",
+   "vi": "\\(\\dfrac{x+3}{x+5}=\\dfrac{3}{5}\\) vì có thể gạch bỏ \\(x\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Use the fundamental property and the sign rule; cancel only common factors.",
+   "explain_vi": "Sai. Dùng tính chất cơ bản và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">quy tắc đổi dấu</b>; chỉ chia cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "47cc76aaf996",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x^#-#}{x^#+x}=\\dfrac{x-#}{x}\\).",
+   "en": "\\(\\dfrac{x^2-1}{x^2+x}=\\dfrac{x-1}{x}\\).",
+   "vi": "\\(\\dfrac{x^2-1}{x^2+x}=\\dfrac{x-1}{x}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(x^2-1=(x-1)(x+1),\\ x^2+x=x(x+1)\\); the simplified fraction is \\(\\dfrac{x-1}{x}\\).",
+   "explain_vi": "Đúng. \\(x^2-1=(x-1)(x+1),\\ x^2+x=x(x+1)\\); phân thức <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b> là \\(\\dfrac{x-1}{x}\\).",
+   "images": [],
+   "id": "b1dc25b8770c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "After simplifying, \\(\\dfrac{#x^#}{#x}=\\dfrac{a x^{#}}{#}\\). Find \\(a\\).",
+   "en": "After simplifying, \\(\\dfrac{25x^3}{30x}=\\dfrac{a x^{2}}{6}\\). Find \\(a\\).",
+   "vi": "Sau khi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b>, \\(\\dfrac{25x^3}{30x}=\\dfrac{a x^{2}}{6}\\). Tìm \\(a\\).",
+   "options": [],
+   "answer": "5",
+   "explain_en": "Answer: 5. Divide by \\(5x\\): \\(\\dfrac{5x^2}{6}\\).",
+   "explain_vi": "Đáp số: 5. Chia cả tử và mẫu cho \\(5x\\): \\(\\dfrac{5x^2}{6}\\).",
+   "images": [],
+   "id": "4fb58e4738a8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\), then find its value at \\(x=-#\\).",
+   "en": "Simplify \\(\\dfrac{x^2-36}{x^2+6x}\\), then find its value at \\(x=-2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b> của phân thức \\(\\dfrac{x^2-36}{x^2+6x}\\) tại \\(x=-2\\).",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. \\(\\dfrac{x^2-36}{x^2+6x}=\\dfrac{x-6}{x}\\); at \\(x=-2\\): \\(4\\).",
+   "explain_vi": "Đáp số: 4. \\(\\dfrac{x^2-36}{x^2+6x}=\\dfrac{x-6}{x}\\); tại \\(x=-2\\): \\(4\\).",
+   "images": [],
+   "id": "5a54228760d7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#xy^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{18xy^4}{12x^4y^3}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{18xy^4}{12x^4y^3}\\).",
+   "options": [
+    "\\(\\dfrac{3x^3}{2y}\\)",
+    "\\(\\dfrac{3y}{2x^3}\\)",
+    "\\(\\dfrac{2y}{3x^3}\\)",
+    "\\(\\dfrac{18y}{2x^3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and the denominator by the common factor \\(6xy^3\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(6xy^3\\).",
+   "images": [],
+   "id": "7bd6b267a397",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+4}{x-6}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+4}{x-6}\\)?",
+   "options": [
+    "\\(\\dfrac{x+4}{x-6}\\)",
+    "\\(-\\dfrac{x-4}{x-6}\\)",
+    "\\(-\\dfrac{x+4}{x-6}\\)",
+    "\\(\\dfrac{x-4}{x-6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+4)=x-4\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+4)=x-4\\).",
+   "images": [],
+   "id": "157804752d00",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+4}{x-5}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+4}{x-5}\\)?",
+   "options": [
+    "\\(\\dfrac{x-4}{x-5}\\)",
+    "\\(-\\dfrac{x+4}{x-5}\\)",
+    "\\(-\\dfrac{x-4}{x-5}\\)",
+    "\\(\\dfrac{x+4}{x-5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+4)=x-4\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+4)=x-4\\).",
+   "images": [],
+   "id": "4b1de335b9a5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x+#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{5x+25}{x^2+5x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{5x+25}{x^2+5x}\\).",
+   "options": [
+    "\\(\\dfrac{5}{x+5}\\)",
+    "\\(\\dfrac{5}{x}\\)",
+    "\\(\\dfrac{x}{5}\\)",
+    "\\(\\dfrac{-5}{x}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(5x+25=5(x+5),\\ x^2+5x=x(x+5)\\); cancel the common factor.",
+   "explain_vi": "Đáp án b. Phân tích: \\(5x+25=5(x+5),\\ x^2+5x=x(x+5)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "a8a59b16b661",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#xy^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{9xy^2}{6x^3y^3}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{9xy^2}{6x^3y^3}\\).",
+   "options": [
+    "\\(\\dfrac{3}{2x^2y}\\)",
+    "\\(\\dfrac{9}{2x^2y}\\)",
+    "\\(\\dfrac{2}{3x^2y}\\)",
+    "\\(\\dfrac{3x^2y}{2x^3y}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the numerator and the denominator by the common factor \\(3xy^2\\).",
+   "explain_vi": "Đáp án a. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(3xy^2\\).",
+   "images": [],
+   "id": "c57e076b0731",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{x^2-36}{x^2+6x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{x^2-36}{x^2+6x}\\).",
+   "options": [
+    "\\(\\dfrac{x-6}{x}\\)",
+    "\\(\\dfrac{x}{x-6}\\)",
+    "\\(\\dfrac{x+6}{x}\\)",
+    "\\(\\dfrac{-x+6}{x}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(x^2-36=(x-6)(x+6),\\ x^2+6x=x(x+6)\\); cancel the common factor.",
+   "explain_vi": "Đáp án a. Phân tích: \\(x^2-36=(x-6)(x+6),\\ x^2+6x=x(x+6)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "fd68fe819d4b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{x+#}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{x+4}{x+2}=\\dfrac{\\ldots}{x^2-4}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{x+4}{x+2}=\\dfrac{\\ldots}{x^2-4}\\).",
+   "options": [
+    "\\(2x+2\\)",
+    "\\(x^2+2x-8\\)",
+    "\\(x^2+6x+8\\)",
+    "\\(2x+8\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(x^2-4=(x+2)(x-2)\\): multiply the numerator by \\(x-2\\) too.",
+   "explain_vi": "Đáp án b. \\(x^2-4=(x+2)(x-2)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-2\\).",
+   "images": [],
+   "id": "34cea645500c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{x^#-#}\\) and \\(\\dfrac{#}{x+#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{x^2-36}\\) and \\(\\dfrac{3}{x+6}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{x^2-36}\\) và \\(\\dfrac{3}{x+6}\\).",
+   "options": [
+    "\\((x^2-36)(x+6)\\)",
+    "\\((x-6)(x+6)(x+6)\\)",
+    "\\((x-6)(x+6)\\)",
+    "\\(x+6\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x^2-36=(x-6)(x+6)\\) already contains \\(x+6\\).",
+   "explain_vi": "Đáp án c. \\(x^2-36=(x-6)(x+6)\\) đã chứa \\(x+6\\).",
+   "images": [],
+   "id": "dfa2a08151ff",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{x^#-#}\\) and \\(\\dfrac{#}{x+#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{x^2-4}\\) and \\(\\dfrac{3}{x+2}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{x^2-4}\\) và \\(\\dfrac{3}{x+2}\\).",
+   "options": [
+    "\\((x-2)(x+2)(x+2)\\)",
+    "\\((x^2-4)(x+2)\\)",
+    "\\(x+2\\)",
+    "\\((x-2)(x+2)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(x^2-4=(x-2)(x+2)\\) already contains \\(x+2\\).",
+   "explain_vi": "Đáp án d. \\(x^2-4=(x-2)(x+2)\\) đã chứa \\(x+2\\).",
+   "images": [],
+   "id": "6c26a19d9ffb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+5x}{5x^3+5x}=\\dfrac{1}{5x}\\) by crossing out \\(x^2\\) and \\(5x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+5x}{5x^3+5x}=\\dfrac{1}{5x}\\) bằng cách gạch \\(x^2\\) và \\(5x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{5x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{5x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+5}{5x^2+5}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+5}{5x^2+5}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{x(x+5)}{x(5x^2+5)}=\\dfrac{x+5}{5x^2+5}\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{x(x+5)}{x(5x^2+5)}=\\dfrac{x+5}{5x^2+5}\\).",
+   "images": [],
+   "id": "83445c5b6b01",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+4x}{5x^3+4x}=\\dfrac{1}{5x}\\) by crossing out \\(x^2\\) and \\(4x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+4x}{5x^3+4x}=\\dfrac{1}{5x}\\) bằng cách gạch \\(x^2\\) và \\(4x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{5x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{5x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+4}{5x^2+4}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+4}{5x^2+4}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{x(x+4)}{x(5x^2+4)}=\\dfrac{x+4}{5x^2+4}\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{x(x+4)}{x(5x^2+4)}=\\dfrac{x+4}{5x^2+4}\\).",
+   "images": [],
+   "id": "b7f2c71bb5a6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{x-#}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{x-2}{x+4}=\\dfrac{\\ldots}{x^2-16}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{x-2}{x+4}=\\dfrac{\\ldots}{x^2-16}\\).",
+   "options": [
+    "\\(x^2+2x-8\\)",
+    "\\(2x-6\\)",
+    "\\(x^2-6x+8\\)",
+    "\\(4x-8\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x^2-16=(x+4)(x-4)\\): multiply the numerator by \\(x-4\\) too.",
+   "explain_vi": "Đáp án c. \\(x^2-16=(x+4)(x-4)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-4\\).",
+   "images": [],
+   "id": "51335875c28f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x^#y}{#xy^#}\\).",
+   "en": "Simplify \\(\\dfrac{4x^3y}{6xy^2}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{4x^3y}{6xy^2}\\).",
+   "options": [
+    "\\(\\dfrac{4x^2}{3y}\\)",
+    "\\(\\dfrac{2y}{3x^2}\\)",
+    "\\(\\dfrac{2x^2}{3y}\\)",
+    "\\(\\dfrac{3x^2}{2y}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the numerator and the denominator by the common factor \\(2xy\\).",
+   "explain_vi": "Đáp án c. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(2xy\\).",
+   "images": [],
+   "id": "a85c169def90",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{x^2-16}{x^2+4x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{x^2-16}{x^2+4x}\\).",
+   "options": [
+    "\\(\\dfrac{x+4}{x}\\)",
+    "\\(\\dfrac{-x+4}{x}\\)",
+    "\\(\\dfrac{x-4}{x}\\)",
+    "\\(\\dfrac{x}{x-4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize: \\(x^2-16=(x-4)(x+4),\\ x^2+4x=x(x+4)\\); cancel the common factor.",
+   "explain_vi": "Đáp án c. Phân tích: \\(x^2-16=(x-4)(x+4),\\ x^2+4x=x(x+4)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "7ccf8fd42aea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+7}{x-1}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+7}{x-1}\\)?",
+   "options": [
+    "\\(-\\dfrac{x+7}{x-1}\\)",
+    "\\(-\\dfrac{x-7}{x-1}\\)",
+    "\\(\\dfrac{x+7}{x-1}\\)",
+    "\\(\\dfrac{x-7}{x-1}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+7)=x-7\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+7)=x-7\\).",
+   "images": [],
+   "id": "da1455700b3b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "If both the numerator and the denominator of a fraction are multiplied by the same nonzero polynomial, we get an equal fraction.",
+   "en": "If both the numerator and the denominator of a fraction are multiplied by the same nonzero polynomial, we get an equal fraction.",
+   "vi": "Nhân cả tử và mẫu của một phân thức với cùng một đa thức khác đa thức 0 thì được phân thức bằng nó.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Use the fundamental property and the sign rule; cancel only common factors.",
+   "explain_vi": "Đúng. Dùng tính chất cơ bản và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">quy tắc đổi dấu</b>; chỉ chia cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "6d9e93841b82",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{x^#+#x+#}{x^#-#}=\\dfrac{x+#}{x-#}\\).",
+   "en": "\\(\\dfrac{x^2+6x+9}{x^2-9}=\\dfrac{x+3}{x-3}\\).",
+   "vi": "\\(\\dfrac{x^2+6x+9}{x^2-9}=\\dfrac{x+3}{x-3}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(x^2+6x+9=(x+3)^2,\\ x^2-9=(x-3)(x+3)\\); the simplified fraction is \\(\\dfrac{x+3}{x-3}\\).",
+   "explain_vi": "Đúng. \\(x^2+6x+9=(x+3)^2,\\ x^2-9=(x-3)(x+3)\\); phân thức <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b> là \\(\\dfrac{x+3}{x-3}\\).",
+   "images": [],
+   "id": "1454e5da415b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "After simplifying, \\(\\dfrac{#x^#}{#x}=\\dfrac{a x^{#}}{#}\\). Find \\(a\\).",
+   "en": "After simplifying, \\(\\dfrac{6x^3}{10x}=\\dfrac{a x^{2}}{5}\\). Find \\(a\\).",
+   "vi": "Sau khi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">rút gọn</b>, \\(\\dfrac{6x^3}{10x}=\\dfrac{a x^{2}}{5}\\). Tìm \\(a\\).",
+   "options": [],
+   "answer": "3",
+   "explain_en": "Answer: 3. Divide by \\(2x\\): \\(\\dfrac{3x^2}{5}\\).",
+   "explain_vi": "Đáp số: 3. Chia cả tử và mẫu cho \\(2x\\): \\(\\dfrac{3x^2}{5}\\).",
+   "images": [],
+   "id": "9ebc979c673e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\), then find its value at \\(x=-#\\).",
+   "en": "Simplify \\(\\dfrac{x^2-16}{x^2+4x}\\), then find its value at \\(x=-1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b> của phân thức \\(\\dfrac{x^2-16}{x^2+4x}\\) tại \\(x=-1\\).",
+   "options": [],
+   "answer": "5",
+   "explain_en": "Answer: 5. \\(\\dfrac{x^2-16}{x^2+4x}=\\dfrac{x-4}{x}\\); at \\(x=-1\\): \\(5\\).",
+   "explain_vi": "Đáp số: 5. \\(\\dfrac{x^2-16}{x^2+4x}=\\dfrac{x-4}{x}\\); tại \\(x=-1\\): \\(5\\).",
+   "images": [],
+   "id": "2e797ab631a9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#xy^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{24xy^2}{6x^4y^3}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{24xy^2}{6x^4y^3}\\).",
+   "options": [
+    "\\(\\dfrac{4x^3y}{x^4y}\\)",
+    "\\(\\dfrac{24}{x^3y}\\)",
+    "\\(\\dfrac{1}{4x^3y}\\)",
+    "\\(\\dfrac{4}{x^3y}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the numerator and the denominator by the common factor \\(6xy^2\\).",
+   "explain_vi": "Đáp án d. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(6xy^2\\).",
+   "images": [],
+   "id": "8c3e18ff6b5c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x+#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+5}{x+4}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+5}{x+4}\\)?",
+   "options": [
+    "\\(-\\dfrac{x-5}{x+4}\\)",
+    "\\(-\\dfrac{x+5}{x+4}\\)",
+    "\\(\\dfrac{x-5}{x+4}\\)",
+    "\\(\\dfrac{x+5}{x+4}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+5)=x-5\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+5)=x-5\\).",
+   "images": [],
+   "id": "d5114b3e8b37",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which fraction is equal to \\(\\dfrac{-x+#}{x-#}\\)?",
+   "en": "Which fraction is equal to \\(\\dfrac{-x+6}{x-2}\\)?",
+   "vi": "Phân thức nào bằng phân thức \\(\\dfrac{-x+6}{x-2}\\)?",
+   "options": [
+    "\\(-\\dfrac{x-6}{x-2}\\)",
+    "\\(\\dfrac{x+6}{x-2}\\)",
+    "\\(\\dfrac{x-6}{x-2}\\)",
+    "\\(-\\dfrac{x+6}{x-2}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Sign rule: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); here \\(-(-x+6)=x-6\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"sign rule\">Quy tắc đổi dấu</b>: \\(\\dfrac{A}{B}=\\dfrac{-A}{-B}=-\\dfrac{-A}{B}\\); ở đây \\(-(-x+6)=x-6\\).",
+   "images": [],
+   "id": "bc10685c2aa9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#x^#y^#}{#x^#y^#}\\).",
+   "en": "Simplify \\(\\dfrac{9x^4y^4}{12x^2y^2}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{9x^4y^4}{12x^2y^2}\\).",
+   "options": [
+    "\\(\\dfrac{3x^2y^2}{4}\\)",
+    "\\(\\dfrac{9x^2y^2}{4}\\)",
+    "\\(\\dfrac{3x^3y^2}{4x^2y^2}\\)",
+    "\\(\\dfrac{4x^2y^2}{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the numerator and the denominator by the common factor \\(3x^2y^2\\).",
+   "explain_vi": "Đáp án a. Chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b> \\(3x^2y^2\\).",
+   "images": [],
+   "id": "faf8e32712c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{x^2-4}{x^2+2x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{x^2-4}{x^2+2x}\\).",
+   "options": [
+    "\\(\\dfrac{x-2}{x}\\)",
+    "\\(\\dfrac{x+2}{x}\\)",
+    "\\(\\dfrac{x}{x-2}\\)",
+    "\\(\\dfrac{-x+2}{x}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(x^2-4=(x-2)(x+2),\\ x^2+2x=x(x+2)\\); cancel the common factor.",
+   "explain_vi": "Đáp án a. Phân tích: \\(x^2-4=(x-2)(x+2),\\ x^2+2x=x(x+2)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "b1e43a66f6cd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{x^#-#}{x^#+#x}\\).",
+   "en": "Simplify \\(\\dfrac{x^2-25}{x^2+5x}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify an algebraic fraction\">Rút gọn phân thức</b> \\(\\dfrac{x^2-25}{x^2+5x}\\).",
+   "options": [
+    "\\(\\dfrac{x-5}{x}\\)",
+    "\\(\\dfrac{x+5}{x}\\)",
+    "\\(\\dfrac{-x+5}{x}\\)",
+    "\\(\\dfrac{x}{x-5}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(x^2-25=(x-5)(x+5),\\ x^2+5x=x(x+5)\\); cancel the common factor.",
+   "explain_vi": "Đáp án a. Phân tích: \\(x^2-25=(x-5)(x+5),\\ x^2+5x=x(x+5)\\); chia cả tử và mẫu cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">nhân tử chung</b>.",
+   "images": [],
+   "id": "6a96db018513",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{x}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{x}{x+2}=\\dfrac{\\ldots}{x^2-4}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{x}{x+2}=\\dfrac{\\ldots}{x^2-4}\\).",
+   "options": [
+    "\\(2x\\)",
+    "\\(x^2+2x\\)",
+    "\\(x^2-2x\\)",
+    "\\(2x-2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(x^2-4=(x+2)(x-2)\\): multiply the numerator by \\(x-2\\) too.",
+   "explain_vi": "Đáp án c. \\(x^2-4=(x+2)(x-2)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-2\\).",
+   "images": [],
+   "id": "3e35afa22bf4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{#x^#}\\) and \\(\\dfrac{#}{#x^#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{5x^3}\\) and \\(\\dfrac{1}{6x^2}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{5x^3}\\) và \\(\\dfrac{1}{6x^2}\\).",
+   "options": [
+    "\\(11x^3\\)",
+    "\\(30x^3\\)",
+    "\\(30x^5\\)",
+    "\\(30x^2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. LCM of the coefficients: 30; highest power: \\(x^3\\).",
+   "explain_vi": "Đáp án b. BCNN của các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>: 30; <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> cao nhất: \\(x^3\\).",
+   "images": [],
+   "id": "4503f2542b03",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the (simplest) common denominator of \\(\\dfrac{#}{x^#-#}\\) and \\(\\dfrac{#}{x+#}\\).",
+   "en": "Find the (simplest) common denominator of \\(\\dfrac{1}{x^2-25}\\) and \\(\\dfrac{3}{x+5}\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">mẫu thức chung</b> (đơn giản nhất) của \\(\\dfrac{1}{x^2-25}\\) và \\(\\dfrac{3}{x+5}\\).",
+   "options": [
+    "\\(x+5\\)",
+    "\\((x^2-25)(x+5)\\)",
+    "\\((x-5)(x+5)(x+5)\\)",
+    "\\((x-5)(x+5)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(x^2-25=(x-5)(x+5)\\) already contains \\(x+5\\).",
+   "explain_vi": "Đáp án d. \\(x^2-25=(x-5)(x+5)\\) đã chứa \\(x+5\\).",
+   "images": [],
+   "id": "a1ac743f8314",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+2x}{3x^3+2x}=\\dfrac{1}{3x}\\) by crossing out \\(x^2\\) and \\(2x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+2x}{3x^3+2x}=\\dfrac{1}{3x}\\) bằng cách gạch \\(x^2\\) và \\(2x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{3x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{3x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+2}{3x^2+2}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+2}{3x^2+2}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{x(x+2)}{x(3x^2+2)}=\\dfrac{x+2}{3x^2+2}\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{x(x+2)}{x(3x^2+2)}=\\dfrac{x+2}{3x^2+2}\\).",
+   "images": [],
+   "id": "5000d0cff3c7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x^#+#x}{#x^#+#x}=\\dfrac{#}{#x}\\) by crossing out \\(x^#\\) and \\(#x\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x^2+2x}{4x^3+2x}=\\dfrac{1}{4x}\\) by crossing out \\(x^2\\) and \\(2x\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x^2+2x}{4x^3+2x}=\\dfrac{1}{4x}\\) bằng cách gạch \\(x^2\\) và \\(2x\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{1}{4x^2}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{1}{4x^2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: only common factors can be cancelled; the answer is \\(\\dfrac{x+2}{4x^2+2}\\)</span><span class=\"vi\">Sai: chỉ được chia cho nhân tử chung; kết quả đúng là \\(\\dfrac{x+2}{4x^2+2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the fraction cannot be simplified</span><span class=\"vi\">Sai: phân thức không rút gọn được</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{x(x+2)}{x(4x^2+2)}=\\dfrac{x+2}{4x^2+2}\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{x(x+2)}{x(4x^2+2)}=\\dfrac{x+2}{4x^2+2}\\).",
+   "images": [],
+   "id": "e17d5b24e591",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Fill in: \\(\\dfrac{#}{x+#}=\\dfrac{\\ldots}{x^#-#}\\).",
+   "en": "Fill in: \\(\\dfrac{3}{x+6}=\\dfrac{\\ldots}{x^2-36}\\).",
+   "vi": "Điền đa thức thích hợp: \\(\\dfrac{3}{x+6}=\\dfrac{\\ldots}{x^2-36}\\).",
+   "options": [
+    "\\(3x-18\\)",
+    "\\(18\\)",
+    "\\(3x+18\\)",
+    "\\(x-3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(x^2-36=(x+6)(x-6)\\): multiply the numerator by \\(x-6\\) too.",
+   "explain_vi": "Đáp án a. \\(x^2-36=(x+6)(x-6)\\): nhân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> với \\(x-6\\).",
+   "images": [],
+   "id": "c0a72b4bd001",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # DÀN Ý KHỐI LỚP 8 – Website "Toán và Tiếng Anh"
 
-> **Trạng thái: GV cho soạn (26/11/2026), các điểm Q1–Q11 chưa trả lời – tạm theo đề xuất.** Đã soạn: **Bài 1–17 (Chương I, II, III, IV)**.
+> **Trạng thái: GV cho soạn (26/11/2026), các điểm Q1–Q11 chưa trả lời – tạm theo đề xuất.** Đã soạn: **Bài 1–39 (Chương I–X) – hoàn thành lớp 8**.
 > Tài liệu chuyên ngành: *Tài liệu hướng dẫn triển khai dạy học cấp THCS bằng tiếng Anh – Môn Toán – Khối 8* (Bộ GD&ĐT, Hà Nội 2026), gọi tắt **TLTA**. Số trang ghi theo mục lục TLTA.
 > Sách giáo khoa: **Toán 8 – Kết nối tri thức với cuộc sống (KNTT)**, 2 tập. Thứ tự **39 bài, 10 chương** của TLTA **trùng khớp hoàn toàn** với KNTT (đã đối chiếu tên từng bài, xem bảng ở mục 1).
 
@@ -684,3 +684,53 @@ Nguyên tắc: **kiến thức, kí hiệu theo SGK KNTT**; TLTA dùng cho tiế
 | g8-thales-03 | angle bisector of a triangle; Triangle-Angle-Bisector Theorem; adjacent sides (of an angle); divide in the ratio; auxiliary line | đường phân giác của tam giác; tính chất đường phân giác; hai cạnh kề; chia theo tỉ số; đường kẻ phụ |
 
 (Đã có sẵn trên web, dùng lại: endpoint – đầu mút; midpoint – trung điểm.)
+
+## Kết quả soạn Bài 18–24 (03/12/2026) – Chương V. Dữ liệu và biểu đồ; Chương VI. Phân thức đại số
+
+GV yêu cầu (03/12/2026) soạn tiếp toàn bộ các chương còn lại và gửi tệp nén. Các điểm Q3, Q5–Q8, Q10, Q11 chưa có trả lời nên làm theo đề xuất:
+*column chart (bar chart)*; dấu chia Mức 1 ":", Mức 2–3 "÷"; hình tĩnh.
+
+| Bài | Mã bài | Trang | Hình/bảng | Kiểm thử |
+|---|---|---|---|---|
+| 18 | `g8-data-01` | `lessons/grade8/data/collecting-classifying.html` | bảng phân loại dữ liệu; bảng trong đề (dữ liệu bất hợp lí) | đạt |
+| 19 | `g8-data-02` | `.../tables-charts.html` | đủ 5 loại: biểu đồ tranh, cột, cột kép, đoạn thẳng, hình quạt tròn (hai bản nhãn) | đạt |
+| 20 | `g8-data-03` | `.../analyzing-charts.html` | đoạn thẳng, cột kép; cặp biểu đồ cùng dữ liệu khác thang đo | đạt |
+| 21 | `g8-algfrac-01` | `lessons/grade8/algebraic-fractions/algebraic-fractions.html` | – | đạt |
+| 22 | `g8-algfrac-02` | `.../fundamental-property.html` | khung 3 bước quy đồng | đạt |
+| 23 | `g8-algfrac-03` | `.../adding-subtracting.html` | – | đạt |
+| 24 | `g8-algfrac-04` | `.../multiplying-dividing.html` | – | đạt |
+
+- Mỗi bài: 5 ví dụ (NB / TH / TH / VT / V), tự luyện 19 câu mỗi mức (A 3, B 2, C 2, D1–D4 mỗi mức 3).
+- Biểu đồ mới (cột kép, biểu đồ tranh, cột có trục đứng không bắt đầu từ 0) vẽ tĩnh bằng PGFPlots/TikZ, có bản nhãn tiếng Việt cho Mức 1.
+- Phân thức: mọi đề được dựng từ nhân tử đã biết nên kết quả rút gọn luôn đúng; đáp án dạng tích giữ dạng nhân tử, ví dụ \(2x(x-3)\).
+- Đã đọc lại từng câu tự luyện; sửa trước khi giao: tên riêng không dấu (tránh lẫn tiếng Việt ở Mức 3), tháng viết đủ tên trong đề tiếng Anh, bỏ phương án nhiễu vô nghĩa, bỏ trường hợp "điền đa thức" cho ra phân thức bằng 1.
+- Thứ tự bài: `lessonOrder` 180–240, `lessonNo` 18–24.
+
+## Kết quả soạn Bài 25–39 (03/12/2026) – Chương VII–X
+
+Tiếp tục theo yêu cầu GV (03/12/2026). Các điểm chưa trả lời vẫn theo đề xuất: Q4 tách mục từ vựng *trung đoạn (hình chóp đều)* = *slant height (of a pyramid)*;
+Q7 không rút gọn căn (chọn bộ ba Pythagore; đáy tam giác đều cho sẵn diện tích làm tròn); Q8 hình tĩnh; Q11 *regular quadrilateral pyramid (regular square pyramid)*.
+
+| Bài | Mã bài | Trang | Hình/bảng | Kiểm thử |
+|---|---|---|---|---|
+| 25 | `g8-lineq-01` | `lessons/grade8/linear-equations/linear-equations.html` | – | đạt |
+| 26 | `g8-lineq-02` | `.../word-problems.html` | bảng lập phương trình | đạt |
+| 27 | `g8-linfunc-01` | `lessons/grade8/linear-functions/functions-graphs.html` | mặt phẳng tọa độ, bảng giá trị | đạt |
+| 28 | `g8-linfunc-02` | `.../linear-function-graph.html` | đồ thị \(y=ax+b\) | đạt |
+| 29 | `g8-linfunc-03` | `.../slope.html` | các đường thẳng song song / cắt nhau | đạt |
+| 30 | `g8-probability-01` | `lessons/grade8/probability/outcomes.html` | bảng kết quả gieo hai xúc xắc | đạt |
+| 31 | `g8-probability-02` | `.../probability-ratio.html` | vòng quay may mắn | đạt |
+| 32 | `g8-probability-03` | `.../experimental-probability.html` | bảng tần số gieo xúc xắc | đạt |
+| 33 | `g8-similar-01` | `lessons/grade8/similar-triangles/similar-triangles.html` | cặp tam giác đồng dạng; \(NP\parallel LM\) | đạt |
+| 34 | `g8-similar-02` | `.../similarity-criteria.html` | đo chiều cao vách đá bằng gương | đạt |
+| 35 | `g8-similar-03` | `.../pythagorean-theorem.html` | tam giác vuông; quảng trường đi tắt | đạt |
+| 36 | `g8-similar-04` | `.../right-triangles.html` | đường cao ứng với cạnh huyền; bóng nắng cột cờ | đạt |
+| 37 | `g8-similar-05` | `.../similar-figures.html` | phép vị tự tâm \(O\) tỉ số \(\frac32\) | đạt |
+| 38 | `g8-pyramids-01` | `lessons/grade8/pyramids/triangular-pyramids.html` | hình chóp \(S.ABC\) (nét khuất đứt); hình khai triển gấp theo đường trung bình | đạt |
+| 39 | `g8-pyramids-02` | `.../square-pyramids.html` | hình chóp \(S.ABCD\) (nét khuất đứt); hình khai triển | đạt |
+
+- Mỗi bài: 5 ví dụ (NB / TH / TH / VT / V), tự luyện 19 câu mỗi mức; không lẫn ngôn ngữ giữa các mức; công thức chia dòng được trên điện thoại.
+- Đã đọc lại từng câu tự luyện; sửa trước khi giao: số lần ra mặt 6 chấm hợp lí (10–25%), cột cờ không quá 20 m, mọi hình chóp trong đề đều tồn tại (trung đoạn lớn hơn nửa cạnh đáy / bán kính nội tiếp đáy), bỏ bộ ba 5–12–13 khi tính trung đoạn hình chóp tam giác đều.
+- Đơn vị tiền: nghìn đồng (VND). Tọa độ viết \((-1;\,2)\).
+- Thứ tự bài: `lessonOrder` 250–390, `lessonNo` 25–39.
+

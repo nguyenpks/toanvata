@@ -1,0 +1,1260 @@
+{
+ "lesson": "g7-polynomials-05",
+ "grade": 7,
+ "no": 28,
+ "title": "Phép chia đa thức một biến",
+ "path": "lessons/grade7/polynomials/division.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(#x\\div\\left(#x\\right)\\).",
+   "en": "Find \\(18x\\div\\left(4x\\right)\\).",
+   "vi": "Tính \\(18x:\\left(4x\\right)\\).",
+   "options": [
+    "\\(14\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(4.5x^{2}\\)</span><span class=\"vi\">\\(4{,}5x^{2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-4.5\\)</span><span class=\"vi\">\\(-4{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.5\\)</span><span class=\"vi\">\\(4{,}5\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the coefficients and subtract the exponents: \\(4.5\\).",
+   "explain_vi": "Đáp án d. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(4{,}5\\).",
+   "images": [],
+   "id": "3814b6ef86d1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-48x^{6}\\right)\\div\\left(-6x^{3}\\right)\\).",
+   "vi": "Tính \\(\\left(-48x^{6}\\right):\\left(-6x^{3}\\right)\\).",
+   "options": [
+    "\\(8x^{3}\\)",
+    "\\(8x^{9}\\)",
+    "\\(-8x^{3}\\)",
+    "\\(-42x^{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the coefficients and subtract the exponents: \\(8x^{3}\\).",
+   "explain_vi": "Đáp án a. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(8x^{3}\\).",
+   "images": [],
+   "id": "5f36f21f9753",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(4x^{2}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(4x^{2}\\)?",
+   "options": [
+    "\\(-6x^{5}\\)",
+    "\\(7\\)",
+    "\\(-2x\\)",
+    "\\(x\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án a. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "73ff19b5d98e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\left(x^{#}-#x+#\\right)\\div\\left(x-#\\right)=x-#\\).",
+   "en": "\\(\\left(x^{2}-5x+4\\right)\\div\\left(x-4\\right)=x-1\\).",
+   "vi": "\\(\\left(x^{2}-5x+4\\right):\\left(x-4\\right)=x-1\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Check: \\(\\left(x-4\\right)\\cdot \\left(x-1\\right)=x^{2}-5x+4\\).",
+   "explain_vi": "Đúng. Thử lại: \\(\\left(x-4\\right)\\cdot \\left(x-1\\right)=x^{2}-5x+4\\).",
+   "images": [],
+   "id": "09972ee037c2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(x^#\\) is divisible by \\(x^#\\).",
+   "en": "\\(x^5\\) is divisible by \\(x^3\\).",
+   "vi": "\\(x^5\\) chia hết cho \\(x^3\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and rules of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các khái niệm, quy tắc trong bài.",
+   "images": [],
+   "id": "23924475a932",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the remainder of the division \\(\\left(-#x^{#}-#x+#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(-4x^{2}-3x+3\\right)\\div\\left(x-3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(-4x^{2}-3x+3\\right):\\left(x-3\\right)\\).",
+   "options": [],
+   "answer": "-42",
+   "explain_en": "Answer: -42. Long division gives quotient \\(-4x-15\\) and remainder \\(-42\\) (equal to the value of the dividend at \\(x=3\\)).",
+   "explain_vi": "Đáp số: -42. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(-4x-15\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(-42\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=3\\)).",
+   "images": [],
+   "id": "35a9bef7706b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "\\(#x^{#}\\div\\left(-#x^{#}\\right)=kx^{#}\\). Find \\(k\\).",
+   "en": "\\(42x^{5}\\div\\left(-6x^{3}\\right)=kx^{2}\\). Find \\(k\\).",
+   "vi": "\\(42x^{5}:\\left(-6x^{3}\\right)=kx^{2}\\). Tìm \\(k\\).",
+   "options": [],
+   "answer": "-7",
+   "explain_en": "Answer: -7. \\(k=-7\\).",
+   "explain_vi": "Đáp số: -7. \\(k=-7\\).",
+   "images": [],
+   "id": "d00e882cfb6e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x\\right)\\div\\left(-#x\\right)\\).",
+   "en": "Find \\(\\left(-25x\\right)\\div\\left(-5x\\right)\\).",
+   "vi": "Tính \\(\\left(-25x\\right):\\left(-5x\\right)\\).",
+   "options": [
+    "\\(5\\)",
+    "\\(5x^{2}\\)",
+    "\\(-20\\)",
+    "\\(-5\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the coefficients and subtract the exponents: \\(5\\).",
+   "explain_vi": "Đáp án a. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(5\\).",
+   "images": [],
+   "id": "bc5717b59e68",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}+#x^{#}\\right)\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-12x^{3}+12x^{2}\\right)\\div\\left(-4x^{2}\\right)\\).",
+   "vi": "Tính \\(\\left(-12x^{3}+12x^{2}\\right):\\left(-4x^{2}\\right)\\).",
+   "options": [
+    "\\(-3x+3\\)",
+    "\\(3x-3\\)",
+    "\\(3x^{3}-3x^{2}\\)",
+    "\\(-12x-3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide each term of the polynomial by \\(-4x^{2}\\): \\(3x-3\\).",
+   "explain_vi": "Đáp án b. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(-4x^{2}\\): \\(3x-3\\).",
+   "images": [],
+   "id": "c57c0c5a5be0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(5x^{2}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(5x^{2}\\)?",
+   "options": [
+    "\\(4x\\)",
+    "\\(x\\)",
+    "\\(5\\)",
+    "\\(5x^{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án d. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "e39be5db4580",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(#x^{#}+#x^{#}-#x\\right)\\div\\left(-#x\\right)\\).",
+   "en": "Find \\(\\left(10x^{3}+8x^{2}-6x\\right)\\div\\left(-2x\\right)\\).",
+   "vi": "Tính \\(\\left(10x^{3}+8x^{2}-6x\\right):\\left(-2x\\right)\\).",
+   "options": [
+    "\\(5x^{2}+4x-3\\)",
+    "\\(-5x^{3}-4x^{2}+3x\\)",
+    "\\(-5x^{2}-4x+3\\)",
+    "\\(10x^{2}-4x+3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide each term of the polynomial by \\(-2x\\): \\(-5x^{2}-4x+3\\).",
+   "explain_vi": "Đáp án c. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(-2x\\): \\(-5x^{2}-4x+3\\).",
+   "images": [],
+   "id": "8861251b1063",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(#x^{#}-#x^{#}+#x\\right)\\div\\left(-#x\\right)\\).",
+   "en": "Find \\(\\left(12x^{3}-6x^{2}+6x\\right)\\div\\left(-3x\\right)\\).",
+   "vi": "Tính \\(\\left(12x^{3}-6x^{2}+6x\\right):\\left(-3x\\right)\\).",
+   "options": [
+    "\\(4x^{2}-2x+2\\)",
+    "\\(12x^{2}+2x-2\\)",
+    "\\(-4x^{3}+2x^{2}-2x\\)",
+    "\\(-4x^{2}+2x-2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide each term of the polynomial by \\(-3x\\): \\(-4x^{2}+2x-2\\).",
+   "explain_vi": "Đáp án d. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(-3x\\): \\(-4x^{2}+2x-2\\).",
+   "images": [],
+   "id": "237e7084d6ce",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-10x^{3}\\right)\\div\\left(2x^{3}\\right)\\).",
+   "vi": "Tính \\(\\left(-10x^{3}\\right):\\left(2x^{3}\\right)\\).",
+   "options": [
+    "\\(-5\\)",
+    "\\(-5x^{6}\\)",
+    "\\(5\\)",
+    "\\(-12\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the coefficients and subtract the exponents: \\(-5\\).",
+   "explain_vi": "Đáp án a. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(-5\\).",
+   "images": [],
+   "id": "c8861ddd8857",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(#x^{#}-#x^{#}-#x+#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the quotient \\(\\left(4x^{3}-2x^{2}-6x+4\\right)\\div\\left(x-1\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(4x^{3}-2x^{2}-6x+4\\right):\\left(x-1\\right)\\).",
+   "options": [
+    "\\(4x^{2}+2x-4\\)",
+    "\\(-4x^{2}-2x+4\\)",
+    "\\(4x^{2}-6x\\)",
+    "\\(4x^{2}+2x-3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Long division (or check): \\(\\left(x-1\\right)\\cdot \\left(4x^{2}+2x-4\\right)=4x^{3}-2x^{2}-6x+4\\).",
+   "explain_vi": "Đáp án a. Đặt tính chia (hoặc thử lại): \\(\\left(x-1\\right)\\cdot \\left(4x^{2}+2x-4\\right)=4x^{3}-2x^{2}-6x+4\\).",
+   "images": [],
+   "id": "de719afcf1a7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(-#x^{#}-#x^{#}-#x+#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the quotient \\(\\left(-5x^{3}-25x^{2}-16x+16\\right)\\div\\left(x+4\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(-5x^{3}-25x^{2}-16x+16\\right):\\left(x+4\\right)\\).",
+   "options": [
+    "\\(-5x^{2}-5x+5\\)",
+    "\\(5x^{2}+5x-4\\)",
+    "\\(-5x^{2}-45x-196\\)",
+    "\\(-5x^{2}-5x+4\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Long division (or check): \\(\\left(x+4\\right)\\cdot \\left(-5x^{2}-5x+4\\right)=-5x^{3}-25x^{2}-16x+16\\).",
+   "explain_vi": "Đáp án d. Đặt tính chia (hoặc thử lại): \\(\\left(x+4\\right)\\cdot \\left(-5x^{2}-5x+4\\right)=-5x^{3}-25x^{2}-16x+16\\).",
+   "images": [],
+   "id": "ee034b4550d9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(#x^{#}-#x+#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(3x^{2}-4x+2\\right)\\div\\left(x-1\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(3x^{2}-4x+2\\right):\\left(x-1\\right)\\).",
+   "options": [
+    "\\(9\\)",
+    "\\(2\\)",
+    "\\(1\\)",
+    "\\(-1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Long division gives quotient \\(3x-1\\) and remainder \\(1\\) (equal to the value of the dividend at \\(x=1\\)).",
+   "explain_vi": "Đáp án c. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(3x-1\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(1\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=1\\)).",
+   "images": [],
+   "id": "b601b8dc9bda",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangle has area \\(#x^{#}+#x+#\\) m² and width \\(x+#\\) m. Which polynomial gives its length (m)?",
+   "en": "A rectangle has area \\(2x^{2}+5x+2\\) m² and width \\(x+2\\) m. Which polynomial gives its length (m)?",
+   "vi": "Một hình chữ nhật có diện tích \\(2x^{2}+5x+2\\) m² và chiều rộng \\(x+2\\) m. Đa thức nào biểu thị chiều dài (m)?",
+   "options": [
+    "\\(2x+1\\)",
+    "\\(2x-1\\)",
+    "\\(3x+1\\)",
+    "\\(2x+3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\left(2x^{2}+5x+2\\right)\\) divided by \\(x+2\\) equals \\(2x+1\\).",
+   "explain_vi": "Đáp án a. \\(\\left(2x^{2}+5x+2\\right)\\) chia cho \\(x+2\\) được \\(2x+1\\).",
+   "images": [],
+   "id": "889b95f1cb47",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangle has area \\(#x^{#}+#x+#\\) m² and width \\(x+#\\) m. Which polynomial gives its length (m)?",
+   "en": "A rectangle has area \\(2x^{2}+9x+4\\) m² and width \\(x+4\\) m. Which polynomial gives its length (m)?",
+   "vi": "Một hình chữ nhật có diện tích \\(2x^{2}+9x+4\\) m² và chiều rộng \\(x+4\\) m. Đa thức nào biểu thị chiều dài (m)?",
+   "options": [
+    "\\(2x+1\\)",
+    "\\(2x+5\\)",
+    "\\(3x+1\\)",
+    "\\(2x-1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\left(2x^{2}+9x+4\\right)\\) divided by \\(x+4\\) equals \\(2x+1\\).",
+   "explain_vi": "Đáp án a. \\(\\left(2x^{2}+9x+4\\right)\\) chia cho \\(x+4\\) được \\(2x+1\\).",
+   "images": [],
+   "id": "71937b8eb81b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(-#x^{#}-#x+#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(-2x^{3}-5x+4\\right)\\div\\left(x+3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(-2x^{3}-5x+4\\right):\\left(x+3\\right)\\).",
+   "options": [
+    "\\(4\\)",
+    "\\(73\\)",
+    "\\(-73\\)",
+    "\\(-65\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Long division gives quotient \\(-2x^{2}+6x-23\\) and remainder \\(73\\) (equal to the value of the dividend at \\(x=-3\\)).",
+   "explain_vi": "Đáp án b. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(-2x^{2}+6x-23\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(73\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=-3\\)).",
+   "images": [],
+   "id": "a67107151fad",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(#x^{#}\\div\\left(x^{#}\\right)\\).",
+   "en": "Find \\(7x^{3}\\div\\left(x^{3}\\right)\\).",
+   "vi": "Tính \\(7x^{3}:\\left(x^{3}\\right)\\).",
+   "options": [
+    "\\(6\\)",
+    "\\(7x^{6}\\)",
+    "\\(-7\\)",
+    "\\(7\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the coefficients and subtract the exponents: \\(7\\).",
+   "explain_vi": "Đáp án d. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(7\\).",
+   "images": [],
+   "id": "2fbb1d95676b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-18x^{8}\\right)\\div\\left(6x^{4}\\right)\\).",
+   "vi": "Tính \\(\\left(-18x^{8}\\right):\\left(6x^{4}\\right)\\).",
+   "options": [
+    "\\(-3x^{12}\\)",
+    "\\(-24x^{4}\\)",
+    "\\(-3x^{4}\\)",
+    "\\(3x^{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the coefficients and subtract the exponents: \\(-3x^{4}\\).",
+   "explain_vi": "Đáp án c. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(-3x^{4}\\).",
+   "images": [],
+   "id": "ce0c1dd80087",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(5x^{4}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(5x^{4}\\)?",
+   "options": [
+    "\\(5x^{4}\\)",
+    "\\(-2x\\)",
+    "\\(-x^{3}\\)",
+    "\\(-8x^{2}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án a. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "d506fbd81a69",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\left(x^{#}+#x-#\\right)\\div\\left(x-#\\right)=x-#\\).",
+   "en": "\\(\\left(x^{2}+3x-4\\right)\\div\\left(x-1\\right)=x-4\\).",
+   "vi": "\\(\\left(x^{2}+3x-4\\right):\\left(x-1\\right)=x-4\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Check: \\(\\left(x-1\\right)\\cdot \\left(x+4\\right)=x^{2}+3x-4\\).",
+   "explain_vi": "Sai. Thử lại: \\(\\left(x-1\\right)\\cdot \\left(x+4\\right)=x^{2}+3x-4\\).",
+   "images": [],
+   "id": "d81061dbb51b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(x^#\\) is divisible by \\(x^#\\).",
+   "en": "\\(x^2\\) is divisible by \\(x^3\\).",
+   "vi": "\\(x^2\\) chia hết cho \\(x^3\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and rules of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các khái niệm, quy tắc trong bài.",
+   "images": [],
+   "id": "0bfd7f4179f8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the remainder of the division \\(\\left(-#x^{#}+#x+#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(-3x^{2}+3x+5\\right)\\div\\left(x-3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(-3x^{2}+3x+5\\right):\\left(x-3\\right)\\).",
+   "options": [],
+   "answer": "-13",
+   "explain_en": "Answer: -13. Long division gives quotient \\(-3x-6\\) and remainder \\(-13\\) (equal to the value of the dividend at \\(x=3\\)).",
+   "explain_vi": "Đáp số: -13. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(-3x-6\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(-13\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=3\\)).",
+   "images": [],
+   "id": "4257f2a032e8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "\\(\\left(-#x^{#}\\right)\\div\\left(#x^{#}\\right)=kx^{#}\\). Find \\(k\\).",
+   "en": "\\(\\left(-30x^{6}\\right)\\div\\left(6x^{2}\\right)=kx^{4}\\). Find \\(k\\).",
+   "vi": "\\(\\left(-30x^{6}\\right):\\left(6x^{2}\\right)=kx^{4}\\). Tìm \\(k\\).",
+   "options": [],
+   "answer": "-5",
+   "explain_en": "Answer: -5. \\(k=-5\\).",
+   "explain_vi": "Đáp số: -5. \\(k=-5\\).",
+   "images": [],
+   "id": "489d53c1eb2e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(#x^{#}\\div\\left(#x^{#}\\right)\\).",
+   "en": "Find \\(16x^{5}\\div\\left(4x^{4}\\right)\\).",
+   "vi": "Tính \\(16x^{5}:\\left(4x^{4}\\right)\\).",
+   "options": [
+    "\\(12x\\)",
+    "\\(-4x\\)",
+    "\\(4x\\)",
+    "\\(4x^{9}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the coefficients and subtract the exponents: \\(4x\\).",
+   "explain_vi": "Đáp án c. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(4x\\).",
+   "images": [],
+   "id": "3d149a0b2703",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}-#x^{#}-#x^{#}\\right)\\div\\left(#x\\right)\\).",
+   "en": "Find \\(\\left(-10x^{4}-2x^{3}-6x^{2}\\right)\\div\\left(2x\\right)\\).",
+   "vi": "Tính \\(\\left(-10x^{4}-2x^{3}-6x^{2}\\right):\\left(2x\\right)\\).",
+   "options": [
+    "\\(-10x^{3}-x^{2}-3x\\)",
+    "\\(-5x^{4}-x^{3}-3x^{2}\\)",
+    "\\(5x^{3}+x^{2}+3x\\)",
+    "\\(-5x^{3}-x^{2}-3x\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide each term of the polynomial by \\(2x\\): \\(-5x^{3}-x^{2}-3x\\).",
+   "explain_vi": "Đáp án d. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(2x\\): \\(-5x^{3}-x^{2}-3x\\).",
+   "images": [],
+   "id": "3bb0e0a40c60",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(-#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(-5x^{4}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(-5x^{4}\\)?",
+   "options": [
+    "\\(-6x\\)",
+    "\\(4x^{3}\\)",
+    "\\(6x^{2}\\)",
+    "\\(4x^{5}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án d. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "250c1b939d7b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(#x^{#}\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(25x^{4}\\div\\left(-5x^{3}\\right)\\).",
+   "vi": "Tính \\(25x^{4}:\\left(-5x^{3}\\right)\\).",
+   "options": [
+    "\\(30x\\)",
+    "\\(-5x\\)",
+    "\\(5x\\)",
+    "\\(-5x^{7}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the coefficients and subtract the exponents: \\(-5x\\).",
+   "explain_vi": "Đáp án b. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(-5x\\).",
+   "images": [],
+   "id": "67c15b24d753",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}-#x\\right)\\div\\left(-#x\\right)\\).",
+   "en": "Find \\(\\left(-3x^{2}-6x\\right)\\div\\left(-3x\\right)\\).",
+   "vi": "Tính \\(\\left(-3x^{2}-6x\\right):\\left(-3x\\right)\\).",
+   "options": [
+    "\\(x+2\\)",
+    "\\(x^{2}+2x\\)",
+    "\\(-3x+2\\)",
+    "\\(-x-2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide each term of the polynomial by \\(-3x\\): \\(x+2\\).",
+   "explain_vi": "Đáp án a. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(-3x\\): \\(x+2\\).",
+   "images": [],
+   "id": "ccab301d0b61",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}-#x^{#}\\right)\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-12x^{3}-16x^{2}\\right)\\div\\left(-4x^{2}\\right)\\).",
+   "vi": "Tính \\(\\left(-12x^{3}-16x^{2}\\right):\\left(-4x^{2}\\right)\\).",
+   "options": [
+    "\\(-3x-4\\)",
+    "\\(3x^{3}+4x^{2}\\)",
+    "\\(-12x+4\\)",
+    "\\(3x+4\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide each term of the polynomial by \\(-4x^{2}\\): \\(3x+4\\).",
+   "explain_vi": "Đáp án d. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(-4x^{2}\\): \\(3x+4\\).",
+   "images": [],
+   "id": "5a9349232d04",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(#x^{#}-#x^{#}+#x-#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the quotient \\(\\left(5x^{3}-23x^{2}+16x-16\\right)\\div\\left(x-4\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(5x^{3}-23x^{2}+16x-16\\right):\\left(x-4\\right)\\).",
+   "options": [
+    "\\(5x^{2}-3x+5\\)",
+    "\\(-5x^{2}+3x-4\\)",
+    "\\(5x^{2}-3x+4\\)",
+    "\\(5x^{2}-43x+188\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Long division (or check): \\(\\left(x-4\\right)\\cdot \\left(5x^{2}-3x+4\\right)=5x^{3}-23x^{2}+16x-16\\).",
+   "explain_vi": "Đáp án c. Đặt tính chia (hoặc thử lại): \\(\\left(x-4\\right)\\cdot \\left(5x^{2}-3x+4\\right)=5x^{3}-23x^{2}+16x-16\\).",
+   "images": [],
+   "id": "2afd2709efdb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(-x^{#}+#x^{#}+#x+#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the quotient \\(\\left(-x^{3}+2x^{2}+19x+12\\right)\\div\\left(x+3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(-x^{3}+2x^{2}+19x+12\\right):\\left(x+3\\right)\\).",
+   "options": [
+    "\\(-x^{2}+5x+4\\)",
+    "\\(x^{2}-5x-4\\)",
+    "\\(-x^{2}+5x+5\\)",
+    "\\(-x^{2}-x+16\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Long division (or check): \\(\\left(x+3\\right)\\cdot \\left(-x^{2}+5x+4\\right)=-x^{3}+2x^{2}+19x+12\\).",
+   "explain_vi": "Đáp án a. Đặt tính chia (hoặc thử lại): \\(\\left(x+3\\right)\\cdot \\left(-x^{2}+5x+4\\right)=-x^{3}+2x^{2}+19x+12\\).",
+   "images": [],
+   "id": "e820be78a221",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(#x^{#}+#x-#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(3x^{2}+2x-2\\right)\\div\\left(x+2\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(3x^{2}+2x-2\\right):\\left(x+2\\right)\\).",
+   "options": [
+    "\\(14\\)",
+    "\\(-6\\)",
+    "\\(6\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Long division gives quotient \\(3x-4\\) and remainder \\(6\\) (equal to the value of the dividend at \\(x=-2\\)).",
+   "explain_vi": "Đáp án c. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(3x-4\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(6\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=-2\\)).",
+   "images": [],
+   "id": "6653b9871292",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A car travels \\(x^{#}+#x+#\\) km in \\(x+#\\) hours at a constant speed. Which polynomial gives its speed (km/h)?",
+   "en": "A car travels \\(x^{2}+7x+12\\) km in \\(x+4\\) hours at a constant speed. Which polynomial gives its speed (km/h)?",
+   "vi": "Một ô tô đi quãng đường \\(x^{2}+7x+12\\) km trong \\(x+4\\) giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> không đổi. Đa thức nào biểu thị <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> (km/h)?",
+   "options": [
+    "\\(2x+3\\)",
+    "\\(x-3\\)",
+    "\\(x+7\\)",
+    "\\(x+3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\left(x^{2}+7x+12\\right)\\) divided by \\(x+4\\) equals \\(x+3\\).",
+   "explain_vi": "Đáp án d. \\(\\left(x^{2}+7x+12\\right)\\) chia cho \\(x+4\\) được \\(x+3\\).",
+   "images": [],
+   "id": "edbbc0240ee6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangle has area \\(#x^{#}+#x+#\\) m² and width \\(x+#\\) m. Which polynomial gives its length (m)?",
+   "en": "A rectangle has area \\(3x^{2}+9x+6\\) m² and width \\(x+2\\) m. Which polynomial gives its length (m)?",
+   "vi": "Một hình chữ nhật có diện tích \\(3x^{2}+9x+6\\) m² và chiều rộng \\(x+2\\) m. Đa thức nào biểu thị chiều dài (m)?",
+   "options": [
+    "\\(3x+3\\)",
+    "\\(4x+3\\)",
+    "\\(3x+5\\)",
+    "\\(3x-3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\left(3x^{2}+9x+6\\right)\\) divided by \\(x+2\\) equals \\(3x+3\\).",
+   "explain_vi": "Đáp án a. \\(\\left(3x^{2}+9x+6\\right)\\) chia cho \\(x+2\\) được \\(3x+3\\).",
+   "images": [],
+   "id": "7969a8a00bc3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(-#x^{#}+#x+#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(-5x^{3}+5x+4\\right)\\div\\left(x+3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(-5x^{3}+5x+4\\right):\\left(x+3\\right)\\).",
+   "options": [
+    "\\(-116\\)",
+    "\\(-124\\)",
+    "\\(124\\)",
+    "\\(4\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Long division gives quotient \\(-5x^{2}+15x-40\\) and remainder \\(124\\) (equal to the value of the dividend at \\(x=-3\\)).",
+   "explain_vi": "Đáp án c. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(-5x^{2}+15x-40\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(124\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=-3\\)).",
+   "images": [],
+   "id": "ef42776e0622",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-12x^{7}\\right)\\div\\left(6x^{4}\\right)\\).",
+   "vi": "Tính \\(\\left(-12x^{7}\\right):\\left(6x^{4}\\right)\\).",
+   "options": [
+    "\\(-2x^{3}\\)",
+    "\\(-18x^{3}\\)",
+    "\\(2x^{3}\\)",
+    "\\(-2x^{11}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the coefficients and subtract the exponents: \\(-2x^{3}\\).",
+   "explain_vi": "Đáp án a. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(-2x^{3}\\).",
+   "images": [],
+   "id": "4729ffa7391b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-20x^{5}\\right)\\div\\left(-4x^{4}\\right)\\).",
+   "vi": "Tính \\(\\left(-20x^{5}\\right):\\left(-4x^{4}\\right)\\).",
+   "options": [
+    "\\(5x\\)",
+    "\\(-5x\\)",
+    "\\(-16x\\)",
+    "\\(5x^{9}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the coefficients and subtract the exponents: \\(5x\\).",
+   "explain_vi": "Đáp án a. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(5x\\).",
+   "images": [],
+   "id": "ddf99a4fca0b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(-#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(-4x^{2}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(-4x^{2}\\)?",
+   "options": [
+    "\\(-3x\\)",
+    "\\(2\\)",
+    "\\(x\\)",
+    "\\(7x^{5}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án d. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "d33474807b91",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "Dividend = divisor · quotient + remainder.",
+   "en": "Dividend = divisor · quotient + remainder.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">Đa thức bị chia</b> = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisor (polynomial)\">đa thức chia</b> · <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> + dư.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and rules of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các khái niệm, quy tắc trong bài.",
+   "images": [],
+   "id": "028189d15f13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\left(x^{#}+#x+#\\right)\\div\\left(x+#\\right)=x-#\\).",
+   "en": "\\(\\left(x^{2}+5x+4\\right)\\div\\left(x+1\\right)=x-4\\).",
+   "vi": "\\(\\left(x^{2}+5x+4\\right):\\left(x+1\\right)=x-4\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Check: \\(\\left(x+1\\right)\\cdot \\left(x+4\\right)=x^{2}+5x+4\\).",
+   "explain_vi": "Sai. Thử lại: \\(\\left(x+1\\right)\\cdot \\left(x+4\\right)=x^{2}+5x+4\\).",
+   "images": [],
+   "id": "de28c42e7982",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the remainder of the division \\(\\left(#x^{#}-#x^{#}-#x-#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(4x^{3}-5x^{2}-4x-5\\right)\\div\\left(x-2\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(4x^{3}-5x^{2}-4x-5\\right):\\left(x-2\\right)\\).",
+   "options": [],
+   "answer": "-1",
+   "explain_en": "Answer: -1. Long division gives quotient \\(4x^{2}+3x+2\\) and remainder \\(-1\\) (equal to the value of the dividend at \\(x=2\\)).",
+   "explain_vi": "Đáp số: -1. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(4x^{2}+3x+2\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(-1\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=2\\)).",
+   "images": [],
+   "id": "6444d50af128",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "\\(\\left(-#x^{#}\\right)\\div\\left(#x^{#}\\right)=kx^{#}\\). Find \\(k\\).",
+   "en": "\\(\\left(-12x^{4}\\right)\\div\\left(6x^{2}\\right)=kx^{2}\\). Find \\(k\\).",
+   "vi": "\\(\\left(-12x^{4}\\right):\\left(6x^{2}\\right)=kx^{2}\\). Tìm \\(k\\).",
+   "options": [],
+   "answer": "-2",
+   "explain_en": "Answer: -2. \\(k=-2\\).",
+   "explain_vi": "Đáp số: -2. \\(k=-2\\).",
+   "images": [],
+   "id": "aab21f551454",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}-#x\\right)\\div\\left(x\\right)\\).",
+   "en": "Find \\(\\left(-5x^{2}-3x\\right)\\div\\left(x\\right)\\).",
+   "vi": "Tính \\(\\left(-5x^{2}-3x\\right):\\left(x\\right)\\).",
+   "options": [
+    "\\(5x+3\\)",
+    "\\(-5x-3\\)",
+    "\\(-4x-3\\)",
+    "\\(-5x^{2}-3x\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide each term of the polynomial by \\(x\\): \\(-5x-3\\).",
+   "explain_vi": "Đáp án b. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(x\\): \\(-5x-3\\).",
+   "images": [],
+   "id": "80289cbb9319",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\left(-#x^{#}\\right)\\div\\left(-#x^{#}\\right)\\).",
+   "en": "Find \\(\\left(-9x^{5}\\right)\\div\\left(-2x^{3}\\right)\\).",
+   "vi": "Tính \\(\\left(-9x^{5}\\right):\\left(-2x^{3}\\right)\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(-4.5x^{2}\\)</span><span class=\"vi\">\\(-4{,}5x^{2}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.5x^{8}\\)</span><span class=\"vi\">\\(4{,}5x^{8}\\)</span></span>",
+    "\\(-7x^{2}\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(4.5x^{2}\\)</span><span class=\"vi\">\\(4{,}5x^{2}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the coefficients and subtract the exponents: \\(4.5x^{2}\\).",
+   "explain_vi": "Đáp án d. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(4{,}5x^{2}\\).",
+   "images": [],
+   "id": "d3b4feaa519d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which monomial is divisible by \\(-#x^{#}\\)?",
+   "en": "Which monomial is divisible by \\(-4x^{4}\\)?",
+   "vi": "Đơn thức nào chia hết cho \\(-4x^{4}\\)?",
+   "options": [
+    "\\(8x^{3}\\)",
+    "\\(9x\\)",
+    "\\(-x^{4}\\)",
+    "\\(5x^{2}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. A monomial \\(ax^m\\) is divisible by \\(bx^n\\) (\\(b\\ne 0\\)) when \\(m\\ge n\\).",
+   "explain_vi": "Đáp án c. Đơn thức \\(ax^m\\) chia hết cho \\(bx^n\\) (\\(b\\ne 0\\)) khi \\(m\\ge n\\).",
+   "images": [],
+   "id": "19ae1d8085e2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(#x^{#}\\div\\left(#x\\right)\\).",
+   "en": "Find \\(36x^{4}\\div\\left(6x\\right)\\).",
+   "vi": "Tính \\(36x^{4}:\\left(6x\\right)\\).",
+   "options": [
+    "\\(30x^{3}\\)",
+    "\\(-6x^{3}\\)",
+    "\\(6x^{3}\\)",
+    "\\(6x^{5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the coefficients and subtract the exponents: \\(6x^{3}\\).",
+   "explain_vi": "Đáp án c. Chia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b> cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coefficient\">hệ số</b>, trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b>: \\(6x^{3}\\).",
+   "images": [],
+   "id": "e2e0f976ec77",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(#x^{#}+#x^{#}-#x^{#}\\right)\\div\\left(x^{#}\\right)\\).",
+   "en": "Find \\(\\left(5x^{4}+5x^{3}-5x^{2}\\right)\\div\\left(x^{2}\\right)\\).",
+   "vi": "Tính \\(\\left(5x^{4}+5x^{3}-5x^{2}\\right):\\left(x^{2}\\right)\\).",
+   "options": [
+    "\\(6x^{2}+5x-5\\)",
+    "\\(5x^{2}+5x-5\\)",
+    "\\(-5x^{2}-5x+5\\)",
+    "\\(5x^{4}+5x^{3}-5x^{2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide each term of the polynomial by \\(x^{2}\\): \\(5x^{2}+5x-5\\).",
+   "explain_vi": "Đáp án b. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(x^{2}\\): \\(5x^{2}+5x-5\\).",
+   "images": [],
+   "id": "eb1a55fc62bd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\left(#x^{#}-#x^{#}\\right)\\div\\left(x^{#}\\right)\\).",
+   "en": "Find \\(\\left(2x^{3}-5x^{2}\\right)\\div\\left(x^{2}\\right)\\).",
+   "vi": "Tính \\(\\left(2x^{3}-5x^{2}\\right):\\left(x^{2}\\right)\\).",
+   "options": [
+    "\\(2x^{3}-5x^{2}\\)",
+    "\\(-2x+5\\)",
+    "\\(2x-5\\)",
+    "\\(3x-5\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide each term of the polynomial by \\(x^{2}\\): \\(2x-5\\).",
+   "explain_vi": "Đáp án c. Chia từng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">hạng tử</b> của đa thức cho \\(x^{2}\\): \\(2x-5\\).",
+   "images": [],
+   "id": "377136571244",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(-#x^{#}-#x^{#}-x+#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the quotient \\(\\left(-2x^{3}-7x^{2}-x+4\\right)\\div\\left(x+1\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(-2x^{3}-7x^{2}-x+4\\right):\\left(x+1\\right)\\).",
+   "options": [
+    "\\(-2x^{2}-9x-10\\)",
+    "\\(-2x^{2}-5x+4\\)",
+    "\\(-2x^{2}-5x+5\\)",
+    "\\(2x^{2}+5x-4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Long division (or check): \\(\\left(x+1\\right)\\cdot \\left(-2x^{2}-5x+4\\right)=-2x^{3}-7x^{2}-x+4\\).",
+   "explain_vi": "Đáp án b. Đặt tính chia (hoặc thử lại): \\(\\left(x+1\\right)\\cdot \\left(-2x^{2}-5x+4\\right)=-2x^{3}-7x^{2}-x+4\\).",
+   "images": [],
+   "id": "ace5909d8f2d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the quotient \\(\\left(x^{#}+x^{#}-#x-#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the quotient \\(\\left(x^{3}+x^{2}-5x-2\\right)\\div\\left(x-2\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> của phép chia \\(\\left(x^{3}+x^{2}-5x-2\\right):\\left(x-2\\right)\\).",
+   "options": [
+    "\\(x^{2}+3x+2\\)",
+    "\\(x^{2}-x-3\\)",
+    "\\(-x^{2}-3x-1\\)",
+    "\\(x^{2}+3x+1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Long division (or check): \\(\\left(x-2\\right)\\cdot \\left(x^{2}+3x+1\\right)=x^{3}+x^{2}-5x-2\\).",
+   "explain_vi": "Đáp án d. Đặt tính chia (hoặc thử lại): \\(\\left(x-2\\right)\\cdot \\left(x^{2}+3x+1\\right)=x^{3}+x^{2}-5x-2\\).",
+   "images": [],
+   "id": "318920ea9899",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(#x^{#}+x-#\\right)\\div\\left(x-#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(4x^{2}+x-1\\right)\\div\\left(x-3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(4x^{2}+x-1\\right):\\left(x-3\\right)\\).",
+   "options": [
+    "\\(38\\)",
+    "\\(-1\\)",
+    "\\(-38\\)",
+    "\\(32\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Long division gives quotient \\(4x+13\\) and remainder \\(38\\) (equal to the value of the dividend at \\(x=3\\)).",
+   "explain_vi": "Đáp án a. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(4x+13\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(38\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=3\\)).",
+   "images": [],
+   "id": "6589619ac06f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A car travels \\(#x^{#}+#x+#\\) km in \\(x+#\\) hours at a constant speed. Which polynomial gives its speed (km/h)?",
+   "en": "A car travels \\(2x^{2}+7x+6\\) km in \\(x+2\\) hours at a constant speed. Which polynomial gives its speed (km/h)?",
+   "vi": "Một ô tô đi quãng đường \\(2x^{2}+7x+6\\) km trong \\(x+2\\) giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> không đổi. Đa thức nào biểu thị <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> (km/h)?",
+   "options": [
+    "\\(3x+3\\)",
+    "\\(2x-3\\)",
+    "\\(2x+5\\)",
+    "\\(2x+3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\left(2x^{2}+7x+6\\right)\\) divided by \\(x+2\\) equals \\(2x+3\\).",
+   "explain_vi": "Đáp án d. \\(\\left(2x^{2}+7x+6\\right)\\) chia cho \\(x+2\\) được \\(2x+3\\).",
+   "images": [],
+   "id": "c63546ee7d4a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangle has area \\(#x^{#}+#x+#\\) m² and width \\(x+#\\) m. Which polynomial gives its length (m)?",
+   "en": "A rectangle has area \\(3x^{2}+10x+3\\) m² and width \\(x+3\\) m. Which polynomial gives its length (m)?",
+   "vi": "Một hình chữ nhật có diện tích \\(3x^{2}+10x+3\\) m² và chiều rộng \\(x+3\\) m. Đa thức nào biểu thị chiều dài (m)?",
+   "options": [
+    "\\(3x-1\\)",
+    "\\(3x+1\\)",
+    "\\(4x+1\\)",
+    "\\(3x+4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\left(3x^{2}+10x+3\\right)\\) divided by \\(x+3\\) equals \\(3x+1\\).",
+   "explain_vi": "Đáp án b. \\(\\left(3x^{2}+10x+3\\right)\\) chia cho \\(x+3\\) được \\(3x+1\\).",
+   "images": [],
+   "id": "72f5ec1651b9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Find the remainder of the division \\(\\left(#x^{#}+#x-#\\right)\\div\\left(x+#\\right)\\).",
+   "en": "Find the remainder of the division \\(\\left(5x^{2}+5x-1\\right)\\div\\left(x+3\\right)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> của phép chia \\(\\left(5x^{2}+5x-1\\right):\\left(x+3\\right)\\).",
+   "options": [
+    "\\(29\\)",
+    "\\(59\\)",
+    "\\(-1\\)",
+    "\\(-29\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Long division gives quotient \\(5x-10\\) and remainder \\(29\\) (equal to the value of the dividend at \\(x=-3\\)).",
+   "explain_vi": "Đáp án a. Đặt tính chia được <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quotient\">thương</b> \\(5x-10\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"remainder\">số dư</b> \\(29\\) (bằng giá trị của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"dividend\">đa thức bị chia</b> tại \\(x=-3\\)).",
+   "images": [],
+   "id": "839aa0f2e276",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

@@ -14,9 +14,12 @@ Tệp này dành cho Claude Code: quy ước và quy trình làm việc trong d�
 - `docs/DAN-Y-LOP-8.md`, `docs/DAN-Y-LOP-9.md` — dàn ý theo SGK Kết nối tri thức, trạng thái đã soạn và kết quả từng đợt.
 - `docs/MODEL.md`, `docs/GRAPH.md` — mô hình trang chung, đồ thị/hình vẽ.
 
-## Tiến độ (cập nhật 01/12/2026)
-- Lớp 8: đã soạn **Bài 1–17 (Chương I–IV)**. Bước tiếp theo: **Chương V – Dữ liệu và biểu đồ (Bài 18–20)**, chờ GV đồng ý.
-- Bộ sinh câu hỏi lớp 8: `tools/sp_g8.py` (Chương I–II), `tools/sp_g8b.py` (Chương III), `tools/sp_g8c.py` (Chương IV). Lớp 9: `tools/sp_g9*.py`.
+## Tiến độ (cập nhật 04/12/2026)
+- Lớp 6: dàn ý `docs/DAN-Y-LOP-6.md` (43 bài, 9 chương; GV đã duyệt Q1–Q12, Q14; Q13 theo SGK – Chương 4 dùng góc bình thường); đã soạn xong **Bài 1–43 (Chương 1–9)**; Q15–Q19 (Ch. 5–6, 9) đang theo đề xuất. Bộ sinh câu hỏi: `tools/sp_g6.py` (Bài 1–12), `sp_g6b.py` (13–17), `sp_g6c.py` (18–20), `sp_g6d.py` (21–22), `sp_g6e.py` (23–27), `sp_g6f.py` (28–31), `sp_g6g.py` (32–37), `sp_g6h.py` (38–43, biểu đồ bằng `chart_g8.py`); hình: `tools/fig_g6.py` (tứ giác, đối xứng, thanh phân số, điểm – tia – góc, thước đo góc, đồng hồ, vòng quay).
+- Lớp 7: dàn ý `docs/DAN-Y-LOP-7.md`; đã soạn xong **Bài 1–37 (Chương I–X)**; GV đã duyệt Q1–Q7, Q8 (xác suất) đa dạng tình huống. Bộ sinh câu hỏi: `tools/sp_g7.py` (Ch. I–II), `sp_g7b.py` (III–IV), `sp_g7c.py` (V–VI), `sp_g7d.py` (VII), `sp_g7e.py` (VIII), `sp_g7f.py` (IX), `sp_g7g.py` (X); hình: `tools/fig_g7.py` (trục số, viết gọn GEO, bảng `TBL`).
+- Lớp 8: đã soạn xong **Bài 1–39 (Chương I–X)**. Các điểm Q3–Q11 trong `docs/DAN-Y-LOP-8.md` đang theo đề xuất, chờ GV xác nhận.
+- Bộ sinh câu hỏi lớp 8: `tools/sp_g8.py` (Chương I–II), `sp_g8b.py` (III), `sp_g8c.py` (IV), `sp_g8d.py` (V), `sp_g8e.py` (VI), `sp_g8f.py` (VII), `sp_g8g.py` (VIII), `sp_g8h.py` (IX), `sp_g8i.py` (X). Biểu đồ/mặt phẳng tọa độ: `tools/chart_g8.py`, `tools/coord_g8.py`. Lớp 9: `tools/sp_g9*.py`.
+- Kiểm thử báo "mất cân bằng ngoặc" với `\leftrightarrow` (nhầm với `\left`): dùng `\longleftrightarrow`.
 - Bài mới phải thêm thứ tự vào `config/model.json` (`lessonOrder`, `lessonNo`) trước khi dựng.
 
 ## Quy trình một đợt soạn bài

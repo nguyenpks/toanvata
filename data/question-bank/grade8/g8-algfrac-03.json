@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-algfrac-03",
+ "grade": 8,
+ "no": 23,
+ "title": "Phép cộng và phép trừ phân thức đại số",
+ "path": "lessons/grade8/algebraic-fractions/adding-subtracting.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{#x-#}{x-#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{5x-6}{x-6}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{5x-6}{x-6}\\) là",
+   "options": [
+    "\\(\\dfrac{x-6}{5x-6}\\)",
+    "\\(\\dfrac{-5x+6}{x-6}\\)",
+    "\\(\\dfrac{5x-6}{x-6}\\)",
+    "\\(\\dfrac{-5x+6}{-x+6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(5x-6)=-5x+6\\).",
+   "explain_vi": "Đáp án b. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(5x-6)=-5x+6\\).",
+   "images": [],
+   "id": "55d634edc23d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#x-#}{x+#}+\\dfrac{#x+#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{2x-2}{x+3}+\\dfrac{3x+3}{x+3}=\\ldots\\)",
+   "vi": "\\(\\dfrac{2x-2}{x+3}+\\dfrac{3x+3}{x+3}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-x-5}{x+3}\\)",
+    "\\(\\dfrac{5x+1}{x+3}\\)",
+    "\\(\\dfrac{5x+1}{x^2+6x+9}\\)",
+    "\\(\\dfrac{5x+1}{2x+6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{2x-2+(3x+3)}{x+3}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{2x-2+(3x+3)}{x+3}\\).",
+   "images": [],
+   "id": "9117d9b6f090",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}-\\dfrac{#}{x-#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}-\\dfrac{1}{x-2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}-\\dfrac{1}{x-2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2x-2}{x(x-2)}\\)",
+    "\\(\\dfrac{-2}{x(x-2)}\\)",
+    "\\(\\dfrac{-2}{x-2}\\)",
+    "\\(0\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common denominator \\(x(x-2)\\): \\(\\dfrac{x-2- x}{x(x-2)}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x-2)\\): \\(\\dfrac{x-2- x}{x(x-2)}\\).",
+   "images": [],
+   "id": "b68b271b8f60",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The sum of a fraction and its opposite fraction is #.",
+   "en": "The sum of a fraction and its opposite fraction is 0.",
+   "vi": "Tổng của một phân thức và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">phân thức đối</b> của nó bằng 0.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Bring to a common denominator, then add or subtract the numerators.",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"bring to a common denominator\">Quy đồng mẫu thức</b> rồi cộng (trừ) các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>.",
+   "images": [],
+   "id": "f2efa7923130",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}=\\dfrac{#}{x^#-#}\\).",
+   "en": "\\(\\dfrac{1}{x-5}-\\dfrac{1}{x+5}=\\dfrac{10}{x^2-25}\\).",
+   "vi": "\\(\\dfrac{1}{x-5}-\\dfrac{1}{x+5}=\\dfrac{10}{x^2-25}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\dfrac{(x+5)-(x-5)}{x^2-25}=\\dfrac{10}{x^2-25}\\).",
+   "explain_vi": "Đúng. \\(\\dfrac{(x+5)-(x-5)}{x^2-25}=\\dfrac{10}{x^2-25}\\).",
+   "images": [],
+   "id": "0f49ace10222",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}\\) at \\(x=-3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của biểu thức \\(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}\\) tại \\(x=-3\\).",
+   "options": [],
+   "answer": "0.25",
+   "explain_en": "Answer: 0.25. \\(=\\dfrac{2}{x^2-1}=\\dfrac{2}{8}=0.25\\).",
+   "explain_vi": "Đáp số: 0,25. \\(=\\dfrac{2}{x^2-1}=\\dfrac{2}{8}=0{,}25\\).",
+   "images": [],
+   "id": "7efccccc7eac",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{x+#}{x+#}+\\dfrac{#-x}{x+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{x+5}{x+3}+\\dfrac{5-x}{x+3}\\) at \\(x=7\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của \\(\\dfrac{x+5}{x+3}+\\dfrac{5-x}{x+3}\\) tại \\(x=7\\).",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Answer: 1. \\(=\\dfrac{10}{x+3}=\\dfrac{10}{10}=1\\).",
+   "explain_vi": "Đáp số: 1. \\(=\\dfrac{10}{x+3}=\\dfrac{10}{10}=1\\).",
+   "images": [],
+   "id": "e675c80318e1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{-#x+#}{x-#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{-4x+2}{x-5}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{-4x+2}{x-5}\\) là",
+   "options": [
+    "\\(\\dfrac{x-5}{-4x+2}\\)",
+    "\\(\\dfrac{-4x+2}{x-5}\\)",
+    "\\(\\dfrac{4x-2}{-x+5}\\)",
+    "\\(\\dfrac{4x-2}{x-5}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(-4x+2)=4x-2\\).",
+   "explain_vi": "Đáp án d. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(-4x+2)=4x-2\\).",
+   "images": [],
+   "id": "88e4315018d7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{-#x+#}{x+#}+\\dfrac{#x-#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{-3x+5}{x+3}+\\dfrac{4x-5}{x+3}=\\ldots\\)",
+   "vi": "\\(\\dfrac{-3x+5}{x+3}+\\dfrac{4x-5}{x+3}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-7x+10}{x+3}\\)",
+    "\\(\\dfrac{x}{x+3}\\)",
+    "\\(\\dfrac{x}{2x+6}\\)",
+    "\\(\\dfrac{x}{x^2+6x+9}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{-3x+5+(4x-5)}{x+3}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{-3x+5+(4x-5)}{x+3}\\).",
+   "images": [],
+   "id": "dc30e52e554c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{-#x+#}{x+#}+\\dfrac{x+#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{-4x+1}{x+3}+\\dfrac{x+6}{x+3}=\\ldots\\)",
+   "vi": "\\(\\dfrac{-4x+1}{x+3}+\\dfrac{x+6}{x+3}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-5x-5}{x+3}\\)",
+    "\\(\\dfrac{-3x+7}{x+3}\\)",
+    "\\(\\dfrac{-3x+7}{2x+6}\\)",
+    "\\(\\dfrac{-3x+7}{x^2+6x+9}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{-4x+1+(x+6)}{x+3}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{-4x+1+(x+6)}{x+3}\\).",
+   "images": [],
+   "id": "805f202d6fc0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x-#}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x-4}+\\dfrac{1}{x+4}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x-4}+\\dfrac{1}{x+4}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2x}{x^2+16}\\)",
+    "\\(\\dfrac{2}{2x}\\)",
+    "\\(\\dfrac{8}{x^2-16}\\)",
+    "\\(\\dfrac{2x}{x^2-16}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Common denominator \\((x-4)(x+4)=x^2-16\\): numerator \\((x+4)+(x-4)=2x\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\((x-4)(x+4)=x^2-16\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> \\((x+4)+(x-4)=2x\\).",
+   "images": [],
+   "id": "84e16cfd0a47",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+1}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+1}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2x+1}{x(x+1)}\\)",
+    "\\(\\dfrac{2}{2x+1}\\)",
+    "\\(\\dfrac{2x+1}{x+1}\\)",
+    "\\(\\dfrac{1}{x(x+1)}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common denominator \\(x(x+1)\\): \\(\\dfrac{x+1+ x}{x(x+1)}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x+1)\\): \\(\\dfrac{x+1+ x}{x(x+1)}\\).",
+   "images": [],
+   "id": "4c6ef0483434",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-4}+\\dfrac{4}{4-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-4}+\\dfrac{4}{4-x}=\\ldots\\)",
+   "options": [
+    "\\(0\\)",
+    "\\(\\dfrac{x+4}{x-4}\\)",
+    "\\(-1\\)",
+    "\\(1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{4}{4-x}=-\\dfrac{4}{x-4}\\), so the sum is \\(\\dfrac{x-4}{x-4}=1\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{4}{4-x}=-\\dfrac{4}{x-4}\\) nên tổng bằng \\(\\dfrac{x-4}{x-4}=1\\).",
+   "images": [],
+   "id": "a7d8fcd48ec2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+3}{x}-\\dfrac{x-3}{x}=\\dfrac{x+3-x-3}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+3}{x}-\\dfrac{x-3}{x}=\\dfrac{x+3-x-3}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{6}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{6}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{6}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{6}{2x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{(x+3)-(x-3)}{x}=\\dfrac{6}{x}\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{(x+3)-(x-3)}{x}=\\dfrac{6}{x}\\).",
+   "images": [],
+   "id": "1352c80b6678",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}-\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}-\\dfrac{1}{x+2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}-\\dfrac{1}{x+2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2}{x(x+2)}\\)",
+    "\\(\\dfrac{2x+2}{x(x+2)}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{2}{x+2}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common denominator \\(x(x+2)\\): \\(\\dfrac{x+2- x}{x(x+2)}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x+2)\\): \\(\\dfrac{x+2- x}{x(x+2)}\\).",
+   "images": [],
+   "id": "a2aa94ad2b61",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-5}+\\dfrac{5}{5-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-5}+\\dfrac{5}{5-x}=\\ldots\\)",
+   "options": [
+    "\\(-1\\)",
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{x+5}{x-5}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{5}{5-x}=-\\dfrac{5}{x-5}\\), so the sum is \\(\\dfrac{x-5}{x-5}=1\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{5}{5-x}=-\\dfrac{5}{x-5}\\) nên tổng bằng \\(\\dfrac{x-5}{x-5}=1\\).",
+   "images": [],
+   "id": "cb5d47f52027",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 24 km downstream and 24 km back upstream. Its speed in still water is 15 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{720}{225-x^2}\\) h. Find it when \\(x=5\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 24 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 24 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 15 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{720}{225-x^2}\\) giờ. Tính thời gian đó khi \\(x=5\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(4.6\\text{ h}\\)</span><span class=\"vi\">\\(4{,}6\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.2\\text{ h}\\)</span><span class=\"vi\">\\(3{,}2\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.6\\text{ h}\\)</span><span class=\"vi\">\\(3{,}6\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.88\\text{ h}\\)</span><span class=\"vi\">\\(2{,}88\\text{ h}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{24}{15+x}+\\dfrac{24}{15-x}=\\dfrac{720}{225-x^2}\\); at \\(x=5\\): \\(\\dfrac{720}{200}=3.6\\) h.",
+   "explain_vi": "Đáp án c. \\(\\dfrac{24}{15+x}+\\dfrac{24}{15-x}=\\dfrac{720}{225-x^2}\\); khi \\(x=5\\): \\(\\dfrac{720}{200}=3{,}6\\) giờ.",
+   "images": [],
+   "id": "5087e391de72",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 24 km downstream and 24 km back upstream. Its speed in still water is 8 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{384}{64-x^2}\\) h. Find it when \\(x=4\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 24 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 24 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 8 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{384}{64-x^2}\\) giờ. Tính thời gian đó khi \\(x=4\\).",
+   "options": [
+    "\\(6\\text{ h}\\)",
+    "\\(9\\text{ h}\\)",
+    "\\(8\\text{ h}\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(4.8\\text{ h}\\)</span><span class=\"vi\">\\(4{,}8\\text{ h}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{24}{8+x}+\\dfrac{24}{8-x}=\\dfrac{384}{64-x^2}\\); at \\(x=4\\): \\(\\dfrac{384}{48}=8\\) h.",
+   "explain_vi": "Đáp án c. \\(\\dfrac{24}{8+x}+\\dfrac{24}{8-x}=\\dfrac{384}{64-x^2}\\); khi \\(x=4\\): \\(\\dfrac{384}{48}=8\\) giờ.",
+   "images": [],
+   "id": "1863d39226fe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+4}{x}-\\dfrac{x-4}{x}=\\dfrac{x+4-x-4}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+4}{x}-\\dfrac{x-4}{x}=\\dfrac{x+4-x-4}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{8}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{8}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{8}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{8}{2x}\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{(x+4)-(x-4)}{x}=\\dfrac{8}{x}\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{(x+4)-(x-4)}{x}=\\dfrac{8}{x}\\).",
+   "images": [],
+   "id": "55b838f1bd98",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{x+#}{x+#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{x+2}{x+5}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{x+2}{x+5}\\) là",
+   "options": [
+    "\\(\\dfrac{-x-2}{-x-5}\\)",
+    "\\(\\dfrac{x+5}{x+2}\\)",
+    "\\(\\dfrac{-x-2}{x+5}\\)",
+    "\\(\\dfrac{x+2}{x+5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(x+2)=-x-2\\).",
+   "explain_vi": "Đáp án c. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(x+2)=-x-2\\).",
+   "images": [],
+   "id": "70bba9bc50e0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#x-#}{x+#}+\\dfrac{-#x+#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{3x-5}{x+2}+\\dfrac{-2x+3}{x+2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{3x-5}{x+2}+\\dfrac{-2x+3}{x+2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{x-2}{2x+4}\\)",
+    "\\(\\dfrac{5x-8}{x+2}\\)",
+    "\\(\\dfrac{x-2}{x^2+4x+4}\\)",
+    "\\(\\dfrac{x-2}{x+2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{3x-5+(-2x+3)}{x+2}\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{3x-5+(-2x+3)}{x+2}\\).",
+   "images": [],
+   "id": "a7fb52f37ffa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}-\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}-\\dfrac{1}{x+3}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}-\\dfrac{1}{x+3}=\\ldots\\)",
+   "options": [
+    "\\(0\\)",
+    "\\(\\dfrac{3}{x(x+3)}\\)",
+    "\\(\\dfrac{3}{x+3}\\)",
+    "\\(\\dfrac{2x+3}{x(x+3)}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common denominator \\(x(x+3)\\): \\(\\dfrac{x+3- x}{x(x+3)}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x+3)\\): \\(\\dfrac{x+3- x}{x(x+3)}\\).",
+   "images": [],
+   "id": "a5999de6321d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "To add two fractions with the same denominator, we add the numerators and keep the denominator.",
+   "en": "To add two fractions with the same denominator, we add the numerators and keep the denominator.",
+   "vi": "Muốn cộng hai phân thức <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">cùng mẫu</b>, ta cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> và giữ nguyên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"denominator\">mẫu thức</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Bring to a common denominator, then add or subtract the numerators.",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"bring to a common denominator\">Quy đồng mẫu thức</b> rồi cộng (trừ) các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>.",
+   "images": [],
+   "id": "8a719de0f246",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}=\\dfrac{#}{x^#-#}\\).",
+   "en": "\\(\\dfrac{1}{x-4}-\\dfrac{1}{x+4}=\\dfrac{2}{x^2-16}\\).",
+   "vi": "\\(\\dfrac{1}{x-4}-\\dfrac{1}{x+4}=\\dfrac{2}{x^2-16}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\dfrac{(x+4)-(x-4)}{x^2-16}=\\dfrac{8}{x^2-16}\\).",
+   "explain_vi": "Sai. \\(\\dfrac{(x+4)-(x-4)}{x^2-16}=\\dfrac{8}{x^2-16}\\).",
+   "images": [],
+   "id": "5dacc3710245",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}\\) at \\(x=-#\\).",
+   "en": "Find the value of \\(\\dfrac{1}{x-6}-\\dfrac{1}{x+6}\\) at \\(x=-4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của biểu thức \\(\\dfrac{1}{x-6}-\\dfrac{1}{x+6}\\) tại \\(x=-4\\).",
+   "options": [],
+   "answer": "-0.6",
+   "explain_en": "Answer: -0.6. \\(=\\dfrac{12}{x^2-36}=\\dfrac{12}{-20}=-0.6\\).",
+   "explain_vi": "Đáp số: -0,6. \\(=\\dfrac{12}{x^2-36}=\\dfrac{12}{-20}=-0{,}6\\).",
+   "images": [],
+   "id": "489550860ef4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{x+#}{x+#}+\\dfrac{#-x}{x+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{x+4}{x+4}+\\dfrac{6-x}{x+4}\\) at \\(x=1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của \\(\\dfrac{x+4}{x+4}+\\dfrac{6-x}{x+4}\\) tại \\(x=1\\).",
+   "options": [],
+   "answer": "2",
+   "explain_en": "Answer: 2. \\(=\\dfrac{10}{x+4}=\\dfrac{10}{5}=2\\).",
+   "explain_vi": "Đáp số: 2. \\(=\\dfrac{10}{x+4}=\\dfrac{10}{5}=2\\).",
+   "images": [],
+   "id": "53cd2124b8aa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{#x+#}{x+#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{4x+2}{x+2}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{4x+2}{x+2}\\) là",
+   "options": [
+    "\\(\\dfrac{x+2}{4x+2}\\)",
+    "\\(\\dfrac{4x+2}{x+2}\\)",
+    "\\(\\dfrac{-4x-2}{x+2}\\)",
+    "\\(\\dfrac{-4x-2}{-x-2}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(4x+2)=-4x-2\\).",
+   "explain_vi": "Đáp án c. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(4x+2)=-4x-2\\).",
+   "images": [],
+   "id": "460f3df9d538",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#x+#}{x+#}-\\dfrac{#x-#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{3x+2}{x+4}-\\dfrac{4x-2}{x+4}=\\ldots\\)",
+   "vi": "\\(\\dfrac{3x+2}{x+4}-\\dfrac{4x-2}{x+4}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-x+4}{x+4}\\)",
+    "\\(\\dfrac{-x+4}{x^2+8x+16}\\)",
+    "\\(\\dfrac{-x+4}{2x+8}\\)",
+    "\\(\\dfrac{7x}{x+4}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Same denominator: subtract the numerators and keep the denominator: \\(\\dfrac{3x+2-(4x-2)}{x+4}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{3x+2-(4x-2)}{x+4}\\).",
+   "images": [],
+   "id": "fbfa0be6dbb5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{-#x+#}{x+#}+\\dfrac{#x-#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{-2x+4}{x+2}+\\dfrac{4x-2}{x+2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{-2x+4}{x+2}+\\dfrac{4x-2}{x+2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-6x+6}{x+2}\\)",
+    "\\(\\dfrac{2x+2}{x+2}\\)",
+    "\\(\\dfrac{2x+2}{x^2+4x+4}\\)",
+    "\\(\\dfrac{2x+2}{2x+4}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{-2x+4+(4x-2)}{x+2}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{-2x+4+(4x-2)}{x+2}\\).",
+   "images": [],
+   "id": "e37f3293ed12",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x-6}-\\dfrac{1}{x+6}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x-6}-\\dfrac{1}{x+6}=\\ldots\\)",
+   "options": [
+    "\\(0\\)",
+    "\\(\\dfrac{12}{x^2-36}\\)",
+    "\\(\\dfrac{12}{x^2+36}\\)",
+    "\\(\\dfrac{2x}{x^2-36}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common denominator \\((x-6)(x+6)=x^2-36\\): numerator \\((x+6)-(x-6)=12\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\((x-6)(x+6)=x^2-36\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> \\((x+6)-(x-6)=12\\).",
+   "images": [],
+   "id": "b27b695773f6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}-\\dfrac{#}{x-#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}-\\dfrac{1}{x-4}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}-\\dfrac{1}{x-4}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-4}{x(x-4)}\\)",
+    "\\(\\dfrac{2x-4}{x(x-4)}\\)",
+    "\\(\\dfrac{-4}{x-4}\\)",
+    "\\(0\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common denominator \\(x(x-4)\\): \\(\\dfrac{x-4- x}{x(x-4)}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x-4)\\): \\(\\dfrac{x-4- x}{x(x-4)}\\).",
+   "images": [],
+   "id": "1a886ec88da0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-7}+\\dfrac{7}{7-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-7}+\\dfrac{7}{7-x}=\\ldots\\)",
+   "options": [
+    "\\(-1\\)",
+    "\\(\\dfrac{x+7}{x-7}\\)",
+    "\\(1\\)",
+    "\\(0\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{7}{7-x}=-\\dfrac{7}{x-7}\\), so the sum is \\(\\dfrac{x-7}{x-7}=1\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{7}{7-x}=-\\dfrac{7}{x-7}\\) nên tổng bằng \\(\\dfrac{x-7}{x-7}=1\\).",
+   "images": [],
+   "id": "d72eac73f233",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+6}{x}-\\dfrac{x-6}{x}=\\dfrac{x+6-x-6}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+6}{x}-\\dfrac{x-6}{x}=\\dfrac{x+6-x-6}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{12}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{12}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{12}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{12}{2x}\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{(x+6)-(x-6)}{x}=\\dfrac{12}{x}\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{(x+6)-(x-6)}{x}=\\dfrac{12}{x}\\).",
+   "images": [],
+   "id": "0f1edd694c29",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x-#}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x-5}+\\dfrac{1}{x+5}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x-5}+\\dfrac{1}{x+5}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2}{2x}\\)",
+    "\\(\\dfrac{2x}{x^2+25}\\)",
+    "\\(\\dfrac{2x}{x^2-25}\\)",
+    "\\(\\dfrac{10}{x^2-25}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Common denominator \\((x-5)(x+5)=x^2-25\\): numerator \\((x+5)+(x-5)=2x\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\((x-5)(x+5)=x^2-25\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> \\((x+5)+(x-5)=2x\\).",
+   "images": [],
+   "id": "d37c95711575",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-2}+\\dfrac{2}{2-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-2}+\\dfrac{2}{2-x}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{x+2}{x-2}\\)",
+    "\\(0\\)",
+    "\\(1\\)",
+    "\\(-1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{2}{2-x}=-\\dfrac{2}{x-2}\\), so the sum is \\(\\dfrac{x-2}{x-2}=1\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{2}{2-x}=-\\dfrac{2}{x-2}\\) nên tổng bằng \\(\\dfrac{x-2}{x-2}=1\\).",
+   "images": [],
+   "id": "15e5fb7577c7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 15 km downstream and 15 km back upstream. Its speed in still water is 8 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{240}{64-x^2}\\) h. Find it when \\(x=4\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 15 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 15 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 8 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{240}{64-x^2}\\) giờ. Tính thời gian đó khi \\(x=4\\).",
+   "options": [
+    "\\(3\\text{ h}\\)",
+    "\\(5\\text{ h}\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(3.75\\text{ h}\\)</span><span class=\"vi\">\\(3{,}75\\text{ h}\\)</span></span>",
+    "\\(6\\text{ h}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{15}{8+x}+\\dfrac{15}{8-x}=\\dfrac{240}{64-x^2}\\); at \\(x=4\\): \\(\\dfrac{240}{48}=5\\) h.",
+   "explain_vi": "Đáp án b. \\(\\dfrac{15}{8+x}+\\dfrac{15}{8-x}=\\dfrac{240}{64-x^2}\\); khi \\(x=4\\): \\(\\dfrac{240}{48}=5\\) giờ.",
+   "images": [],
+   "id": "ab8dea43a7a9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 18 km downstream and 18 km back upstream. Its speed in still water is 10 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{360}{100-x^2}\\) h. Find it when \\(x=5\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 18 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 18 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 10 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{360}{100-x^2}\\) giờ. Tính thời gian đó khi \\(x=5\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(5.8\\text{ h}\\)</span><span class=\"vi\">\\(5{,}8\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.8\\text{ h}\\)</span><span class=\"vi\">\\(4{,}8\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.88\\text{ h}\\)</span><span class=\"vi\">\\(2{,}88\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.6\\text{ h}\\)</span><span class=\"vi\">\\(3{,}6\\text{ h}\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{18}{10+x}+\\dfrac{18}{10-x}=\\dfrac{360}{100-x^2}\\); at \\(x=5\\): \\(\\dfrac{360}{75}=4.8\\) h.",
+   "explain_vi": "Đáp án b. \\(\\dfrac{18}{10+x}+\\dfrac{18}{10-x}=\\dfrac{360}{100-x^2}\\); khi \\(x=5\\): \\(\\dfrac{360}{75}=4{,}8\\) giờ.",
+   "images": [],
+   "id": "67b41c8f6ad4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+1}{x}-\\dfrac{x-1}{x}=\\dfrac{x+1-x-1}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+1}{x}-\\dfrac{x-1}{x}=\\dfrac{x+1-x-1}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2}{2x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{2}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{2}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{(x+1)-(x-1)}{x}=\\dfrac{2}{x}\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{(x+1)-(x-1)}{x}=\\dfrac{2}{x}\\).",
+   "images": [],
+   "id": "a25892c9d57f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{#x+#}{x+#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{3x+4}{x+5}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{3x+4}{x+5}\\) là",
+   "options": [
+    "\\(\\dfrac{-3x-4}{x+5}\\)",
+    "\\(\\dfrac{x+5}{3x+4}\\)",
+    "\\(\\dfrac{3x+4}{x+5}\\)",
+    "\\(\\dfrac{-3x-4}{-x-5}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(3x+4)=-3x-4\\).",
+   "explain_vi": "Đáp án a. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(3x+4)=-3x-4\\).",
+   "images": [],
+   "id": "4a843dabab3f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#x+#}{x+#}+\\dfrac{-#x+#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{4x+5}{x+6}+\\dfrac{-2x+3}{x+6}=\\ldots\\)",
+   "vi": "\\(\\dfrac{4x+5}{x+6}+\\dfrac{-2x+3}{x+6}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2x+8}{x+6}\\)",
+    "\\(\\dfrac{2x+8}{x^2+12x+36}\\)",
+    "\\(\\dfrac{6x+2}{x+6}\\)",
+    "\\(\\dfrac{2x+8}{2x+12}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{4x+5+(-2x+3)}{x+6}\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{4x+5+(-2x+3)}{x+6}\\).",
+   "images": [],
+   "id": "7e5c8d527a7f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x-#}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x-2}+\\dfrac{1}{x+2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x-2}+\\dfrac{1}{x+2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{4}{x^2-4}\\)",
+    "\\(\\dfrac{2x}{x^2-4}\\)",
+    "\\(\\dfrac{2x}{x^2+4}\\)",
+    "\\(\\dfrac{2}{2x}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common denominator \\((x-2)(x+2)=x^2-4\\): numerator \\((x+2)+(x-2)=2x\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\((x-2)(x+2)=x^2-4\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> \\((x+2)+(x-2)=2x\\).",
+   "images": [],
+   "id": "5dbf2b764d45",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "To add two fractions, we add the numerators and add the denominators.",
+   "en": "To add two fractions, we add the numerators and add the denominators.",
+   "vi": "Muốn cộng hai phân thức, ta cộng các tử với nhau và cộng các mẫu với nhau.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Bring to a common denominator, then add or subtract the numerators.",
+   "explain_vi": "Sai. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"bring to a common denominator\">Quy đồng mẫu thức</b> rồi cộng (trừ) các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>.",
+   "images": [],
+   "id": "40aa3e8ad312",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}=\\dfrac{#}{x^#-#}\\).",
+   "en": "\\(\\dfrac{1}{x-3}-\\dfrac{1}{x+3}=\\dfrac{6}{x^2-9}\\).",
+   "vi": "\\(\\dfrac{1}{x-3}-\\dfrac{1}{x+3}=\\dfrac{6}{x^2-9}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\dfrac{(x+3)-(x-3)}{x^2-9}=\\dfrac{6}{x^2-9}\\).",
+   "explain_vi": "Đúng. \\(\\dfrac{(x+3)-(x-3)}{x^2-9}=\\dfrac{6}{x^2-9}\\).",
+   "images": [],
+   "id": "42fbde707a7b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{1}{x-3}-\\dfrac{1}{x+3}\\) at \\(x=1\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của biểu thức \\(\\dfrac{1}{x-3}-\\dfrac{1}{x+3}\\) tại \\(x=1\\).",
+   "options": [],
+   "answer": "-0.75",
+   "explain_en": "Answer: -0.75. \\(=\\dfrac{6}{x^2-9}=\\dfrac{6}{-8}=-0.75\\).",
+   "explain_vi": "Đáp số: -0,75. \\(=\\dfrac{6}{x^2-9}=\\dfrac{6}{-8}=-0{,}75\\).",
+   "images": [],
+   "id": "999477dd5846",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find the value of \\(\\dfrac{x+#}{x+#}+\\dfrac{#-x}{x+#}\\) at \\(x=#\\).",
+   "en": "Find the value of \\(\\dfrac{x+8}{x+6}+\\dfrac{2-x}{x+6}\\) at \\(x=4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của \\(\\dfrac{x+8}{x+6}+\\dfrac{2-x}{x+6}\\) tại \\(x=4\\).",
+   "options": [],
+   "answer": "1",
+   "explain_en": "Answer: 1. \\(=\\dfrac{10}{x+6}=\\dfrac{10}{10}=1\\).",
+   "explain_vi": "Đáp số: 1. \\(=\\dfrac{10}{x+6}=\\dfrac{10}{10}=1\\).",
+   "images": [],
+   "id": "c7525fb50900",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The opposite fraction of \\(\\dfrac{-#x-#}{x-#}\\) is",
+   "en": "The opposite fraction of \\(\\dfrac{-4x-1}{x-3}\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"opposite algebraic fraction\">Phân thức đối</b> của \\(\\dfrac{-4x-1}{x-3}\\) là",
+   "options": [
+    "\\(\\dfrac{-4x-1}{x-3}\\)",
+    "\\(\\dfrac{4x+1}{x-3}\\)",
+    "\\(\\dfrac{4x+1}{-x+3}\\)",
+    "\\(\\dfrac{x-3}{-4x-1}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(-4x-1)=4x+1\\).",
+   "explain_vi": "Đáp án b. \\(-\\dfrac{A}{B}=\\dfrac{-A}{B}\\); \\(-(-4x-1)=4x+1\\).",
+   "images": [],
+   "id": "efa1cea272a2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{-#x+#}{x-#}-\\dfrac{-#x+#}{x-#}=\\ldots\\)",
+   "en": "\\(\\dfrac{-4x+4}{x-4}-\\dfrac{-4x+3}{x-4}=\\ldots\\)",
+   "vi": "\\(\\dfrac{-4x+4}{x-4}-\\dfrac{-4x+3}{x-4}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{1}{2x-8}\\)",
+    "\\(\\dfrac{1}{x-4}\\)",
+    "\\(\\dfrac{1}{x^2-8x+16}\\)",
+    "\\(\\dfrac{-8x+7}{x-4}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Same denominator: subtract the numerators and keep the denominator: \\(\\dfrac{-4x+4-(-4x+3)}{x-4}\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: trừ các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{-4x+4-(-4x+3)}{x-4}\\).",
+   "images": [],
+   "id": "9768ce46bc70",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(\\dfrac{-x+#}{x-#}+\\dfrac{-#x-#}{x-#}=\\ldots\\)",
+   "en": "\\(\\dfrac{-x+2}{x-2}+\\dfrac{-2x-3}{x-2}=\\ldots\\)",
+   "vi": "\\(\\dfrac{-x+2}{x-2}+\\dfrac{-2x-3}{x-2}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{-3x-1}{x^2-4x+4}\\)",
+    "\\(\\dfrac{x+5}{x-2}\\)",
+    "\\(\\dfrac{-3x-1}{x-2}\\)",
+    "\\(\\dfrac{-3x-1}{2x-4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Same denominator: add the numerators and keep the denominator: \\(\\dfrac{-x+2+(-2x-3)}{x-2}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"like denominators\">Cùng mẫu</b>: cộng các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b>, giữ nguyên mẫu: \\(\\dfrac{-x+2+(-2x-3)}{x-2}\\).",
+   "images": [],
+   "id": "08e24e867a2a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+5}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+5}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2}{2x+5}\\)",
+    "\\(\\dfrac{2x+5}{x+5}\\)",
+    "\\(\\dfrac{2x+5}{x(x+5)}\\)",
+    "\\(\\dfrac{5}{x(x+5)}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Common denominator \\(x(x+5)\\): \\(\\dfrac{x+5+ x}{x(x+5)}\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x+5)\\): \\(\\dfrac{x+5+ x}{x(x+5)}\\).",
+   "images": [],
+   "id": "78fa721ef154",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x}+\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+4}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x}+\\dfrac{1}{x+4}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2}{2x+4}\\)",
+    "\\(\\dfrac{4}{x(x+4)}\\)",
+    "\\(\\dfrac{2x+4}{x+4}\\)",
+    "\\(\\dfrac{2x+4}{x(x+4)}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Common denominator \\(x(x+4)\\): \\(\\dfrac{x+4+ x}{x(x+4)}\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\(x(x+4)\\): \\(\\dfrac{x+4+ x}{x(x+4)}\\).",
+   "images": [],
+   "id": "45cf2c402f81",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-6}+\\dfrac{6}{6-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-6}+\\dfrac{6}{6-x}=\\ldots\\)",
+   "options": [
+    "\\(0\\)",
+    "\\(-1\\)",
+    "\\(\\dfrac{x+6}{x-6}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{6}{6-x}=-\\dfrac{6}{x-6}\\), so the sum is \\(\\dfrac{x-6}{x-6}=1\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{6}{6-x}=-\\dfrac{6}{x-6}\\) nên tổng bằng \\(\\dfrac{x-6}{x-6}=1\\).",
+   "images": [],
+   "id": "e1bdf30a3a49",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+2}{x}-\\dfrac{x-2}{x}=\\dfrac{x+2-x-2}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+2}{x}-\\dfrac{x-2}{x}=\\dfrac{x+2-x-2}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{4}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{4}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{4}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{4}{2x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{(x+2)-(x-2)}{x}=\\dfrac{4}{x}\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{(x+2)-(x-2)}{x}=\\dfrac{4}{x}\\).",
+   "images": [],
+   "id": "0d1d638f7668",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{#}{x-#}-\\dfrac{#}{x+#}=\\ldots\\)",
+   "en": "\\(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}=\\ldots\\)",
+   "vi": "\\(\\dfrac{1}{x-1}-\\dfrac{1}{x+1}=\\ldots\\)",
+   "options": [
+    "\\(\\dfrac{2x}{x^2-1}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{2}{x^2-1}\\)",
+    "\\(\\dfrac{2}{x^2+1}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Common denominator \\((x-1)(x+1)=x^2-1\\): numerator \\((x+1)-(x-1)=2\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common denominator\">Mẫu thức chung</b> \\((x-1)(x+1)=x^2-1\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"numerator (of an algebraic fraction)\">tử thức</b> \\((x+1)-(x-1)=2\\).",
+   "images": [],
+   "id": "a52e3fb4e37f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "\\(\\dfrac{x}{x-#}+\\dfrac{#}{#-x}=\\ldots\\)",
+   "en": "\\(\\dfrac{x}{x-1}+\\dfrac{1}{1-x}=\\ldots\\)",
+   "vi": "\\(\\dfrac{x}{x-1}+\\dfrac{1}{1-x}=\\ldots\\)",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{x+1}{x-1}\\)",
+    "\\(0\\)",
+    "\\(-1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{1}{1-x}=-\\dfrac{1}{x-1}\\), so the sum is \\(\\dfrac{x-1}{x-1}=1\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{1}{1-x}=-\\dfrac{1}{x-1}\\) nên tổng bằng \\(\\dfrac{x-1}{x-1}=1\\).",
+   "images": [],
+   "id": "bfbcd8a514f0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 12 km downstream and 12 km back upstream. Its speed in still water is 10 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{240}{100-x^2}\\) h. Find it when \\(x=5\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 12 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 12 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 10 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{240}{100-x^2}\\) giờ. Tính thời gian đó khi \\(x=5\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(1.92\\text{ h}\\)</span><span class=\"vi\">\\(1{,}92\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.2\\text{ h}\\)</span><span class=\"vi\">\\(3{,}2\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.2\\text{ h}\\)</span><span class=\"vi\">\\(4{,}2\\text{ h}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.4\\text{ h}\\)</span><span class=\"vi\">\\(2{,}4\\text{ h}\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{12}{10+x}+\\dfrac{12}{10-x}=\\dfrac{240}{100-x^2}\\); at \\(x=5\\): \\(\\dfrac{240}{75}=3.2\\) h.",
+   "explain_vi": "Đáp án b. \\(\\dfrac{12}{10+x}+\\dfrac{12}{10-x}=\\dfrac{240}{100-x^2}\\); khi \\(x=5\\): \\(\\dfrac{240}{75}=3{,}2\\) giờ.",
+   "images": [],
+   "id": "669c16ea456b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A boat goes # km downstream and # km back upstream. Its speed in still water is # km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{#}{#-x^#}\\) h. Find it when \\(x=#\\).",
+   "en": "A boat goes 30 km downstream and 30 km back upstream. Its speed in still water is 10 km/h and the current is \\(x\\) km/h. The total time is \\(\\dfrac{600}{100-x^2}\\) h. Find it when \\(x=5\\).",
+   "vi": "Một ca nô đi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"downstream\">xuôi dòng</b> 30 km rồi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"upstream\">ngược dòng</b> 30 km. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">Vận tốc</b> ca nô khi nước yên lặng là 10 km/h, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"current (of a river)\">dòng nước</b> là \\(x\\) km/h. Tổng thời gian là \\(\\dfrac{600}{100-x^2}\\) giờ. Tính thời gian đó khi \\(x=5\\).",
+   "options": [
+    "\\(6\\text{ h}\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(4.8\\text{ h}\\)</span><span class=\"vi\">\\(4{,}8\\text{ h}\\)</span></span>",
+    "\\(9\\text{ h}\\)",
+    "\\(8\\text{ h}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{30}{10+x}+\\dfrac{30}{10-x}=\\dfrac{600}{100-x^2}\\); at \\(x=5\\): \\(\\dfrac{600}{75}=8\\) h.",
+   "explain_vi": "Đáp án d. \\(\\dfrac{30}{10+x}+\\dfrac{30}{10-x}=\\dfrac{600}{100-x^2}\\); khi \\(x=5\\): \\(\\dfrac{600}{75}=8\\) giờ.",
+   "images": [],
+   "id": "5c1f357c1f95",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A student wrote \\(\\dfrac{x+#}{x}-\\dfrac{x-#}{x}=\\dfrac{x+#-x-#}{x}=#\\). What is correct?",
+   "en": "A student wrote \\(\\dfrac{x+5}{x}-\\dfrac{x-5}{x}=\\dfrac{x+5-x-5}{x}=0\\). What is correct?",
+   "vi": "Một bạn viết \\(\\dfrac{x+5}{x}-\\dfrac{x-5}{x}=\\dfrac{x+5-x-5}{x}=0\\). Nhận xét nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{10}{2x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{10}{2x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the answer is \\(\\dfrac{2x}{x}\\)</span><span class=\"vi\">Sai: kết quả là \\(\\dfrac{2x}{x}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Correct</span><span class=\"vi\">Đúng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Wrong: the second numerator must be in brackets; the answer is \\(\\dfrac{10}{x}\\)</span><span class=\"vi\">Sai: tử thức thứ hai phải đặt trong ngoặc; kết quả đúng là \\(\\dfrac{10}{x}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{(x+5)-(x-5)}{x}=\\dfrac{10}{x}\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{(x+5)-(x-5)}{x}=\\dfrac{10}{x}\\).",
+   "images": [],
+   "id": "d7bbd9daaf3a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

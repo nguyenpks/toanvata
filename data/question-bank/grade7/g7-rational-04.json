@@ -1,0 +1,1260 @@
+{
+ "lesson": "g7-rational-04",
+ "grade": 7,
+ "no": 4,
+ "title": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+ "path": "lessons/grade7/rational-numbers/order-of-operations.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[12+(7-3)^2\\right]\\div 4\\).",
+   "vi": "Tính \\(\\left[12+(7-3)^2\\right]: 4\\).",
+   "options": [
+    "\\(5\\)",
+    "\\(7\\)",
+    "\\(28\\)",
+    "\\(19\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Inner brackets first: \\(7-3=4\\), \\(4^2=16\\), \\(12+16=28\\), then \\(28\\div 4=7\\).",
+   "explain_vi": "Đáp án b. Ngoặc tròn trước: \\(7-3=4\\), \\(4^2=16\\), \\(12+16=28\\), rồi \\(28:4=7\\).",
+   "images": [],
+   "id": "9444bef492ff",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(-\\dfrac{#}{#}-x=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(-\\dfrac{1}{2}-x=-\\dfrac{5}{3}\\).",
+   "vi": "Tìm \\(x\\), biết \\(-\\dfrac{1}{2}-x=-\\dfrac{5}{3}\\).",
+   "options": [
+    "\\(x=\\dfrac{13}{6}\\)",
+    "\\(x=\\dfrac{7}{6}\\)",
+    "\\(x=-\\dfrac{7}{6}\\)",
+    "\\(x=-\\dfrac{13}{6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Transpose: a term moved to the other side changes its sign. \\(x=\\dfrac{7}{6}\\).",
+   "explain_vi": "Đáp án b. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=\\dfrac{7}{6}\\).",
+   "images": [],
+   "id": "c2544e4761ce",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the expression \\(#+#\\cdot #-#\\), which calculation is done first?",
+   "en": "In the expression \\(9+3\\cdot 3-3\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(9+3\\cdot 3-3\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(6-3\\)",
+    "\\(3^2\\)",
+    "\\(9+3\\)",
+    "\\(3\\cdot 3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án d. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "815f89b6fefe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "If \\(x-a=b\\) then \\(x=b-a\\).",
+   "en": "If \\(x-a=b\\) then \\(x=b-a\\).",
+   "vi": "Nếu \\(x-a=b\\) thì \\(x=b-a\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Order of operations: brackets, powers, ×÷, +−. Transposing changes the sign.",
+   "explain_vi": "Sai. Thứ tự: ngoặc, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, nhân chia, cộng trừ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">Chuyển vế</b> thì đổi dấu.",
+   "images": [],
+   "id": "4fcec1e47ae3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The solution of \\(x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\) is \\(x=\\dfrac{#}{#}\\).",
+   "en": "The solution of \\(x-\\dfrac{3}{2}=-\\dfrac{1}{5}\\) is \\(x=\\dfrac{13}{10}\\).",
+   "vi": "Giá trị \\(x\\) thỏa mãn \\(x-\\dfrac{3}{2}=-\\dfrac{1}{5}\\) là \\(x=\\dfrac{13}{10}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(x=-\\dfrac{1}{5}-\\left(-\\dfrac{3}{2}\\right)=\\dfrac{13}{10}\\).",
+   "explain_vi": "Đúng. \\(x=-\\dfrac{1}{5}-\\left(-\\dfrac{3}{2}\\right)=\\dfrac{13}{10}\\).",
+   "images": [],
+   "id": "697eb9bdc80d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(3.5+2\\cdot(8.2-6.2)-4^2\\).",
+   "vi": "Tính \\(3{,}5+2\\cdot(8{,}2-6{,}2)-4^2\\).",
+   "options": [],
+   "answer": "-8.5",
+   "explain_en": "Answer: -8.5. Brackets, then powers, then multiplication, then addition/subtraction: \\(3.5+4-16=-8.5\\).",
+   "explain_vi": "Đáp số: -8,5. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(3{,}5+4-16=-8{,}5\\).",
+   "images": [],
+   "id": "9df1f95cf711",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(x\\), given \\(x+\\left(-#\\right)=#\\).",
+   "en": "Find \\(x\\), given \\(x+\\left(-3.2\\right)=4.9\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\left(-3{,}2\\right)=4{,}9\\).",
+   "options": [],
+   "answer": "8.1",
+   "explain_en": "Answer: 8.1. \\(x=4.9-\\left(-3.2\\right)=8.1\\).",
+   "explain_vi": "Đáp số: 8,1. \\(x=4{,}9-\\left(-3{,}2\\right)=8{,}1\\).",
+   "images": [],
+   "id": "35040a3fa46c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[23+(4-3)^2\\right]\\div 4\\).",
+   "vi": "Tính \\(\\left[23+(4-3)^2\\right]: 4\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(6.75\\)</span><span class=\"vi\">\\(6{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(6.25\\)</span><span class=\"vi\">\\(6{,}25\\)</span></span>",
+    "\\(6\\)",
+    "\\(24\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Inner brackets first: \\(4-3=1\\), \\(1^2=1\\), \\(23+1=24\\), then \\(24\\div 4=6\\).",
+   "explain_vi": "Đáp án c. Ngoặc tròn trước: \\(4-3=1\\), \\(1^2=1\\), \\(23+1=24\\), rồi \\(24:4=6\\).",
+   "images": [],
+   "id": "e307ba2d553f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x+\\dfrac{#}{#}=\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x+\\dfrac{3}{2}=\\dfrac{9}{2}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\dfrac{3}{2}=\\dfrac{9}{2}\\).",
+   "options": [
+    "\\(x=3\\)",
+    "\\(x=6\\)",
+    "\\(x=-3\\)",
+    "\\(x=4\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Transpose: a term moved to the other side changes its sign. \\(x=3\\).",
+   "explain_vi": "Đáp án a. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=3\\).",
+   "images": [],
+   "id": "cb5172b3ef88",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the expression \\(#+#\\cdot(#-#)^#\\), which calculation is done first?",
+   "en": "In the expression \\(7+3\\cdot(12-5)^2\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(7+3\\cdot(12-5)^2\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(12-5\\)",
+    "\\(3\\cdot 7\\)",
+    "\\(7+3\\)",
+    "\\(7^2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án a. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "dc4bcb94d8c6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(4.6+2.4\\cdot(5.3-2.3)-4^2\\).",
+   "vi": "Tính \\(4{,}6+2{,}4\\cdot(5{,}3-2{,}3)-4^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(3.8\\)</span><span class=\"vi\">\\(3{,}8\\)</span></span>",
+    "\\(5\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(-4.2\\)</span><span class=\"vi\">\\(-4{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.98\\)</span><span class=\"vi\">\\(-0{,}98\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Brackets, then powers, then multiplication, then addition/subtraction: \\(4.6+7.2-16=-4.2\\).",
+   "explain_vi": "Đáp án c. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(4{,}6+7{,}2-16=-4{,}2\\).",
+   "images": [],
+   "id": "e028afc31642",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[24+(6-3)^2\\right]\\div 3\\).",
+   "vi": "Tính \\(\\left[24+(6-3)^2\\right]: 3\\).",
+   "options": [
+    "\\(17\\)",
+    "\\(33\\)",
+    "\\(10\\)",
+    "\\(11\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Inner brackets first: \\(6-3=3\\), \\(3^2=9\\), \\(24+9=33\\), then \\(33\\div 3=11\\).",
+   "explain_vi": "Đáp án d. Ngoặc tròn trước: \\(6-3=3\\), \\(3^2=9\\), \\(24+9=33\\), rồi \\(33:3=11\\).",
+   "images": [],
+   "id": "ea0829fb75ed",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(-\\dfrac{#}{#}-x=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(-\\dfrac{7}{2}-x=-\\dfrac{4}{3}\\).",
+   "vi": "Tìm \\(x\\), biết \\(-\\dfrac{7}{2}-x=-\\dfrac{4}{3}\\).",
+   "options": [
+    "\\(x=-\\dfrac{7}{6}\\)",
+    "\\(x=-\\dfrac{13}{6}\\)",
+    "\\(x=-\\dfrac{29}{6}\\)",
+    "\\(x=\\dfrac{13}{6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Transpose: a term moved to the other side changes its sign. \\(x=-\\dfrac{13}{6}\\).",
+   "explain_vi": "Đáp án b. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=-\\dfrac{13}{6}\\).",
+   "images": [],
+   "id": "74c00b0557f0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(8.3+3.3\\cdot(4.9-2.9)-3^2\\).",
+   "vi": "Tính \\(8{,}3+3{,}3\\cdot(4{,}9-2{,}9)-3^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(8.9\\)</span><span class=\"vi\">\\(8{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(12.57\\)</span><span class=\"vi\">\\(12{,}57\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(5.9\\)</span><span class=\"vi\">\\(5{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(14.2\\)</span><span class=\"vi\">\\(14{,}2\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Brackets, then powers, then multiplication, then addition/subtraction: \\(8.3+6.6-9=5.9\\).",
+   "explain_vi": "Đáp án c. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(8{,}3+6{,}6-9=5{,}9\\).",
+   "images": [],
+   "id": "e34c986195c3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(\\dfrac{#}{#}x+\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(\\dfrac{3}{4}x+\\dfrac{1}{2}=-\\dfrac{5}{8}\\).",
+   "vi": "Tìm \\(x\\), biết \\(\\dfrac{3}{4}x+\\dfrac{1}{2}=-\\dfrac{5}{8}\\).",
+   "options": [
+    "\\(x=-\\dfrac{27}{32}\\)",
+    "\\(x=-\\dfrac{1}{6}\\)",
+    "\\(x=-\\dfrac{4}{3}\\)",
+    "\\(x=-\\dfrac{3}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Move \\(\\dfrac{1}{2}\\) to the right side, then divide by \\(\\dfrac{3}{4}\\): \\(x=-\\dfrac{3}{2}\\).",
+   "explain_vi": "Đáp án d. Chuyển \\(\\dfrac{1}{2}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(\\dfrac{3}{4}\\): \\(x=-\\dfrac{3}{2}\\).",
+   "images": [],
+   "id": "c2b48129f4f2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(\\dfrac{#}{#}x+\\dfrac{#}{#}=\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(\\dfrac{1}{2}x+\\dfrac{2}{3}=\\dfrac{43}{24}\\).",
+   "vi": "Tìm \\(x\\), biết \\(\\dfrac{1}{2}x+\\dfrac{2}{3}=\\dfrac{43}{24}\\).",
+   "options": [
+    "\\(x=\\dfrac{9}{16}\\)",
+    "\\(x=\\dfrac{35}{12}\\)",
+    "\\(x=\\dfrac{9}{4}\\)",
+    "\\(x=\\dfrac{59}{12}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Move \\(\\dfrac{2}{3}\\) to the right side, then divide by \\(\\dfrac{1}{2}\\): \\(x=\\dfrac{9}{4}\\).",
+   "explain_vi": "Đáp án c. Chuyển \\(\\dfrac{2}{3}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(\\dfrac{1}{2}\\): \\(x=\\dfrac{9}{4}\\).",
+   "images": [],
+   "id": "5a03b1d00030",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bakery starts the day with \\(#\\dfrac{#}{#}\\) kg of flour. It uses \\(#\\dfrac{#}{#}\\) kg for cookies and \\(#\\dfrac{#}{#}\\) kg for cakes, buys \\(#\\) kg more, then uses \\(#\\dfrac{#}{#}\\) kg for bread. How much flour is left?",
+   "en": "A bakery starts the day with \\(13\\dfrac{1}{2}\\) kg of flour. It uses \\(3\\dfrac{1}{2}\\) kg for cookies and \\(2\\dfrac{1}{8}\\) kg for cakes, buys \\(10\\) kg more, then uses \\(3\\dfrac{1}{2}\\) kg for bread. How much flour is left?",
+   "vi": "Một tiệm bánh có \\(13\\dfrac{1}{2}\\) kg bột mì. Tiệm dùng \\(3\\dfrac{1}{2}\\) kg làm bánh quy, \\(2\\dfrac{1}{8}\\) kg làm bánh ngọt, mua thêm \\(10\\) kg, rồi dùng \\(3\\dfrac{1}{2}\\) kg làm bánh mì. Còn lại bao nhiêu ki-lô-gam bột?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(15.375\\text{ kg}\\)</span><span class=\"vi\">\\(15{,}375\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(25.625\\text{ kg}\\)</span><span class=\"vi\">\\(25{,}625\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(14.375\\text{ kg}\\)</span><span class=\"vi\">\\(14{,}375\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.375\\text{ kg}\\)</span><span class=\"vi\">\\(4{,}375\\text{ kg}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(13\\dfrac{1}{2}-3\\dfrac{1}{2}-2\\dfrac{1}{8}+10-3\\dfrac{1}{2}=14.375\\) kg.",
+   "explain_vi": "Đáp án c. \\(13\\dfrac{1}{2}-3\\dfrac{1}{2}-2\\dfrac{1}{8}+10-3\\dfrac{1}{2}=14{,}375\\) kg.",
+   "images": [],
+   "id": "e420ab3199f3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "An buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does An get?",
+   "en": "An buys 6 notebooks at 12\\,500 VND each and a pen at 6\\,000 VND, and pays with a 200\\,000 VND note. How much change does An get?",
+   "vi": "An mua 6 quyển vở, mỗi quyển 12.500 đồng, và một chiếc bút giá 6.000 đồng, rồi trả bằng tờ 200.000 đồng. An được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">119 000 VND</span><span class=\"vi\">119.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">89 000 VND</span><span class=\"vi\">89.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">125 000 VND</span><span class=\"vi\">125.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">131 000 VND</span><span class=\"vi\">131.000 đồng</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(200\\,000-(6\\cdot 12\\,500+6\\,000)=119\\,000\\).",
+   "explain_vi": "Đáp án a. \\(200.000-(6\\cdot 12.500+6.000)=119.000\\).",
+   "images": [],
+   "id": "f10b3c1aa8d8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "An buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does An get?",
+   "en": "An buys 4 notebooks at 12\\,500 VND each and a pen at 8\\,500 VND, and pays with a 200\\,000 VND note. How much change does An get?",
+   "vi": "An mua 4 quyển vở, mỗi quyển 12.500 đồng, và một chiếc bút giá 8.500 đồng, rồi trả bằng tờ 200.000 đồng. An được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">141 500 VND</span><span class=\"vi\">141.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">150 000 VND</span><span class=\"vi\">150.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">158 500 VND</span><span class=\"vi\">158.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">116 000 VND</span><span class=\"vi\">116.000 đồng</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(200\\,000-(4\\cdot 12\\,500+8\\,500)=141\\,500\\).",
+   "explain_vi": "Đáp án a. \\(200.000-(4\\cdot 12.500+8.500)=141.500\\).",
+   "images": [],
+   "id": "c3af3882294e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[20+(7-3)^2\\right]\\div 4\\).",
+   "vi": "Tính \\(\\left[20+(7-3)^2\\right]: 4\\).",
+   "options": [
+    "\\(9\\)",
+    "\\(7\\)",
+    "\\(36\\)",
+    "\\(21\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Inner brackets first: \\(7-3=4\\), \\(4^2=16\\), \\(20+16=36\\), then \\(36\\div 4=9\\).",
+   "explain_vi": "Đáp án a. Ngoặc tròn trước: \\(7-3=4\\), \\(4^2=16\\), \\(20+16=36\\), rồi \\(36:4=9\\).",
+   "images": [],
+   "id": "9c26f2709a24",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x+\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x+\\dfrac{1}{3}=-\\dfrac{5}{8}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\dfrac{1}{3}=-\\dfrac{5}{8}\\).",
+   "options": [
+    "\\(x=\\dfrac{1}{24}\\)",
+    "\\(x=-\\dfrac{7}{24}\\)",
+    "\\(x=-\\dfrac{23}{24}\\)",
+    "\\(x=\\dfrac{23}{24}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Transpose: a term moved to the other side changes its sign. \\(x=-\\dfrac{23}{24}\\).",
+   "explain_vi": "Đáp án c. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=-\\dfrac{23}{24}\\).",
+   "images": [],
+   "id": "b173de701c54",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the expression \\(#+#\\cdot #-#\\), which calculation is done first?",
+   "en": "In the expression \\(2+7\\cdot 5-2\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(2+7\\cdot 5-2\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(7\\cdot 5\\)",
+    "\\(7-2\\)",
+    "\\(2+7\\)",
+    "\\(5^2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án a. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "678002770de1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "Multiplication is always done before addition, unless there are brackets.",
+   "en": "Multiplication is always done before addition, unless there are brackets.",
+   "vi": "Nếu không có ngoặc, phép nhân luôn được thực hiện trước phép cộng.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Order of operations: brackets, powers, ×÷, +−. Transposing changes the sign.",
+   "explain_vi": "Đúng. Thứ tự: ngoặc, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, nhân chia, cộng trừ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">Chuyển vế</b> thì đổi dấu.",
+   "images": [],
+   "id": "636fe1f31016",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The solution of \\(x+\\dfrac{#}{#}=-\\dfrac{#}{#}\\) is \\(x=-\\dfrac{#}{#}\\).",
+   "en": "The solution of \\(x+\\dfrac{1}{5}=-\\dfrac{5}{4}\\) is \\(x=-\\dfrac{29}{20}\\).",
+   "vi": "Giá trị \\(x\\) thỏa mãn \\(x+\\dfrac{1}{5}=-\\dfrac{5}{4}\\) là \\(x=-\\dfrac{29}{20}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(x=-\\dfrac{5}{4}-\\dfrac{1}{5}=-\\dfrac{29}{20}\\).",
+   "explain_vi": "Đúng. \\(x=-\\dfrac{5}{4}-\\dfrac{1}{5}=-\\dfrac{29}{20}\\).",
+   "images": [],
+   "id": "e45a03540699",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(1.3+2\\cdot(8.2-5.2)-3^2\\).",
+   "vi": "Tính \\(1{,}3+2\\cdot(8{,}2-5{,}2)-3^2\\).",
+   "options": [],
+   "answer": "-1.7",
+   "explain_en": "Answer: -1.7. Brackets, then powers, then multiplication, then addition/subtraction: \\(1.3+6-9=-1.7\\).",
+   "explain_vi": "Đáp số: -1,7. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(1{,}3+6-9=-1{,}7\\).",
+   "images": [],
+   "id": "6e46314395b7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(x\\), given \\(x+\\left(-#\\right)=-#\\).",
+   "en": "Find \\(x\\), given \\(x+\\left(-4.1\\right)=-0.1\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\left(-4{,}1\\right)=-0{,}1\\).",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. \\(x=-0.1-\\left(-4.1\\right)=4\\).",
+   "explain_vi": "Đáp số: 4. \\(x=-0{,}1-\\left(-4{,}1\\right)=4\\).",
+   "images": [],
+   "id": "7187dd6c47f7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[16+(6-3)^2\\right]\\div 5\\).",
+   "vi": "Tính \\(\\left[16+(6-3)^2\\right]: 5\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(12.2\\)</span><span class=\"vi\">\\(12{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.4\\)</span><span class=\"vi\">\\(4{,}4\\)</span></span>",
+    "\\(25\\)",
+    "\\(5\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Inner brackets first: \\(6-3=3\\), \\(3^2=9\\), \\(16+9=25\\), then \\(25\\div 5=5\\).",
+   "explain_vi": "Đáp án d. Ngoặc tròn trước: \\(6-3=3\\), \\(3^2=9\\), \\(16+9=25\\), rồi \\(25:5=5\\).",
+   "images": [],
+   "id": "24c7bd372e7e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(\\dfrac{#}{#}-x=\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(\\dfrac{2}{5}-x=\\dfrac{5}{8}\\).",
+   "vi": "Tìm \\(x\\), biết \\(\\dfrac{2}{5}-x=\\dfrac{5}{8}\\).",
+   "options": [
+    "\\(x=-\\dfrac{9}{40}\\)",
+    "\\(x=\\dfrac{9}{40}\\)",
+    "\\(x=\\dfrac{31}{40}\\)",
+    "\\(x=\\dfrac{41}{40}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Transpose: a term moved to the other side changes its sign. \\(x=-\\dfrac{9}{40}\\).",
+   "explain_vi": "Đáp án a. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=-\\dfrac{9}{40}\\).",
+   "images": [],
+   "id": "3d53e0502abb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the expression \\(#+#\\cdot #-#\\), which calculation is done first?",
+   "en": "In the expression \\(4+3\\cdot 8-3\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(4+3\\cdot 8-3\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(11-3\\)",
+    "\\(8^2\\)",
+    "\\(3\\cdot 8\\)",
+    "\\(4+3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án c. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "bdeacc9a14dc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(3.2+2.9\\cdot(3.1-0.1)-3^2\\).",
+   "vi": "Tính \\(3{,}2+2{,}9\\cdot(3{,}1-0{,}1)-3^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(5.9\\)</span><span class=\"vi\">\\(5{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.09\\)</span><span class=\"vi\">\\(3{,}09\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(9.3\\)</span><span class=\"vi\">\\(9{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.9\\)</span><span class=\"vi\">\\(2{,}9\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Brackets, then powers, then multiplication, then addition/subtraction: \\(3.2+8.7-9=2.9\\).",
+   "explain_vi": "Đáp án d. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(3{,}2+8{,}7-9=2{,}9\\).",
+   "images": [],
+   "id": "22f67d521fb3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[24+(4-3)^2\\right]\\div 5\\).",
+   "vi": "Tính \\(\\left[24+(4-3)^2\\right]: 5\\).",
+   "options": [
+    "\\(5\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(5.2\\)</span><span class=\"vi\">\\(5{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(5.8\\)</span><span class=\"vi\">\\(5{,}8\\)</span></span>",
+    "\\(25\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Inner brackets first: \\(4-3=1\\), \\(1^2=1\\), \\(24+1=25\\), then \\(25\\div 5=5\\).",
+   "explain_vi": "Đáp án a. Ngoặc tròn trước: \\(4-3=1\\), \\(1^2=1\\), \\(24+1=25\\), rồi \\(25:5=5\\).",
+   "images": [],
+   "id": "dd4bf09565df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x-\\dfrac{5}{6}=-\\dfrac{1}{2}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x-\\dfrac{5}{6}=-\\dfrac{1}{2}\\).",
+   "options": [
+    "\\(x=-\\dfrac{1}{3}\\)",
+    "\\(x=\\dfrac{4}{3}\\)",
+    "\\(x=-\\dfrac{4}{3}\\)",
+    "\\(x=\\dfrac{1}{3}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Transpose: a term moved to the other side changes its sign. \\(x=\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án d. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "0fc6461cb3ab",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(1.8+2.8\\cdot(5.3-2.3)-4^2\\).",
+   "vi": "Tính \\(1{,}8+2{,}8\\cdot(5{,}3-2{,}3)-4^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(2.2\\)</span><span class=\"vi\">\\(2{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-1.66\\)</span><span class=\"vi\">\\(-1{,}66\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-5.8\\)</span><span class=\"vi\">\\(-5{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-2.2\\)</span><span class=\"vi\">\\(-2{,}2\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Brackets, then powers, then multiplication, then addition/subtraction: \\(1.8+8.4-16=-5.8\\).",
+   "explain_vi": "Đáp án c. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(1{,}8+8{,}4-16=-5{,}8\\).",
+   "images": [],
+   "id": "cf9f0d02f38f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(#x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(3x-\\dfrac{5}{3}=-\\dfrac{8}{3}\\).",
+   "vi": "Tìm \\(x\\), biết \\(3x-\\dfrac{5}{3}=-\\dfrac{8}{3}\\).",
+   "options": [
+    "\\(x=-3\\)",
+    "\\(x=-\\dfrac{1}{3}\\)",
+    "\\(x=-\\dfrac{13}{9}\\)",
+    "\\(x=\\dfrac{7}{9}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Move \\(-\\dfrac{5}{3}\\) to the right side, then divide by \\(3\\): \\(x=-\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án b. Chuyển \\(-\\dfrac{5}{3}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(3\\): \\(x=-\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "591a6024800a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(\\dfrac{#}{#}x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(\\dfrac{2}{3}x-\\dfrac{3}{4}=-\\dfrac{7}{12}\\).",
+   "vi": "Tìm \\(x\\), biết \\(\\dfrac{2}{3}x-\\dfrac{3}{4}=-\\dfrac{7}{12}\\).",
+   "options": [
+    "\\(x=\\dfrac{1}{9}\\)",
+    "\\(x=-\\dfrac{1}{8}\\)",
+    "\\(x=-2\\)",
+    "\\(x=\\dfrac{1}{4}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Move \\(-\\dfrac{3}{4}\\) to the right side, then divide by \\(\\dfrac{2}{3}\\): \\(x=\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án d. Chuyển \\(-\\dfrac{3}{4}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(\\dfrac{2}{3}\\): \\(x=\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "707abefcab22",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bakery starts the day with \\(#\\dfrac{#}{#}\\) kg of flour. It uses \\(#\\dfrac{#}{#}\\) kg for cookies and \\(#\\dfrac{#}{#}\\) kg for cakes, buys \\(#\\) kg more, then uses \\(#\\dfrac{#}{#}\\) kg for bread. How much flour is left?",
+   "en": "A bakery starts the day with \\(15\\dfrac{1}{2}\\) kg of flour. It uses \\(1\\dfrac{3}{4}\\) kg for cookies and \\(1\\dfrac{5}{8}\\) kg for cakes, buys \\(10\\) kg more, then uses \\(1\\dfrac{1}{2}\\) kg for bread. How much flour is left?",
+   "vi": "Một tiệm bánh có \\(15\\dfrac{1}{2}\\) kg bột mì. Tiệm dùng \\(1\\dfrac{3}{4}\\) kg làm bánh quy, \\(1\\dfrac{5}{8}\\) kg làm bánh ngọt, mua thêm \\(10\\) kg, rồi dùng \\(1\\dfrac{1}{2}\\) kg làm bánh mì. Còn lại bao nhiêu ki-lô-gam bột?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(27.375\\text{ kg}\\)</span><span class=\"vi\">\\(27{,}375\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.625\\text{ kg}\\)</span><span class=\"vi\">\\(0{,}625\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(21.625\\text{ kg}\\)</span><span class=\"vi\">\\(21{,}625\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(20.625\\text{ kg}\\)</span><span class=\"vi\">\\(20{,}625\\text{ kg}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(15\\dfrac{1}{2}-1\\dfrac{3}{4}-1\\dfrac{5}{8}+10-1\\dfrac{1}{2}=20.625\\) kg.",
+   "explain_vi": "Đáp án d. \\(15\\dfrac{1}{2}-1\\dfrac{3}{4}-1\\dfrac{5}{8}+10-1\\dfrac{1}{2}=20{,}625\\) kg.",
+   "images": [],
+   "id": "24142428a1ea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Khoa buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does Khoa get?",
+   "en": "Khoa buys 5 notebooks at 12\\,500 VND each and a pen at 12\\,000 VND, and pays with a 200\\,000 VND note. How much change does Khoa get?",
+   "vi": "Khoa mua 5 quyển vở, mỗi quyển 12.500 đồng, và một chiếc bút giá 12.000 đồng, rồi trả bằng tờ 200.000 đồng. Khoa được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">149 500 VND</span><span class=\"vi\">149.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">77 500 VND</span><span class=\"vi\">77.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">137 500 VND</span><span class=\"vi\">137.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">125 500 VND</span><span class=\"vi\">125.500 đồng</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(200\\,000-(5\\cdot 12\\,500+12\\,000)=125\\,500\\).",
+   "explain_vi": "Đáp án d. \\(200.000-(5\\cdot 12.500+12.000)=125.500\\).",
+   "images": [],
+   "id": "5ec40fede84e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Linh buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does Linh get?",
+   "en": "Linh buys 6 notebooks at 8\\,500 VND each and a pen at 12\\,000 VND, and pays with a 100\\,000 VND note. How much change does Linh get?",
+   "vi": "Linh mua 6 quyển vở, mỗi quyển 8.500 đồng, và một chiếc bút giá 12.000 đồng, rồi trả bằng tờ 100.000 đồng. Linh được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">61 000 VND</span><span class=\"vi\">61.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">38 000 VND</span><span class=\"vi\">38.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">37 000 VND</span><span class=\"vi\">37.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">49 000 VND</span><span class=\"vi\">49.000 đồng</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(100\\,000-(6\\cdot 8\\,500+12\\,000)=37\\,000\\).",
+   "explain_vi": "Đáp án c. \\(100.000-(6\\cdot 8.500+12.000)=37.000\\).",
+   "images": [],
+   "id": "8a749e8ac3a9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[24+(5-3)^2\\right]\\div 4\\).",
+   "vi": "Tính \\(\\left[24+(5-3)^2\\right]: 4\\).",
+   "options": [
+    "\\(10\\)",
+    "\\(7\\)",
+    "\\(9\\)",
+    "\\(28\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Inner brackets first: \\(5-3=2\\), \\(2^2=4\\), \\(24+4=28\\), then \\(28\\div 4=7\\).",
+   "explain_vi": "Đáp án b. Ngoặc tròn trước: \\(5-3=2\\), \\(2^2=4\\), \\(24+4=28\\), rồi \\(28:4=7\\).",
+   "images": [],
+   "id": "d9dee51b0ede",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x+\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x+\\dfrac{9}{4}=-\\dfrac{1}{2}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\dfrac{9}{4}=-\\dfrac{1}{2}\\).",
+   "options": [
+    "\\(x=-\\dfrac{11}{4}\\)",
+    "\\(x=-\\dfrac{7}{4}\\)",
+    "\\(x=\\dfrac{11}{4}\\)",
+    "\\(x=\\dfrac{7}{4}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Transpose: a term moved to the other side changes its sign. \\(x=-\\dfrac{11}{4}\\).",
+   "explain_vi": "Đáp án a. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=-\\dfrac{11}{4}\\).",
+   "images": [],
+   "id": "af98f3cf311a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "In the expression \\(#\\cdot #+#^#\\), which calculation is done first?",
+   "en": "In the expression \\(3\\cdot 2+5^2\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(3\\cdot 2+5^2\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(5^2\\)",
+    "\\(10-5\\)",
+    "\\(2\\cdot 5\\)",
+    "\\(3+2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án a. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "8b30c7a2910d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "If \\(x+a=b\\) then \\(x=b-a\\).",
+   "en": "If \\(x+a=b\\) then \\(x=b-a\\).",
+   "vi": "Nếu \\(x+a=b\\) thì \\(x=b-a\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Order of operations: brackets, powers, ×÷, +−. Transposing changes the sign.",
+   "explain_vi": "Đúng. Thứ tự: ngoặc, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b>, nhân chia, cộng trừ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">Chuyển vế</b> thì đổi dấu.",
+   "images": [],
+   "id": "69f4af8d4333",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The solution of \\(x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\) is \\(x=-\\dfrac{#}{#}\\).",
+   "en": "The solution of \\(x-\\dfrac{1}{2}=-\\dfrac{8}{5}\\) is \\(x=-\\dfrac{21}{10}\\).",
+   "vi": "Giá trị \\(x\\) thỏa mãn \\(x-\\dfrac{1}{2}=-\\dfrac{8}{5}\\) là \\(x=-\\dfrac{21}{10}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(x=-\\dfrac{8}{5}-\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{11}{10}\\).",
+   "explain_vi": "Sai. \\(x=-\\dfrac{8}{5}-\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{11}{10}\\).",
+   "images": [],
+   "id": "d4461376b969",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(1.5+3.4\\cdot(3.9-2.9)-3^2\\).",
+   "vi": "Tính \\(1{,}5+3{,}4\\cdot(3{,}9-2{,}9)-3^2\\).",
+   "options": [],
+   "answer": "-4.1",
+   "explain_en": "Answer: -4.1. Brackets, then powers, then multiplication, then addition/subtraction: \\(1.5+3.4-9=-4.1\\).",
+   "explain_vi": "Đáp số: -4,1. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(1{,}5+3{,}4-9=-4{,}1\\).",
+   "images": [],
+   "id": "7e708bb0e792",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(x\\), given \\(x+\\left(-#\\right)=#\\).",
+   "en": "Find \\(x\\), given \\(x+\\left(-0.1\\right)=2.8\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\left(-0{,}1\\right)=2{,}8\\).",
+   "options": [],
+   "answer": "2.9",
+   "explain_en": "Answer: 2.9. \\(x=2.8-\\left(-0.1\\right)=2.9\\).",
+   "explain_vi": "Đáp số: 2,9. \\(x=2{,}8-\\left(-0{,}1\\right)=2{,}9\\).",
+   "images": [],
+   "id": "1f657c38990c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[6+(7-3)^2\\right]\\div 2\\).",
+   "vi": "Tính \\(\\left[6+(7-3)^2\\right]: 2\\).",
+   "options": [
+    "\\(19\\)",
+    "\\(7\\)",
+    "\\(22\\)",
+    "\\(11\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Inner brackets first: \\(7-3=4\\), \\(4^2=16\\), \\(6+16=22\\), then \\(22\\div 2=11\\).",
+   "explain_vi": "Đáp án d. Ngoặc tròn trước: \\(7-3=4\\), \\(4^2=16\\), \\(6+16=22\\), rồi \\(22:2=11\\).",
+   "images": [],
+   "id": "3302f1c031aa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x-\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x-\\dfrac{8}{3}=-\\dfrac{1}{3}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x-\\dfrac{8}{3}=-\\dfrac{1}{3}\\).",
+   "options": [
+    "\\(x=-3\\)",
+    "\\(x=-\\dfrac{7}{3}\\)",
+    "\\(x=\\dfrac{7}{3}\\)",
+    "\\(x=\\dfrac{10}{3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Transpose: a term moved to the other side changes its sign. \\(x=\\dfrac{7}{3}\\).",
+   "explain_vi": "Đáp án c. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=\\dfrac{7}{3}\\).",
+   "images": [],
+   "id": "05cff137647e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "In the expression \\(#+#\\cdot(#-#)^#\\), which calculation is done first?",
+   "en": "In the expression \\(5+3\\cdot(6-2)^2\\), which calculation is done first?",
+   "vi": "Trong biểu thức \\(5+3\\cdot(6-2)^2\\), phép tính nào được thực hiện trước tiên?",
+   "options": [
+    "\\(5+3\\)",
+    "\\(4^2\\)",
+    "\\(3\\cdot 4\\)",
+    "\\(6-2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Order: brackets → powers → multiplication/division → addition/subtraction.",
+   "explain_vi": "Đáp án d. Thứ tự: ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân, chia → cộng, trừ.",
+   "images": [],
+   "id": "9f38a185f672",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(7.8+1.2\\cdot(7.4-6.4)-4^2\\).",
+   "vi": "Tính \\(7{,}8+1{,}2\\cdot(7{,}4-6{,}4)-4^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(-5.72\\)</span><span class=\"vi\">\\(-5{,}72\\)</span></span>",
+    "\\(-6\\)",
+    "\\(1\\)",
+    "\\(-7\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Brackets, then powers, then multiplication, then addition/subtraction: \\(7.8+1.2-16=-7\\).",
+   "explain_vi": "Đáp án d. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(7{,}8+1{,}2-16=-7\\).",
+   "images": [],
+   "id": "e8d65e3408d9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(\\left[#+(#-#)^#\\right]\\div #\\).",
+   "en": "Calculate \\(\\left[21+(6-3)^2\\right]\\div 2\\).",
+   "vi": "Tính \\(\\left[21+(6-3)^2\\right]: 2\\).",
+   "options": [
+    "\\(30\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(13.5\\)</span><span class=\"vi\">\\(13{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(19.5\\)</span><span class=\"vi\">\\(19{,}5\\)</span></span>",
+    "\\(15\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Inner brackets first: \\(6-3=3\\), \\(3^2=9\\), \\(21+9=30\\), then \\(30\\div 2=15\\).",
+   "explain_vi": "Đáp án d. Ngoặc tròn trước: \\(6-3=3\\), \\(3^2=9\\), \\(21+9=30\\), rồi \\(30:2=15\\).",
+   "images": [],
+   "id": "c8af18552bf1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(x+\\dfrac{#}{#}=-\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(x+\\dfrac{3}{2}=-\\dfrac{2}{5}\\).",
+   "vi": "Tìm \\(x\\), biết \\(x+\\dfrac{3}{2}=-\\dfrac{2}{5}\\).",
+   "options": [
+    "\\(x=-\\dfrac{9}{10}\\)",
+    "\\(x=\\dfrac{11}{10}\\)",
+    "\\(x=-\\dfrac{19}{10}\\)",
+    "\\(x=\\dfrac{19}{10}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Transpose: a term moved to the other side changes its sign. \\(x=-\\dfrac{19}{10}\\).",
+   "explain_vi": "Đáp án c. Quy tắc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"move a term to the other side\">chuyển vế</b>: chuyển một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"term\">số hạng</b> sang vế kia thì đổi dấu. \\(x=-\\dfrac{19}{10}\\).",
+   "images": [],
+   "id": "2be72ff672f6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Calculate \\(#+#\\cdot(#-#)-#^#\\).",
+   "en": "Calculate \\(9.5+3.7\\cdot(7.3-5.3)-2^2\\).",
+   "vi": "Tính \\(9{,}5+3{,}7\\cdot(7{,}3-5{,}3)-2^2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(12.9\\)</span><span class=\"vi\">\\(12{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(13.9\\)</span><span class=\"vi\">\\(13{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(27.21\\)</span><span class=\"vi\">\\(27{,}21\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(22.4\\)</span><span class=\"vi\">\\(22{,}4\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Brackets, then powers, then multiplication, then addition/subtraction: \\(9.5+7.4-4=12.9\\).",
+   "explain_vi": "Đáp án a. Ngoặc → <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">lũy thừa</b> → nhân → cộng, trừ: \\(9{,}5+7{,}4-4=12{,}9\\).",
+   "images": [],
+   "id": "0ed116e9074b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(#x+\\dfrac{#}{#}=\\dfrac{#}{#}\\).",
+   "en": "Find \\(x\\), given \\(3x+\\dfrac{4}{3}=\\dfrac{17}{6}\\).",
+   "vi": "Tìm \\(x\\), biết \\(3x+\\dfrac{4}{3}=\\dfrac{17}{6}\\).",
+   "options": [
+    "\\(x=\\dfrac{25}{18}\\)",
+    "\\(x=-\\dfrac{7}{18}\\)",
+    "\\(x=\\dfrac{9}{2}\\)",
+    "\\(x=\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Move \\(\\dfrac{4}{3}\\) to the right side, then divide by \\(3\\): \\(x=\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. Chuyển \\(\\dfrac{4}{3}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(3\\): \\(x=\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "ddd521081f1f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(\\dfrac{#}{#}x+\\dfrac{#}{#}=#\\).",
+   "en": "Find \\(x\\), given \\(\\dfrac{1}{2}x+\\dfrac{5}{3}=3\\).",
+   "vi": "Tìm \\(x\\), biết \\(\\dfrac{1}{2}x+\\dfrac{5}{3}=3\\).",
+   "options": [
+    "\\(x=\\dfrac{28}{3}\\)",
+    "\\(x=\\dfrac{2}{3}\\)",
+    "\\(x=\\dfrac{13}{3}\\)",
+    "\\(x=\\dfrac{8}{3}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Move \\(\\dfrac{5}{3}\\) to the right side, then divide by \\(\\dfrac{1}{2}\\): \\(x=\\dfrac{8}{3}\\).",
+   "explain_vi": "Đáp án d. Chuyển \\(\\dfrac{5}{3}\\) sang <b class=\"mbl-term\" tabindex=\"0\" data-en=\"right-hand side (RHS)\">vế phải</b> rồi chia cho \\(\\dfrac{1}{2}\\): \\(x=\\dfrac{8}{3}\\).",
+   "images": [],
+   "id": "0befdd58f4d2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bakery starts the day with \\(#\\dfrac{#}{#}\\) kg of flour. It uses \\(#\\dfrac{#}{#}\\) kg for cookies and \\(#\\) kg for cakes, buys \\(#\\) kg more, then uses \\(#\\) kg for bread. How much flour is left?",
+   "en": "A bakery starts the day with \\(12\\dfrac{1}{2}\\) kg of flour. It uses \\(1\\dfrac{3}{4}\\) kg for cookies and \\(2\\) kg for cakes, buys \\(5\\) kg more, then uses \\(1\\) kg for bread. How much flour is left?",
+   "vi": "Một tiệm bánh có \\(12\\dfrac{1}{2}\\) kg bột mì. Tiệm dùng \\(1\\dfrac{3}{4}\\) kg làm bánh quy, \\(2\\) kg làm bánh ngọt, mua thêm \\(5\\) kg, rồi dùng \\(1\\) kg làm bánh mì. Còn lại bao nhiêu ki-lô-gam bột?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(12.75\\text{ kg}\\)</span><span class=\"vi\">\\(12{,}75\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.75\\text{ kg}\\)</span><span class=\"vi\">\\(2{,}75\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(20.25\\text{ kg}\\)</span><span class=\"vi\">\\(20{,}25\\text{ kg}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(13.75\\text{ kg}\\)</span><span class=\"vi\">\\(13{,}75\\text{ kg}\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(12\\dfrac{1}{2}-1\\dfrac{3}{4}-2+5-1=12.75\\) kg.",
+   "explain_vi": "Đáp án a. \\(12\\dfrac{1}{2}-1\\dfrac{3}{4}-2+5-1=12{,}75\\) kg.",
+   "images": [],
+   "id": "03daa812722b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Lan buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does Lan get?",
+   "en": "Lan buys 4 notebooks at 15\\,500 VND each and a pen at 8\\,500 VND, and pays with a 200\\,000 VND note. How much change does Lan get?",
+   "vi": "Lan mua 4 quyển vở, mỗi quyển 15.500 đồng, và một chiếc bút giá 8.500 đồng, rồi trả bằng tờ 200.000 đồng. Lan được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">104 000 VND</span><span class=\"vi\">104.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">129 500 VND</span><span class=\"vi\">129.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">146 500 VND</span><span class=\"vi\">146.500 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">138 000 VND</span><span class=\"vi\">138.000 đồng</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(200\\,000-(4\\cdot 15\\,500+8\\,500)=129\\,500\\).",
+   "explain_vi": "Đáp án b. \\(200.000-(4\\cdot 15.500+8.500)=129.500\\).",
+   "images": [],
+   "id": "308ab5cc168f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Tuan buys # notebooks at #\\,# VND each and a pen at #\\,# VND, and pays with a #\\,# VND note. How much change does Tuan get?",
+   "en": "Tuan buys 4 notebooks at 8\\,500 VND each and a pen at 6\\,000 VND, and pays with a 100\\,000 VND note. How much change does Tuan get?",
+   "vi": "Tuan mua 4 quyển vở, mỗi quyển 8.500 đồng, và một chiếc bút giá 6.000 đồng, rồi trả bằng tờ 100.000 đồng. Tuan được trả lại bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">72 000 VND</span><span class=\"vi\">72.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">60 000 VND</span><span class=\"vi\">60.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">42 000 VND</span><span class=\"vi\">42.000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">66 000 VND</span><span class=\"vi\">66.000 đồng</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(100\\,000-(4\\cdot 8\\,500+6\\,000)=60\\,000\\).",
+   "explain_vi": "Đáp án b. \\(100.000-(4\\cdot 8.500+6.000)=60.000\\).",
+   "images": [],
+   "id": "bc29f70608a5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

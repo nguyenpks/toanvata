@@ -1,0 +1,2488 @@
+{
+ "lesson": "g7-probability-02",
+ "grade": 7,
+ "no": 30,
+ "title": "Làm quen với xác suất của biến cố",
+ "path": "lessons/grade7/probability/probability.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A box contains cards numbered #, #, #, #. One card is drawn at random. What is the probability of the event “the number drawn is at least #”?",
+   "en": "A box contains cards numbered 2, 6, 19, 20. One card is drawn at random. What is the probability of the event “the number drawn is at least 22”?",
+   "vi": "Một hộp có các thẻ ghi số 2; 6; 19; 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên thẻ rút được lớn hơn hoặc bằng 22” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án c. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "0f3d07eaf51d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair coin is tossed once. What is the probability that it lands tails?",
+   "en": "A fair coin is tossed once. What is the probability that it lands tails?",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt ngửa là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(2\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are two faces, all equally likely, so the probability is \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. Có hai mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "a681227444d8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner has # equal sectors numbered # to #. The spinner is spun once. What is the probability of the event “the number it stops on is greater than #”?",
+   "en": "A spinner has 5 equal sectors numbered 1 to 5. The spinner is spun once. What is the probability of the event “the number it stops on is greater than 6”?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> có 5 ô bằng nhau đánh số từ 1 đến 5. Quay <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ở ô mũi tên dừng lại lớn hơn 6” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án c. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "bd5a96ca74c1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "A teacher chooses one day of next week at random (all # days equally likely) for a picnic. The probability that it is Wednesday is \\(\\dfrac{#}{#}\\).",
+   "en": "A teacher chooses one day of next week at random (all 7 days equally likely) for a picnic. The probability that it is Wednesday is \\(\\dfrac{1}{7}\\).",
+   "vi": "Cô giáo chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một ngày trong tuần tới (7 ngày <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>) để đi dã ngoại. Xác suất ngày được chọn là thứ Tư bằng \\(\\dfrac{1}{7}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. The probability is \\(\\dfrac{1}{7}\\).",
+   "explain_vi": "Đúng. Xác suất bằng \\(\\dfrac{1}{7}\\).",
+   "images": [],
+   "id": "d55de054fc70",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The probability that a fair die shows # is \\(\\dfrac{#}{#}\\).",
+   "en": "The probability that a fair die shows 6 is \\(\\dfrac{1}{2}\\).",
+   "vi": "Xác suất gieo xúc xắc cân đối ra mặt 6 chấm là \\(\\dfrac{1}{2}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Sai. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "bed17aedb44f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A multiple-choice question has # options and exactly one is correct. A student guesses at random. What is the probability of guessing correctly? (enter a fraction such as #/#)",
+   "en": "A multiple-choice question has 4 options and exactly one is correct. A student guesses at random. What is the probability of guessing correctly? (enter a fraction such as 1/4)",
+   "vi": "Một câu hỏi trắc nghiệm có 4 phương án, chỉ một phương án đúng. Một bạn chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>. Xác suất chọn đúng là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/4",
+   "explain_en": "Answer: 1/4. \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp số: 1/4. \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "6a0c4b881b66",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A teacher chooses one day of next week at random (all # days equally likely) for a picnic. What is the probability that it is Saturday? (enter a fraction such as #/#)",
+   "en": "A teacher chooses one day of next week at random (all 7 days equally likely) for a picnic. What is the probability that it is Saturday? (enter a fraction such as 1/4)",
+   "vi": "Cô giáo chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một ngày trong tuần tới (7 ngày <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>) để đi dã ngoại. Xác suất ngày được chọn là thứ Bảy là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/7",
+   "explain_en": "Answer: 1/7. \\(\\dfrac{1}{7}\\).",
+   "explain_vi": "Đáp số: 1/7. \\(\\dfrac{1}{7}\\).",
+   "images": [],
+   "id": "f26df6b948eb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 8 white balls and 6 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 8 quả bóng trắng và 6 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are more white balls (8 vs 6).",
+   "explain_vi": "Đáp án a. Có nhiều bóng trắng hơn (8 so với 6).",
+   "images": [],
+   "id": "80491c99f495",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A box contains cards numbered #, #, #, #. One card is drawn at random. What is the probability of the event “the number drawn is at least #”?",
+   "en": "A box contains cards numbered 1, 2, 12, 16. One card is drawn at random. What is the probability of the event “the number drawn is at least 17”?",
+   "vi": "Một hộp có các thẻ ghi số 1; 2; 12; 16. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên thẻ rút được lớn hơn hoặc bằng 17” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "27ed29ba38da",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A game has # identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "en": "A game has 4 identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "vi": "Một trò chơi có 4 cánh cửa giống nhau, chỉ một cửa có quà. Người chơi chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một cửa. Xác suất chọn được cửa có quà là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 4 doors, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án c. Có 4 cửa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "3c4b2634cf7c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "# classes, including #B, draw lots to decide which class performs first (equally likely). What is the probability that class #B performs first?",
+   "en": "3 classes, including 7B, draw lots to decide which class performs first (equally likely). What is the probability that class 7B performs first?",
+   "vi": "3 lớp, trong đó có lớp 7B, bốc thăm chọn lớp biểu diễn đầu tiên (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>). Xác suất lớp 7B biểu diễn đầu tiên là bao nhiêu?",
+   "options": [
+    "\\(3\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{2}{3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 3 classes, all equally likely, so the probability is \\(\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án c. Có 3 lớp <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "d9d9d1384a0d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Each letter of the word “MATH” is written on an identical card. One card is drawn at random. What is the probability of drawing the letter M?",
+   "en": "Each letter of the word “MATH” is written on an identical card. One card is drawn at random. What is the probability of drawing the letter M?",
+   "vi": "Mỗi chữ cái của từ “MATH” được viết trên một tấm thẻ giống nhau. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Xác suất rút được chữ M là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 4 different letters, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án c. Có 4 chữ cái khác nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "2c90eeb3aab2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "en": "There are 4 equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "vi": "Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng số thập phân.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.25\\)</span><span class=\"vi\">\\(0{,}25\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\)</span><span class=\"vi\">\\(2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.04\\)</span><span class=\"vi\">\\(0{,}04\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.75\\)</span><span class=\"vi\">\\(0{,}75\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{1}{4}=0.25\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{1}{4}=0{,}25\\).",
+   "images": [],
+   "id": "299c7c0e090f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "12 identical cards numbered 1 to 12 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 12 tấm thẻ giống nhau đánh số từ 1 đến 12, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(6\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{12}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "868334368cf9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team C and Team D, experts estimate Team C has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team C and Team D, experts estimate Team C has a 57% chance of winning, a 13% chance of a draw and a 30% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội C và đội D, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội C có 57% khả năng thắng, 13% khả năng hòa và 30% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team D</span><span class=\"vi\">đội D</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If Team C loses, Team D wins: Team C has 57%, Team D has 30%.",
+   "explain_vi": "Đáp án d. Nếu đội C thua thì đội D thắng: đội C có 57%, đội D có 30%.",
+   "images": [],
+   "id": "5d663fd395a6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 4 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(75\\%\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\%\\)</span><span class=\"vi\">\\(2{,}5\\%\\)</span></span>",
+    "\\(25\\%\\)",
+    "\\(4\\%\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{4}=25\\%\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{4}=25\\%\\).",
+   "images": [],
+   "id": "ab439f63d32d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "6 identical cards numbered 1 to 6 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 6 tấm thẻ giống nhau đánh số từ 1 đến 6, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(3\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "6177471195f0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Before a match between Team B and Team D, experts estimate Team B has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team B and Team D, experts estimate Team B has a 45% chance of winning, a 8% chance of a draw and a 47% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội B và đội D, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội B có 45% khả năng thắng, 8% khả năng hòa và 47% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team D</span><span class=\"vi\">đội D</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team B</span><span class=\"vi\">đội B</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If Team B loses, Team D wins: Team B has 45%, Team D has 47%.",
+   "explain_vi": "Đáp án c. Nếu đội B thua thì đội D thắng: đội B có 45%, đội D có 47%.",
+   "images": [],
+   "id": "59c71c78d613",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The weather forecast says there is a #% chance of rain in Ha Noi tomorrow. Which statement is correct?",
+   "en": "The weather forecast says there is a 30% chance of rain in Ha Noi tomorrow. Which statement is correct?",
+   "vi": "Dự báo thời tiết cho biết khả năng có mưa ở Hà Nội ngày mai là 30%. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Rain is less likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra thấp hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Rain is more likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra cao hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It certainly will not rain</span><span class=\"vi\">Chắc chắn trời không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It will certainly rain</span><span class=\"vi\">Chắc chắn trời sẽ mưa</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The chance of no rain is \\(100\\%-30\\%=70\\%\\).",
+   "explain_vi": "Đáp án a. Khả năng không mưa là \\(100\\%-30\\%=70\\%\\).",
+   "images": [],
+   "id": "f8b0f2cb3f83",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "# classes, including #A, draw lots to decide which class performs first (equally likely). What is the probability that class #A performs first?",
+   "en": "8 classes, including 7A, draw lots to decide which class performs first (equally likely). What is the probability that class 7A performs first?",
+   "vi": "8 lớp, trong đó có lớp 7A, bốc thăm chọn lớp biểu diễn đầu tiên (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>). Xác suất lớp 7A biểu diễn đầu tiên là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{9}\\)",
+    "\\(8\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(\\dfrac{7}{8}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 8 classes, all equally likely, so the probability is \\(\\dfrac{1}{8}\\).",
+   "explain_vi": "Đáp án c. Có 8 lớp <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{8}\\).",
+   "images": [],
+   "id": "266dfd4a42b9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is equal to #”?",
+   "en": "A bag contains balls numbered 6, 12, 18, 24. One ball is chosen at random. What is the probability of the event “the number on the ball is equal to 4”?",
+   "vi": "Một túi có các quả bóng ghi số 6; 12; 18; 24. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng bằng 4” bằng bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án a. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "b815a1e6959f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A box contains cards numbered #, #, #, #, #. One card is drawn at random. What is the probability of the event “the number drawn is divisible by #”?",
+   "en": "A box contains cards numbered 9, 11, 13, 15, 20. One card is drawn at random. What is the probability of the event “the number drawn is divisible by 7”?",
+   "vi": "Một hộp có các thẻ ghi số 9; 11; 13; 15; 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên thẻ rút được chia hết cho 7” bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)",
+    "\\(0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án d. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "b76146486fb7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "A spinner is divided into # equal sectors numbered # to #. The probability that it stops on # is \\(\\dfrac{#}{#}\\).",
+   "en": "A spinner is divided into 8 equal sectors numbered 1 to 8. The probability that it stops on 1 is \\(\\dfrac{1}{2}\\).",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 8 hình quạt bằng nhau đánh số 1 đến 8. Xác suất mũi tên dừng ở ô số 1 bằng \\(\\dfrac{1}{2}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. The probability is \\(\\dfrac{1}{8}\\).",
+   "explain_vi": "Sai. Xác suất bằng \\(\\dfrac{1}{8}\\).",
+   "images": [],
+   "id": "567d2b92d242",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The probability of an impossible event is #.",
+   "en": "The probability of an impossible event is 1.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> không thể bằng 1.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Sai. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "6306c0c36461",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "# identical slips numbered # to # are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered #? (enter a fraction such as #/#)",
+   "en": "20 identical slips numbered 1 to 20 are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered 10? (enter a fraction such as 1/4)",
+   "vi": "Có 20 lá phiếu giống nhau đánh số từ 1 đến 20 trong một hộp. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một phiếu. Xác suất rút được phiếu số 10 là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/20",
+   "explain_en": "Answer: 1/20. \\(\\dfrac{1}{20}\\).",
+   "explain_vi": "Đáp số: 1/20. \\(\\dfrac{1}{20}\\).",
+   "images": [],
+   "id": "69be12ffeffc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "A fair coin is tossed once. What is the probability that it lands tails? (enter a fraction such as #/#)",
+   "en": "A fair coin is tossed once. What is the probability that it lands tails? (enter a fraction such as 1/4)",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt ngửa là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/2",
+   "explain_en": "Answer: 1/2. \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp số: 1/2. \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "724ebe23e0be",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "# identical slips numbered # to # are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered #?",
+   "en": "8 identical slips numbered 1 to 8 are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered 6?",
+   "vi": "Có 8 lá phiếu giống nhau đánh số từ 1 đến 8 trong một hộp. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một phiếu. Xác suất rút được phiếu số 6 là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{7}{8}\\)",
+    "\\(\\dfrac{1}{9}\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(8\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 8 slips, all equally likely, so the probability is \\(\\dfrac{1}{8}\\).",
+   "explain_vi": "Đáp án c. Có 8 phiếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{8}\\).",
+   "images": [],
+   "id": "b796edc0b849",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 7 white balls and 4 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 7 quả bóng trắng và 4 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are more white balls (7 vs 4).",
+   "explain_vi": "Đáp án d. Có nhiều bóng trắng hơn (7 so với 4).",
+   "images": [],
+   "id": "1aa6f2c8f6f0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A spinner has # equal sectors numbered # to #. The spinner is spun once. What is the probability of the event “the number it stops on is equal to #”?",
+   "en": "A spinner has 8 equal sectors numbered 1 to 8. The spinner is spun once. What is the probability of the event “the number it stops on is equal to 10”?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> có 8 ô bằng nhau đánh số từ 1 đến 8. Quay <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ở ô mũi tên dừng lại bằng 10” bằng bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{8}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án a. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "28a5f6dbfafe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A bag contains # identical balls of each color: red, white and black (same size). One ball is drawn at random. What is the probability that it is white?",
+   "en": "A bag contains 3 identical balls of each color: red, white and black (same size). One ball is drawn at random. What is the probability that it is white?",
+   "vi": "Một túi có 3 quả bóng mỗi màu: đỏ, trắng, đen (cùng kích thước). Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Xác suất lấy được bóng màu trắng là bao nhiêu?",
+   "options": [
+    "\\(3\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{4}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are 3 colors with the same number of balls, all equally likely, so the probability is \\(\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án b. Có 3 màu có số bóng bằng nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "bf7356a991f8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "One of the # months is drawn at random for a school festival (all months equally likely). What is the probability that month # is drawn?",
+   "en": "One of the 12 months is drawn at random for a school festival (all months equally likely). What is the probability that month 1 is drawn?",
+   "vi": "Rút thăm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một trong 12 tháng để tổ chức hội trại (các tháng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>). Xác suất rút được tháng 1 là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{11}{12}\\)",
+    "\\(\\dfrac{1}{13}\\)",
+    "\\(\\dfrac{1}{12}\\)",
+    "\\(12\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 12 months, all equally likely, so the probability is \\(\\dfrac{1}{12}\\).",
+   "explain_vi": "Đáp án c. Có 12 tháng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{12}\\).",
+   "images": [],
+   "id": "70501dfa1729",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "en": "There are 5 equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "vi": "Có 5 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng số thập phân.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.2\\)</span><span class=\"vi\">\\(0{,}2\\)</span></span>",
+    "\\(2\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.8\\)</span><span class=\"vi\">\\(0{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.05\\)</span><span class=\"vi\">\\(0{,}05\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\dfrac{1}{5}=0.2\\).",
+   "explain_vi": "Đáp án a. \\(\\dfrac{1}{5}=0{,}2\\).",
+   "images": [],
+   "id": "7425e6ed4139",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "10 identical cards numbered 1 to 10 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 10 tấm thẻ giống nhau đánh số từ 1 đến 10, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(5\\)",
+    "\\(\\dfrac{1}{10}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "1f2ab695c8ec",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team D and Team A, experts estimate Team D has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team D and Team A, experts estimate Team D has a 50% chance of winning, a 9% chance of a draw and a 41% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội D và đội A, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội D có 50% khả năng thắng, 9% khả năng hòa và 41% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team D</span><span class=\"vi\">đội D</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If Team D loses, Team A wins: Team D has 50%, Team A has 41%.",
+   "explain_vi": "Đáp án d. Nếu đội D thua thì đội A thắng: đội D có 50%, đội A có 41%.",
+   "images": [],
+   "id": "bae2a045880d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 25 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 25 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(25\\%\\)",
+    "\\(96\\%\\)",
+    "\\(4\\%\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.4\\%\\)</span><span class=\"vi\">\\(0{,}4\\%\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{25}=4\\%\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{25}=4\\%\\).",
+   "images": [],
+   "id": "956d381f7048",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "6 identical cards numbered 1 to 6 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 6 tấm thẻ giống nhau đánh số từ 1 đến 6, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)",
+    "\\(3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án b. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "84aec983080c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Before a match between Team B and Team A, experts estimate Team B has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team B and Team A, experts estimate Team B has a 53% chance of winning, a 6% chance of a draw and a 41% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội B và đội A, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội B có 53% khả năng thắng, 6% khả năng hòa và 41% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team B</span><span class=\"vi\">đội B</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. If Team B loses, Team A wins: Team B has 53%, Team A has 41%.",
+   "explain_vi": "Đáp án b. Nếu đội B thua thì đội A thắng: đội B có 53%, đội A có 41%.",
+   "images": [],
+   "id": "068f1108200f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The weather forecast says there is a #% chance of rain in Ha Noi tomorrow. Which statement is correct?",
+   "en": "The weather forecast says there is a 90% chance of rain in Ha Noi tomorrow. Which statement is correct?",
+   "vi": "Dự báo thời tiết cho biết khả năng có mưa ở Hà Nội ngày mai là 90%. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Rain is more likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra cao hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Rain is less likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra thấp hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It will certainly rain</span><span class=\"vi\">Chắc chắn trời sẽ mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It certainly will not rain</span><span class=\"vi\">Chắc chắn trời không mưa</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The chance of no rain is \\(100\\%-90\\%=10\\%\\).",
+   "explain_vi": "Đáp án a. Khả năng không mưa là \\(100\\%-90\\%=10\\%\\).",
+   "images": [],
+   "id": "105385fcd4b6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability of the event “the number shown is less than #”?",
+   "en": "A fair die is rolled once. What is the probability of the event “the number shown is less than 0”?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số chấm xuất hiện nhỏ hơn 0” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "975873b71c01",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner has # equal sectors numbered # to #. The spinner is spun once. What is the probability of the event “the number it stops on is equal to #”?",
+   "en": "A spinner has 10 equal sectors numbered 1 to 10. The spinner is spun once. What is the probability of the event “the number it stops on is equal to 0”?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> có 10 ô bằng nhau đánh số từ 1 đến 10. Quay <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ở ô mũi tên dừng lại bằng 0” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{10}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "e2378a100cc8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A teacher chooses one day of next week at random (all # days equally likely) for a picnic. What is the probability that it is Monday?",
+   "en": "A teacher chooses one day of next week at random (all 7 days equally likely) for a picnic. What is the probability that it is Monday?",
+   "vi": "Cô giáo chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một ngày trong tuần tới (7 ngày <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>) để đi dã ngoại. Xác suất ngày được chọn là thứ Hai là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{7}\\)",
+    "\\(\\dfrac{6}{7}\\)",
+    "\\(7\\)",
+    "\\(\\dfrac{1}{8}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are 7 days, all equally likely, so the probability is \\(\\dfrac{1}{7}\\).",
+   "explain_vi": "Đáp án a. Có 7 ngày <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{7}\\).",
+   "images": [],
+   "id": "a534df05d474",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "A fair die is rolled once. The probability that it shows # is \\(\\dfrac{#}{#}\\).",
+   "en": "A fair die is rolled once. The probability that it shows 2 is \\(\\dfrac{1}{6}\\).",
+   "vi": "Gieo một con xúc xắc cân đối một lần. Xác suất xuất hiện mặt 2 chấm bằng \\(\\dfrac{1}{6}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. The probability is \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đúng. Xác suất bằng \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "69f570050ce0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The probability of a certain event is #.",
+   "en": "The probability of a certain event is 1.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> chắc chắn bằng 1.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Đúng. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "67665d8c3eb0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "# classes, including #A, draw lots to decide which class performs first (equally likely). What is the probability that class #A performs first? (enter a fraction such as #/#)",
+   "en": "6 classes, including 7A, draw lots to decide which class performs first (equally likely). What is the probability that class 7A performs first? (enter a fraction such as 1/4)",
+   "vi": "6 lớp, trong đó có lớp 7A, bốc thăm chọn lớp biểu diễn đầu tiên (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>). Xác suất lớp 7A biểu diễn đầu tiên là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/6",
+   "explain_en": "Answer: 1/6. \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp số: 1/6. \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "c0d0b69fd228",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "# classes, including #C, draw lots to decide which class performs first (equally likely). What is the probability that class #C performs first? (enter a fraction such as #/#)",
+   "en": "4 classes, including 7C, draw lots to decide which class performs first (equally likely). What is the probability that class 7C performs first? (enter a fraction such as 1/4)",
+   "vi": "4 lớp, trong đó có lớp 7C, bốc thăm chọn lớp biểu diễn đầu tiên (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>). Xác suất lớp 7C biểu diễn đầu tiên là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/4",
+   "explain_en": "Answer: 1/4. \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp số: 1/4. \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "e057884941c7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is less than #”?",
+   "en": "A bag contains balls numbered 3, 6, 9, 12, 15. One ball is chosen at random. What is the probability of the event “the number on the ball is less than 1”?",
+   "vi": "Một túi có các quả bóng ghi số 3; 6; 9; 12; 15. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng nhỏ hơn 1” bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(0\\)",
+    "\\(1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án c. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "6412574e6802",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 6 white balls and 9 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 6 quả bóng trắng và 9 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are more black balls (9 vs 6).",
+   "explain_vi": "Đáp án d. Có nhiều bóng đen hơn (9 so với 6).",
+   "images": [],
+   "id": "9a13e7c75e53",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Two fair coins are tossed. The four outcomes (heads–heads, heads–tails, tails–heads, tails–tails) are equally likely. What is the probability that both coins land tails?",
+   "en": "Two fair coins are tossed. The four outcomes (heads–heads, heads–tails, tails–heads, tails–tails) are equally likely. What is the probability that both coins land tails?",
+   "vi": "Tung hai đồng xu cân đối. Bốn kết quả (sấp–sấp, sấp–ngửa, ngửa–sấp, ngửa–ngửa) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất cả hai đồng xu đều ngửa là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 4 outcomes, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án c. Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "c0d8808307b0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability that it shows #?",
+   "en": "A fair die is rolled once. What is the probability that it shows 6?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. Xác suất xuất hiện mặt 6 chấm là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(6\\)",
+    "\\(\\dfrac{1}{7}\\)",
+    "\\(\\dfrac{5}{6}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are six faces, all equally likely, so the probability is \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án a. Có sáu mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "90b4099b2200",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 20 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 20 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(20\\%\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\%\\)</span><span class=\"vi\">\\(0{,}5\\%\\)</span></span>",
+    "\\(5\\%\\)",
+    "\\(95\\%\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{20}=5\\%\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{20}=5\\%\\).",
+   "images": [],
+   "id": "9283573d64b9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Two fair coins are tossed. The four outcomes (heads–heads, heads–tails, tails–heads, tails–tails) are equally likely. What is the probability that both coins land heads?",
+   "en": "Two fair coins are tossed. The four outcomes (heads–heads, heads–tails, tails–heads, tails–tails) are equally likely. What is the probability that both coins land heads?",
+   "vi": "Tung hai đồng xu cân đối. Bốn kết quả (sấp–sấp, sấp–ngửa, ngửa–sấp, ngửa–ngửa) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất cả hai đồng xu đều sấp là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{4}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are 4 outcomes, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án d. Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "1a68c5142c35",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "20 identical cards numbered 1 to 20 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 20 tấm thẻ giống nhau đánh số từ 1 đến 20, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(10\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{20}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án b. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "e13bd34fb92a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team C and Team B, experts estimate Team C has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team C and Team B, experts estimate Team C has a 41% chance of winning, a 10% chance of a draw and a 49% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội C và đội B, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội C có 41% khả năng thắng, 10% khả năng hòa và 49% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team B</span><span class=\"vi\">đội B</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If Team C loses, Team B wins: Team C has 41%, Team B has 49%.",
+   "explain_vi": "Đáp án c. Nếu đội C thua thì đội B thắng: đội C có 41%, đội B có 49%.",
+   "images": [],
+   "id": "1e84abd1c88f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "en": "There are 20 equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "vi": "Có 20 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng số thập phân.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.2\\)</span><span class=\"vi\">\\(0{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.05\\)</span><span class=\"vi\">\\(0{,}05\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.95\\)</span><span class=\"vi\">\\(0{,}95\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{20}=0.05\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{20}=0{,}05\\).",
+   "images": [],
+   "id": "c77a9a750bbb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "8 identical cards numbered 1 to 8 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 8 tấm thẻ giống nhau đánh số từ 1 đến 8, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(4\\)",
+    "\\(1\\)",
+    "\\(\\dfrac{1}{8}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "5ef0da28423d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Before a match between Team A and Team C, experts estimate Team A has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team A and Team C, experts estimate Team A has a 41% chance of winning, a 10% chance of a draw and a 49% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội A và đội C, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội A có 41% khả năng thắng, 10% khả năng hòa và 49% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. If Team A loses, Team C wins: Team A has 41%, Team C has 49%.",
+   "explain_vi": "Đáp án a. Nếu đội A thua thì đội C thắng: đội A có 41%, đội C có 49%.",
+   "images": [],
+   "id": "22bbb8d8c1a4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The weather forecast says there is a #% chance of rain in Quang Ngai tomorrow. Which statement is correct?",
+   "en": "The weather forecast says there is a 40% chance of rain in Quang Ngai tomorrow. Which statement is correct?",
+   "vi": "Dự báo thời tiết cho biết khả năng có mưa ở Quảng Ngãi ngày mai là 40%. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Rain is less likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra thấp hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It certainly will not rain</span><span class=\"vi\">Chắc chắn trời không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Rain is more likely than no rain</span><span class=\"vi\">Có mưa có khả năng xảy ra cao hơn không mưa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It will certainly rain</span><span class=\"vi\">Chắc chắn trời sẽ mưa</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The chance of no rain is \\(100\\%-40\\%=60\\%\\).",
+   "explain_vi": "Đáp án a. Khả năng không mưa là \\(100\\%-40\\%=60\\%\\).",
+   "images": [],
+   "id": "c6cc5f960759",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is a prime number”?",
+   "en": "A bag contains balls numbered 6, 12, 18, 24. One ball is chosen at random. What is the probability of the event “the number on the ball is a prime number”?",
+   "vi": "Một túi có các quả bóng ghi số 6; 12; 18; 24. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố” bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "d5637638ba6d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A game has # identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "en": "A game has 4 identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "vi": "Một trò chơi có 4 cánh cửa giống nhau, chỉ một cửa có quà. Người chơi chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một cửa. Xác suất chọn được cửa có quà là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{5}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are 4 doors, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án b. Có 4 cửa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "dbe4a92e20c4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "A lucky wheel has sectors labelled #, #, #, #, # and # # points. The wheel is spun once. What is the probability of the event “the score is equal to #”?",
+   "en": "A lucky wheel has sectors labelled 100, 200, 300, 400, 500 and 1 000 points. The wheel is spun once. What is the probability of the event “the score is equal to 50”?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> may mắn có các ô 100, 200, 300, 400, 500 và 1 000 điểm. Quay <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số điểm bằng 50” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án d. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "4a1e912d3f39",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "# identical slips numbered # to # are put in a box. One slip is drawn at random. The probability of drawing the slip numbered # is \\(\\dfrac{#}{#}\\).",
+   "en": "10 identical slips numbered 1 to 10 are put in a box. One slip is drawn at random. The probability of drawing the slip numbered 6 is \\(\\dfrac{9}{10}\\).",
+   "vi": "Có 10 lá phiếu giống nhau đánh số từ 1 đến 10 trong một hộp. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một phiếu. Xác suất rút được phiếu số 6 bằng \\(\\dfrac{9}{10}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. The probability is \\(\\dfrac{1}{10}\\).",
+   "explain_vi": "Sai. Xác suất bằng \\(\\dfrac{1}{10}\\).",
+   "images": [],
+   "id": "d32b6f0b79dd",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "An event with a larger probability is more likely to occur.",
+   "en": "An event with a larger probability is more likely to occur.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">Biến cố</b> có xác suất lớn hơn thì có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"likelihood (chance)\">khả năng xảy ra</b> cao hơn.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Đúng. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "8e003c796dfa",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A fair coin is tossed once. What is the probability that it lands heads? (enter a fraction such as #/#)",
+   "en": "A fair coin is tossed once. What is the probability that it lands heads? (enter a fraction such as 1/4)",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt sấp là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/2",
+   "explain_en": "Answer: 1/2. \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp số: 1/2. \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "6d8e72619aa2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A fair die is rolled once. What is the probability that it shows #? (enter a fraction such as #/#)",
+   "en": "A fair die is rolled once. What is the probability that it shows 1? (enter a fraction such as 1/4)",
+   "vi": "Gieo một con xúc xắc cân đối một lần. Xác suất xuất hiện mặt 1 chấm là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/6",
+   "explain_en": "Answer: 1/6. \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp số: 1/6. \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "a8ef6288e0e7",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 8 white balls and 6 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 8 quả bóng trắng và 6 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are more white balls (8 vs 6).",
+   "explain_vi": "Đáp án b. Có nhiều bóng trắng hơn (8 so với 6).",
+   "images": [],
+   "id": "b0ffce53f862",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A box contains cards numbered #, #, #, #. One card is drawn at random. What is the probability of the event “the number drawn is divisible by #”?",
+   "en": "A box contains cards numbered 5, 16, 18, 20. One card is drawn at random. What is the probability of the event “the number drawn is divisible by 7”?",
+   "vi": "Một hộp có các thẻ ghi số 5; 16; 18; 20. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên thẻ rút được chia hết cho 7” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{4}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án c. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "94fb66d82869",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability that it shows #?",
+   "en": "A fair die is rolled once. What is the probability that it shows 6?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. Xác suất xuất hiện mặt 6 chấm là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{7}\\)",
+    "\\(\\dfrac{5}{6}\\)",
+    "\\(6\\)",
+    "\\(\\dfrac{1}{6}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are six faces, all equally likely, so the probability is \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án d. Có sáu mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "fa02f3c7e542",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A fair coin is tossed once. What is the probability that it lands heads?",
+   "en": "A fair coin is tossed once. What is the probability that it lands heads?",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt sấp là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(2\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are two faces, all equally likely, so the probability is \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Có hai mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "3fa1c8302cf4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability that it shows #?",
+   "en": "A fair die is rolled once. What is the probability that it shows 1?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. Xác suất xuất hiện mặt 1 chấm là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{5}{6}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(6\\)",
+    "\\(\\dfrac{1}{7}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are six faces, all equally likely, so the probability is \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp án b. Có sáu mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "925ddfd04ff7",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "en": "There are 20 equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "vi": "Có 20 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng số thập phân.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.2\\)</span><span class=\"vi\">\\(0{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.05\\)</span><span class=\"vi\">\\(0{,}05\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.95\\)</span><span class=\"vi\">\\(0{,}95\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{1}{20}=0.05\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{1}{20}=0{,}05\\).",
+   "images": [],
+   "id": "906f4e663d51",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "12 identical cards numbered 1 to 12 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 12 tấm thẻ giống nhau đánh số từ 1 đến 12, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{12}\\)",
+    "\\(1\\)",
+    "\\(6\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "fdff5b8a1fc0",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team C and Team B, experts estimate Team C has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team C and Team B, experts estimate Team C has a 57% chance of winning, a 7% chance of a draw and a 36% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội C và đội B, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội C có 57% khả năng thắng, 7% khả năng hòa và 36% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team B</span><span class=\"vi\">đội B</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If Team C loses, Team B wins: Team C has 57%, Team B has 36%.",
+   "explain_vi": "Đáp án d. Nếu đội C thua thì đội B thắng: đội C có 57%, đội B có 36%.",
+   "images": [],
+   "id": "2b700b10d636",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 25 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 25 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(96\\%\\)",
+    "\\(4\\%\\)",
+    "\\(25\\%\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.4\\%\\)</span><span class=\"vi\">\\(0{,}4\\%\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{1}{25}=4\\%\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{1}{25}=4\\%\\).",
+   "images": [],
+   "id": "2b9d39a54ab5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "12 identical cards numbered 1 to 12 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 12 tấm thẻ giống nhau đánh số từ 1 đến 12, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)",
+    "\\(6\\)",
+    "\\(\\dfrac{1}{12}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "61f3c599e2f8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 5 white balls and 3 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 5 quả bóng trắng và 3 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are more white balls (5 vs 3).",
+   "explain_vi": "Đáp án b. Có nhiều bóng trắng hơn (5 so với 3).",
+   "images": [],
+   "id": "69cecd063da5",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Before a match between Team C and Team A, experts estimate Team C has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team C and Team A, experts estimate Team C has a 58% chance of winning, a 8% chance of a draw and a 34% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội C và đội A, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội C có 58% khả năng thắng, 8% khả năng hòa và 34% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. If Team C loses, Team A wins: Team C has 58%, Team A has 34%.",
+   "explain_vi": "Đáp án c. Nếu đội C thua thì đội A thắng: đội C có 58%, đội A có 34%.",
+   "images": [],
+   "id": "7010efbe0cb4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is a prime number”?",
+   "en": "A bag contains balls numbered 4, 8, 12, 16, 20, 24. One ball is chosen at random. What is the probability of the event “the number on the ball is a prime number”?",
+   "vi": "Một túi có các quả bóng ghi số 4; 8; 12; 16; 20; 24. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"integers\">số nguyên</b> tố” bằng bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án a. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "9ceb2a603319",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A lucky wheel has sectors labelled #, #, #, #, # and # # points. The wheel is spun once. What is the probability of the event “the score is an even number”?",
+   "en": "A lucky wheel has sectors labelled 100, 200, 300, 400, 500 and 1 000 points. The wheel is spun once. What is the probability of the event “the score is an even number”?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> may mắn có các ô 100, 200, 300, 400, 500 và 1 000 điểm. Quay <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số điểm là số chẵn” bằng bao nhiêu?",
+   "options": [
+    "\\(0\\)",
+    "\\(1\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is certain, so its probability is \\(1\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b> nên xác suất bằng \\(1\\).",
+   "images": [],
+   "id": "9ac8f34c032f",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. What is the probability that it stops on #?",
+   "en": "A spinner is divided into 4 equal sectors numbered 1 to 4. What is the probability that it stops on 1?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 4 hình quạt bằng nhau đánh số 1 đến 4. Xác suất mũi tên dừng ở ô số 1 là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are 4 equal sectors, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án a. Có 4 hình quạt bằng nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "3c6485b3c026",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "A fair coin is tossed once. The probability that it lands heads is \\(\\dfrac{#}{#}\\).",
+   "en": "A fair coin is tossed once. The probability that it lands heads is \\(\\dfrac{1}{3}\\).",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt sấp bằng \\(\\dfrac{1}{3}\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. The probability is \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Sai. Xác suất bằng \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "ea65de895cd8",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The probability of an event is a number from # to #.",
+   "en": "The probability of an event is a number from 0 to 1.",
+   "vi": "Xác suất của một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> là một số từ 0 đến 1.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Đúng. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "020e1a7e7a1f",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "A bag contains # identical balls of each color: red, blue, green and yellow (same size). One ball is drawn at random. What is the probability that it is blue? (enter a fraction such as #/#)",
+   "en": "A bag contains 2 identical balls of each color: red, blue, green and yellow (same size). One ball is drawn at random. What is the probability that it is blue? (enter a fraction such as 1/4)",
+   "vi": "Một túi có 2 quả bóng mỗi màu: đỏ, xanh dương, xanh lá, vàng (cùng kích thước). Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Xác suất lấy được bóng màu xanh dương là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/4",
+   "explain_en": "Answer: 1/4. \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp số: 1/4. \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "30d000056acb",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "A game has # identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door? (enter a fraction such as #/#)",
+   "en": "A game has 3 identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door? (enter a fraction such as 1/4)",
+   "vi": "Một trò chơi có 3 cánh cửa giống nhau, chỉ một cửa có quà. Người chơi chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một cửa. Xác suất chọn được cửa có quà là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/3",
+   "explain_en": "Answer: 1/3. \\(\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp số: 1/3. \\(\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "1d15d9991ae9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is equal to #”?",
+   "en": "A bag contains balls numbered 4, 8, 12, 16. One ball is chosen at random. What is the probability of the event “the number on the ball is equal to 3”?",
+   "vi": "Một túi có các quả bóng ghi số 4; 8; 12; 16. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng bằng 3” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án d. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "8c7b1e46f591",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 6 white balls and 4 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 6 quả bóng trắng và 4 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are more white balls (6 vs 4).",
+   "explain_vi": "Đáp án a. Có nhiều bóng trắng hơn (6 so với 4).",
+   "images": [],
+   "id": "13cc43ad88b2",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A game has # identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "en": "A game has 5 identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "vi": "Một trò chơi có 5 cánh cửa giống nhau, chỉ một cửa có quà. Người chơi chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một cửa. Xác suất chọn được cửa có quà là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{4}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(5\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 5 doors, all equally likely, so the probability is \\(\\dfrac{1}{5}\\).",
+   "explain_vi": "Đáp án c. Có 5 cửa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{5}\\).",
+   "images": [],
+   "id": "206559ffe02b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A bag contains # identical balls of each color: red, blue, green and yellow (same size). One ball is drawn at random. What is the probability that it is blue?",
+   "en": "A bag contains 4 identical balls of each color: red, blue, green and yellow (same size). One ball is drawn at random. What is the probability that it is blue?",
+   "vi": "Một túi có 4 quả bóng mỗi màu: đỏ, xanh dương, xanh lá, vàng (cùng kích thước). Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Xác suất lấy được bóng màu xanh dương là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(4\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{3}{4}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. There are 4 colors with the same number of balls, all equally likely, so the probability is \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp án a. Có 4 màu có số bóng bằng nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "bf628b896e38",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A fair coin is tossed once. What is the probability that it lands tails?",
+   "en": "A fair coin is tossed once. What is the probability that it lands tails?",
+   "vi": "Tung một đồng xu cân đối một lần. Xác suất đồng xu xuất hiện mặt ngửa là bao nhiêu?",
+   "options": [
+    "\\(2\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{1}{3}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. There are two faces, all equally likely, so the probability is \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án b. Có hai mặt <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "2d45936fc383",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 4 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\%\\)</span><span class=\"vi\">\\(2{,}5\\%\\)</span></span>",
+    "\\(4\\%\\)",
+    "\\(25\\%\\)",
+    "\\(75\\%\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\dfrac{1}{4}=25\\%\\).",
+   "explain_vi": "Đáp án c. \\(\\dfrac{1}{4}=25\\%\\).",
+   "images": [],
+   "id": "0a0d3f238ecd",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "10 identical cards numbered 1 to 10 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 10 tấm thẻ giống nhau đánh số từ 1 đến 10, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(5\\)",
+    "\\(\\dfrac{1}{10}\\)",
+    "\\(1\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "0370305fb5b9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team A and Team C, experts estimate Team A has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team A and Team C, experts estimate Team A has a 44% chance of winning, a 9% chance of a draw and a 47% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội A và đội C, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội A có 44% khả năng thắng, 9% khả năng hòa và 47% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team C</span><span class=\"vi\">đội C</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If Team A loses, Team C wins: Team A has 44%, Team C has 47%.",
+   "explain_vi": "Đáp án d. Nếu đội A thua thì đội C thắng: đội A có 44%, đội C có 47%.",
+   "images": [],
+   "id": "0800a52092d0",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 20 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 20 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(95\\%\\)",
+    "\\(20\\%\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\%\\)</span><span class=\"vi\">\\(0{,}5\\%\\)</span></span>",
+    "\\(5\\%\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\dfrac{1}{20}=5\\%\\).",
+   "explain_vi": "Đáp án d. \\(\\dfrac{1}{20}=5\\%\\).",
+   "images": [],
+   "id": "1bf6f98825a9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "8 identical cards numbered 1 to 8 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 8 tấm thẻ giống nhau đánh số từ 1 đến 8, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(\\dfrac{1}{8}\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(4\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án c. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "6617ffdc888e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 2 white balls and 3 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 2 quả bóng trắng và 3 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are more black balls (3 vs 2).",
+   "explain_vi": "Đáp án c. Có nhiều bóng đen hơn (3 so với 2).",
+   "images": [],
+   "id": "eab149583a60",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Before a match between Team D and Team A, experts estimate Team D has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team D and Team A, experts estimate Team D has a 48% chance of winning, a 17% chance of a draw and a 35% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội D và đội A, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội D có 48% khả năng thắng, 17% khả năng hòa và 35% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team D</span><span class=\"vi\">đội D</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. If Team D loses, Team A wins: Team D has 48%, Team A has 35%.",
+   "explain_vi": "Đáp án b. Nếu đội D thua thì đội A thắng: đội D có 48%, đội A có 35%.",
+   "images": [],
+   "id": "f3ce59202f1b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag contains # identical balls of each color: red, orange, yellow, green and purple (same size). One ball is drawn at random. What is the probability that it is purple?",
+   "en": "A bag contains 5 identical balls of each color: red, orange, yellow, green and purple (same size). One ball is drawn at random. What is the probability that it is purple?",
+   "vi": "Một túi có 5 quả bóng mỗi màu: đỏ, cam, vàng, xanh lá, tím (cùng kích thước). Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Xác suất lấy được bóng màu tím là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{4}{5}\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(5\\)",
+    "\\(\\dfrac{1}{5}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are 5 colors with the same number of balls, all equally likely, so the probability is \\(\\dfrac{1}{5}\\).",
+   "explain_vi": "Đáp án d. Có 5 màu có số bóng bằng nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{5}\\).",
+   "images": [],
+   "id": "1903b8f7c127",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A bag contains balls numbered #, #, #, #. One ball is chosen at random. What is the probability of the event “the number on the ball is a perfect square”?",
+   "en": "A bag contains balls numbered 5, 10, 15, 20. One ball is chosen at random. What is the probability of the event “the number on the ball is a perfect square”?",
+   "vi": "Một túi có các quả bóng ghi số 5; 10; 15; 20. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả bóng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số ghi trên quả bóng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"perfect square\">số chính phương</b>” bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(1\\)",
+    "\\(0\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án d. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "51835b79a18a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability of the event “the number shown is equal to #”?",
+   "en": "A fair die is rolled once. What is the probability of the event “the number shown is equal to 0”?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số chấm xuất hiện bằng 0” bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{6}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "6592dbd5b8cb",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "# identical slips numbered # to # are put in a box. One slip is drawn at random. The probability of drawing the slip numbered # is \\(\\dfrac{#}{#}\\).",
+   "en": "25 identical slips numbered 1 to 25 are put in a box. One slip is drawn at random. The probability of drawing the slip numbered 22 is \\(\\dfrac{1}{25}\\).",
+   "vi": "Có 25 lá phiếu giống nhau đánh số từ 1 đến 25 trong một hộp. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một phiếu. Xác suất rút được phiếu số 22 bằng \\(\\dfrac{1}{25}\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. The probability is \\(\\dfrac{1}{25}\\).",
+   "explain_vi": "Đúng. Xác suất bằng \\(\\dfrac{1}{25}\\).",
+   "images": [],
+   "id": "ef8c409da9df",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "When a fair coin is tossed, “heads” and “tails” are equally likely.",
+   "en": "When a fair coin is tossed, “heads” and “tails” are equally likely.",
+   "vi": "Khi tung một đồng xu cân đối, hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “mặt sấp”, “mặt ngửa” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the meaning of certain, impossible and random events.",
+   "explain_vi": "Đúng. Nhớ lại khái niệm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"certain event\">biến cố chắc chắn</b>, không thể, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b>.",
+   "images": [],
+   "id": "ac17b06ad924",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "A spinner is divided into # equal sectors numbered # to #. What is the probability that it stops on #? (enter a fraction such as #/#)",
+   "en": "A spinner is divided into 4 equal sectors numbered 1 to 4. What is the probability that it stops on 1? (enter a fraction such as 1/4)",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 4 hình quạt bằng nhau đánh số 1 đến 4. Xác suất mũi tên dừng ở ô số 1 là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/4",
+   "explain_en": "Answer: 1/4. \\(\\dfrac{1}{4}\\).",
+   "explain_vi": "Đáp số: 1/4. \\(\\dfrac{1}{4}\\).",
+   "images": [],
+   "id": "c6393d21ac6a",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "A spinner is divided into # equal sectors numbered # to #. What is the probability that it stops on #? (enter a fraction such as #/#)",
+   "en": "A spinner is divided into 6 equal sectors numbered 1 to 6. What is the probability that it stops on 1? (enter a fraction such as 1/4)",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 6 hình quạt bằng nhau đánh số 1 đến 6. Xác suất mũi tên dừng ở ô số 1 là bao nhiêu? (nhập <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b>, ví dụ 1/4)",
+   "options": [],
+   "answer": "1/6",
+   "explain_en": "Answer: 1/6. \\(\\dfrac{1}{6}\\).",
+   "explain_vi": "Đáp số: 1/6. \\(\\dfrac{1}{6}\\).",
+   "images": [],
+   "id": "c0bdca1b1de7",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 6 white balls and 5 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 6 quả bóng trắng và 5 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. There are more white balls (6 vs 5).",
+   "explain_vi": "Đáp án d. Có nhiều bóng trắng hơn (6 so với 5).",
+   "images": [],
+   "id": "31dbb91b052d",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A fair die is rolled once. What is the probability of the event “the number shown is greater than #”?",
+   "en": "A fair die is rolled once. What is the probability of the event “the number shown is greater than 8”?",
+   "vi": "Gieo một con xúc xắc cân đối một lần. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">Xác suất của biến cố</b> “số chấm xuất hiện lớn hơn 8” bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The event is impossible, so its probability is \\(0\\).",
+   "explain_vi": "Đáp án b. Đây là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"impossible event\">biến cố không thể</b> nên xác suất bằng \\(0\\).",
+   "images": [],
+   "id": "13127d2c832b",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "A spinner is divided into # equal sectors numbered # to #. What is the probability that it stops on #?",
+   "en": "A spinner is divided into 5 equal sectors numbered 1 to 5. What is the probability that it stops on 1?",
+   "vi": "Một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"spinner\">vòng quay</b> chia thành 5 hình quạt bằng nhau đánh số 1 đến 5. Xác suất mũi tên dừng ở ô số 1 là bao nhiêu?",
+   "options": [
+    "\\(5\\)",
+    "\\(\\dfrac{1}{6}\\)",
+    "\\(\\dfrac{1}{5}\\)",
+    "\\(\\dfrac{4}{5}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 5 equal sectors, all equally likely, so the probability is \\(\\dfrac{1}{5}\\).",
+   "explain_vi": "Đáp án c. Có 5 hình quạt bằng nhau <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{5}\\).",
+   "images": [],
+   "id": "2859a1b0e74c",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "# identical slips numbered # to # are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered #?",
+   "en": "20 identical slips numbered 1 to 20 are put in a box. One slip is drawn at random. What is the probability of drawing the slip numbered 17?",
+   "vi": "Có 20 lá phiếu giống nhau đánh số từ 1 đến 20 trong một hộp. Rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một phiếu. Xác suất rút được phiếu số 17 là bao nhiêu?",
+   "options": [
+    "\\(20\\)",
+    "\\(\\dfrac{1}{21}\\)",
+    "\\(\\dfrac{1}{20}\\)",
+    "\\(\\dfrac{19}{20}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 20 slips, all equally likely, so the probability is \\(\\dfrac{1}{20}\\).",
+   "explain_vi": "Đáp án c. Có 20 phiếu <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{20}\\).",
+   "images": [],
+   "id": "d8d547b81b4e",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "A game has # identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "en": "A game has 3 identical doors; exactly one hides a prize. A player chooses a door at random. What is the probability of choosing the prize door?",
+   "vi": "Một trò chơi có 3 cánh cửa giống nhau, chỉ một cửa có quà. Người chơi chọn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một cửa. Xác suất chọn được cửa có quà là bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{2}{3}\\)",
+    "\\(\\dfrac{1}{4}\\)",
+    "\\(\\dfrac{1}{3}\\)",
+    "\\(3\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are 3 doors, all equally likely, so the probability is \\(\\dfrac{1}{3}\\).",
+   "explain_vi": "Đáp án c. Có 3 cửa <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> nên xác suất bằng \\(\\dfrac{1}{3}\\).",
+   "images": [],
+   "id": "267f1f8edafb",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "en": "There are 4 equally likely outcomes and the event is exactly one of them. Write its probability as a decimal.",
+   "vi": "Có 4 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng số thập phân.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0.04\\)</span><span class=\"vi\">\\(0{,}04\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.25\\)</span><span class=\"vi\">\\(0{,}25\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\)</span><span class=\"vi\">\\(2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.75\\)</span><span class=\"vi\">\\(0{,}75\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{1}{4}=0.25\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{1}{4}=0{,}25\\).",
+   "images": [],
+   "id": "5fb63710d8c4",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "en": "10 identical cards numbered 1 to 10 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is odd?",
+   "vi": "Có 10 tấm thẻ giống nhau đánh số từ 1 đến 10, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số lẻ bằng bao nhiêu?",
+   "options": [
+    "\\(1\\)",
+    "\\(5\\)",
+    "\\(\\dfrac{1}{10}\\)",
+    "\\(\\dfrac{1}{2}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án d. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "4a9831371aef",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Before a match between Team A and Team B, experts estimate Team A has a #% chance of winning, a #% chance of a draw and a #% chance of losing. Which team has the greater chance of winning?",
+   "en": "Before a match between Team A and Team B, experts estimate Team A has a 44% chance of winning, a 6% chance of a draw and a 50% chance of losing. Which team has the greater chance of winning?",
+   "vi": "Trước trận đấu giữa đội A và đội B, các chuyên gia <b class=\"mbl-term\" tabindex=\"0\" data-en=\"predict\">dự đoán</b> đội A có 44% khả năng thắng, 6% khả năng hòa và 50% khả năng thua. Đội nào có khả năng thắng cao hơn?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Both teams have the same chance</span><span class=\"vi\">Hai đội có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team A</span><span class=\"vi\">đội A</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be compared</span><span class=\"vi\">Không so sánh được</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Team B</span><span class=\"vi\">đội B</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. If Team A loses, Team B wins: Team A has 44%, Team B has 50%.",
+   "explain_vi": "Đáp án d. Nếu đội A thua thì đội B thắng: đội A có 44%, đội B có 50%.",
+   "images": [],
+   "id": "4672980b4dd9",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "There are # equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "en": "There are 5 equally likely outcomes and the event is exactly one of them. Write its probability as a percentage.",
+   "vi": "Có 5 kết quả <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> ứng với đúng một kết quả. Viết <b class=\"mbl-term\" tabindex=\"0\" data-en=\"probability (of an event)\">xác suất của biến cố</b> dưới dạng <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ratio\">tỉ số</b> phần trăm.",
+   "options": [
+    "\\(5\\%\\)",
+    "\\(20\\%\\)",
+    "\\(80\\%\\)",
+    "\\(2\\%\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\dfrac{1}{5}=20\\%\\).",
+   "explain_vi": "Đáp án b. \\(\\dfrac{1}{5}=20\\%\\).",
+   "images": [],
+   "id": "3ac3cbfba1e3",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# identical cards numbered # to # are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "en": "20 identical cards numbered 1 to 20 are shuffled and one is drawn at random. The events “the number is even” and “the number is odd” are equally likely. What is the probability that the number is even?",
+   "vi": "Có 20 tấm thẻ giống nhau đánh số từ 1 đến 20, rút <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một thẻ. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> “số trên thẻ là số chẵn” và “số trên thẻ là số lẻ” <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b>. Xác suất số trên thẻ là số chẵn bằng bao nhiêu?",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(10\\)",
+    "\\(\\dfrac{1}{20}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Two equally likely events, one of which always occurs: each has probability \\(\\dfrac{1}{2}\\).",
+   "explain_vi": "Đáp án a. Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"equally likely\">đồng khả năng</b> và luôn có một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> xảy ra: mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"event\">biến cố</b> có xác suất \\(\\dfrac{1}{2}\\).",
+   "images": [],
+   "id": "46b6db40a879",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A bag has # white balls and # black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "en": "A bag has 8 white balls and 3 black balls of the same size. One ball is drawn at random. Which statement is correct?",
+   "vi": "Một túi có 8 quả bóng trắng và 3 quả bóng đen cùng kích thước. Lấy <b class=\"mbl-term\" tabindex=\"0\" data-en=\"at random\">ngẫu nhiên</b> một quả. Khẳng định nào đúng?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Drawing a black ball is more likely</span><span class=\"vi\">Lấy được bóng đen có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Both colors are equally likely</span><span class=\"vi\">Hai màu có khả năng như nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a white ball is more likely</span><span class=\"vi\">Lấy được bóng trắng có khả năng cao hơn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Drawing a red ball is a random event</span><span class=\"vi\">Lấy được bóng đỏ là biến cố ngẫu nhiên</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. There are more white balls (8 vs 3).",
+   "explain_vi": "Đáp án c. Có nhiều bóng trắng hơn (8 so với 3).",
+   "images": [],
+   "id": "ef41c811836f",
+   "status": "đã thay ra",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

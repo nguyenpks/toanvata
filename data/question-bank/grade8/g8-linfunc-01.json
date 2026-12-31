@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-linfunc-01",
+ "grade": 8,
+ "no": 27,
+ "title": "Khái niệm hàm số và đồ thị của hàm số",
+ "path": "lessons/grade8/linear-functions/functions-graphs.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=-#x-#\\). Find \\(f(#)\\).",
+   "en": "Given \\(y=f(x)=-2x-4\\). Find \\(f(5)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=-2x-4\\). Tính \\(f(5)\\).",
+   "options": [
+    "\\(-13\\)",
+    "\\(-14\\)",
+    "\\(-16\\)",
+    "\\(14\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute \\(x=5\\): \\(f(5)=-14\\).",
+   "explain_vi": "Đáp án b. Thay \\(x=5\\): \\(f(5)=-14\\).",
+   "images": [],
+   "id": "2e03c4ff9c9e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Point \\(P\\) is plotted on the grid. Which pair gives its coordinates?",
+   "en": "Point \\(P\\) is plotted on the grid. Which pair gives its coordinates?",
+   "vi": "Điểm \\(P\\) được biểu diễn trên lưới ô vuông. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> đó là",
+   "options": [
+    "\\(P(-1;\\ 2)\\)",
+    "\\(P(-1;\\ -2)\\)",
+    "\\(P(2;\\ -1)\\)",
+    "\\(P(1;\\ 2)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Go -1 along the \\(x\\)-axis and 2 along the \\(y\\)-axis: \\(P(-1;\\ 2)\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -1, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> 2: \\(P(-1;\\ 2)\\).",
+   "images": [],
+   "id": "978b2aaf4773",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Where does the point \\(M(-#;\\ #)\\) lie?",
+   "en": "Where does the point \\(M(-6;\\ 1)\\) lie?",
+   "vi": "Điểm \\(M(-6;\\ 1)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant II</span><span class=\"vi\">góc phần tư thứ II</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Signs of the coordinates: \\(x \\lt  0\\), \\(y > 0\\).",
+   "explain_vi": "Đáp án a. Dấu của tọa độ: \\(x \\lt  0\\), \\(y > 0\\).",
+   "images": [],
+   "id": "e8cd415fa95d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "For \\(f(x)=-#x-#\\), \\(f(-#)=#\\).",
+   "en": "For \\(f(x)=-5x-4\\), \\(f(-4)=16\\).",
+   "vi": "Với \\(f(x)=-5x-4\\) thì \\(f(-4)=16\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f(-4)=16\\).",
+   "explain_vi": "Đúng. \\(f(-4)=16\\).",
+   "images": [],
+   "id": "110129645649",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The point \\((-#;\\ -#)\\) lies in quadrant III.",
+   "en": "The point \\((-1;\\ -6)\\) lies in quadrant III.",
+   "vi": "Điểm \\((-1;\\ -6)\\) nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ III.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. It lies in quadrant III.",
+   "explain_vi": "Đúng. Điểm nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ III.",
+   "images": [],
+   "id": "42a3a8851f13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip? (Answer in thousand dong.)",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 16 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+16(x-1)\\). How much is a 15 km trip? (Answer in thousand dong.)",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 16 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+16(x-1)\\). Đi 15 km hết bao nhiêu tiền? (Trả lời theo nghìn đồng.)",
+   "options": [],
+   "answer": "234",
+   "explain_en": "Answer: 234. \\(y=10+16\\cdot 14=234\\) (thousand dong).",
+   "explain_vi": "Đáp số: 234. \\(y=10+16\\cdot 14=234\\) (nghìn đồng).",
+   "images": [],
+   "id": "f4439a92bd21",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Given \\(f(x)=#x-#\\). Find \\(f(#)\\).",
+   "en": "Given \\(f(x)=4x-1\\). Find \\(f(2)\\).",
+   "vi": "Cho \\(f(x)=4x-1\\). Tính \\(f(2)\\).",
+   "options": [],
+   "answer": "7",
+   "explain_en": "Answer: 7. \\(f(2)=7\\).",
+   "explain_vi": "Đáp số: 7. \\(f(2)=7\\).",
+   "images": [],
+   "id": "51932b75c644",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity #). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "en": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity 5). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "vi": "Bốn nhóm ghi lại các cặp giá trị của \\(x\\) và \\(y\\) (hoạt động 5). Bảng nào cho ta \\(y\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của \\(x\\)?",
+   "options": [
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&0&0&3\\\\\\hline y&-2&1&2&4\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&0&2&2\\\\\\hline y&5&8&0&4\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&-2&2&3\\\\\\hline y&9&14&-1&7\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&0&2&3\\\\\\hline y&3&4&2&-1\\\\\\hline\\end{array}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Each value of \\(x\\) must give exactly one value of \\(y\\); in the other tables one \\(x\\) has two values of \\(y\\).",
+   "explain_vi": "Đáp án d. Mỗi giá trị của \\(x\\) phải cho đúng một giá trị của \\(y\\); ở các bảng kia có một giá trị \\(x\\) ứng với hai giá trị \\(y\\).",
+   "images": [],
+   "id": "fe38150bfed1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(#;\\ #)\\) lie?",
+   "en": "Where does the point \\(M(3;\\ 3)\\) lie?",
+   "vi": "Điểm \\(M(3;\\ 3)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant II</span><span class=\"vi\">góc phần tư thứ II</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Signs of the coordinates: \\(x > 0\\), \\(y > 0\\).",
+   "explain_vi": "Đáp án a. Dấu của tọa độ: \\(x > 0\\), \\(y > 0\\).",
+   "images": [],
+   "id": "117e70dfe3b2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(-#;\\ -#)\\) lie?",
+   "en": "Where does the point \\(M(-5;\\ -3)\\) lie?",
+   "vi": "Điểm \\(M(-5;\\ -3)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Signs of the coordinates: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "explain_vi": "Đáp án a. Dấu của tọa độ: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "images": [],
+   "id": "c4aaa2f748e2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=#x+#\\). Find \\(f(#)\\).",
+   "en": "Given \\(y=f(x)=4x+2\\). Find \\(f(1)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=4x+2\\). Tính \\(f(1)\\).",
+   "options": [
+    "\\(7\\)",
+    "\\(6\\)",
+    "\\(-6\\)",
+    "\\(4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute \\(x=1\\): \\(f(1)=6\\).",
+   "explain_vi": "Đáp án b. Thay \\(x=1\\): \\(f(1)=6\\).",
+   "images": [],
+   "id": "fcd80db8c641",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=\\dfrac{#}{x}\\). Find \\(f(#)\\).",
+   "en": "Given \\(y=f(x)=\\dfrac{30}{x}\\). Find \\(f(2)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=\\dfrac{30}{x}\\). Tính \\(f(2)\\).",
+   "options": [
+    "\\(13\\)",
+    "\\(-15\\)",
+    "\\(15\\)",
+    "\\(16\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute \\(x=2\\): \\(f(2)=15\\).",
+   "explain_vi": "Đáp án c. Thay \\(x=2\\): \\(f(2)=15\\).",
+   "images": [],
+   "id": "5673ddfe112f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "What are the coordinates of the point \\(P\\) in the figure?",
+   "en": "What are the coordinates of the point \\(P\\) in the figure?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> \\(P\\) trong hình là",
+   "options": [
+    "\\(P(2;\\ -3)\\)",
+    "\\(P(-3;\\ 2)\\)",
+    "\\(P(3;\\ 2)\\)",
+    "\\(P(-3;\\ -2)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Go -3 along the \\(x\\)-axis and 2 along the \\(y\\)-axis: \\(P(-3;\\ 2)\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -3, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> 2: \\(P(-3;\\ 2)\\).",
+   "images": [],
+   "id": "0b04852c1e02",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Read the coordinates of \\(A\\) from the coordinate plane.",
+   "en": "Read the coordinates of \\(A\\) from the coordinate plane.",
+   "vi": "Đọc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">tọa độ của điểm</b> \\(A\\) trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinate plane\">mặt phẳng tọa độ</b>.",
+   "options": [
+    "\\(A(-1;\\ -4)\\)",
+    "\\(A(-4;\\ -1)\\)",
+    "\\(A(-1;\\ 4)\\)",
+    "\\(A(1;\\ -4)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Go -1 along the \\(x\\)-axis and -4 along the \\(y\\)-axis: \\(A(-1;\\ -4)\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -1, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> -4: \\(A(-1;\\ -4)\\).",
+   "images": [],
+   "id": "8b33321f76d9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=#x+#\\)?",
+   "en": "Which point lies on the graph of \\(y=2x+1\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=2x+1\\)?",
+   "options": [
+    "\\((7;\\ 3)\\)",
+    "\\((3;\\ 8)\\)",
+    "\\((3;\\ 7)\\)",
+    "\\((-3;\\ 7)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. At \\(x=3\\): \\(y=7\\), so \\((3;\\ 7)\\) is on the graph.",
+   "explain_vi": "Đáp án c. Tại \\(x=3\\): \\(y=7\\) nên điểm \\((3;\\ 7)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "c903308f7572",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=-x+#\\)?",
+   "en": "Which point lies on the graph of \\(y=-x+4\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=-x+4\\)?",
+   "options": [
+    "\\((7;\\ -3)\\)",
+    "\\((-3;\\ 7)\\)",
+    "\\((-3;\\ 8)\\)",
+    "\\((3;\\ 7)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. At \\(x=-3\\): \\(y=7\\), so \\((-3;\\ 7)\\) is on the graph.",
+   "explain_vi": "Đáp án b. Tại \\(x=-3\\): \\(y=7\\) nên điểm \\((-3;\\ 7)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "b2c45008882b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 14 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+14(x-1)\\). How much is a 4 km trip?",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 14 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+14(x-1)\\). Đi 4 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(40\\)",
+    "\\(66\\)",
+    "\\(56\\)",
+    "\\(52\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y=10+14\\cdot 3=52\\) (thousand dong).",
+   "explain_vi": "Đáp án d. \\(y=10+14\\cdot 3=52\\) (nghìn đồng).",
+   "images": [],
+   "id": "c503260ed745",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 16 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+16(x-1)\\). How much is a 15 km trip?",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 16 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+16(x-1)\\). Đi 15 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(150\\)",
+    "\\(250\\)",
+    "\\(234\\)",
+    "\\(240\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(y=10+16\\cdot 14=234\\) (thousand dong).",
+   "explain_vi": "Đáp án c. \\(y=10+16\\cdot 14=234\\) (nghìn đồng).",
+   "images": [],
+   "id": "3b1d5decbcad",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&#&#&#&#&#\\\\\\hline T\\,(^\\circ C)&#&#&#&#&#\\\\\\hline\\end{array}\\). Find \\(T\\) at # h.",
+   "en": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&23&23&22&25&29\\\\\\hline\\end{array}\\). Find \\(T\\) at 15 h.",
+   "vi": "Nhiệt độ \\(T\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của thời điểm \\(t\\) (giờ): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(giờ)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&23&23&22&25&29\\\\\\hline\\end{array}\\). Tìm \\(T\\) lúc 15 giờ.",
+   "options": [
+    "\\(29^\\circ C\\)",
+    "\\(22^\\circ C\\)",
+    "\\(25^\\circ C\\)",
+    "\\(23^\\circ C\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Read the column \\(t=15\\): \\(T=25^\\circ C\\).",
+   "explain_vi": "Đáp án c. Đọc cột \\(t=15\\): \\(T=25^\\circ C\\).",
+   "images": [],
+   "id": "76597ec4abdd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=\\dfrac{#}{x}\\). Find \\(f(#)\\).",
+   "en": "Given \\(y=f(x)=\\dfrac{60}{x}\\). Find \\(f(2)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=\\dfrac{60}{x}\\). Tính \\(f(2)\\).",
+   "options": [
+    "\\(30\\)",
+    "\\(31\\)",
+    "\\(28\\)",
+    "\\(-30\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Substitute \\(x=2\\): \\(f(2)=30\\).",
+   "explain_vi": "Đáp án a. Thay \\(x=2\\): \\(f(2)=30\\).",
+   "images": [],
+   "id": "f13ed034b233",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "What are the coordinates of the point \\(N\\) in the figure?",
+   "en": "What are the coordinates of the point \\(N\\) in the figure?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> \\(N\\) trong hình là",
+   "options": [
+    "\\(N(1;\\ 1)\\)",
+    "\\(N(-1;\\ -1)\\)",
+    "\\(N(-1;\\ 1)\\)",
+    "\\(N(1;\\ -1)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Go 1 along the \\(x\\)-axis and -1 along the \\(y\\)-axis: \\(N(1;\\ -1)\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> 1, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> -1: \\(N(1;\\ -1)\\).",
+   "images": [],
+   "id": "6b81af2ae165",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Where does the point \\(M(#;\\ #)\\) lie?",
+   "en": "Where does the point \\(M(6;\\ 6)\\) lie?",
+   "vi": "Điểm \\(M(6;\\ 6)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">the \\(x\\)-axis</span><span class=\"vi\">trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Signs of the coordinates: \\(x > 0\\), \\(y > 0\\).",
+   "explain_vi": "Đáp án b. Dấu của tọa độ: \\(x > 0\\), \\(y > 0\\).",
+   "images": [],
+   "id": "703cc01c6a56",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "For \\(f(x)=-x+#\\), \\(f(#)=#\\).",
+   "en": "For \\(f(x)=-x+5\\), \\(f(4)=2\\).",
+   "vi": "Với \\(f(x)=-x+5\\) thì \\(f(4)=2\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(f(4)=1\\).",
+   "explain_vi": "Sai. \\(f(4)=1\\).",
+   "images": [],
+   "id": "4e126b7ded13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The point \\((-#;\\ #)\\) lies in quadrant II.",
+   "en": "The point \\((-2;\\ 1)\\) lies in quadrant II.",
+   "vi": "Điểm \\((-2;\\ 1)\\) nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ II.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. It lies in quadrant II.",
+   "explain_vi": "Đúng. Điểm nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ II.",
+   "images": [],
+   "id": "28c15c2a61a6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip? (Answer in thousand dong.)",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 18 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+18(x-1)\\). How much is a 20 km trip? (Answer in thousand dong.)",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 18 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+18(x-1)\\). Đi 20 km hết bao nhiêu tiền? (Trả lời theo nghìn đồng.)",
+   "options": [],
+   "answer": "352",
+   "explain_en": "Answer: 352. \\(y=10+18\\cdot 19=352\\) (thousand dong).",
+   "explain_vi": "Đáp số: 352. \\(y=10+18\\cdot 19=352\\) (nghìn đồng).",
+   "images": [],
+   "id": "8935fe57d1c1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Given \\(f(x)=#x-#\\). Find \\(f(-#)\\).",
+   "en": "Given \\(f(x)=4x-1\\). Find \\(f(-4)\\).",
+   "vi": "Cho \\(f(x)=4x-1\\). Tính \\(f(-4)\\).",
+   "options": [],
+   "answer": "-17",
+   "explain_en": "Answer: -17. \\(f(-4)=-17\\).",
+   "explain_vi": "Đáp số: -17. \\(f(-4)=-17\\).",
+   "images": [],
+   "id": "c781fc5a6ac0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity #). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "en": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity 6). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "vi": "Bốn nhóm ghi lại các cặp giá trị của \\(x\\) và \\(y\\) (hoạt động 6). Bảng nào cho ta \\(y\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của \\(x\\)?",
+   "options": [
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&-1&-1&2\\\\\\hline y&-4&1&2&6\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&-2&0&2\\\\\\hline y&5&11&-3&-3\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&-1&0&2\\\\\\hline y&5&7&-5&-3\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-2&-1&0&0\\\\\\hline y&9&-2&0&4\\\\\\hline\\end{array}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Each value of \\(x\\) must give exactly one value of \\(y\\); in the other tables one \\(x\\) has two values of \\(y\\).",
+   "explain_vi": "Đáp án c. Mỗi giá trị của \\(x\\) phải cho đúng một giá trị của \\(y\\); ở các bảng kia có một giá trị \\(x\\) ứng với hai giá trị \\(y\\).",
+   "images": [],
+   "id": "ed0cc7923973",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(#;\\ -#)\\) lie?",
+   "en": "Where does the point \\(M(3;\\ -1)\\) lie?",
+   "vi": "Điểm \\(M(3;\\ -1)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(x\\)-axis</span><span class=\"vi\">trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Signs of the coordinates: \\(x > 0\\), \\(y \\lt  0\\).",
+   "explain_vi": "Đáp án d. Dấu của tọa độ: \\(x > 0\\), \\(y \\lt  0\\).",
+   "images": [],
+   "id": "a3c1792063d5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(-#;\\ -#)\\) lie?",
+   "en": "Where does the point \\(M(-4;\\ -1)\\) lie?",
+   "vi": "Điểm \\(M(-4;\\ -1)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(x\\)-axis</span><span class=\"vi\">trục hoành</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Signs of the coordinates: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "explain_vi": "Đáp án a. Dấu của tọa độ: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "images": [],
+   "id": "372b3b08e4ca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=#x-#\\). Find \\(f(-#)\\).",
+   "en": "Given \\(y=f(x)=4x-4\\). Find \\(f(-1)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=4x-4\\). Tính \\(f(-1)\\).",
+   "options": [
+    "\\(8\\)",
+    "\\(-8\\)",
+    "\\(-10\\)",
+    "\\(-7\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute \\(x=-1\\): \\(f(-1)=-8\\).",
+   "explain_vi": "Đáp án b. Thay \\(x=-1\\): \\(f(-1)=-8\\).",
+   "images": [],
+   "id": "054702f783da",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=-#x^#\\). Find \\(f(-#)\\).",
+   "en": "Given \\(y=f(x)=-2x^2\\). Find \\(f(-3)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=-2x^2\\). Tính \\(f(-3)\\).",
+   "options": [
+    "\\(-18\\)",
+    "\\(-17\\)",
+    "\\(-20\\)",
+    "\\(18\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Substitute \\(x=-3\\): \\(f(-3)=-18\\).",
+   "explain_vi": "Đáp án a. Thay \\(x=-3\\): \\(f(-3)=-18\\).",
+   "images": [],
+   "id": "2bc40bc58d7d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Read the coordinates of \\(P\\) from the coordinate plane.",
+   "en": "Read the coordinates of \\(P\\) from the coordinate plane.",
+   "vi": "Đọc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">tọa độ của điểm</b> \\(P\\) trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinate plane\">mặt phẳng tọa độ</b>.",
+   "options": [
+    "\\(P(1;\\ 3)\\)",
+    "\\(P(-1;\\ 3)\\)",
+    "\\(P(3;\\ -1)\\)",
+    "\\(P(-1;\\ -3)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Go -1 along the \\(x\\)-axis and 3 along the \\(y\\)-axis: \\(P(-1;\\ 3)\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -1, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> 3: \\(P(-1;\\ 3)\\).",
+   "images": [],
+   "id": "6e3211f04c1a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Read the coordinates of \\(B\\) from the coordinate plane.",
+   "en": "Read the coordinates of \\(B\\) from the coordinate plane.",
+   "vi": "Đọc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">tọa độ của điểm</b> \\(B\\) trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinate plane\">mặt phẳng tọa độ</b>.",
+   "options": [
+    "\\(B(-1;\\ 1)\\)",
+    "\\(B(1;\\ 1)\\)",
+    "\\(B(-1;\\ -1)\\)",
+    "\\(B(1;\\ -1)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Go -1 along the \\(x\\)-axis and 1 along the \\(y\\)-axis: \\(B(-1;\\ 1)\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -1, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> 1: \\(B(-1;\\ 1)\\).",
+   "images": [],
+   "id": "efc8c4349569",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=#x-#\\)?",
+   "en": "Which point lies on the graph of \\(y=4x-3\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=4x-3\\)?",
+   "options": [
+    "\\((-2;\\ -10)\\)",
+    "\\((-11;\\ -2)\\)",
+    "\\((-2;\\ -11)\\)",
+    "\\((2;\\ -11)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. At \\(x=-2\\): \\(y=-11\\), so \\((-2;\\ -11)\\) is on the graph.",
+   "explain_vi": "Đáp án c. Tại \\(x=-2\\): \\(y=-11\\) nên điểm \\((-2;\\ -11)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "b519a97b9f3b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=#x-#\\)?",
+   "en": "Which point lies on the graph of \\(y=2x-3\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=2x-3\\)?",
+   "options": [
+    "\\((3;\\ -9)\\)",
+    "\\((-3;\\ -8)\\)",
+    "\\((-3;\\ -9)\\)",
+    "\\((-9;\\ -3)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. At \\(x=-3\\): \\(y=-9\\), so \\((-3;\\ -9)\\) is on the graph.",
+   "explain_vi": "Đáp án c. Tại \\(x=-3\\): \\(y=-9\\) nên điểm \\((-3;\\ -9)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "a8a8bd9433a3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 15 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+15(x-1)\\). How much is a 5 km trip?",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 15 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+15(x-1)\\). Đi 5 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(75\\)",
+    "\\(50\\)",
+    "\\(85\\)",
+    "\\(70\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y=10+15\\cdot 4=70\\) (thousand dong).",
+   "explain_vi": "Đáp án d. \\(y=10+15\\cdot 4=70\\) (nghìn đồng).",
+   "images": [],
+   "id": "e9a178750e28",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 15 thousand dong for the first kilometer and 16 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=15+16(x-1)\\). How much is a 15 km trip?",
+   "vi": "Một hãng taxi tính 15 nghìn đồng cho kilômét đầu tiên và 16 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=15+16(x-1)\\). Đi 15 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(255\\)",
+    "\\(225\\)",
+    "\\(240\\)",
+    "\\(239\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y=15+16\\cdot 14=239\\) (thousand dong).",
+   "explain_vi": "Đáp án d. \\(y=15+16\\cdot 14=239\\) (nghìn đồng).",
+   "images": [],
+   "id": "8186307e6be2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&#&#&#&#&#\\\\\\hline T\\,(^\\circ C)&#&#&#&#&#\\\\\\hline\\end{array}\\). Find \\(T\\) at # h.",
+   "en": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&25&23&21&23&27\\\\\\hline\\end{array}\\). Find \\(T\\) at 6 h.",
+   "vi": "Nhiệt độ \\(T\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của thời điểm \\(t\\) (giờ): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(giờ)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&25&23&21&23&27\\\\\\hline\\end{array}\\). Tìm \\(T\\) lúc 6 giờ.",
+   "options": [
+    "\\(21^\\circ C\\)",
+    "\\(27^\\circ C\\)",
+    "\\(25^\\circ C\\)",
+    "\\(23^\\circ C\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Read the column \\(t=6\\): \\(T=25^\\circ C\\).",
+   "explain_vi": "Đáp án c. Đọc cột \\(t=6\\): \\(T=25^\\circ C\\).",
+   "images": [],
+   "id": "1b1ad8772fb1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=\\dfrac{#}{x}\\). Find \\(f(#)\\).",
+   "en": "Given \\(y=f(x)=\\dfrac{6}{x}\\). Find \\(f(2)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=\\dfrac{6}{x}\\). Tính \\(f(2)\\).",
+   "options": [
+    "\\(-3\\)",
+    "\\(4\\)",
+    "\\(3\\)",
+    "\\(1\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute \\(x=2\\): \\(f(2)=3\\).",
+   "explain_vi": "Đáp án c. Thay \\(x=2\\): \\(f(2)=3\\).",
+   "images": [],
+   "id": "e6fa0d45d914",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Point \\(A\\) is plotted on the grid. Which pair gives its coordinates?",
+   "en": "Point \\(A\\) is plotted on the grid. Which pair gives its coordinates?",
+   "vi": "Điểm \\(A\\) được biểu diễn trên lưới ô vuông. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> đó là",
+   "options": [
+    "\\(A(4;\\ -4)\\)",
+    "\\(A(-4;\\ -4)\\)",
+    "\\(A(-4;\\ 4)\\)",
+    "\\(A(4;\\ 4)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Go -4 along the \\(x\\)-axis and -4 along the \\(y\\)-axis: \\(A(-4;\\ -4)\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -4, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> -4: \\(A(-4;\\ -4)\\).",
+   "images": [],
+   "id": "13390644e66b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Where does the point \\(M(-#;\\ -#)\\) lie?",
+   "en": "Where does the point \\(M(-3;\\ -6)\\) lie?",
+   "vi": "Điểm \\(M(-3;\\ -6)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant II</span><span class=\"vi\">góc phần tư thứ II</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(x\\)-axis</span><span class=\"vi\">trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Signs of the coordinates: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "explain_vi": "Đáp án d. Dấu của tọa độ: \\(x \\lt  0\\), \\(y \\lt  0\\).",
+   "images": [],
+   "id": "3aee3feeb333",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "For \\(f(x)=x-#\\), \\(f(#)=#\\).",
+   "en": "For \\(f(x)=x-1\\), \\(f(2)=1\\).",
+   "vi": "Với \\(f(x)=x-1\\) thì \\(f(2)=1\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(f(2)=1\\).",
+   "explain_vi": "Đúng. \\(f(2)=1\\).",
+   "images": [],
+   "id": "50c72b8ae2b4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The point \\((-#;\\ -#)\\) lies in quadrant III.",
+   "en": "The point \\((-1;\\ -4)\\) lies in quadrant III.",
+   "vi": "Điểm \\((-1;\\ -4)\\) nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ III.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. It lies in quadrant III.",
+   "explain_vi": "Đúng. Điểm nằm ở <b class=\"mbl-term\" tabindex=\"0\" data-en=\"quadrant\">góc phần tư</b> thứ III.",
+   "images": [],
+   "id": "0f94afa4ef99",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip? (Answer in thousand dong.)",
+   "en": "A taxi charges 10 thousand dong for the first kilometer and 16 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=10+16(x-1)\\). How much is a 5 km trip? (Answer in thousand dong.)",
+   "vi": "Một hãng taxi tính 10 nghìn đồng cho kilômét đầu tiên và 16 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=10+16(x-1)\\). Đi 5 km hết bao nhiêu tiền? (Trả lời theo nghìn đồng.)",
+   "options": [],
+   "answer": "74",
+   "explain_en": "Answer: 74. \\(y=10+16\\cdot 4=74\\) (thousand dong).",
+   "explain_vi": "Đáp số: 74. \\(y=10+16\\cdot 4=74\\) (nghìn đồng).",
+   "images": [],
+   "id": "f66aa1fbab27",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Given \\(f(x)=-#x+#\\). Find \\(f(-#)\\).",
+   "en": "Given \\(f(x)=-6x+4\\). Find \\(f(-6)\\).",
+   "vi": "Cho \\(f(x)=-6x+4\\). Tính \\(f(-6)\\).",
+   "options": [],
+   "answer": "40",
+   "explain_en": "Answer: 40. \\(f(-6)=40\\).",
+   "explain_vi": "Đáp số: 40. \\(f(-6)=40\\).",
+   "images": [],
+   "id": "7dce64d601f9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity #). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "en": "Four groups recorded pairs of values of \\(x\\) and \\(y\\) (activity 7). Which table defines \\(y\\) as a function of \\(x\\)?",
+   "vi": "Bốn nhóm ghi lại các cặp giá trị của \\(x\\) và \\(y\\) (hoạt động 7). Bảng nào cho ta \\(y\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của \\(x\\)?",
+   "options": [
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-3&-2&-2&3\\\\\\hline y&-5&1&2&9\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-3&-2&0&3\\\\\\hline y&6&-1&1&0\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-3&-2&0&0\\\\\\hline y&-4&0&0&4\\\\\\hline\\end{array}\\)",
+    "\\(\\begin{array}{|c|c|c|c|c|}\\hline x&-3&-3&0&3\\\\\\hline y&0&10&3&5\\\\\\hline\\end{array}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Each value of \\(x\\) must give exactly one value of \\(y\\); in the other tables one \\(x\\) has two values of \\(y\\).",
+   "explain_vi": "Đáp án b. Mỗi giá trị của \\(x\\) phải cho đúng một giá trị của \\(y\\); ở các bảng kia có một giá trị \\(x\\) ứng với hai giá trị \\(y\\).",
+   "images": [],
+   "id": "5ed76faf909a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(#;\\ #)\\) lie?",
+   "en": "Where does the point \\(M(5;\\ 3)\\) lie?",
+   "vi": "Điểm \\(M(5;\\ 3)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant II</span><span class=\"vi\">góc phần tư thứ II</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant III</span><span class=\"vi\">góc phần tư thứ III</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(y\\)-axis</span><span class=\"vi\">trục tung</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Signs of the coordinates: \\(x > 0\\), \\(y > 0\\).",
+   "explain_vi": "Đáp án d. Dấu của tọa độ: \\(x > 0\\), \\(y > 0\\).",
+   "images": [],
+   "id": "55f1513f4a9c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Where does the point \\(M(#;\\ #)\\) lie?",
+   "en": "Where does the point \\(M(4;\\ 1)\\) lie?",
+   "vi": "Điểm \\(M(4;\\ 1)\\) nằm ở đâu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">quadrant IV</span><span class=\"vi\">góc phần tư thứ IV</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant II</span><span class=\"vi\">góc phần tư thứ II</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the \\(x\\)-axis</span><span class=\"vi\">trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">quadrant I</span><span class=\"vi\">góc phần tư thứ I</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Signs of the coordinates: \\(x > 0\\), \\(y > 0\\).",
+   "explain_vi": "Đáp án d. Dấu của tọa độ: \\(x > 0\\), \\(y > 0\\).",
+   "images": [],
+   "id": "83ca79a0e0bb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=\\dfrac{#}{x}\\). Find \\(f(-#)\\).",
+   "en": "Given \\(y=f(x)=\\dfrac{6}{x}\\). Find \\(f(-6)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=\\dfrac{6}{x}\\). Tính \\(f(-6)\\).",
+   "options": [
+    "\\(-1\\)",
+    "\\(1\\)",
+    "\\(-3\\)",
+    "\\(0\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Substitute \\(x=-6\\): \\(f(-6)=-1\\).",
+   "explain_vi": "Đáp án a. Thay \\(x=-6\\): \\(f(-6)=-1\\).",
+   "images": [],
+   "id": "8ba0babc9133",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Given \\(y=f(x)=\\dfrac{#}{x}\\). Find \\(f(-#)\\).",
+   "en": "Given \\(y=f(x)=\\dfrac{12}{x}\\). Find \\(f(-2)\\).",
+   "vi": "Cho <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> \\(y=f(x)=\\dfrac{12}{x}\\). Tính \\(f(-2)\\).",
+   "options": [
+    "\\(-5\\)",
+    "\\(6\\)",
+    "\\(-8\\)",
+    "\\(-6\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Substitute \\(x=-2\\): \\(f(-2)=-6\\).",
+   "explain_vi": "Đáp án d. Thay \\(x=-2\\): \\(f(-2)=-6\\).",
+   "images": [],
+   "id": "5e3742b802bc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Point \\(B\\) is plotted on the grid. Which pair gives its coordinates?",
+   "en": "Point \\(B\\) is plotted on the grid. Which pair gives its coordinates?",
+   "vi": "Điểm \\(B\\) được biểu diễn trên lưới ô vuông. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> đó là",
+   "options": [
+    "\\(B(-4;\\ -4)\\)",
+    "\\(B(4;\\ -4)\\)",
+    "\\(B(4;\\ 4)\\)",
+    "\\(B(-4;\\ 4)\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Go -4 along the \\(x\\)-axis and 4 along the \\(y\\)-axis: \\(B(-4;\\ 4)\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -4, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> 4: \\(B(-4;\\ 4)\\).",
+   "images": [],
+   "id": "c94140af24a9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "What are the coordinates of the point \\(B\\) in the figure?",
+   "en": "What are the coordinates of the point \\(B\\) in the figure?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"coordinates of a point\">Tọa độ của điểm</b> \\(B\\) trong hình là",
+   "options": [
+    "\\(B(-3;\\ 3)\\)",
+    "\\(B(3;\\ 3)\\)",
+    "\\(B(-3;\\ -3)\\)",
+    "\\(B(3;\\ -3)\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Go -3 along the \\(x\\)-axis and -3 along the \\(y\\)-axis: \\(B(-3;\\ -3)\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"abscissa\">Hoành độ</b> -3, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordinate\">tung độ</b> -3: \\(B(-3;\\ -3)\\).",
+   "images": [],
+   "id": "ac36f4139ca5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=#x+#\\)?",
+   "en": "Which point lies on the graph of \\(y=3x+4\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=3x+4\\)?",
+   "options": [
+    "\\((13;\\ 3)\\)",
+    "\\((3;\\ 13)\\)",
+    "\\((-3;\\ 13)\\)",
+    "\\((3;\\ 14)\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. At \\(x=3\\): \\(y=13\\), so \\((3;\\ 13)\\) is on the graph.",
+   "explain_vi": "Đáp án b. Tại \\(x=3\\): \\(y=13\\) nên điểm \\((3;\\ 13)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "6d460bdb948c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Which point lies on the graph of \\(y=-#x+#\\)?",
+   "en": "Which point lies on the graph of \\(y=-3x+3\\)?",
+   "vi": "Điểm nào thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph of a function\">đồ thị hàm số</b> \\(y=-3x+3\\)?",
+   "options": [
+    "\\((-4;\\ 15)\\)",
+    "\\((15;\\ -4)\\)",
+    "\\((4;\\ 15)\\)",
+    "\\((-4;\\ 16)\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. At \\(x=-4\\): \\(y=15\\), so \\((-4;\\ 15)\\) is on the graph.",
+   "explain_vi": "Đáp án a. Tại \\(x=-4\\): \\(y=15\\) nên điểm \\((-4;\\ 15)\\) thuộc <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b>.",
+   "images": [],
+   "id": "85f327890288",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 15 thousand dong for the first kilometer and 14 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=15+14(x-1)\\). How much is a 19 km trip?",
+   "vi": "Một hãng taxi tính 15 nghìn đồng cho kilômét đầu tiên và 14 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=15+14(x-1)\\). Đi 19 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(285\\)",
+    "\\(266\\)",
+    "\\(267\\)",
+    "\\(281\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(y=15+14\\cdot 18=267\\) (thousand dong).",
+   "explain_vi": "Đáp án c. \\(y=15+14\\cdot 18=267\\) (nghìn đồng).",
+   "images": [],
+   "id": "41845801bf49",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A taxi charges # thousand dong for the first kilometer and # thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge #\\)) is \\(y=#+#(x-#)\\). How much is a # km trip?",
+   "en": "A taxi charges 15 thousand dong for the first kilometer and 16 thousand dong for each further kilometer. The fare for \\(x\\) km (\\(x\\ge 1\\)) is \\(y=15+16(x-1)\\). How much is a 9 km trip?",
+   "vi": "Một hãng taxi tính 15 nghìn đồng cho kilômét đầu tiên và 16 nghìn đồng cho mỗi kilômét tiếp theo. Giá cước khi đi \\(x\\) km (\\(x\\ge 1\\)) là \\(y=15+16(x-1)\\). Đi 9 km hết bao nhiêu tiền?",
+   "options": [
+    "\\(143\\)",
+    "\\(159\\)",
+    "\\(135\\)",
+    "\\(144\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(y=15+16\\cdot 8=143\\) (thousand dong).",
+   "explain_vi": "Đáp án a. \\(y=15+16\\cdot 8=143\\) (nghìn đồng).",
+   "images": [],
+   "id": "47862829e10d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&#&#&#&#&#\\\\\\hline T\\,(^\\circ C)&#&#&#&#&#\\\\\\hline\\end{array}\\). Find \\(T\\) at # h.",
+   "en": "The temperature \\(T\\) is a function of the time \\(t\\) (hour): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(h)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&20&18&22&24&27\\\\\\hline\\end{array}\\). Find \\(T\\) at 12 h.",
+   "vi": "Nhiệt độ \\(T\\) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"function\">hàm số</b> của thời điểm \\(t\\) (giờ): \\(\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{t\\,(giờ)}&6&9&12&15&18\\\\\\hline T\\,(^\\circ C)&20&18&22&24&27\\\\\\hline\\end{array}\\). Tìm \\(T\\) lúc 12 giờ.",
+   "options": [
+    "\\(18^\\circ C\\)",
+    "\\(24^\\circ C\\)",
+    "\\(22^\\circ C\\)",
+    "\\(20^\\circ C\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Read the column \\(t=12\\): \\(T=22^\\circ C\\).",
+   "explain_vi": "Đáp án c. Đọc cột \\(t=12\\): \\(T=22^\\circ C\\).",
+   "images": [],
+   "id": "8e6f6644adf5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1260 @@
+{
+ "lesson": "g6-divisibility-04",
+ "grade": 6,
+ "no": 11,
+ "title": "Ước chung. Ước chung lớn nhất",
+ "path": "lessons/grade6/divisibility/gcf.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(132, 60, 36)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(132, 60, 36)\\).",
+   "options": [
+    "\\(6\\)",
+    "\\(660\\)",
+    "\\(36\\)",
+    "\\(12\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize: \\(132=2^{2}\\cdot 3\\cdot 11\\), \\(60=2^{2}\\cdot 3\\cdot 5\\), \\(36=2^{2}\\cdot 3^{2}\\); take the common primes with the smallest exponents: \\(12\\).",
+   "explain_vi": "Đáp án d. Phân tích: \\(132=2^{2}\\cdot 3\\cdot 11\\), \\(60=2^{2}\\cdot 3\\cdot 5\\), \\(36=2^{2}\\cdot 3^{2}\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(12\\).",
+   "images": [],
+   "id": "e71d2a93406b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 90 and 110?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 90 và 110 là",
+   "options": [
+    "\\(\\{1; 2; 5; 10\\}\\)",
+    "\\(\\{1; 2; 3; 5; 6; 9; 10; 15; 18; 30; 45; 90\\}\\)",
+    "\\(\\{1; 2; 5; 10; 90\\}\\)",
+    "\\(\\{1; 2; 5\\}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The common factors are the factors of the GCF \\(10\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(10\\).",
+   "images": [],
+   "id": "3fe704ccff67",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 33 and 88?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 33 và 88 là",
+   "options": [
+    "\\(\\{1; 3; 11; 33\\}\\)",
+    "\\(\\{1; 11; 33\\}\\)",
+    "\\(\\{1\\}\\)",
+    "\\(\\{1; 11\\}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The common factors are the factors of the GCF \\(11\\).",
+   "explain_vi": "Đáp án d. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(11\\).",
+   "images": [],
+   "id": "6a07d80eedf3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "A fraction is in simplest form when the GCF of the numerator and the denominator is #.",
+   "en": "A fraction is in simplest form when the GCF of the numerator and the denominator is 1.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">Phân số tối giản</b> khi ƯCLN của tử và mẫu bằng 1.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "6d832cbc9e8e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The GCF of # and # is #.",
+   "en": "The GCF of 42 and 48 is 42.",
+   "vi": "ƯCLN của 42 và 48 là 42.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\text{GCF}(42, 48)=6\\).",
+   "explain_vi": "Sai. \\(\\text{ƯCLN}(42, 48)=6\\).",
+   "images": [],
+   "id": "448c3f69c106",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "# red balloons and # blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "18 red balloons and 42 blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 18 bóng bay đỏ và 42 bóng bay xanh, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [],
+   "answer": "6",
+   "explain_en": "Answer: 6. The number of bags is \\(\\text{GCF}(18, 42)=6\\); each bag has 3 red balloons and 7 blue balloons.",
+   "explain_vi": "Đáp số: 6. Số túi nhiều nhất là \\(\\text{ƯCLN}(18, 42)=6\\); mỗi túi có 3 bóng bay đỏ và 7 bóng bay xanh.",
+   "images": [],
+   "id": "e146b026d8ef",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(42, 24)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(42, 24)\\).",
+   "options": [],
+   "answer": "6",
+   "explain_en": "Answer: 6. Factorize: \\(42=2\\cdot 3\\cdot 7\\), \\(24=2^{3}\\cdot 3\\); take the common primes with the smallest exponents: \\(6\\).",
+   "explain_vi": "Đáp số: 6. Phân tích: \\(42=2\\cdot 3\\cdot 7\\), \\(24=2^{3}\\cdot 3\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(6\\).",
+   "images": [],
+   "id": "bf8c658ab0d7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(30, 12, 48)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(30, 12, 48)\\).",
+   "options": [
+    "\\(60\\)",
+    "\\(12\\)",
+    "\\(3\\)",
+    "\\(6\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize: \\(30=2\\cdot 3\\cdot 5\\), \\(12=2^{2}\\cdot 3\\), \\(48=2^{4}\\cdot 3\\); take the common primes with the smallest exponents: \\(6\\).",
+   "explain_vi": "Đáp án d. Phân tích: \\(30=2\\cdot 3\\cdot 5\\), \\(12=2^{2}\\cdot 3\\), \\(48=2^{4}\\cdot 3\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(6\\).",
+   "images": [],
+   "id": "0f9e248045ee",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Mai (class #B) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Mai (class 6B) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Mai (lớp 6B) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">18 and 39</span><span class=\"vi\">18 và 39</span></span>",
+    "<span class=\"txi\"><span class=\"en\">15 and 46</span><span class=\"vi\">15 và 46</span></span>",
+    "<span class=\"txi\"><span class=\"en\">20 and 45</span><span class=\"vi\">20 và 45</span></span>",
+    "<span class=\"txi\"><span class=\"en\">36 and 50</span><span class=\"vi\">36 và 50</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\text{GCF}(15, 46)=1\\).",
+   "explain_vi": "Đáp án b. \\(\\text{ƯCLN}(15, 46)=1\\).",
+   "images": [],
+   "id": "e24be041f578",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 63 and 108?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 63 và 108 là",
+   "options": [
+    "\\(\\{1; 3; 9\\}\\)",
+    "\\(\\{1; 3\\}\\)",
+    "\\(\\{1; 3; 9; 63\\}\\)",
+    "\\(\\{1; 3; 7; 9; 21; 63\\}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The common factors are the factors of the GCF \\(9\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(9\\).",
+   "images": [],
+   "id": "5eec2be0a4c2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(40, 56)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(40, 56)\\).",
+   "options": [
+    "\\(4\\)",
+    "\\(8\\)",
+    "\\(40\\)",
+    "\\(280\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(40=2^{3}\\cdot 5\\), \\(56=2^{3}\\cdot 7\\); take the common primes with the smallest exponents: \\(8\\).",
+   "explain_vi": "Đáp án b. Phân tích: \\(40=2^{3}\\cdot 5\\), \\(56=2^{3}\\cdot 7\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(8\\).",
+   "images": [],
+   "id": "9be281bc806b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(45, 54, 45)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(45, 54, 45)\\).",
+   "options": [
+    "\\(45\\)",
+    "\\(270\\)",
+    "\\(9\\)",
+    "\\(10\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize: \\(45=3^{2}\\cdot 5\\), \\(54=2\\cdot 3^{3}\\), \\(45=3^{2}\\cdot 5\\); take the common primes with the smallest exponents: \\(9\\).",
+   "explain_vi": "Đáp án c. Phân tích: \\(45=3^{2}\\cdot 5\\), \\(54=2\\cdot 3^{3}\\), \\(45=3^{2}\\cdot 5\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(9\\).",
+   "images": [],
+   "id": "9fc9356de9e3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{144}{132}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{144}{132}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{12}{11}\\)",
+    "\\(\\dfrac{72}{66}\\)",
+    "\\(\\dfrac{11}{12}\\)",
+    "\\(\\dfrac{13}{11}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the numerator and denominator by \\(\\text{GCF}(144, 132)=12\\).",
+   "explain_vi": "Đáp án a. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(144, 132)=12\\).",
+   "images": [],
+   "id": "edf56cc1394c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# red balloons and # blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "70 red balloons and 63 blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 70 bóng bay đỏ và 63 bóng bay xanh, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(19\\)",
+    "\\(7\\)",
+    "\\(9\\)",
+    "\\(630\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The number of bags is \\(\\text{GCF}(70, 63)=7\\); each bag has 10 red balloons and 9 blue balloons.",
+   "explain_vi": "Đáp án b. Số túi nhiều nhất là \\(\\text{ƯCLN}(70, 63)=7\\); mỗi túi có 10 bóng bay đỏ và 9 bóng bay xanh.",
+   "images": [],
+   "id": "283792d4f857",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Minh (class #G) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Minh (class 6G) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Minh (lớp 6G) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">54 and 52</span><span class=\"vi\">54 và 52</span></span>",
+    "<span class=\"txi\"><span class=\"en\">49 and 15</span><span class=\"vi\">49 và 15</span></span>",
+    "<span class=\"txi\"><span class=\"en\">28 and 42</span><span class=\"vi\">28 và 42</span></span>",
+    "<span class=\"txi\"><span class=\"en\">24 and 34</span><span class=\"vi\">24 và 34</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\text{GCF}(49, 15)=1\\).",
+   "explain_vi": "Đáp án b. \\(\\text{ƯCLN}(49, 15)=1\\).",
+   "images": [],
+   "id": "bffe80cbe06f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{9}{117}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{9}{117}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{3}{39}\\)",
+    "\\(\\dfrac{1}{13}\\)",
+    "\\(\\dfrac{13}{1}\\)",
+    "\\(\\dfrac{2}{13}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and denominator by \\(\\text{GCF}(9, 117)=9\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(9, 117)=9\\).",
+   "images": [],
+   "id": "67d82b7d295d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# notebooks and # pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "49 notebooks and 42 pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 49 quyển vở và 42 cây bút, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(7\\)",
+    "\\(13\\)",
+    "\\(9\\)",
+    "\\(294\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The number of bags is \\(\\text{GCF}(49, 42)=7\\); each bag has 7 notebooks and 6 pens.",
+   "explain_vi": "Đáp án a. Số túi nhiều nhất là \\(\\text{ƯCLN}(49, 42)=7\\); mỗi túi có 7 quyển vở và 6 cây bút.",
+   "images": [],
+   "id": "96d07cddec44",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular floor is # dm by # dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "en": "A rectangular floor is 88 dm by 96 dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "vi": "Một nền nhà hình chữ nhật kích thước 88 dm × 96 dm được lát kín bằng các viên gạch hình vuông như nhau, không phải cắt. Cạnh viên gạch lớn nhất là bao nhiêu?",
+   "options": [
+    "\\(8\\text{ dm}\\)",
+    "\\(88\\text{ dm}\\)",
+    "\\(16\\text{ dm}\\)",
+    "\\(4\\text{ dm}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The side must be a common factor of 88 and 96; the largest is \\(8\\).",
+   "explain_vi": "Đáp án a. Cạnh viên gạch là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 88 và 96; lớn nhất là \\(8\\).",
+   "images": [],
+   "id": "2e3f0820b9a5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{48}{132}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{48}{132}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{24}{66}\\)",
+    "\\(\\dfrac{4}{11}\\)",
+    "\\(\\dfrac{5}{11}\\)",
+    "\\(\\dfrac{11}{4}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and denominator by \\(\\text{GCF}(48, 132)=12\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(48, 132)=12\\).",
+   "images": [],
+   "id": "bdd9f8a640e1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(90, 50)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(90, 50)\\).",
+   "options": [
+    "\\(450\\)",
+    "\\(10\\)",
+    "\\(5\\)",
+    "\\(50\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(90=2\\cdot 3^{2}\\cdot 5\\), \\(50=2\\cdot 5^{2}\\); take the common primes with the smallest exponents: \\(10\\).",
+   "explain_vi": "Đáp án b. Phân tích: \\(90=2\\cdot 3^{2}\\cdot 5\\), \\(50=2\\cdot 5^{2}\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(10\\).",
+   "images": [],
+   "id": "2a9a32e962cc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 132 and 108?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 132 và 108 là",
+   "options": [
+    "\\(\\{1; 2; 3; 4; 6\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 12; 108\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 11; 12; 22; 33; 44; 66; 132\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 12\\}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The common factors are the factors of the GCF \\(12\\).",
+   "explain_vi": "Đáp án d. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(12\\).",
+   "images": [],
+   "id": "3f6eead02974",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 6 and 8?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 6 và 8 là",
+   "options": [
+    "\\(\\{1; 2; 6\\}\\)",
+    "\\(\\{1; 2\\}\\)",
+    "\\(\\{1\\}\\)",
+    "\\(\\{1; 2; 3; 6\\}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The common factors are the factors of the GCF \\(2\\).",
+   "explain_vi": "Đáp án b. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(2\\).",
+   "images": [],
+   "id": "84ed3cb18f56",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The GCF of # and # is #.",
+   "en": "The GCF of 49 and 70 is 14.",
+   "vi": "ƯCLN của 49 và 70 là 14.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\text{GCF}(49, 70)=7\\).",
+   "explain_vi": "Sai. \\(\\text{ƯCLN}(49, 70)=7\\).",
+   "images": [],
+   "id": "6b97628ce3bd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "Two even numbers can be coprime.",
+   "en": "Two even numbers can be coprime.",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"even number\">số chẵn</b> có thể <b class=\"mbl-term\" tabindex=\"0\" data-en=\"coprime (relatively prime)\">nguyên tố cùng nhau</b>.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "8cdc64fef1e4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "# notebooks and # pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "117 notebooks and 143 pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 117 quyển vở và 143 cây bút, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [],
+   "answer": "13",
+   "explain_en": "Answer: 13. The number of bags is \\(\\text{GCF}(117, 143)=13\\); each bag has 9 notebooks and 11 pens.",
+   "explain_vi": "Đáp số: 13. Số túi nhiều nhất là \\(\\text{ƯCLN}(117, 143)=13\\); mỗi túi có 9 quyển vở và 11 cây bút.",
+   "images": [],
+   "id": "51955415b1d7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(21, 49)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(21, 49)\\).",
+   "options": [],
+   "answer": "7",
+   "explain_en": "Answer: 7. Factorize: \\(21=3\\cdot 7\\), \\(49=7^{2}\\); take the common primes with the smallest exponents: \\(7\\).",
+   "explain_vi": "Đáp số: 7. Phân tích: \\(21=3\\cdot 7\\), \\(49=7^{2}\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(7\\).",
+   "images": [],
+   "id": "1ed25fa430a3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(81, 99)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(81, 99)\\).",
+   "options": [
+    "\\(9\\)",
+    "\\(891\\)",
+    "\\(81\\)",
+    "\\(10\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(81=3^{4}\\), \\(99=3^{2}\\cdot 11\\); take the common primes with the smallest exponents: \\(9\\).",
+   "explain_vi": "Đáp án a. Phân tích: \\(81=3^{4}\\), \\(99=3^{2}\\cdot 11\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(9\\).",
+   "images": [],
+   "id": "0154e4cc6370",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Lan (class #D) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Lan (class 6D) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Lan (lớp 6D) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">38 and 12</span><span class=\"vi\">38 và 12</span></span>",
+    "<span class=\"txi\"><span class=\"en\">33 and 18</span><span class=\"vi\">33 và 18</span></span>",
+    "<span class=\"txi\"><span class=\"en\">25 and 30</span><span class=\"vi\">25 và 30</span></span>",
+    "<span class=\"txi\"><span class=\"en\">25 and 36</span><span class=\"vi\">25 và 36</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\text{GCF}(25, 36)=1\\).",
+   "explain_vi": "Đáp án d. \\(\\text{ƯCLN}(25, 36)=1\\).",
+   "images": [],
+   "id": "3395a5cf230a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 20 and 70?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 20 và 70 là",
+   "options": [
+    "\\(\\{1; 2; 4; 5; 10; 20\\}\\)",
+    "\\(\\{1; 2; 5\\}\\)",
+    "\\(\\{1; 2; 5; 10; 20\\}\\)",
+    "\\(\\{1; 2; 5; 10\\}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The common factors are the factors of the GCF \\(10\\).",
+   "explain_vi": "Đáp án d. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(10\\).",
+   "images": [],
+   "id": "f2bab6342bc7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(14, 12)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(14, 12)\\).",
+   "options": [
+    "\\(12\\)",
+    "\\(2\\)",
+    "\\(84\\)",
+    "\\(3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(14=2\\cdot 7\\), \\(12=2^{2}\\cdot 3\\); take the common primes with the smallest exponents: \\(2\\).",
+   "explain_vi": "Đáp án b. Phân tích: \\(14=2\\cdot 7\\), \\(12=2^{2}\\cdot 3\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(2\\).",
+   "images": [],
+   "id": "5d3f9f10fa0b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(21, 49, 70)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(21, 49, 70)\\).",
+   "options": [
+    "\\(7\\)",
+    "\\(8\\)",
+    "\\(21\\)",
+    "\\(147\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(21=3\\cdot 7\\), \\(49=7^{2}\\), \\(70=2\\cdot 5\\cdot 7\\); take the common primes with the smallest exponents: \\(7\\).",
+   "explain_vi": "Đáp án a. Phân tích: \\(21=3\\cdot 7\\), \\(49=7^{2}\\), \\(70=2\\cdot 5\\cdot 7\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(7\\).",
+   "images": [],
+   "id": "4bd02c1da020",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{110}{140}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{110}{140}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{11}{14}\\)",
+    "\\(\\dfrac{55}{70}\\)",
+    "\\(\\dfrac{11}{15}\\)",
+    "\\(\\dfrac{14}{11}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Divide the numerator and denominator by \\(\\text{GCF}(110, 140)=10\\).",
+   "explain_vi": "Đáp án a. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(110, 140)=10\\).",
+   "images": [],
+   "id": "4c8796810a63",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# red balloons and # blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "66 red balloons and 30 blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 66 bóng bay đỏ và 30 bóng bay xanh, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(16\\)",
+    "\\(6\\)",
+    "\\(330\\)",
+    "\\(3\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The number of bags is \\(\\text{GCF}(66, 30)=6\\); each bag has 11 red balloons and 5 blue balloons.",
+   "explain_vi": "Đáp án b. Số túi nhiều nhất là \\(\\text{ƯCLN}(66, 30)=6\\); mỗi túi có 11 bóng bay đỏ và 5 bóng bay xanh.",
+   "images": [],
+   "id": "c71b81fc89b3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Mai (class #H) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Mai (class 6H) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Mai (lớp 6H) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">27 and 45</span><span class=\"vi\">27 và 45</span></span>",
+    "<span class=\"txi\"><span class=\"en\">54 and 18</span><span class=\"vi\">54 và 18</span></span>",
+    "<span class=\"txi\"><span class=\"en\">27 and 30</span><span class=\"vi\">27 và 30</span></span>",
+    "<span class=\"txi\"><span class=\"en\">9 and 34</span><span class=\"vi\">9 và 34</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\text{GCF}(9, 34)=1\\).",
+   "explain_vi": "Đáp án d. \\(\\text{ƯCLN}(9, 34)=1\\).",
+   "images": [],
+   "id": "663e4cd7d574",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{96}{104}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{96}{104}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{12}{14}\\)",
+    "\\(\\dfrac{13}{12}\\)",
+    "\\(\\dfrac{48}{52}\\)",
+    "\\(\\dfrac{12}{13}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the numerator and denominator by \\(\\text{GCF}(96, 104)=8\\).",
+   "explain_vi": "Đáp án d. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(96, 104)=8\\).",
+   "images": [],
+   "id": "8916cd5d694e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# apples and # oranges are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "154 apples and 70 oranges are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 154 quả táo và 70 quả cam, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(16\\)",
+    "\\(770\\)",
+    "\\(7\\)",
+    "\\(14\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The number of bags is \\(\\text{GCF}(154, 70)=14\\); each bag has 11 apples and 5 oranges.",
+   "explain_vi": "Đáp án d. Số túi nhiều nhất là \\(\\text{ƯCLN}(154, 70)=14\\); mỗi túi có 11 quả táo và 5 quả cam.",
+   "images": [],
+   "id": "5553c1ac1d13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular floor is # dm by # dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "en": "A rectangular floor is 120 dm by 220 dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "vi": "Một nền nhà hình chữ nhật kích thước 120 dm × 220 dm được lát kín bằng các viên gạch hình vuông như nhau, không phải cắt. Cạnh viên gạch lớn nhất là bao nhiêu?",
+   "options": [
+    "\\(10\\text{ dm}\\)",
+    "\\(20\\text{ dm}\\)",
+    "\\(120\\text{ dm}\\)",
+    "\\(40\\text{ dm}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The side must be a common factor of 120 and 220; the largest is \\(20\\).",
+   "explain_vi": "Đáp án b. Cạnh viên gạch là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 120 và 220; lớn nhất là \\(20\\).",
+   "images": [],
+   "id": "98a845c227b4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{130}{80}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{130}{80}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{8}{13}\\)",
+    "\\(\\dfrac{65}{40}\\)",
+    "\\(\\dfrac{13}{9}\\)",
+    "\\(\\dfrac{13}{8}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the numerator and denominator by \\(\\text{GCF}(130, 80)=10\\).",
+   "explain_vi": "Đáp án d. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(130, 80)=10\\).",
+   "images": [],
+   "id": "2a6983e2b149",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(6, 22)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(6, 22)\\).",
+   "options": [
+    "\\(2\\)",
+    "\\(3\\)",
+    "\\(6\\)",
+    "\\(66\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(6=2\\cdot 3\\), \\(22=2\\cdot 11\\); take the common primes with the smallest exponents: \\(2\\).",
+   "explain_vi": "Đáp án a. Phân tích: \\(6=2\\cdot 3\\), \\(22=2\\cdot 11\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(2\\).",
+   "images": [],
+   "id": "3292091f8e33",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 42 and 36?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 42 và 36 là",
+   "options": [
+    "\\(\\{1; 2; 3; 6\\}\\)",
+    "\\(\\{1; 2; 3; 6; 7; 14; 21; 42\\}\\)",
+    "\\(\\{1; 2; 3; 6; 36\\}\\)",
+    "\\(\\{1; 2; 3\\}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The common factors are the factors of the GCF \\(6\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(6\\).",
+   "images": [],
+   "id": "d5c4d6842b76",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 44 and 48?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 44 và 48 là",
+   "options": [
+    "\\(\\{1; 2; 4\\}\\)",
+    "\\(\\{1; 2; 4; 11; 22; 44\\}\\)",
+    "\\(\\{1; 2\\}\\)",
+    "\\(\\{1; 2; 4; 44\\}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The common factors are the factors of the GCF \\(4\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(4\\).",
+   "images": [],
+   "id": "a69628b427a1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "All common factors of two numbers are factors of their GCF.",
+   "en": "All common factors of two numbers are factors of their GCF.",
+   "vi": "Mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của hai số đều là ước của ƯCLN của chúng.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "2b257bd615a5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The GCF of # and # is #.",
+   "en": "The GCF of 48 and 44 is 4.",
+   "vi": "ƯCLN của 48 và 44 là 4.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\text{GCF}(48, 44)=4\\).",
+   "explain_vi": "Đúng. \\(\\text{ƯCLN}(48, 44)=4\\).",
+   "images": [],
+   "id": "5959f5253392",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "# red balloons and # blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "16 red balloons and 20 blue balloons are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 16 bóng bay đỏ và 20 bóng bay xanh, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. The number of bags is \\(\\text{GCF}(16, 20)=4\\); each bag has 4 red balloons and 5 blue balloons.",
+   "explain_vi": "Đáp số: 4. Số túi nhiều nhất là \\(\\text{ƯCLN}(16, 20)=4\\); mỗi túi có 4 bóng bay đỏ và 5 bóng bay xanh.",
+   "images": [],
+   "id": "60585cbde5fe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(66, 42, 72)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(66, 42, 72)\\).",
+   "options": [],
+   "answer": "6",
+   "explain_en": "Answer: 6. Factorize: \\(66=2\\cdot 3\\cdot 11\\), \\(42=2\\cdot 3\\cdot 7\\), \\(72=2^{3}\\cdot 3^{2}\\); take the common primes with the smallest exponents: \\(6\\).",
+   "explain_vi": "Đáp số: 6. Phân tích: \\(66=2\\cdot 3\\cdot 11\\), \\(42=2\\cdot 3\\cdot 7\\), \\(72=2^{3}\\cdot 3^{2}\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(6\\).",
+   "images": [],
+   "id": "501e3c6edb0b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(60, 108)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(60, 108)\\).",
+   "options": [
+    "\\(60\\)",
+    "\\(12\\)",
+    "\\(540\\)",
+    "\\(6\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(60=2^{2}\\cdot 3\\cdot 5\\), \\(108=2^{2}\\cdot 3^{3}\\); take the common primes with the smallest exponents: \\(12\\).",
+   "explain_vi": "Đáp án b. Phân tích: \\(60=2^{2}\\cdot 3\\cdot 5\\), \\(108=2^{2}\\cdot 3^{3}\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(12\\).",
+   "images": [],
+   "id": "6cd12b585b82",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Lan (class #A) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Lan (class 6A) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Lan (lớp 6A) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">38 and 14</span><span class=\"vi\">38 và 14</span></span>",
+    "<span class=\"txi\"><span class=\"en\">22 and 26</span><span class=\"vi\">22 và 26</span></span>",
+    "<span class=\"txi\"><span class=\"en\">51 and 14</span><span class=\"vi\">51 và 14</span></span>",
+    "<span class=\"txi\"><span class=\"en\">49 and 42</span><span class=\"vi\">49 và 42</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\text{GCF}(51, 14)=1\\).",
+   "explain_vi": "Đáp án c. \\(\\text{ƯCLN}(51, 14)=1\\).",
+   "images": [],
+   "id": "0a2e69911ace",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common factors of # and #?",
+   "en": "Which list gives all the common factors of 15 and 24?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 15 và 24 là",
+   "options": [
+    "\\(\\{1; 3; 5; 15\\}\\)",
+    "\\(\\{1; 3; 15\\}\\)",
+    "\\(\\{1\\}\\)",
+    "\\(\\{1; 3\\}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The common factors are the factors of the GCF \\(3\\).",
+   "explain_vi": "Đáp án d. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> là các ước của ƯCLN bằng \\(3\\).",
+   "images": [],
+   "id": "15c5a082cf2d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #)\\).",
+   "en": "Find \\(\\text{GCF}(24, 56)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(24, 56)\\).",
+   "options": [
+    "\\(8\\)",
+    "\\(168\\)",
+    "\\(24\\)",
+    "\\(4\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize: \\(24=2^{3}\\cdot 3\\), \\(56=2^{3}\\cdot 7\\); take the common primes with the smallest exponents: \\(8\\).",
+   "explain_vi": "Đáp án a. Phân tích: \\(24=2^{3}\\cdot 3\\), \\(56=2^{3}\\cdot 7\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(8\\).",
+   "images": [],
+   "id": "d4b39037fc4d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{GCF}(#, #, #)\\).",
+   "en": "Find \\(\\text{GCF}(33, 12, 15)\\).",
+   "vi": "Tìm \\(\\text{ƯCLN}(33, 12, 15)\\).",
+   "options": [
+    "\\(4\\)",
+    "\\(3\\)",
+    "\\(132\\)",
+    "\\(12\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize: \\(33=3\\cdot 11\\), \\(12=2^{2}\\cdot 3\\), \\(15=3\\cdot 5\\); take the common primes with the smallest exponents: \\(3\\).",
+   "explain_vi": "Đáp án b. Phân tích: \\(33=3\\cdot 11\\), \\(12=2^{2}\\cdot 3\\), \\(15=3\\cdot 5\\); lấy các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> chung với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> nhỏ nhất: \\(3\\).",
+   "images": [],
+   "id": "d66cd996ec81",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{24}{36}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{24}{36}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{3}{2}\\)",
+    "\\(\\dfrac{2}{4}\\)",
+    "\\(\\dfrac{12}{18}\\)",
+    "\\(\\dfrac{2}{3}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Divide the numerator and denominator by \\(\\text{GCF}(24, 36)=12\\).",
+   "explain_vi": "Đáp án d. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(24, 36)=12\\).",
+   "images": [],
+   "id": "ca24afcffa3f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "# notebooks and # pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "84 notebooks and 70 pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 84 quyển vở và 70 cây bút, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(7\\)",
+    "\\(420\\)",
+    "\\(14\\)",
+    "\\(11\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The number of bags is \\(\\text{GCF}(84, 70)=14\\); each bag has 6 notebooks and 5 pens.",
+   "explain_vi": "Đáp án c. Số túi nhiều nhất là \\(\\text{ƯCLN}(84, 70)=14\\); mỗi túi có 6 quyển vở và 5 cây bút.",
+   "images": [],
+   "id": "7f6b3fe26283",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Nam (class #B) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "en": "Nam (class 6B) writes four pairs of numbers on the board. Which pair of numbers is coprime?",
+   "vi": "Bạn Nam (lớp 6B) viết bốn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">cặp số</b> lên bảng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"ordered pair\">Cặp số</b> nào là hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime number\">số nguyên tố</b> cùng nhau?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">40 and 25</span><span class=\"vi\">40 và 25</span></span>",
+    "<span class=\"txi\"><span class=\"en\">58 and 52</span><span class=\"vi\">58 và 52</span></span>",
+    "<span class=\"txi\"><span class=\"en\">35 and 38</span><span class=\"vi\">35 và 38</span></span>",
+    "<span class=\"txi\"><span class=\"en\">44 and 16</span><span class=\"vi\">44 và 16</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\text{GCF}(35, 38)=1\\).",
+   "explain_vi": "Đáp án c. \\(\\text{ƯCLN}(35, 38)=1\\).",
+   "images": [],
+   "id": "91afb8952108",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{120}{64}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{120}{64}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{60}{32}\\)",
+    "\\(\\dfrac{8}{15}\\)",
+    "\\(\\dfrac{15}{8}\\)",
+    "\\(\\dfrac{15}{9}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Divide the numerator and denominator by \\(\\text{GCF}(120, 64)=8\\).",
+   "explain_vi": "Đáp án c. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(120, 64)=8\\).",
+   "images": [],
+   "id": "b5ada8d90cfa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "# notebooks and # pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "en": "75 notebooks and 45 pens are packed into identical gift bags with no items left over. What is the greatest number of gift bags?",
+   "vi": "Có 75 quyển vở và 45 cây bút, chia đều vào các túi quà như nhau, không thừa. Có thể chia được nhiều nhất bao nhiêu túi?",
+   "options": [
+    "\\(17\\)",
+    "\\(8\\)",
+    "\\(15\\)",
+    "\\(225\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The number of bags is \\(\\text{GCF}(75, 45)=15\\); each bag has 5 notebooks and 3 pens.",
+   "explain_vi": "Đáp án c. Số túi nhiều nhất là \\(\\text{ƯCLN}(75, 45)=15\\); mỗi túi có 5 quyển vở và 3 cây bút.",
+   "images": [],
+   "id": "18923863637f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular floor is # dm by # dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "en": "A rectangular floor is 204 dm by 85 dm. It is covered with identical square tiles with no cutting. What is the largest possible side of a tile?",
+   "vi": "Một nền nhà hình chữ nhật kích thước 204 dm × 85 dm được lát kín bằng các viên gạch hình vuông như nhau, không phải cắt. Cạnh viên gạch lớn nhất là bao nhiêu?",
+   "options": [
+    "\\(34\\text{ dm}\\)",
+    "\\(18\\text{ dm}\\)",
+    "\\(17\\text{ dm}\\)",
+    "\\(85\\text{ dm}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The side must be a common factor of 204 and 85; the largest is \\(17\\).",
+   "explain_vi": "Đáp án c. Cạnh viên gạch là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common factor\">ước chung</b> của 204 và 85; lớn nhất là \\(17\\).",
+   "images": [],
+   "id": "5803ad73869f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Simplify \\(\\dfrac{#}{#}\\) to its simplest form.",
+   "en": "Simplify \\(\\dfrac{40}{16}\\) to its simplest form.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplify\">Rút gọn</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{40}{16}\\) về <b class=\"mbl-term\" tabindex=\"0\" data-en=\"simplest form (of a fraction)\">phân số tối giản</b>.",
+   "options": [
+    "\\(\\dfrac{5}{3}\\)",
+    "\\(\\dfrac{5}{2}\\)",
+    "\\(\\dfrac{2}{5}\\)",
+    "\\(\\dfrac{20}{8}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Divide the numerator and denominator by \\(\\text{GCF}(40, 16)=8\\).",
+   "explain_vi": "Đáp án b. Chia cả tử và mẫu cho \\(\\text{ƯCLN}(40, 16)=8\\).",
+   "images": [],
+   "id": "eebda4812eb4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

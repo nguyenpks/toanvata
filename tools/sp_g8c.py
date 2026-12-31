@@ -15,8 +15,8 @@ def two(n, k=2):
     return [c for c in POOL if c not in n][:k]
 
 def fmt(t, k, f): return t % {a: (f(v) if isinstance(v, (int, F)) and not isinstance(v, bool) else v) for a, v in k.items()}
-def E(t, **k): return fmt(t, k, num)
-def V(t, **k): return fmt(t, k, vn)
+def E(_t, **k): return fmt(_t, k, num)
+def V(_t, **k): return fmt(_t, k, vn)
 
 def fr(v):
     v = F(v)

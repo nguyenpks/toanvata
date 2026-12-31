@@ -1,0 +1,1260 @@
+{
+ "lesson": "g7-real-03",
+ "grade": 7,
+ "no": 7,
+ "title": "Tập hợp các số thực",
+ "path": "lessons/grade7/real-numbers/set-of-real-numbers.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which statement about number sets is correct?",
+   "en": "Which statement about number sets is correct?",
+   "vi": "Khẳng định nào về các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">tập hợp</b> số là đúng?",
+   "options": [
+    "\\(\\mathbb{R}\\subset\\mathbb{Q}\\)",
+    "\\(\\mathbb{Z}\\subset\\mathbb{Q}\\)",
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\sqrt{17}\\in\\mathbb{Q}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "3099031c98e6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which statement is true?",
+   "en": "Which statement is true?",
+   "vi": "Khẳng định nào là đúng?",
+   "options": [
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\sqrt{50}\\in\\mathbb{Q}\\)",
+    "\\(\\mathbb{Q}\\subset\\mathbb{R}\\)",
+    "\\(-\\dfrac{2}{5}\\in\\mathbb{Z}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án c. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "66e769a4d776",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{2}|\\) equals",
+   "vi": "\\(|-\\sqrt{2}|\\) bằng",
+   "options": [
+    "\\(-\\sqrt{2}\\)",
+    "\\(\\sqrt{2}\\)",
+    "\\(2\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án b. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "b85a55e3d981",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "Each real number is represented by exactly one point on the number line.",
+   "en": "Each real number is represented by exactly one point on the number line.",
+   "vi": "Mỗi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b> được biểu diễn bởi đúng một điểm trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) if \\(x\\ge 0\\), \\(|x|=-x\\) if \\(x\\lt 0\\).",
+   "explain_vi": "Đúng. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) nếu \\(x\\ge 0\\), \\(|x|=-x\\) nếu \\(x\\lt 0\\).",
+   "images": [],
+   "id": "2b75c47f37db",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(|-#|=#\\).",
+   "en": "\\(|-5|=5\\).",
+   "vi": "\\(|-5|=5\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(|-5|=5\\).",
+   "explain_vi": "Đúng. \\(|-5|=5\\).",
+   "images": [],
+   "id": "6f2ac0f2f270",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(|#|+|-#|-|#|\\).",
+   "en": "Calculate \\(|5.9|+|-4.9|-|1.1|\\).",
+   "vi": "Tính \\(|5{,}9|+|-4{,}9|-|1{,}1|\\).",
+   "options": [],
+   "answer": "9.7",
+   "explain_en": "Answer: 9.7. \\(5.9+4.9-1.1=9.7\\).",
+   "explain_vi": "Đáp số: 9,7. \\(5{,}9+4{,}9-1{,}1=9{,}7\\).",
+   "images": [],
+   "id": "febdd3c8d189",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "On a number line, \\(A\\) represents \\(-#\\) and \\(B\\) represents \\(-#\\). Find the distance \\(AB\\).",
+   "en": "On a number line, \\(A\\) represents \\(-6.5\\) and \\(B\\) represents \\(-0.8\\). Find the distance \\(AB\\).",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(-6{,}5\\), điểm \\(B\\) biểu diễn số \\(-0{,}8\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">khoảng cách</b> \\(AB\\).",
+   "options": [],
+   "answer": "5.7",
+   "explain_en": "Answer: 5.7. \\(AB=|-6.5-\\left(-0.8\\right)|=5.7\\).",
+   "explain_vi": "Đáp số: 5,7. \\(AB=|-6{,}5-\\left(-0{,}8\\right)|=5{,}7\\).",
+   "images": [],
+   "id": "4abb643d5156",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which of these is written correctly?",
+   "en": "Which of these is written correctly?",
+   "vi": "Cách viết nào sau đây đúng?",
+   "options": [
+    "\\(\\mathbb{Q}\\subset\\mathbb{R}\\)",
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\sqrt{23}\\notin\\mathbb{R}\\)",
+    "\\(\\mathbb{R}\\subset\\mathbb{Q}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án a. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "f99aacaf585e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{15}|\\) equals",
+   "vi": "\\(|-\\sqrt{15}|\\) bằng",
+   "options": [
+    "\\(\\sqrt{15}\\)",
+    "\\(-15\\)",
+    "\\(15\\)",
+    "\\(-\\sqrt{15}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án a. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "2e7932bb868b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{13}|\\) equals",
+   "vi": "\\(|-\\sqrt{13}|\\) bằng",
+   "options": [
+    "\\(\\sqrt{13}\\)",
+    "\\(-\\sqrt{13}\\)",
+    "\\(-13\\)",
+    "\\(13\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án a. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "e05eece3fe18",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(|#|+|-#|-|-#|\\).",
+   "en": "Calculate \\(|0.6|+|-5.5|-|-3.6|\\).",
+   "vi": "Tính \\(|0{,}6|+|-5{,}5|-|-3{,}6|\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(-2.5\\)</span><span class=\"vi\">\\(-2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(1.3\\)</span><span class=\"vi\">\\(1{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-1.3\\)</span><span class=\"vi\">\\(-1{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\)</span><span class=\"vi\">\\(2{,}5\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(0.6+5.5-3.6=2.5\\).",
+   "explain_vi": "Đáp án d. \\(0{,}6+5{,}5-3{,}6=2{,}5\\).",
+   "images": [],
+   "id": "67d9153e494f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=#\\).",
+   "en": "Find \\(x\\), given \\(|x|=1.75\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=1{,}75\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\text{no value of }x\\)</span><span class=\"vi\">\\(\\text{không có }x\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0\\)</span><span class=\"vi\">\\(x=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=1.75\\text{ or }x=-1.75\\)</span><span class=\"vi\">\\(x=1{,}75\\text{ hoặc }x=-1{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=-1.75\\)</span><span class=\"vi\">\\(x=-1{,}75\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án c. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "fe4c39779c3b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=-#\\).",
+   "en": "Find \\(x\\), given \\(|x|=-0.625\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=-0{,}625\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(x=0\\)</span><span class=\"vi\">\\(x=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\text{no value of }x\\)</span><span class=\"vi\">\\(\\text{không có }x\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=-0.625\\)</span><span class=\"vi\">\\(x=-0{,}625\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0.625\\)</span><span class=\"vi\">\\(x=0{,}625\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án b. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "15e4e3c25921",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ -#;\\ -#;\\ \\dfrac{#}{#}\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{7};\\ -2.5;\\ -0.25;\\ \\dfrac{1}{3}\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{7};\\ -2{,}5;\\ -0{,}25;\\ \\dfrac{1}{3}\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(-2.5;\\ \\dfrac{1}{3};\\ -0.25;\\ \\sqrt{7}\\)</span><span class=\"vi\">\\(-2{,}5;\\ \\dfrac{1}{3};\\ -0{,}25;\\ \\sqrt{7}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.25;\\ \\dfrac{1}{3};\\ -2.5;\\ \\sqrt{7}\\)</span><span class=\"vi\">\\(-0{,}25;\\ \\dfrac{1}{3};\\ -2{,}5;\\ \\sqrt{7}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\sqrt{7};\\ \\dfrac{1}{3};\\ -0.25;\\ -2.5\\)</span><span class=\"vi\">\\(\\sqrt{7};\\ \\dfrac{1}{3};\\ -0{,}25;\\ -2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-2.5;\\ -0.25;\\ \\dfrac{1}{3};\\ \\sqrt{7}\\)</span><span class=\"vi\">\\(-2{,}5;\\ -0{,}25;\\ \\dfrac{1}{3};\\ \\sqrt{7}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\sqrt{7}\\approx 2.65\\); compare as decimals.",
+   "explain_vi": "Đáp án d. \\(\\sqrt{7}\\approx 2{,}65\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "71158334b014",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ \\dfrac{#}{#};\\ #;\\ -#\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{11};\\ \\dfrac{1}{6};\\ 1.5;\\ -1.4\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{11};\\ \\dfrac{1}{6};\\ 1{,}5;\\ -1{,}4\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\dfrac{1}{6};\\ -1.4;\\ 1.5;\\ \\sqrt{11}\\)</span><span class=\"vi\">\\(\\dfrac{1}{6};\\ -1{,}4;\\ 1{,}5;\\ \\sqrt{11}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-1.4;\\ 1.5;\\ \\dfrac{1}{6};\\ \\sqrt{11}\\)</span><span class=\"vi\">\\(-1{,}4;\\ 1{,}5;\\ \\dfrac{1}{6};\\ \\sqrt{11}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\sqrt{11};\\ 1.5;\\ \\dfrac{1}{6};\\ -1.4\\)</span><span class=\"vi\">\\(\\sqrt{11};\\ 1{,}5;\\ \\dfrac{1}{6};\\ -1{,}4\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-1.4;\\ \\dfrac{1}{6};\\ 1.5;\\ \\sqrt{11}\\)</span><span class=\"vi\">\\(-1{,}4;\\ \\dfrac{1}{6};\\ 1{,}5;\\ \\sqrt{11}\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\sqrt{11}\\approx 3.32\\); compare as decimals.",
+   "explain_vi": "Đáp án d. \\(\\sqrt{11}\\approx 3{,}32\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "380bd72a16c7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(-#\\) and \\(B\\) represents \\(-#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(-7.9\\) and \\(B\\) represents \\(-5.6\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(-7{,}9\\), điểm \\(B\\) biểu diễn số \\(-5{,}6\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(13.5\\)</span><span class=\"vi\">\\(13{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(4.3\\)</span><span class=\"vi\">\\(4{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.3\\)</span><span class=\"vi\">\\(2{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-2.3\\)</span><span class=\"vi\">\\(-2{,}3\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(AB=|-7.9-\\left(-5.6\\right)|=2.3\\).",
+   "explain_vi": "Đáp án c. \\(AB=|-7{,}9-\\left(-5{,}6\\right)|=2{,}3\\).",
+   "images": [],
+   "id": "ca94fc4992a0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(-#\\) and \\(B\\) represents \\(-#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(-0.9\\) and \\(B\\) represents \\(-5.4\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(-0{,}9\\), điểm \\(B\\) biểu diễn số \\(-5{,}4\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(4.5\\)</span><span class=\"vi\">\\(4{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-4.5\\)</span><span class=\"vi\">\\(-4{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(6.5\\)</span><span class=\"vi\">\\(6{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(6.3\\)</span><span class=\"vi\">\\(6{,}3\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(AB=|-0.9-\\left(-5.4\\right)|=4.5\\).",
+   "explain_vi": "Đáp án a. \\(AB=|-0{,}9-\\left(-5{,}4\\right)|=4{,}5\\).",
+   "images": [],
+   "id": "ecf172c70491",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Nam \\(#\\), Minh \\(#\\), Tuan \\(#\\), Mai \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Nam \\(1.475\\), Minh \\(1.631\\), Tuan \\(1.676\\), Mai \\(1.476\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Nam \\(1{,}475\\), Minh \\(1{,}631\\), Tuan \\(1{,}676\\), Mai \\(1{,}476\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Minh</span><span class=\"vi\">Minh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Nam</span><span class=\"vi\">Nam</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Tuan</span><span class=\"vi\">Tuan</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Mai</span><span class=\"vi\">Mai</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "9c9dc2dd27ad",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Tuan \\(#\\), Hoa \\(#\\), Lan \\(#\\), Linh \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Tuan \\(1.452\\), Hoa \\(1.451\\), Lan \\(1.681\\), Linh \\(1.677\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Tuan \\(1{,}452\\), Hoa \\(1{,}451\\), Lan \\(1{,}681\\), Linh \\(1{,}677\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Tuan</span><span class=\"vi\">Tuan</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Linh</span><span class=\"vi\">Linh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Hoa</span><span class=\"vi\">Hoa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Lan</span><span class=\"vi\">Lan</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "784e9e97ff1f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Consider the number \\(\\sqrt{#}\\). Which statement is correct?",
+   "en": "Consider the number \\(\\sqrt{2}\\). Which statement is correct?",
+   "vi": "Xét số \\(\\sqrt{2}\\). Khẳng định nào đúng?",
+   "options": [
+    "\\(-\\dfrac{2}{5}\\in\\mathbb{Z}\\)",
+    "\\(\\sqrt{2}\\in\\mathbb{Q}\\)",
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\mathbb{Z}\\subset\\mathbb{Q}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "1e08ecf9b5af",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which statement is correct?",
+   "en": "Which statement is correct?",
+   "vi": "Khẳng định nào đúng?",
+   "options": [
+    "\\(\\sqrt{30}\\notin\\mathbb{R}\\)",
+    "\\(\\mathbb{Z}\\subset\\mathbb{Q}\\)",
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\sqrt{30}\\in\\mathbb{Q}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "609f569eaa8c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(|\\dfrac{#}{#}|\\) equals",
+   "en": "\\(|\\dfrac{5}{6}|\\) equals",
+   "vi": "\\(|\\dfrac{5}{6}|\\) bằng",
+   "options": [
+    "\\(\\dfrac{11}{6}\\)",
+    "\\(-\\dfrac{5}{6}\\)",
+    "\\(\\dfrac{5}{6}\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(1.2\\)</span><span class=\"vi\">\\(1{,}2\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The absolute value is the distance to \\(0\\): never negative.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"absolute value\">Giá trị tuyệt đối</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">khoảng cách</b> đến điểm \\(0\\), luôn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"non-negative\">không âm</b>.",
+   "images": [],
+   "id": "dab4c61aa11e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(|-#|=-#\\).",
+   "en": "\\(|-5.5|=-5.5\\).",
+   "vi": "\\(|-5{,}5|=-5{,}5\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(|-5.5|=5.5\\).",
+   "explain_vi": "Sai. \\(|-5{,}5|=5{,}5\\).",
+   "images": [],
+   "id": "b5551096d5d5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(|x|\\ge #\\) for every real number \\(x\\).",
+   "en": "\\(|x|\\ge 0\\) for every real number \\(x\\).",
+   "vi": "\\(|x|\\ge 0\\) với mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b> \\(x\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) if \\(x\\ge 0\\), \\(|x|=-x\\) if \\(x\\lt 0\\).",
+   "explain_vi": "Đúng. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) nếu \\(x\\ge 0\\), \\(|x|=-x\\) nếu \\(x\\lt 0\\).",
+   "images": [],
+   "id": "47afb28188d2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(|-#|+|#|-|-#|\\).",
+   "en": "Calculate \\(|-5.8|+|2.8|-|-1.3|\\).",
+   "vi": "Tính \\(|-5{,}8|+|2{,}8|-|-1{,}3|\\).",
+   "options": [],
+   "answer": "7.3",
+   "explain_en": "Answer: 7.3. \\(5.8+2.8-1.3=7.3\\).",
+   "explain_vi": "Đáp số: 7,3. \\(5{,}8+2{,}8-1{,}3=7{,}3\\).",
+   "images": [],
+   "id": "36b96dbf466e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "On a number line, \\(A\\) represents \\(-#\\) and \\(B\\) represents \\(#\\). Find the distance \\(AB\\).",
+   "en": "On a number line, \\(A\\) represents \\(-5.6\\) and \\(B\\) represents \\(7.3\\). Find the distance \\(AB\\).",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(-5{,}6\\), điểm \\(B\\) biểu diễn số \\(7{,}3\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">khoảng cách</b> \\(AB\\).",
+   "options": [],
+   "answer": "12.9",
+   "explain_en": "Answer: 12.9. \\(AB=|-5.6-7.3|=12.9\\).",
+   "explain_vi": "Đáp số: 12,9. \\(AB=|-5{,}6-7{,}3|=12{,}9\\).",
+   "images": [],
+   "id": "fc6c0e3663c0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Choose the correct statement.",
+   "en": "Choose the correct statement.",
+   "vi": "Chọn khẳng định đúng.",
+   "options": [
+    "\\(\\sqrt{5}\\in\\mathbb{Q}\\)",
+    "\\(\\sqrt{5}\\notin\\mathbb{R}\\)",
+    "\\(\\mathbb{Z}\\subset\\mathbb{Q}\\)",
+    "\\(-3\\in\\mathbb{N}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án c. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "bd8e3268bd12",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{12}|\\) equals",
+   "vi": "\\(|-\\sqrt{12}|\\) bằng",
+   "options": [
+    "\\(12\\)",
+    "\\(\\sqrt{12}\\)",
+    "\\(-12\\)",
+    "\\(-\\sqrt{12}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án b. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "f57d58b04c15",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{50}|\\) equals",
+   "vi": "\\(|-\\sqrt{50}|\\) bằng",
+   "options": [
+    "\\(50\\)",
+    "\\(\\sqrt{50}\\)",
+    "\\(-50\\)",
+    "\\(-\\sqrt{50}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án b. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "0e4572734180",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(|#|+|#|-|#|\\).",
+   "en": "Calculate \\(|5.4|+|2.6|-|0.2|\\).",
+   "vi": "Tính \\(|5{,}4|+|2{,}6|-|0{,}2|\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(7.8\\)</span><span class=\"vi\">\\(7{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(8.2\\)</span><span class=\"vi\">\\(8{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(8.8\\)</span><span class=\"vi\">\\(8{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-7.8\\)</span><span class=\"vi\">\\(-7{,}8\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(5.4+2.6-0.2=7.8\\).",
+   "explain_vi": "Đáp án a. \\(5{,}4+2{,}6-0{,}2=7{,}8\\).",
+   "images": [],
+   "id": "f00eaa08bb32",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=#\\).",
+   "en": "Find \\(x\\), given \\(|x|=3\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=3\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(x=0\\)</span><span class=\"vi\">\\(x=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=3\\text{ or }x=-3\\)</span><span class=\"vi\">\\(x=3\\text{ hoặc }x=-3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\text{no value of }x\\)</span><span class=\"vi\">\\(\\text{không có }x\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=3\\)</span><span class=\"vi\">\\(x=3\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án b. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "eb95c9147233",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=#\\).",
+   "en": "Find \\(x\\), given \\(|x|=0\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=0\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(x=-\\dfrac{4}{3}\\)</span><span class=\"vi\">\\(x=-\\dfrac{4}{3}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=\\dfrac{4}{3}\\text{ or }x=-\\dfrac{4}{3}\\)</span><span class=\"vi\">\\(x=\\dfrac{4}{3}\\text{ hoặc }x=-\\dfrac{4}{3}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0\\)</span><span class=\"vi\">\\(x=0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=\\dfrac{4}{3}\\)</span><span class=\"vi\">\\(x=\\dfrac{4}{3}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án c. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "35f87f5d46b8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ #;\\ #;\\ #\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{7};\\ 2.25;\\ 3.6;\\ 0\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{7};\\ 2{,}25;\\ 3{,}6;\\ 0\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(0;\\ 2.25;\\ \\sqrt{7};\\ 3.6\\)</span><span class=\"vi\">\\(0;\\ 2{,}25;\\ \\sqrt{7};\\ 3{,}6\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.6;\\ \\sqrt{7};\\ 2.25;\\ 0\\)</span><span class=\"vi\">\\(3{,}6;\\ \\sqrt{7};\\ 2{,}25;\\ 0\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0;\\ \\sqrt{7};\\ 2.25;\\ 3.6\\)</span><span class=\"vi\">\\(0;\\ \\sqrt{7};\\ 2{,}25;\\ 3{,}6\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.25;\\ 0;\\ \\sqrt{7};\\ 3.6\\)</span><span class=\"vi\">\\(2{,}25;\\ 0;\\ \\sqrt{7};\\ 3{,}6\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\sqrt{7}\\approx 2.65\\); compare as decimals.",
+   "explain_vi": "Đáp án a. \\(\\sqrt{7}\\approx 2{,}65\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "3c0f4a104037",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ -#;\\ -#;\\ -#\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{5};\\ -2.8;\\ -3.1;\\ -2.3\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{5};\\ -2{,}8;\\ -3{,}1;\\ -2{,}3\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(-3.1;\\ -2.8;\\ -2.3;\\ \\sqrt{5}\\)</span><span class=\"vi\">\\(-3{,}1;\\ -2{,}8;\\ -2{,}3;\\ \\sqrt{5}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-3.1;\\ -2.3;\\ -2.8;\\ \\sqrt{5}\\)</span><span class=\"vi\">\\(-3{,}1;\\ -2{,}3;\\ -2{,}8;\\ \\sqrt{5}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-2.8;\\ -3.1;\\ -2.3;\\ \\sqrt{5}\\)</span><span class=\"vi\">\\(-2{,}8;\\ -3{,}1;\\ -2{,}3;\\ \\sqrt{5}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\sqrt{5};\\ -2.3;\\ -2.8;\\ -3.1\\)</span><span class=\"vi\">\\(\\sqrt{5};\\ -2{,}3;\\ -2{,}8;\\ -3{,}1\\)</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(\\sqrt{5}\\approx 2.24\\); compare as decimals.",
+   "explain_vi": "Đáp án a. \\(\\sqrt{5}\\approx 2{,}24\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "915bb7df3fa3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(#\\) and \\(B\\) represents \\(#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(4.6\\) and \\(B\\) represents \\(5.1\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(4{,}6\\), điểm \\(B\\) biểu diễn số \\(5{,}1\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\)</span><span class=\"vi\">\\(2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(9.7\\)</span><span class=\"vi\">\\(9{,}7\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.5\\)</span><span class=\"vi\">\\(-0{,}5\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(AB=|4.6-5.1|=0.5\\).",
+   "explain_vi": "Đáp án b. \\(AB=|4{,}6-5{,}1|=0{,}5\\).",
+   "images": [],
+   "id": "279ec4065977",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(#\\) and \\(B\\) represents \\(-#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(0.2\\) and \\(B\\) represents \\(-7.1\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(0{,}2\\), điểm \\(B\\) biểu diễn số \\(-7{,}1\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(6.9\\)</span><span class=\"vi\">\\(6{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-6.9\\)</span><span class=\"vi\">\\(-6{,}9\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(7.3\\)</span><span class=\"vi\">\\(7{,}3\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-7.3\\)</span><span class=\"vi\">\\(-7{,}3\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(AB=|0.2-\\left(-7.1\\right)|=7.3\\).",
+   "explain_vi": "Đáp án c. \\(AB=|0{,}2-\\left(-7{,}1\\right)|=7{,}3\\).",
+   "images": [],
+   "id": "19ca16df9fd4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Binh \\(#\\), Khoa \\(#\\), Minh \\(#\\), Nam \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Binh \\(1.52\\), Khoa \\(1.679\\), Minh \\(1.619\\), Nam \\(1.492\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Binh \\(1{,}52\\), Khoa \\(1{,}679\\), Minh \\(1{,}619\\), Nam \\(1{,}492\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Minh</span><span class=\"vi\">Minh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Binh</span><span class=\"vi\">Binh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Nam</span><span class=\"vi\">Nam</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Khoa</span><span class=\"vi\">Khoa</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "f4b7b759e005",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Mai \\(#\\), An \\(#\\), Binh \\(#\\), Linh \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Mai \\(1.501\\), An \\(1.653\\), Binh \\(1.523\\), Linh \\(1.531\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Mai \\(1{,}501\\), An \\(1{,}653\\), Binh \\(1{,}523\\), Linh \\(1{,}531\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Mai</span><span class=\"vi\">Mai</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Linh</span><span class=\"vi\">Linh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Binh</span><span class=\"vi\">Binh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">An</span><span class=\"vi\">An</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "6046e581f6f6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Consider the number \\(\\sqrt{#}\\). Which statement is correct?",
+   "en": "Consider the number \\(\\sqrt{3}\\). Which statement is correct?",
+   "vi": "Xét số \\(\\sqrt{3}\\). Khẳng định nào đúng?",
+   "options": [
+    "\\(\\mathbb{R}\\subset\\mathbb{Q}\\)",
+    "\\(\\sqrt{3}\\in\\mathbb{R}\\)",
+    "\\(\\sqrt{3}\\in\\mathbb{Q}\\)",
+    "\\(-\\dfrac{2}{5}\\in\\mathbb{Z}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án b. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "ef717a2054a7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which of the following is true?",
+   "en": "Which of the following is true?",
+   "vi": "Khẳng định nào sau đây đúng?",
+   "options": [
+    "\\(\\mathbb{R}\\subset\\mathbb{Q}\\)",
+    "\\(\\sqrt{12}\\notin\\mathbb{R}\\)",
+    "\\(-3\\in\\mathbb{N}\\)",
+    "\\(\\mathbb{Q}\\subset\\mathbb{R}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "0f5592c95935",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{19}|\\) equals",
+   "vi": "\\(|-\\sqrt{19}|\\) bằng",
+   "options": [
+    "\\(-\\sqrt{19}\\)",
+    "\\(-19\\)",
+    "\\(19\\)",
+    "\\(\\sqrt{19}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án d. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "c4b5bff8da13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(|-#|=-#\\).",
+   "en": "\\(|-6.9|=-6.9\\).",
+   "vi": "\\(|-6{,}9|=-6{,}9\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(|-6.9|=6.9\\).",
+   "explain_vi": "Sai. \\(|-6{,}9|=6{,}9\\).",
+   "images": [],
+   "id": "7bf36705a71e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(|-x|=-x\\) for every real number \\(x\\).",
+   "en": "\\(|-x|=-x\\) for every real number \\(x\\).",
+   "vi": "\\(|-x|=-x\\) với mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b> \\(x\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) if \\(x\\ge 0\\), \\(|x|=-x\\) if \\(x\\lt 0\\).",
+   "explain_vi": "Sai. \\(\\mathbb{Q}\\subset\\mathbb{R}\\); \\(|x|=x\\) nếu \\(x\\ge 0\\), \\(|x|=-x\\) nếu \\(x\\lt 0\\).",
+   "images": [],
+   "id": "dff24405065b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Calculate \\(|#|+|#|-|#|\\).",
+   "en": "Calculate \\(|2.5|+|0.5|-|1.7|\\).",
+   "vi": "Tính \\(|2{,}5|+|0{,}5|-|1{,}7|\\).",
+   "options": [],
+   "answer": "1.3",
+   "explain_en": "Answer: 1.3. \\(2.5+0.5-1.7=1.3\\).",
+   "explain_vi": "Đáp số: 1,3. \\(2{,}5+0{,}5-1{,}7=1{,}3\\).",
+   "images": [],
+   "id": "db9c896035bb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "On a number line, \\(A\\) represents \\(#\\) and \\(B\\) represents \\(#\\). Find the distance \\(AB\\).",
+   "en": "On a number line, \\(A\\) represents \\(7\\) and \\(B\\) represents \\(2.1\\). Find the distance \\(AB\\).",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(7\\), điểm \\(B\\) biểu diễn số \\(2{,}1\\). Tính <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">khoảng cách</b> \\(AB\\).",
+   "options": [],
+   "answer": "4.9",
+   "explain_en": "Answer: 4.9. \\(AB=|7-2.1|=4.9\\).",
+   "explain_vi": "Đáp số: 4,9. \\(AB=|7-2{,}1|=4{,}9\\).",
+   "images": [],
+   "id": "45f9d24a5ee4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Consider the number \\(\\sqrt{#}\\). Which statement is correct?",
+   "en": "Consider the number \\(\\sqrt{20}\\). Which statement is correct?",
+   "vi": "Xét số \\(\\sqrt{20}\\). Khẳng định nào đúng?",
+   "options": [
+    "\\(-\\dfrac{2}{5}\\in\\mathbb{Z}\\)",
+    "\\(\\mathbb{R}\\subset\\mathbb{Q}\\)",
+    "\\(\\sqrt{20}\\in\\mathbb{Q}\\)",
+    "\\(\\mathbb{Q}\\subset\\mathbb{R}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) not a perfect square) is irrational but real.",
+   "explain_vi": "Đáp án d. \\(\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\); \\(\\sqrt{n}\\) (\\(n\\) không chính phương) là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"irrational number\">số vô tỉ</b> nhưng là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"real numbers\">số thực</b>.",
+   "images": [],
+   "id": "aff1811d8fe1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|#|\\) equals",
+   "en": "\\(|0.5|\\) equals",
+   "vi": "\\(|0{,}5|\\) bằng",
+   "options": [
+    "\\(2\\)",
+    "<span class=\"txi\"><span class=\"en\">\\(1.5\\)</span><span class=\"vi\">\\(1{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.5\\)</span><span class=\"vi\">\\(-0{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.5\\)</span><span class=\"vi\">\\(0{,}5\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The absolute value is the distance to \\(0\\): never negative.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"absolute value\">Giá trị tuyệt đối</b> là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">khoảng cách</b> đến điểm \\(0\\), luôn <b class=\"mbl-term\" tabindex=\"0\" data-en=\"non-negative\">không âm</b>.",
+   "images": [],
+   "id": "1af335e328a1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "\\(|-\\sqrt{#}|\\) equals",
+   "en": "\\(|-\\sqrt{35}|\\) equals",
+   "vi": "\\(|-\\sqrt{35}|\\) bằng",
+   "options": [
+    "\\(-35\\)",
+    "\\(\\sqrt{35}\\)",
+    "\\(-\\sqrt{35}\\)",
+    "\\(35\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|-a|=a\\) for \\(a\\ge 0\\).",
+   "explain_vi": "Đáp án b. \\(|-a|=a\\) với \\(a\\ge 0\\).",
+   "images": [],
+   "id": "2ed86624f141",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Calculate \\(|#|+|-#|-|#|\\).",
+   "en": "Calculate \\(|4.4|+|-1.2|-|3.1|\\).",
+   "vi": "Tính \\(|4{,}4|+|-1{,}2|-|3{,}1|\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(8.7\\)</span><span class=\"vi\">\\(8{,}7\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-2.5\\)</span><span class=\"vi\">\\(-2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(2.5\\)</span><span class=\"vi\">\\(2{,}5\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.1\\)</span><span class=\"vi\">\\(0{,}1\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(4.4+1.2-3.1=2.5\\).",
+   "explain_vi": "Đáp án c. \\(4{,}4+1{,}2-3{,}1=2{,}5\\).",
+   "images": [],
+   "id": "0455e56aacf9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=#\\).",
+   "en": "Find \\(x\\), given \\(|x|=0.75\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=0{,}75\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(x=-0.75\\)</span><span class=\"vi\">\\(x=-0{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0.75\\text{ or }x=-0.75\\)</span><span class=\"vi\">\\(x=0{,}75\\text{ hoặc }x=-0{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\text{no value of }x\\)</span><span class=\"vi\">\\(\\text{không có }x\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0.75\\)</span><span class=\"vi\">\\(x=0{,}75\\)</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án b. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "e1acedec72ee",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(x\\), given \\(|x|=-#\\).",
+   "en": "Find \\(x\\), given \\(|x|=-0.75\\).",
+   "vi": "Tìm \\(x\\), biết \\(|x|=-0{,}75\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(x=-0.75\\)</span><span class=\"vi\">\\(x=-0{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0.75\\)</span><span class=\"vi\">\\(x=0{,}75\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\text{no value of }x\\)</span><span class=\"vi\">\\(\\text{không có }x\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(x=0\\)</span><span class=\"vi\">\\(x=0\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(|x|=a\\) (\\(a>0\\)) gives \\(x=\\pm a\\); \\(|x|\\) is never negative.",
+   "explain_vi": "Đáp án c. \\(|x|=a\\) (\\(a>0\\)) cho \\(x=\\pm a\\); \\(|x|\\) không bao giờ âm.",
+   "images": [],
+   "id": "2e13be7b5481",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ #;\\ \\dfrac{#}{#};\\ #\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{15};\\ 0.8;\\ \\dfrac{4}{3};\\ 0.2\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{15};\\ 0{,}8;\\ \\dfrac{4}{3};\\ 0{,}2\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(\\sqrt{15};\\ \\dfrac{4}{3};\\ 0.8;\\ 0.2\\)</span><span class=\"vi\">\\(\\sqrt{15};\\ \\dfrac{4}{3};\\ 0{,}8;\\ 0{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.8;\\ 0.2;\\ \\dfrac{4}{3};\\ \\sqrt{15}\\)</span><span class=\"vi\">\\(0{,}8;\\ 0{,}2;\\ \\dfrac{4}{3};\\ \\sqrt{15}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.2;\\ 0.8;\\ \\dfrac{4}{3};\\ \\sqrt{15}\\)</span><span class=\"vi\">\\(0{,}2;\\ 0{,}8;\\ \\dfrac{4}{3};\\ \\sqrt{15}\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(0.2;\\ \\dfrac{4}{3};\\ 0.8;\\ \\sqrt{15}\\)</span><span class=\"vi\">\\(0{,}2;\\ \\dfrac{4}{3};\\ 0{,}8;\\ \\sqrt{15}\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(\\sqrt{15}\\approx 3.87\\); compare as decimals.",
+   "explain_vi": "Đáp án c. \\(\\sqrt{15}\\approx 3{,}87\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "80dcb0f157cf",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Arrange in ascending order: \\(\\sqrt{#};\\ -#;\\ #;\\ #\\).",
+   "en": "Arrange in ascending order: \\(\\sqrt{6};\\ -0.2;\\ 2.8;\\ 3.8\\).",
+   "vi": "Sắp xếp theo thứ tự tăng dần: \\(\\sqrt{6};\\ -0{,}2;\\ 2{,}8;\\ 3{,}8\\).",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(3.8;\\ 2.8;\\ \\sqrt{6};\\ -0.2\\)</span><span class=\"vi\">\\(3{,}8;\\ 2{,}8;\\ \\sqrt{6};\\ -0{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(\\sqrt{6};\\ -0.2;\\ 2.8;\\ 3.8\\)</span><span class=\"vi\">\\(\\sqrt{6};\\ -0{,}2;\\ 2{,}8;\\ 3{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.2;\\ 2.8;\\ \\sqrt{6};\\ 3.8\\)</span><span class=\"vi\">\\(-0{,}2;\\ 2{,}8;\\ \\sqrt{6};\\ 3{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-0.2;\\ \\sqrt{6};\\ 2.8;\\ 3.8\\)</span><span class=\"vi\">\\(-0{,}2;\\ \\sqrt{6};\\ 2{,}8;\\ 3{,}8\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(\\sqrt{6}\\approx 2.45\\); compare as decimals.",
+   "explain_vi": "Đáp án d. \\(\\sqrt{6}\\approx 2{,}45\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">so sánh</b> dưới dạng số thập phân.",
+   "images": [],
+   "id": "86c9b9b83515",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(#\\) and \\(B\\) represents \\(-#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(1.5\\) and \\(B\\) represents \\(-6.7\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(1{,}5\\), điểm \\(B\\) biểu diễn số \\(-6{,}7\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(5.2\\)</span><span class=\"vi\">\\(5{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-8.2\\)</span><span class=\"vi\">\\(-8{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-5.2\\)</span><span class=\"vi\">\\(-5{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(8.2\\)</span><span class=\"vi\">\\(8{,}2\\)</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(AB=|1.5-\\left(-6.7\\right)|=8.2\\).",
+   "explain_vi": "Đáp án d. \\(AB=|1{,}5-\\left(-6{,}7\\right)|=8{,}2\\).",
+   "images": [],
+   "id": "1feb6deb3087",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "On a number line, \\(A\\) represents \\(-#\\) and \\(B\\) represents \\(-#\\). The distance \\(AB\\) is",
+   "en": "On a number line, \\(A\\) represents \\(-4.5\\) and \\(B\\) represents \\(-0.7\\). The distance \\(AB\\) is",
+   "vi": "Trên <b class=\"mbl-term\" tabindex=\"0\" data-en=\"number line\">trục số</b>, điểm \\(A\\) biểu diễn số \\(-4{,}5\\), điểm \\(B\\) biểu diễn số \\(-0{,}7\\). <b class=\"mbl-term\" tabindex=\"0\" data-en=\"distance\">Khoảng cách</b> \\(AB\\) là",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(5.2\\)</span><span class=\"vi\">\\(5{,}2\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(5.8\\)</span><span class=\"vi\">\\(5{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(3.8\\)</span><span class=\"vi\">\\(3{,}8\\)</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(-3.8\\)</span><span class=\"vi\">\\(-3{,}8\\)</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(AB=|-4.5-\\left(-0.7\\right)|=3.8\\).",
+   "explain_vi": "Đáp án c. \\(AB=|-4{,}5-\\left(-0{,}7\\right)|=3{,}8\\).",
+   "images": [],
+   "id": "62be6ef30ed9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Binh \\(#\\), Khoa \\(#\\), Minh \\(#\\), Lan \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Binh \\(1.527\\), Khoa \\(1.562\\), Minh \\(1.468\\), Lan \\(1.608\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Binh \\(1{,}527\\), Khoa \\(1{,}562\\), Minh \\(1{,}468\\), Lan \\(1{,}608\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Khoa</span><span class=\"vi\">Khoa</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Lan</span><span class=\"vi\">Lan</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Minh</span><span class=\"vi\">Minh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Binh</span><span class=\"vi\">Binh</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "6fe38ee180bb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The heights (m) of four students are: Linh \\(#\\), Hoa \\(#\\), Nam \\(#\\), Lan \\(#\\). Who is the tallest?",
+   "en": "The heights (m) of four students are: Linh \\(1.654\\), Hoa \\(1.488\\), Nam \\(1.585\\), Lan \\(1.537\\). Who is the tallest?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"height\">Chiều cao</b> (m) của bốn bạn là: Linh \\(1{,}654\\), Hoa \\(1{,}488\\), Nam \\(1{,}585\\), Lan \\(1{,}537\\). Bạn nào cao nhất?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Nam</span><span class=\"vi\">Nam</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Linh</span><span class=\"vi\">Linh</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Lan</span><span class=\"vi\">Lan</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Hoa</span><span class=\"vi\">Hoa</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare the decimals digit by digit from the left.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> các số thập phân <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> từ trái sang phải.",
+   "images": [],
+   "id": "4251f62c2832",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

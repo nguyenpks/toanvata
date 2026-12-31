@@ -1,0 +1,1260 @@
+{
+ "lesson": "g8-linfunc-03",
+ "grade": 8,
+ "no": 29,
+ "title": "Hệ số góc của đường thẳng",
+ "path": "lessons/grade8/linear-functions/slope.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The line \\(y=-#x-#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=-6x-5\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-6x-5\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Slope \\(a=-6\\lt 0\\), so the angle is obtuse.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=-6\\lt 0\\) nên góc tạo thành là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "cd100aa19bda",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The lines \\(y=#x+#\\) and \\(y=#x+#\\) are",
+   "en": "The lines \\(y=6x+4\\) and \\(y=6x+1\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=6x+4\\) và \\(y=6x+1\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare the slopes (\\(6\\) and \\(6\\)) and the \\(y\\)-intercepts (\\(4\\) and \\(1\\)).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(6\\) và \\(6\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(4\\) và \\(1\\)).",
+   "images": [],
+   "id": "ea50aa2c1387",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=#-#x\\) is",
+   "en": "The slope of the line \\(y=8-2x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=8-2x\\) là",
+   "options": [
+    "\\(2\\)",
+    "\\(6\\)",
+    "\\(8\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. For \\(y=ax+b\\) the slope is \\(a=-2\\).",
+   "explain_vi": "Đáp án d. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-2\\).",
+   "images": [],
+   "id": "edf0f7334217",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The line \\(y=-#x+#\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "en": "The line \\(y=-5x+2\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-5x+2\\) tạo với trục \\(Ox\\) một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Slope -5 is negative, so the angle is obtuse.",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> -5 < 0 nên góc là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "09f0bd7162d1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The lines \\(y=#x-#\\) and \\(y=#x-#\\) are parallel.",
+   "en": "The lines \\(y=4x-4\\) and \\(y=4x-7\\) are parallel.",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=4x-4\\) và \\(y=4x-7\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Slopes \\(4\\) and \\(4\\): parallel.",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(4\\) và \\(4\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>.",
+   "images": [],
+   "id": "d28b97f85b92",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 50 thousand dong a month plus 30 thousand dong per GB; plan B: 110 thousand dong a month plus 15 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 50 nghìn đồng mỗi tháng cộng 30 nghìn đồng mỗi GB; gói B: 110 nghìn đồng mỗi tháng cộng 15 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [],
+   "answer": "4",
+   "explain_en": "Answer: 4. Intersection of \\(y=30x+50\\) and \\(y=15x+110\\): \\(30x+50=15x+110\\Rightarrow x=4\\).",
+   "explain_vi": "Đáp số: 4. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=30x+50\\) và \\(y=15x+110\\): \\(30x+50=15x+110\\Rightarrow x=4\\).",
+   "images": [],
+   "id": "dc16450227a2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "The line \\(y=#x+b\\) passes through \\(M(-#;\\ #)\\). Find \\(b\\).",
+   "en": "The line \\(y=1x+b\\) passes through \\(M(-4;\\ 5)\\). Find \\(b\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=1x+b\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(-4;\\ 5)\\). Tìm \\(b\\).",
+   "options": [],
+   "answer": "9",
+   "explain_en": "Answer: 9. \\(5=1\\cdot -4+b\\Rightarrow b=9\\).",
+   "explain_vi": "Đáp số: 9. \\(5=1\\cdot -4+b\\Rightarrow b=9\\).",
+   "images": [],
+   "id": "a57ac5c6bd38",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The line \\(y=-#x-#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=-6x-1\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-6x-1\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Slope \\(a=-6\\lt 0\\), so the angle is obtuse.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=-6\\lt 0\\) nên góc tạo thành là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "d05269cc29a4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=#+#x\\) is",
+   "en": "The slope of the line \\(y=8+2x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=8+2x\\) là",
+   "options": [
+    "\\(10\\)",
+    "\\(2\\)",
+    "\\(8\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. For \\(y=ax+b\\) the slope is \\(a=2\\).",
+   "explain_vi": "Đáp án b. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=2\\).",
+   "images": [],
+   "id": "bf413dfe0ac7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=#-#x\\) is",
+   "en": "The slope of the line \\(y=3-5x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=3-5x\\) là",
+   "options": [
+    "\\(-5\\)",
+    "\\(3\\)",
+    "\\(-2\\)",
+    "\\(5\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For \\(y=ax+b\\) the slope is \\(a=-5\\).",
+   "explain_vi": "Đáp án a. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-5\\).",
+   "images": [],
+   "id": "41daba3f14c5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The line \\(y=#x-#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=2x-5\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=2x-5\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Slope \\(a=2>0\\), so the angle is acute.",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=2>0\\) nên góc tạo thành là góc nhọn.",
+   "images": [],
+   "id": "813ae7ea3099",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=-x-#\\) and \\(y=-#-x\\) are",
+   "en": "The lines \\(y=-x-4\\) and \\(y=-4-x\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-x-4\\) và \\(y=-4-x\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare the slopes (\\(-1\\) and \\(-1\\)) and the \\(y\\)-intercepts (\\(-4\\) and \\(-4\\)).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(-1\\) và \\(-1\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(-4\\) và \\(-4\\)).",
+   "images": [],
+   "id": "85d5197e4ba3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=-x-#\\) and \\(y=-x-#\\) are",
+   "en": "The lines \\(y=-x-3\\) and \\(y=-x-1\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-x-3\\) và \\(y=-x-1\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compare the slopes (\\(-1\\) and \\(-1\\)) and the \\(y\\)-intercepts (\\(-3\\) and \\(-1\\)).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(-1\\) và \\(-1\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(-3\\) và \\(-1\\)).",
+   "images": [],
+   "id": "7cd2029b9258",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope # and passes through \\(M(-#;\\ #)\\).",
+   "en": "Find the linear function whose graph has slope 4 and passes through \\(M(-4;\\ 2)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> 4 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(-4;\\ 2)\\).",
+   "options": [
+    "\\(y=4x+2\\)",
+    "\\(y=4x-18\\)",
+    "\\(y=-4x-14\\)",
+    "\\(y=4x+18\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y=4x+b\\); \\(2=4\\cdot -4+b\\Rightarrow b=18\\).",
+   "explain_vi": "Đáp án d. \\(y=4x+b\\); \\(2=4\\cdot -4+b\\Rightarrow b=18\\).",
+   "images": [],
+   "id": "f7fd4eaa4381",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope -# and passes through \\(M(#;\\ #)\\).",
+   "en": "Find the linear function whose graph has slope -5 and passes through \\(M(2;\\ 3)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> -5 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(2;\\ 3)\\).",
+   "options": [
+    "\\(y=-5x+13\\)",
+    "\\(y=-5x+3\\)",
+    "\\(y=2x-1\\)",
+    "\\(y=-5x-13\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(y=-5x+b\\); \\(3=-5\\cdot 2+b\\Rightarrow b=13\\).",
+   "explain_vi": "Đáp án a. \\(y=-5x+b\\); \\(3=-5\\cdot 2+b\\Rightarrow b=13\\).",
+   "images": [],
+   "id": "c2a52c4e0eef",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "The lines \\(y=(m+#)x+#\\) and \\(y=-#x+#\\) intersect when",
+   "en": "The lines \\(y=(m+4)x+5\\) and \\(y=-2x+2\\) intersect when",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m+4)x+5\\) và \\(y=-2x+2\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersect\">cắt nhau</b> khi",
+   "options": [
+    "\\(m\\ne -2\\)",
+    "\\(m\\ne -6,\\ m\\ne -4\\)",
+    "\\(m=-6\\)",
+    "\\(m\\ne -4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Different slopes: \\(m+4\\ne -2\\); also \\(m+4\\ne 0\\) (linear function).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> khác nhau: \\(m+4\\ne -2\\); ngoài ra \\(m+4\\ne 0\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b>).",
+   "images": [],
+   "id": "ef099d5829df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Find \\(m\\) so that \\(y=(m-#)x+#\\) is parallel to \\(y=-x-#\\).",
+   "en": "Find \\(m\\) so that \\(y=(m-5)x+5\\) is parallel to \\(y=-x-5\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m-5)x+5\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-x-5\\).",
+   "options": [
+    "\\(m=-6\\)",
+    "\\(m=-4\\)",
+    "\\(m=-1\\)",
+    "\\(m=4\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Equal slopes: \\(m-5=-1\\Rightarrow m=4\\); the intercepts \\(5\\ne -5\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> bằng nhau: \\(m-5=-1\\Rightarrow m=4\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> \\(5\\ne -5\\).",
+   "images": [],
+   "id": "1907aaa0d34c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 0 thousand dong a month plus 25 thousand dong per GB; plan B: 120 thousand dong a month plus 10 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 0 nghìn đồng mỗi tháng cộng 25 nghìn đồng mỗi GB; gói B: 120 nghìn đồng mỗi tháng cộng 10 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(8\\text{ GB}\\)",
+    "\\(10\\text{ GB}\\)",
+    "\\(16\\text{ GB}\\)",
+    "\\(7\\text{ GB}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Intersection of \\(y=25x+0\\) and \\(y=10x+120\\): \\(25x+0=10x+120\\Rightarrow x=8\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=25x+0\\) và \\(y=10x+120\\): \\(25x+0=10x+120\\Rightarrow x=8\\).",
+   "images": [],
+   "id": "43f37d0ef7d3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 50 thousand dong a month plus 25 thousand dong per GB; plan B: 140 thousand dong a month plus 20 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 50 nghìn đồng mỗi tháng cộng 25 nghìn đồng mỗi GB; gói B: 140 nghìn đồng mỗi tháng cộng 20 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(38\\text{ GB}\\)",
+    "\\(18\\text{ GB}\\)",
+    "\\(20\\text{ GB}\\)",
+    "\\(36\\text{ GB}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Intersection of \\(y=25x+50\\) and \\(y=20x+140\\): \\(25x+50=20x+140\\Rightarrow x=18\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=25x+50\\) và \\(y=20x+140\\): \\(25x+50=20x+140\\Rightarrow x=18\\).",
+   "images": [],
+   "id": "c0b60c31553e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The line \\(y=-x+#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=-x+1\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-x+1\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Slope \\(a=-1\\lt 0\\), so the angle is obtuse.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=-1\\lt 0\\) nên góc tạo thành là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "4e958c13d979",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The lines \\(y=#x+#\\) and \\(y=#+#x\\) are",
+   "en": "The lines \\(y=3x+3\\) and \\(y=3+3x\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=3x+3\\) và \\(y=3+3x\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compare the slopes (\\(3\\) and \\(3\\)) and the \\(y\\)-intercepts (\\(3\\) and \\(3\\)).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(3\\) và \\(3\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(3\\) và \\(3\\)).",
+   "images": [],
+   "id": "94a7ccbc655b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=#-#x\\) is",
+   "en": "The slope of the line \\(y=2-7x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=2-7x\\) là",
+   "options": [
+    "\\(-7\\)",
+    "\\(7\\)",
+    "\\(-5\\)",
+    "\\(2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For \\(y=ax+b\\) the slope is \\(a=-7\\).",
+   "explain_vi": "Đáp án a. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-7\\).",
+   "images": [],
+   "id": "95b5e44309fe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The line \\(y=#x-#\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "en": "The line \\(y=3x-3\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=3x-3\\) tạo với trục \\(Ox\\) một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Slope 3 is positive, so the angle is acute.",
+   "explain_vi": "Sai. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> 3 > 0 nên góc là góc nhọn.",
+   "images": [],
+   "id": "bc6f002988ab",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The lines \\(y=-#x-#\\) and \\(y=-#x-#\\) are parallel.",
+   "en": "The lines \\(y=-2x-5\\) and \\(y=-4x-6\\) are parallel.",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-2x-5\\) và \\(y=-4x-6\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Slopes \\(-2\\) and \\(-4\\): intersecting.",
+   "explain_vi": "Sai. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(-2\\) và \\(-4\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersect\">cắt nhau</b>.",
+   "images": [],
+   "id": "3d79b8257c6c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 50 thousand dong a month plus 25 thousand dong per GB; plan B: 170 thousand dong a month plus 20 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 50 nghìn đồng mỗi tháng cộng 25 nghìn đồng mỗi GB; gói B: 170 nghìn đồng mỗi tháng cộng 20 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [],
+   "answer": "24",
+   "explain_en": "Answer: 24. Intersection of \\(y=25x+50\\) and \\(y=20x+170\\): \\(25x+50=20x+170\\Rightarrow x=24\\).",
+   "explain_vi": "Đáp số: 24. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=25x+50\\) và \\(y=20x+170\\): \\(25x+50=20x+170\\Rightarrow x=24\\).",
+   "images": [],
+   "id": "32eaa9f7581b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "The line \\(y=#x+b\\) passes through \\(M(#;\\ -#)\\). Find \\(b\\).",
+   "en": "The line \\(y=2x+b\\) passes through \\(M(3;\\ -6)\\). Find \\(b\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=2x+b\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(3;\\ -6)\\). Tìm \\(b\\).",
+   "options": [],
+   "answer": "-12",
+   "explain_en": "Answer: -12. \\(-6=2\\cdot 3+b\\Rightarrow b=-12\\).",
+   "explain_vi": "Đáp số: -12. \\(-6=2\\cdot 3+b\\Rightarrow b=-12\\).",
+   "images": [],
+   "id": "8c7f1d1ed61c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The line \\(y=#x-#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=2x-6\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=2x-6\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Slope \\(a=2>0\\), so the angle is acute.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=2>0\\) nên góc tạo thành là góc nhọn.",
+   "images": [],
+   "id": "a121b4eef586",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=-#x-#\\) is",
+   "en": "The slope of the line \\(y=-5x-2\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-5x-2\\) là",
+   "options": [
+    "\\(-2\\)",
+    "\\(-5\\)",
+    "\\(-7\\)",
+    "\\(5\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. For \\(y=ax+b\\) the slope is \\(a=-5\\).",
+   "explain_vi": "Đáp án b. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-5\\).",
+   "images": [],
+   "id": "c3e22a0d0080",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=-x-#\\) is",
+   "en": "The slope of the line \\(y=-x-5\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-x-5\\) là",
+   "options": [
+    "\\(-1\\)",
+    "\\(-6\\)",
+    "\\(1\\)",
+    "\\(-5\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For \\(y=ax+b\\) the slope is \\(a=-1\\).",
+   "explain_vi": "Đáp án a. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-1\\).",
+   "images": [],
+   "id": "1a3b4a3b7e0b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The line \\(y=-x-#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=-x-4\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-x-4\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Slope \\(a=-1\\lt 0\\), so the angle is obtuse.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=-1\\lt 0\\) nên góc tạo thành là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "8e7d09fc7357",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=#x-#\\) and \\(y=#x\\) are",
+   "en": "The lines \\(y=4x-6\\) and \\(y=2x\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=4x-6\\) và \\(y=2x\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Compare the slopes (\\(4\\) and \\(2\\)) and the \\(y\\)-intercepts (\\(-6\\) and \\(0\\)).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(4\\) và \\(2\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(-6\\) và \\(0\\)).",
+   "images": [],
+   "id": "a2bb23c0f35b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=-#x+#\\) and \\(y=-#x-#\\) are",
+   "en": "The lines \\(y=-6x+6\\) and \\(y=-8x-6\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-6x+6\\) và \\(y=-8x-6\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compare the slopes (\\(-6\\) and \\(-8\\)) and the \\(y\\)-intercepts (\\(6\\) and \\(-6\\)).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(-6\\) và \\(-8\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(6\\) và \\(-6\\)).",
+   "images": [],
+   "id": "1adc7cd42a26",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(m\\) so that \\(y=(m+#)x+#\\) is parallel to \\(y=#x+#\\).",
+   "en": "Find \\(m\\) so that \\(y=(m+5)x+4\\) is parallel to \\(y=5x+3\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m+5)x+4\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=5x+3\\).",
+   "options": [
+    "\\(m=10\\)",
+    "\\(m=0\\)",
+    "\\(m=5\\)",
+    "\\(m=1\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Equal slopes: \\(m+5=5\\Rightarrow m=0\\); the intercepts \\(4\\ne 3\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> bằng nhau: \\(m+5=5\\Rightarrow m=0\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> \\(4\\ne 3\\).",
+   "images": [],
+   "id": "2d6c6f85ced8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope # and passes through \\(M(#;\\ -#)\\).",
+   "en": "Find the linear function whose graph has slope 3 and passes through \\(M(2;\\ -5)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> 3 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(2;\\ -5)\\).",
+   "options": [
+    "\\(y=3x-5\\)",
+    "\\(y=3x+11\\)",
+    "\\(y=3x-11\\)",
+    "\\(y=2x-9\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(y=3x+b\\); \\(-5=3\\cdot 2+b\\Rightarrow b=-11\\).",
+   "explain_vi": "Đáp án c. \\(y=3x+b\\); \\(-5=3\\cdot 2+b\\Rightarrow b=-11\\).",
+   "images": [],
+   "id": "e65123dfef5b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope -# and passes through \\(M(-#;\\ -#)\\).",
+   "en": "Find the linear function whose graph has slope -3 and passes through \\(M(-1;\\ -4)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> -3 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(-1;\\ -4)\\).",
+   "options": [
+    "\\(y=-3x-4\\)",
+    "\\(y=-3x+7\\)",
+    "\\(y=-x-5\\)",
+    "\\(y=-3x-7\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(y=-3x+b\\); \\(-4=-3\\cdot -1+b\\Rightarrow b=-7\\).",
+   "explain_vi": "Đáp án d. \\(y=-3x+b\\); \\(-4=-3\\cdot -1+b\\Rightarrow b=-7\\).",
+   "images": [],
+   "id": "415d73f29189",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 100 thousand dong a month plus 20 thousand dong per GB; plan B: 160 thousand dong a month plus 5 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 100 nghìn đồng mỗi tháng cộng 20 nghìn đồng mỗi GB; gói B: 160 nghìn đồng mỗi tháng cộng 5 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(8\\text{ GB}\\)",
+    "\\(4\\text{ GB}\\)",
+    "\\(17\\text{ GB}\\)",
+    "\\(6\\text{ GB}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Intersection of \\(y=20x+100\\) and \\(y=5x+160\\): \\(20x+100=5x+160\\Rightarrow x=4\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=20x+100\\) và \\(y=5x+160\\): \\(20x+100=5x+160\\Rightarrow x=4\\).",
+   "images": [],
+   "id": "ca25e400ecbe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 100 thousand dong a month plus 30 thousand dong per GB; plan B: 220 thousand dong a month plus 15 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 100 nghìn đồng mỗi tháng cộng 30 nghìn đồng mỗi GB; gói B: 220 nghìn đồng mỗi tháng cộng 15 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(21\\text{ GB}\\)",
+    "\\(16\\text{ GB}\\)",
+    "\\(8\\text{ GB}\\)",
+    "\\(10\\text{ GB}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Intersection of \\(y=30x+100\\) and \\(y=15x+220\\): \\(30x+100=15x+220\\Rightarrow x=8\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=30x+100\\) và \\(y=15x+220\\): \\(30x+100=15x+220\\Rightarrow x=8\\).",
+   "images": [],
+   "id": "22d255ec6505",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The lines \\(y=(m+#)x+#\\) and \\(y=-#x-#\\) intersect when",
+   "en": "The lines \\(y=(m+3)x+3\\) and \\(y=-5x-2\\) intersect when",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m+3)x+3\\) và \\(y=-5x-2\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersect\">cắt nhau</b> khi",
+   "options": [
+    "\\(m=-8\\)",
+    "\\(m\\ne -5\\)",
+    "\\(m\\ne -3\\)",
+    "\\(m\\ne -8,\\ m\\ne -3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Different slopes: \\(m+3\\ne -5\\); also \\(m+3\\ne 0\\) (linear function).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> khác nhau: \\(m+3\\ne -5\\); ngoài ra \\(m+3\\ne 0\\) (<b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b>).",
+   "images": [],
+   "id": "6a4094d57bcf",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The line \\(y=#x+#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=2x+5\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=2x+5\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Slope \\(a=2>0\\), so the angle is acute.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=2>0\\) nên góc tạo thành là góc nhọn.",
+   "images": [],
+   "id": "55867cb5cf96",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The lines \\(y=x+#\\) and \\(y=x+#\\) are",
+   "en": "The lines \\(y=x+1\\) and \\(y=x+3\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=x+1\\) và \\(y=x+3\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Compare the slopes (\\(1\\) and \\(1\\)) and the \\(y\\)-intercepts (\\(1\\) and \\(3\\)).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(1\\) và \\(1\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(1\\) và \\(3\\)).",
+   "images": [],
+   "id": "7c3d03a1eb7d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=-#+#x\\) is",
+   "en": "The slope of the line \\(y=-4+7x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-4+7x\\) là",
+   "options": [
+    "\\(7\\)",
+    "\\(-4\\)",
+    "\\(-7\\)",
+    "\\(3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. For \\(y=ax+b\\) the slope is \\(a=7\\).",
+   "explain_vi": "Đáp án a. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=7\\).",
+   "images": [],
+   "id": "029f2f97743c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The line \\(y=-#x+#\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "en": "The line \\(y=-3x+1\\) makes an obtuse angle with the \\(x\\)-axis.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-3x+1\\) tạo với trục \\(Ox\\) một <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Slope -3 is negative, so the angle is obtuse.",
+   "explain_vi": "Đúng. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> -3 < 0 nên góc là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"obtuse angle\">góc tù</b>.",
+   "images": [],
+   "id": "e199bdd2c98f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The lines \\(y=-#x-#\\) and \\(y=-#x\\) are parallel.",
+   "en": "The lines \\(y=-5x-1\\) and \\(y=-3x\\) are parallel.",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-5x-1\\) và \\(y=-3x\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b>.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Slopes \\(-5\\) and \\(-3\\): intersecting.",
+   "explain_vi": "Sai. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(-5\\) và \\(-3\\): <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersect\">cắt nhau</b>.",
+   "images": [],
+   "id": "c84342684710",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 100 thousand dong a month plus 20 thousand dong per GB; plan B: 250 thousand dong a month plus 10 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 100 nghìn đồng mỗi tháng cộng 20 nghìn đồng mỗi GB; gói B: 250 nghìn đồng mỗi tháng cộng 10 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [],
+   "answer": "15",
+   "explain_en": "Answer: 15. Intersection of \\(y=20x+100\\) and \\(y=10x+250\\): \\(20x+100=10x+250\\Rightarrow x=15\\).",
+   "explain_vi": "Đáp số: 15. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=20x+100\\) và \\(y=10x+250\\): \\(20x+100=10x+250\\Rightarrow x=15\\).",
+   "images": [],
+   "id": "4ab4c4437468",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "The line \\(y=-#x+b\\) passes through \\(M(-#;\\ #)\\). Find \\(b\\).",
+   "en": "The line \\(y=-2x+b\\) passes through \\(M(-3;\\ 6)\\). Find \\(b\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=-2x+b\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(-3;\\ 6)\\). Tìm \\(b\\).",
+   "options": [],
+   "answer": "0",
+   "explain_en": "Answer: 0. \\(6=-2\\cdot -3+b\\Rightarrow b=0\\).",
+   "explain_vi": "Đáp số: 0. \\(6=-2\\cdot -3+b\\Rightarrow b=0\\).",
+   "images": [],
+   "id": "fc2e7f423029",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The line \\(y=#x+#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=3x+1\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=3x+1\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Slope \\(a=3>0\\), so the angle is acute.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=3>0\\) nên góc tạo thành là góc nhọn.",
+   "images": [],
+   "id": "6e9c9428afb3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=#-#x\\) is",
+   "en": "The slope of the line \\(y=4-2x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=4-2x\\) là",
+   "options": [
+    "\\(6\\)",
+    "\\(4\\)",
+    "\\(-2\\)",
+    "\\(2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. For \\(y=ax+b\\) the slope is \\(a=-2\\).",
+   "explain_vi": "Đáp án c. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=-2\\).",
+   "images": [],
+   "id": "2ada766c54b8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "The slope of the line \\(y=-#+#x\\) is",
+   "en": "The slope of the line \\(y=-5+2x\\) is",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-5+2x\\) là",
+   "options": [
+    "\\(-3\\)",
+    "\\(-2\\)",
+    "\\(-5\\)",
+    "\\(2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. For \\(y=ax+b\\) the slope is \\(a=2\\).",
+   "explain_vi": "Đáp án d. Với \\(y=ax+b\\), <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> là \\(a=2\\).",
+   "images": [],
+   "id": "64d0b6358ebb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The line \\(y=x+#\\) makes with the \\(x\\)-axis",
+   "en": "The line \\(y=x+3\\) makes with the \\(x\\)-axis",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">Đường thẳng</b> \\(y=x+3\\) tạo với trục \\(Ox\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">an acute angle</span><span class=\"vi\">góc nhọn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a right angle</span><span class=\"vi\">góc vuông</span></span>",
+    "<span class=\"txi\"><span class=\"en\">a straight angle</span><span class=\"vi\">góc bẹt</span></span>",
+    "<span class=\"txi\"><span class=\"en\">an obtuse angle</span><span class=\"vi\">góc tù</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Slope \\(a=1>0\\), so the angle is acute.",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> \\(a=1>0\\) nên góc tạo thành là góc nhọn.",
+   "images": [],
+   "id": "f4e2ad061e52",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=-#x+#\\) and \\(y=-#x\\) are",
+   "en": "The lines \\(y=-4x+6\\) and \\(y=-6x\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-4x+6\\) và \\(y=-6x\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Compare the slopes (\\(-4\\) and \\(-6\\)) and the \\(y\\)-intercepts (\\(6\\) and \\(0\\)).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(-4\\) và \\(-6\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(6\\) và \\(0\\)).",
+   "images": [],
+   "id": "be2e507ced0e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "The lines \\(y=-x+#\\) and \\(y=#-x\\) are",
+   "en": "The lines \\(y=-x+1\\) and \\(y=1-x\\) are",
+   "vi": "Hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=-x+1\\) và \\(y=1-x\\)",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">coincident</span><span class=\"vi\">trùng nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">parallel</span><span class=\"vi\">song song</span></span>",
+    "<span class=\"txi\"><span class=\"en\">intersecting</span><span class=\"vi\">cắt nhau</span></span>",
+    "<span class=\"txi\"><span class=\"en\">the same line as the \\(x\\)-axis</span><span class=\"vi\">trùng với trục hoành</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Compare the slopes (\\(-1\\) and \\(-1\\)) and the \\(y\\)-intercepts (\\(1\\) and \\(1\\)).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"compare\">So sánh</b> <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> (\\(-1\\) và \\(-1\\)) và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> (\\(1\\) và \\(1\\)).",
+   "images": [],
+   "id": "fb909c34ef75",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find \\(m\\) so that \\(y=(m-#)x-#\\) is parallel to \\(y=#x+#\\).",
+   "en": "Find \\(m\\) so that \\(y=(m-1)x-1\\) is parallel to \\(y=2x+6\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m-1)x-1\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=2x+6\\).",
+   "options": [
+    "\\(m=2\\)",
+    "\\(m=-3\\)",
+    "\\(m=1\\)",
+    "\\(m=3\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Equal slopes: \\(m-1=2\\Rightarrow m=3\\); the intercepts \\(-1\\ne 6\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> bằng nhau: \\(m-1=2\\Rightarrow m=3\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> \\(-1\\ne 6\\).",
+   "images": [],
+   "id": "ab27dbd990ab",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope -# and passes through \\(M(#;\\ -#)\\).",
+   "en": "Find the linear function whose graph has slope -3 and passes through \\(M(1;\\ -2)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> -3 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(1;\\ -2)\\).",
+   "options": [
+    "\\(y=-3x+1\\)",
+    "\\(y=-3x-1\\)",
+    "\\(y=x-3\\)",
+    "\\(y=-3x-2\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(y=-3x+b\\); \\(-2=-3\\cdot 1+b\\Rightarrow b=1\\).",
+   "explain_vi": "Đáp án a. \\(y=-3x+b\\); \\(-2=-3\\cdot 1+b\\Rightarrow b=1\\).",
+   "images": [],
+   "id": "06ad2235750c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Find the linear function whose graph has slope -# and passes through \\(M(#;\\ -#)\\).",
+   "en": "Find the linear function whose graph has slope -2 and passes through \\(M(3;\\ -4)\\).",
+   "vi": "Tìm <b class=\"mbl-term\" tabindex=\"0\" data-en=\"linear function\">hàm số bậc nhất</b> có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"graph\">đồ thị</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">hệ số góc</b> -2 và <b class=\"mbl-term\" tabindex=\"0\" data-en=\"pass through\">đi qua</b> điểm \\(M(3;\\ -4)\\).",
+   "options": [
+    "\\(y=-2x-2\\)",
+    "\\(y=-2x+2\\)",
+    "\\(y=-2x-4\\)",
+    "\\(y=3x-13\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(y=-2x+b\\); \\(-4=-2\\cdot 3+b\\Rightarrow b=2\\).",
+   "explain_vi": "Đáp án b. \\(y=-2x+b\\); \\(-4=-2\\cdot 3+b\\Rightarrow b=2\\).",
+   "images": [],
+   "id": "7dc68f6ac783",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Find \\(m\\) so that \\(y=(m+#)x-#\\) is parallel to \\(y=#x-#\\).",
+   "en": "Find \\(m\\) so that \\(y=(m+1)x-6\\) is parallel to \\(y=6x-2\\).",
+   "vi": "Tìm \\(m\\) để <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=(m+1)x-6\\) <b class=\"mbl-term\" tabindex=\"0\" data-en=\"parallel\">song song</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"line\">đường thẳng</b> \\(y=6x-2\\).",
+   "options": [
+    "\\(m=7\\)",
+    "\\(m=5\\)",
+    "\\(m=6\\)",
+    "\\(m=-5\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Equal slopes: \\(m+1=6\\Rightarrow m=5\\); the intercepts \\(-6\\ne -2\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"slope\">Hệ số góc</b> bằng nhau: \\(m+1=6\\Rightarrow m=5\\); <b class=\"mbl-term\" tabindex=\"0\" data-en=\"y-intercept\">tung độ gốc</b> \\(-6\\ne -2\\).",
+   "images": [],
+   "id": "8296ef37b18c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 100 thousand dong a month plus 30 thousand dong per GB; plan B: 250 thousand dong a month plus 25 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 100 nghìn đồng mỗi tháng cộng 30 nghìn đồng mỗi GB; gói B: 250 nghìn đồng mỗi tháng cộng 25 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(32\\text{ GB}\\)",
+    "\\(70\\text{ GB}\\)",
+    "\\(60\\text{ GB}\\)",
+    "\\(30\\text{ GB}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Intersection of \\(y=30x+100\\) and \\(y=25x+250\\): \\(30x+100=25x+250\\Rightarrow x=30\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=30x+100\\) và \\(y=25x+250\\): \\(30x+100=25x+250\\Rightarrow x=30\\).",
+   "images": [],
+   "id": "42cdf496ba16",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Plan A: # thousand dong a month plus # thousand dong per GB; plan B: # thousand dong a month plus # thousand dong per GB. For how many GB do the two plans cost the same?",
+   "en": "Plan A: 100 thousand dong a month plus 25 thousand dong per GB; plan B: 220 thousand dong a month plus 10 thousand dong per GB. For how many GB do the two plans cost the same?",
+   "vi": "Gói A: 100 nghìn đồng mỗi tháng cộng 25 nghìn đồng mỗi GB; gói B: 220 nghìn đồng mỗi tháng cộng 10 nghìn đồng mỗi GB. Dùng bao nhiêu GB thì hai gói có chi phí bằng nhau?",
+   "options": [
+    "\\(8\\text{ GB}\\)",
+    "\\(10\\text{ GB}\\)",
+    "\\(21\\text{ GB}\\)",
+    "\\(16\\text{ GB}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Intersection of \\(y=25x+100\\) and \\(y=10x+220\\): \\(25x+100=10x+220\\Rightarrow x=8\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"intersection point\">Giao điểm</b> của \\(y=25x+100\\) và \\(y=10x+220\\): \\(25x+100=10x+220\\Rightarrow x=8\\).",
+   "images": [],
+   "id": "b292ac1600dc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

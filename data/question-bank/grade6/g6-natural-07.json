@@ -1,0 +1,1260 @@
+{
+ "lesson": "g6-natural-07",
+ "grade": 6,
+ "no": 7,
+ "title": "Thứ tự thực hiện các phép tính",
+ "path": "lessons/grade6/natural-numbers/order-of-operations.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\cdot #^#\\).",
+   "en": "Evaluate \\(39+5\\cdot 6^2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(39+5\\cdot 6^2\\).",
+   "options": [
+    "\\(939\\)",
+    "\\(99\\)",
+    "\\(1584\\)",
+    "\\(219\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "daecb91eae35",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(78-3\\cdot 8+5\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(78-3\\cdot 8+5\\).",
+   "options": [
+    "\\(69\\)",
+    "\\(39\\)",
+    "\\(605\\)",
+    "\\(59\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "fb2d3c5c7a24",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([5+3\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([5+3\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "options": [
+    "\\(416\\)",
+    "\\(200\\)",
+    "\\(176\\)",
+    "\\(161\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(176\\).",
+   "explain_vi": "Đáp án c. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(176\\).",
+   "images": [],
+   "id": "233860d4227e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "In an expression with only addition and subtraction, we calculate from left to right.",
+   "en": "In an expression with only addition and subtraction, we calculate from left to right.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">Biểu thức</b> chỉ có cộng và trừ thì tính từ trái sang phải.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "cf681388ecab",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(#+#\\cdot #=#\\).",
+   "en": "\\(8+8\\cdot 3=48\\).",
+   "vi": "\\(8+8\\cdot 3=48\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Multiplication first: \\(8+24=32\\).",
+   "explain_vi": "Sai. Nhân trước: \\(8+24=32\\).",
+   "images": [],
+   "id": "dd9219074fd0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(85-7\\cdot 2+7\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(85-7\\cdot 2+7\\).",
+   "options": [],
+   "answer": "78",
+   "explain_en": "Answer: 78. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp số: 78. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "ad6a386db07c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([2+6\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([2+6\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "options": [],
+   "answer": "88",
+   "explain_en": "Answer: 88. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(88\\).",
+   "explain_vi": "Đáp số: 88. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(88\\).",
+   "images": [],
+   "id": "8f678a935860",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\div #\\cdot #\\).",
+   "en": "Evaluate \\(27+25\\div 5\\cdot 2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(27+25:5\\cdot 2\\).",
+   "options": [
+    "\\(64\\)",
+    "\\(37\\)",
+    "\\(38\\)",
+    "\\(35\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "9a33ea4d033b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\div #\\cdot #\\).",
+   "en": "Evaluate \\(71+30\\div 6\\cdot 6\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(71+30:6\\cdot 6\\).",
+   "options": [
+    "\\(456\\)",
+    "\\(101\\)",
+    "\\(102\\)",
+    "\\(99\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "361605dd8f4c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#a+b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(4a+b\\) when \\(a=19\\) and \\(b=3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4a+b\\) khi \\(a=19\\), \\(b=3\\).",
+   "options": [
+    "\\(82\\)",
+    "\\(73\\)",
+    "\\(79\\)",
+    "\\(98\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án c. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "6d2477c1ff54",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\cdot #^#\\).",
+   "en": "Evaluate \\(29+2\\cdot 5^2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(29+2\\cdot 5^2\\).",
+   "options": [
+    "\\(49\\)",
+    "\\(79\\)",
+    "\\(775\\)",
+    "\\(129\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "ad2a66ffc2f7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(6\\cdot\\{7+[16-(6-4)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(6\\cdot\\{7+[16-(6-4)]\\}\\).",
+   "options": [
+    "\\(126\\)",
+    "\\(56\\)",
+    "\\(127\\)",
+    "\\(78\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(126\\).",
+   "explain_vi": "Đáp án a. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(126\\).",
+   "images": [],
+   "id": "4d01fbfdd13d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([1+6\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([1+6\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "options": [
+    "\\(98\\)",
+    "\\(85\\)",
+    "\\(86\\)",
+    "\\(110\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(86\\).",
+   "explain_vi": "Đáp án c. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(86\\).",
+   "images": [],
+   "id": "b40a0660b7de",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(4\\cdot\\{9+[21-(11-4)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4\\cdot\\{9+[21-(11-4)]\\}\\).",
+   "options": [
+    "\\(93\\)",
+    "\\(60\\)",
+    "\\(50\\)",
+    "\\(92\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(92\\).",
+   "explain_vi": "Đáp án d. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(92\\).",
+   "images": [],
+   "id": "d8c34ba496a5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\(#a+b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(4a+b\\) when \\(a=17\\) and \\(b=11\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4a+b\\) khi \\(a=17\\), \\(b=11\\).",
+   "options": [
+    "\\(90\\)",
+    "\\(57\\)",
+    "\\(79\\)",
+    "\\(96\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án c. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "a0ca94b1fbea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Tuan has # # VND and buys # books at # # VND each and # pens at # VND each. How much money is left?",
+   "en": "Tuan has 269 000 VND and buys 2 books at 12 000 VND each and 3 pens at 7000 VND each. How much money is left?",
+   "vi": "Bạn Tuan có 269 000 đồng, mua 2 quyển sách giá 12 000 đồng mỗi quyển và 3 cây bút giá 7000 đồng mỗi cây. Bạn còn bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">234 000 VND</span><span class=\"vi\">234 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">266 000 VND</span><span class=\"vi\">266 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">45 000 VND</span><span class=\"vi\">45 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">224 000 VND</span><span class=\"vi\">224 000 đồng</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(269\\,000-(2\\cdot 12\\,000+3\\cdot 7000)=224\\,000\\).",
+   "explain_vi": "Đáp án d. \\(269\\,000-(2\\cdot 12\\,000+3\\cdot 7000)=224\\,000\\).",
+   "images": [],
+   "id": "c83a382f66df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist rides for # hours at # km/h and then for # hours at # km/h. Which expression gives the total distance, and what is it?",
+   "en": "A cyclist rides for 4 hours at 15 km/h and then for 3 hours at 10 km/h. Which expression gives the total distance, and what is it?",
+   "vi": "Một người đi xe đạp 4 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 15 km/h, rồi 3 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 10 km/h. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">Biểu thức</b> nào cho tổng quãng đường và quãng đường đó là bao nhiêu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\((15+10)\\cdot(4+3)=175\\) km</span><span class=\"vi\">\\((15+10)\\cdot(4+3)=175\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(15+4+10+3=32\\) km</span><span class=\"vi\">\\(15+4+10+3=32\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(15\\cdot 3+10\\cdot 4=85\\) km</span><span class=\"vi\">\\(15\\cdot 3+10\\cdot 4=85\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(15\\cdot 4+10\\cdot 3=90\\) km</span><span class=\"vi\">\\(15\\cdot 4+10\\cdot 3=90\\) km</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. distance = speed · time for each part.",
+   "explain_vi": "Đáp án d. quãng đường = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> · thời gian cho từng chặng.",
+   "images": [],
+   "id": "c0eb7250422e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular garden is # m long and # m wide. A square pond of side # m is dug in it. What area of the garden is left?",
+   "en": "A rectangular garden is 13 m long and 17 m wide. A square pond of side 2 m is dug in it. What area of the garden is left?",
+   "vi": "Một mảnh vườn hình chữ nhật dài 13 m, rộng 17 m. Người ta đào một ao hình vuông cạnh 2 m trong vườn. Diện tích còn lại là bao nhiêu?",
+   "options": [
+    "\\(221\\text{ m}^2\\)",
+    "\\(217\\text{ m}^2\\)",
+    "\\(213\\text{ m}^2\\)",
+    "\\(165\\text{ m}^2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(13\\cdot 17-2^2=217\\).",
+   "explain_vi": "Đáp án b. \\(13\\cdot 17-2^2=217\\).",
+   "images": [],
+   "id": "c98482260c3d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(8\\cdot\\{9+[16-(6-4)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(8\\cdot\\{9+[16-(6-4)]\\}\\).",
+   "options": [
+    "\\(184\\)",
+    "\\(185\\)",
+    "\\(120\\)",
+    "\\(86\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(184\\).",
+   "explain_vi": "Đáp án a. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(184\\).",
+   "images": [],
+   "id": "0a733d27b2c8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\cdot #^#\\).",
+   "en": "Evaluate \\(36+6\\cdot 7^2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(36+6\\cdot 7^2\\).",
+   "options": [
+    "\\(120\\)",
+    "\\(330\\)",
+    "\\(2058\\)",
+    "\\(1800\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "922fca4468ea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(92-5\\cdot 8+4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(92-5\\cdot 8+4\\).",
+   "options": [
+    "\\(700\\)",
+    "\\(32\\)",
+    "\\(56\\)",
+    "\\(64\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "a9db0f3b8d6e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([8+7\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([8+7\\cdot(5\\cdot 3-2^3)]\\cdot 2\\).",
+   "options": [
+    "\\(210\\)",
+    "\\(142\\)",
+    "\\(114\\)",
+    "\\(106\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(114\\).",
+   "explain_vi": "Đáp án c. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(114\\).",
+   "images": [],
+   "id": "630428809e80",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(#+#\\cdot #=#\\).",
+   "en": "\\(29+3\\cdot 5=44\\).",
+   "vi": "\\(29+3\\cdot 5=44\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Multiplication first: \\(29+15=44\\).",
+   "explain_vi": "Đúng. Nhân trước: \\(29+15=44\\).",
+   "images": [],
+   "id": "a7c03c1e2ed7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(#-#+#=#\\).",
+   "en": "\\(20-8+2=10\\).",
+   "vi": "\\(20-8+2=10\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "a052ceaaceaa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(125-6\\cdot 11+6\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(125-6\\cdot 11+6\\).",
+   "options": [],
+   "answer": "65",
+   "explain_en": "Answer: 65. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp số: 65. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "e837128a8563",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(8\\cdot\\{8+[22-(12-4)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(8\\cdot\\{8+[22-(12-4)]\\}\\).",
+   "options": [],
+   "answer": "176",
+   "explain_en": "Answer: 176. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(176\\).",
+   "explain_vi": "Đáp số: 176. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(176\\).",
+   "images": [],
+   "id": "71ce3c571f96",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(79-3\\cdot 5+7\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(79-3\\cdot 5+7\\).",
+   "options": [
+    "\\(85\\)",
+    "\\(71\\)",
+    "\\(43\\)",
+    "\\(387\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "b06717f55734",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(56-2\\cdot 8+5\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(56-2\\cdot 8+5\\).",
+   "options": [
+    "\\(30\\)",
+    "\\(437\\)",
+    "\\(55\\)",
+    "\\(45\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "e202d7bce37f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(a^#+#b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(a^2+2b\\) when \\(a=16\\) and \\(b=20\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(a^2+2b\\) khi \\(a=16\\), \\(b=20\\).",
+   "options": [
+    "\\(312\\)",
+    "\\(296\\)",
+    "\\(256\\)",
+    "\\(316\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án b. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "b5e4f34817e7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\cdot #^#\\).",
+   "en": "Evaluate \\(81+6\\cdot 7^2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(81+6\\cdot 7^2\\).",
+   "options": [
+    "\\(165\\)",
+    "\\(375\\)",
+    "\\(1845\\)",
+    "\\(4263\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "79dd4950069c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(6\\cdot\\{7+[15-(5-4)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(6\\cdot\\{7+[15-(5-4)]\\}\\).",
+   "options": [
+    "\\(126\\)",
+    "\\(127\\)",
+    "\\(78\\)",
+    "\\(56\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(126\\).",
+   "explain_vi": "Đáp án a. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(126\\).",
+   "images": [],
+   "id": "db676192e608",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([4+6\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([4+6\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "options": [
+    "\\(316\\)",
+    "\\(520\\)",
+    "\\(376\\)",
+    "\\(328\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(328\\).",
+   "explain_vi": "Đáp án d. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(328\\).",
+   "images": [],
+   "id": "02c806101cea",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot(#-#^{#})+#\\).",
+   "en": "Evaluate \\(6\\cdot(22-3^{2})+7\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(6\\cdot(22-3^{2})+7\\).",
+   "options": [
+    "\\(103\\)",
+    "\\(130\\)",
+    "\\(85\\)",
+    "\\(91\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(85\\).",
+   "explain_vi": "Đáp án c. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(85\\).",
+   "images": [],
+   "id": "f195f43c3ed6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\(a^#+#b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(a^2+2b\\) when \\(a=8\\) and \\(b=3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(a^2+2b\\) khi \\(a=8\\), \\(b=3\\).",
+   "options": [
+    "\\(73\\)",
+    "\\(78\\)",
+    "\\(64\\)",
+    "\\(70\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án d. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "9695bee8ca0c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Tuan has # # VND and buys # books at # # VND each and # pens at # # VND each. How much money is left?",
+   "en": "Tuan has 227 000 VND and buys 3 books at 14 000 VND each and 3 pens at 11 000 VND each. How much money is left?",
+   "vi": "Bạn Tuan có 227 000 đồng, mua 3 quyển sách giá 14 000 đồng mỗi quyển và 3 cây bút giá 11 000 đồng mỗi cây. Bạn còn bao nhiêu tiền?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">218 000 VND</span><span class=\"vi\">218 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">75 000 VND</span><span class=\"vi\">75 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">162 000 VND</span><span class=\"vi\">162 000 đồng</span></span>",
+    "<span class=\"txi\"><span class=\"en\">152 000 VND</span><span class=\"vi\">152 000 đồng</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(227\\,000-(3\\cdot 14\\,000+3\\cdot 11\\,000)=152\\,000\\).",
+   "explain_vi": "Đáp án d. \\(227\\,000-(3\\cdot 14\\,000+3\\cdot 11\\,000)=152\\,000\\).",
+   "images": [],
+   "id": "4b8656fabddc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular garden is # m long and # m wide. A square pond of side # m is dug in it. What area of the garden is left?",
+   "en": "A rectangular garden is 37 m long and 22 m wide. A square pond of side 3 m is dug in it. What area of the garden is left?",
+   "vi": "Một mảnh vườn hình chữ nhật dài 37 m, rộng 22 m. Người ta đào một ao hình vuông cạnh 3 m trong vườn. Diện tích còn lại là bao nhiêu?",
+   "options": [
+    "\\(814\\text{ m}^2\\)",
+    "\\(805\\text{ m}^2\\)",
+    "\\(802\\text{ m}^2\\)",
+    "\\(646\\text{ m}^2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(37\\cdot 22-3^2=805\\).",
+   "explain_vi": "Đáp án b. \\(37\\cdot 22-3^2=805\\).",
+   "images": [],
+   "id": "913ebd27e962",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular garden is # m long and # m wide. A square pond of side # m is dug in it. What area of the garden is left?",
+   "en": "A rectangular garden is 29 m long and 24 m wide. A square pond of side 5 m is dug in it. What area of the garden is left?",
+   "vi": "Một mảnh vườn hình chữ nhật dài 29 m, rộng 24 m. Người ta đào một ao hình vuông cạnh 5 m trong vườn. Diện tích còn lại là bao nhiêu?",
+   "options": [
+    "\\(696\\text{ m}^2\\)",
+    "\\(671\\text{ m}^2\\)",
+    "\\(676\\text{ m}^2\\)",
+    "\\(456\\text{ m}^2\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(29\\cdot 24-5^2=671\\).",
+   "explain_vi": "Đáp án b. \\(29\\cdot 24-5^2=671\\).",
+   "images": [],
+   "id": "188f65c601ae",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot(#-#^{#})+#\\).",
+   "en": "Evaluate \\(5\\cdot(10-2^{2})+6\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(5\\cdot(10-2^{2})+6\\).",
+   "options": [
+    "\\(37\\)",
+    "\\(36\\)",
+    "\\(41\\)",
+    "\\(52\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(36\\).",
+   "explain_vi": "Đáp án b. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(36\\).",
+   "images": [],
+   "id": "ad559d68cf2c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\cdot #^#\\).",
+   "en": "Evaluate \\(41+4\\cdot 9^2\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(41+4\\cdot 9^2\\).",
+   "options": [
+    "\\(1337\\)",
+    "\\(3645\\)",
+    "\\(113\\)",
+    "\\(365\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "07db27be839f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(166-9\\cdot 9+4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(166-9\\cdot 9+4\\).",
+   "options": [
+    "\\(1417\\)",
+    "\\(97\\)",
+    "\\(49\\)",
+    "\\(89\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "326392c81ac7",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(9\\cdot\\{4+[21-(11-3)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(9\\cdot\\{4+[21-(11-3)]\\}\\).",
+   "options": [
+    "\\(153\\)",
+    "\\(99\\)",
+    "\\(154\\)",
+    "\\(49\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(153\\).",
+   "explain_vi": "Đáp án a. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(153\\).",
+   "images": [],
+   "id": "cdf49f61714b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "Powers are calculated before multiplication.",
+   "en": "Powers are calculated before multiplication.",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> được tính trước phép nhân.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "525063cbba7f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "\\(#+#\\cdot #=#\\).",
+   "en": "\\(19+7\\cdot 2=52\\).",
+   "vi": "\\(19+7\\cdot 2=52\\).",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Multiplication first: \\(19+14=33\\).",
+   "explain_vi": "Sai. Nhân trước: \\(19+14=33\\).",
+   "images": [],
+   "id": "b6c897dc43c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(74-9\\cdot 2+3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(74-9\\cdot 2+3\\).",
+   "options": [],
+   "answer": "59",
+   "explain_en": "Answer: 59. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp số: 59. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "270671487ed1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Evaluate \\(#\\cdot\\{#+[#-(#-#)]\\}\\).",
+   "en": "Evaluate \\(4\\cdot\\{3+[22-(12-2)]\\}\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4\\cdot\\{3+[22-(12-2)]\\}\\).",
+   "options": [],
+   "answer": "60",
+   "explain_en": "Answer: 60. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(60\\).",
+   "explain_vi": "Đáp số: 60. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(60\\).",
+   "images": [],
+   "id": "067582fa4170",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#+#\\div #\\cdot #\\).",
+   "en": "Evaluate \\(36+63\\div 7\\cdot 6\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(36+63:7\\cdot 6\\).",
+   "options": [
+    "\\(88\\)",
+    "\\(90\\)",
+    "\\(91\\)",
+    "\\(270\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "268413602e0a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(52-3\\cdot 7+6\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(52-3\\cdot 7+6\\).",
+   "options": [
+    "\\(349\\)",
+    "\\(49\\)",
+    "\\(37\\)",
+    "\\(13\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "faa278d3db3c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Evaluate \\(#a+b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(4a+b\\) when \\(a=29\\) and \\(b=14\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4a+b\\) khi \\(a=29\\), \\(b=14\\).",
+   "options": [
+    "\\(159\\)",
+    "\\(130\\)",
+    "\\(102\\)",
+    "\\(144\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án b. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "32bcc71bc796",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\(#-#\\cdot #+#\\).",
+   "en": "Evaluate \\(103-2\\cdot 9+9\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(103-2\\cdot 9+9\\).",
+   "options": [
+    "\\(918\\)",
+    "\\(67\\)",
+    "\\(94\\)",
+    "\\(112\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Powers first, then multiplication and division from left to right, then addition and subtraction.",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"power\">Lũy thừa</b> trước, rồi nhân chia từ trái sang phải, cuối cùng cộng trừ.",
+   "images": [],
+   "id": "8feb5e963bfe",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([3+6\\cdot(6\\cdot 3-2^3)]\\cdot 3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([3+6\\cdot(6\\cdot 3-2^3)]\\cdot 3\\).",
+   "options": [
+    "\\(183\\)",
+    "\\(189\\)",
+    "\\(270\\)",
+    "\\(225\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(189\\).",
+   "explain_vi": "Đáp án b. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(189\\).",
+   "images": [],
+   "id": "a99b3cc8ceca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([5+7\\cdot(6\\cdot 3-2^3)]\\cdot 3\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([5+7\\cdot(6\\cdot 3-2^3)]\\cdot 3\\).",
+   "options": [
+    "\\(267\\)",
+    "\\(225\\)",
+    "\\(360\\)",
+    "\\(215\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(225\\).",
+   "explain_vi": "Đáp án b. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(225\\).",
+   "images": [],
+   "id": "5107aa0ba2ee",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "A cyclist rides for # hours at # km/h and then for # hours at # km/h. Which expression gives the total distance, and what is it?",
+   "en": "A cyclist rides for 2 hours at 16 km/h and then for 3 hours at 12 km/h. Which expression gives the total distance, and what is it?",
+   "vi": "Một người đi xe đạp 2 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 16 km/h, rồi 3 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 12 km/h. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">Biểu thức</b> nào cho tổng quãng đường và quãng đường đó là bao nhiêu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(16+2+12+3=33\\) km</span><span class=\"vi\">\\(16+2+12+3=33\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\((16+12)\\cdot(2+3)=140\\) km</span><span class=\"vi\">\\((16+12)\\cdot(2+3)=140\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(16\\cdot 2+12\\cdot 3=68\\) km</span><span class=\"vi\">\\(16\\cdot 2+12\\cdot 3=68\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(16\\cdot 3+12\\cdot 2=72\\) km</span><span class=\"vi\">\\(16\\cdot 3+12\\cdot 2=72\\) km</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. distance = speed · time for each part.",
+   "explain_vi": "Đáp án c. quãng đường = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> · thời gian cho từng chặng.",
+   "images": [],
+   "id": "45ebbfa1ac0a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\(#a+b\\) when \\(a=#\\) and \\(b=#\\).",
+   "en": "Evaluate \\(4a+b\\) when \\(a=25\\) and \\(b=20\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\(4a+b\\) khi \\(a=25\\), \\(b=20\\).",
+   "options": [
+    "\\(145\\)",
+    "\\(140\\)",
+    "\\(120\\)",
+    "\\(80\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Substitute and follow the order of operations.",
+   "explain_vi": "Đáp án c. Thay số rồi làm theo thứ tự thực hiện phép tính.",
+   "images": [],
+   "id": "61c3f1a9712e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([9+2\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([9+2\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "options": [
+    "\\(156\\)",
+    "\\(113\\)",
+    "\\(572\\)",
+    "\\(140\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(140\\).",
+   "explain_vi": "Đáp án d. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(140\\).",
+   "images": [],
+   "id": "4ae089643e8c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A cyclist rides for # hours at # km/h and then for # hours at # km/h. Which expression gives the total distance, and what is it?",
+   "en": "A cyclist rides for 2 hours at 14 km/h and then for 3 hours at 10 km/h. Which expression gives the total distance, and what is it?",
+   "vi": "Một người đi xe đạp 2 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 14 km/h, rồi 3 giờ với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> 10 km/h. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">Biểu thức</b> nào cho tổng quãng đường và quãng đường đó là bao nhiêu?",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">\\(14\\cdot 2+10\\cdot 3=58\\) km</span><span class=\"vi\">\\(14\\cdot 2+10\\cdot 3=58\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\((14+10)\\cdot(2+3)=120\\) km</span><span class=\"vi\">\\((14+10)\\cdot(2+3)=120\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(14\\cdot 3+10\\cdot 2=62\\) km</span><span class=\"vi\">\\(14\\cdot 3+10\\cdot 2=62\\) km</span></span>",
+    "<span class=\"txi\"><span class=\"en\">\\(14+2+10+3=29\\) km</span><span class=\"vi\">\\(14+2+10+3=29\\) km</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. distance = speed · time for each part.",
+   "explain_vi": "Đáp án a. quãng đường = <b class=\"mbl-term\" tabindex=\"0\" data-en=\"speed\">vận tốc</b> · thời gian cho từng chặng.",
+   "images": [],
+   "id": "1767f6474294",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A rectangular garden is # m long and # m wide. A square pond of side # m is dug in it. What area of the garden is left?",
+   "en": "A rectangular garden is 31 m long and 12 m wide. A square pond of side 3 m is dug in it. What area of the garden is left?",
+   "vi": "Một mảnh vườn hình chữ nhật dài 31 m, rộng 12 m. Người ta đào một ao hình vuông cạnh 3 m trong vườn. Diện tích còn lại là bao nhiêu?",
+   "options": [
+    "\\(252\\text{ m}^2\\)",
+    "\\(372\\text{ m}^2\\)",
+    "\\(363\\text{ m}^2\\)",
+    "\\(360\\text{ m}^2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(31\\cdot 12-3^2=363\\).",
+   "explain_vi": "Đáp án c. \\(31\\cdot 12-3^2=363\\).",
+   "images": [],
+   "id": "062b5887c469",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Evaluate \\([#+#\\cdot(#\\cdot #-#^#)]\\cdot #\\).",
+   "en": "Evaluate \\([6+7\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">Tính giá trị</b> của <b class=\"mbl-term\" tabindex=\"0\" data-en=\"expression\">biểu thức</b> \\([6+7\\cdot(7\\cdot 3-2^3)]\\cdot 4\\).",
+   "options": [
+    "\\(370\\)",
+    "\\(676\\)",
+    "\\(388\\)",
+    "\\(444\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Work from the innermost brackets outwards: \\(( )\\to[ ]\\to\\{ \\}\\). The value is \\(388\\).",
+   "explain_vi": "Đáp án c. Tính trong ngoặc tròn, rồi ngoặc vuông, rồi ngoặc nhọn. Giá trị là \\(388\\).",
+   "images": [],
+   "id": "efbdcf55b228",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1260 @@
+{
+ "lesson": "g6-divisibility-01",
+ "grade": 6,
+ "no": 8,
+ "title": "Quan hệ chia hết và tính chất",
+ "path": "lessons/grade6/divisibility/divisibility.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(40\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(40\\) là",
+   "options": [
+    "\\(\\{1; 2; 4; 5; 8; 10; 20\\}\\)",
+    "\\(\\{1; 2; 4; 5; 8; 10; 20; 21; 40\\}\\)",
+    "\\(\\{1; 2; 4; 5; 8; 10; 20; 40\\}\\)",
+    "\\(\\{2; 4; 5; 8; 10; 20; 40\\}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Write \\(40\\) as products of two numbers: \\(1\\cdot 40\\), \\(2\\cdot 20\\), \\(4\\cdot 10\\), \\(5\\cdot 8\\).",
+   "explain_vi": "Đáp án c. Viết \\(40\\) thành tích hai số: \\(1\\cdot 40\\), \\(2\\cdot 20\\), \\(4\\cdot 10\\), \\(5\\cdot 8\\).",
+   "images": [],
+   "id": "b872602e67ec",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 96?",
+   "vi": "Số nào là ước của 96?",
+   "options": [
+    "\\(15\\)",
+    "\\(21\\)",
+    "\\(16\\)",
+    "\\(22\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(96=16\\cdot 6\\).",
+   "explain_vi": "Đáp án c. \\(96=16\\cdot 6\\).",
+   "images": [],
+   "id": "b8415d555285",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a multiple of #?",
+   "en": "Which number is a multiple of 12?",
+   "vi": "Số nào là bội của 12?",
+   "options": [
+    "\\(131\\)",
+    "\\(129\\)",
+    "\\(120\\)",
+    "\\(122\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. \\(120=12\\cdot 10\\).",
+   "explain_vi": "Đáp án c. \\(120=12\\cdot 10\\).",
+   "images": [],
+   "id": "c902fe602d5d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "# is not a multiple of #.",
+   "en": "84 is not a multiple of 6.",
+   "vi": "84 không là bội của 6.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(84=6\\cdot 14+0\\).",
+   "explain_vi": "Sai. \\(84=6\\cdot 14+0\\).",
+   "images": [],
+   "id": "3bcf5ec13a61",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "Every non-zero natural number has infinitely many factors.",
+   "en": "Every non-zero natural number has infinitely many factors.",
+   "vi": "Mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b> khác 0 đều có vô số ước.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "6d96e11bb367",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 45 have?",
+   "vi": "Số 45 có bao nhiêu ước?",
+   "options": [],
+   "answer": "6",
+   "explain_en": "Answer: 6. Factors: 1, 3, 5, 9, 15, 45.",
+   "explain_vi": "Đáp số: 6. Các ước: 1; 3; 5; 9; 15; 45.",
+   "images": [],
+   "id": "9959b4701b13",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "How many multiples of # are less than #? (count # too)",
+   "en": "How many multiples of 7 are less than 53? (count 0 too)",
+   "vi": "Có bao nhiêu bội của 7 nhỏ hơn 53? (kể cả số 0)",
+   "options": [],
+   "answer": "8",
+   "explain_en": "Answer: 8. \\(0, 7, \\ldots, 49\\): 8 numbers.",
+   "explain_vi": "Đáp số: 8. \\(0; 7; \\ldots; 49\\): 8 số.",
+   "images": [],
+   "id": "d4df8cb8fb59",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(54\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(54\\) là",
+   "options": [
+    "\\(\\{2; 3; 6; 9; 18; 27; 54\\}\\)",
+    "\\(\\{1; 2; 3; 6; 9; 18; 27\\}\\)",
+    "\\(\\{1; 2; 3; 6; 9; 18; 27; 28; 54\\}\\)",
+    "\\(\\{1; 2; 3; 6; 9; 18; 27; 54\\}\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Write \\(54\\) as products of two numbers: \\(1\\cdot 54\\), \\(2\\cdot 27\\), \\(3\\cdot 18\\), \\(6\\cdot 9\\).",
+   "explain_vi": "Đáp án d. Viết \\(54\\) thành tích hai số: \\(1\\cdot 54\\), \\(2\\cdot 27\\), \\(3\\cdot 18\\), \\(6\\cdot 9\\).",
+   "images": [],
+   "id": "c4c17a7d751a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(6\\) that are less than \\(41\\)?",
+   "vi": "Các bội của \\(6\\) nhỏ hơn \\(41\\) là",
+   "options": [
+    "\\(0; 6; 12; 18; 24; 30; 36\\)",
+    "\\(6; 12; 18; 24; 30; 36\\)",
+    "\\(0; 6; 12; 18; 24; 30; 36; 42\\)",
+    "\\(0; 6; 12; 18; 24; 30\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Multiply 6 by 0, 1, 2, … and stop before 41. Do not forget 0.",
+   "explain_vi": "Đáp án a. Nhân 6 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 41. Đừng quên số 0.",
+   "images": [],
+   "id": "6eb773a787e3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 108?",
+   "vi": "Số nào là ước của 108?",
+   "options": [
+    "\\(4\\)",
+    "\\(20\\)",
+    "\\(11\\)",
+    "\\(23\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(108=4\\cdot 27\\).",
+   "explain_vi": "Đáp án a. \\(108=4\\cdot 27\\).",
+   "images": [],
+   "id": "f416ef160d05",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 72 have?",
+   "vi": "Số 72 có bao nhiêu ước?",
+   "options": [
+    "\\(10\\)",
+    "\\(11\\)",
+    "\\(13\\)",
+    "\\(12\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factors: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.",
+   "explain_vi": "Đáp án d. Các ước: 1; 2; 3; 4; 6; 8; 9; 12; 18; 24; 36; 72.",
+   "images": [],
+   "id": "c41dabf5cb39",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(32\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(32\\) là",
+   "options": [
+    "\\(\\{1; 2; 4; 8; 16\\}\\)",
+    "\\(\\{1; 2; 4; 8; 16; 32\\}\\)",
+    "\\(\\{2; 4; 8; 16; 32\\}\\)",
+    "\\(\\{1; 2; 4; 8; 16; 17; 32\\}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Write \\(32\\) as products of two numbers: \\(1\\cdot 32\\), \\(2\\cdot 16\\), \\(4\\cdot 8\\).",
+   "explain_vi": "Đáp án b. Viết \\(32\\) thành tích hai số: \\(1\\cdot 32\\), \\(2\\cdot 16\\), \\(4\\cdot 8\\).",
+   "images": [],
+   "id": "b2ba94f332d3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(6\\) that are less than \\(43\\)?",
+   "vi": "Các bội của \\(6\\) nhỏ hơn \\(43\\) là",
+   "options": [
+    "\\(0; 6; 12; 18; 24; 30; 36; 42; 48\\)",
+    "\\(0; 6; 12; 18; 24; 30; 36; 42\\)",
+    "\\(0; 6; 12; 18; 24; 30; 36\\)",
+    "\\(6; 12; 18; 24; 30; 36; 42\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Multiply 6 by 0, 1, 2, … and stop before 43. Do not forget 0.",
+   "explain_vi": "Đáp án b. Nhân 6 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 43. Đừng quên số 0.",
+   "images": [],
+   "id": "b4cb8a538e17",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 64 have?",
+   "vi": "Số 64 có bao nhiêu ước?",
+   "options": [
+    "\\(8\\)",
+    "\\(7\\)",
+    "\\(5\\)",
+    "\\(6\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factors: 1, 2, 4, 8, 16, 32, 64.",
+   "explain_vi": "Đáp án b. Các ước: 1; 2; 4; 8; 16; 32; 64.",
+   "images": [],
+   "id": "efe8af7a924a",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#+#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(242+418+187\\) is divisible by 11.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(242+418+187\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 11 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 11 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 11 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 11</span><span class=\"vi\">Không chia hết cho 11</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 11</span><span class=\"vi\">Chia hết cho 11</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. 242 and 418 are divisible by 11; 187 is too, so the result is divisible.",
+   "explain_vi": "Đáp án d. 242 và 418 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 11; 187 cũng chia hết nên kết quả chia hết.",
+   "images": [],
+   "id": "d517468c92be",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#-#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(52+84-99\\) is divisible by 4.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(52+84-99\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 4 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 4 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 4 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 4</span><span class=\"vi\">Chia hết cho 4</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 4</span><span class=\"vi\">Không chia hết cho 4</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. 52 and 84 are divisible by 4; 99 is not, so the result is not divisible.",
+   "explain_vi": "Đáp án d. 52 và 84 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 4; 99 không chia hết nên kết quả không chia hết.",
+   "images": [],
+   "id": "4514ef110043",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 45 students into equal groups with 3 to 12 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 45 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 3 đến 12 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(6\\)",
+    "\\(5\\)",
+    "\\(7\\)",
+    "\\(4\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The group size must be a factor of 45 between 3 and 12: 3, 5, 9.",
+   "explain_vi": "Đáp án b. Số bạn mỗi nhóm phải là ước của 45 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 3 đến 12: 3; 5; 9.",
+   "images": [],
+   "id": "74175c28779d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 48 students into equal groups with 2 to 10 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 48 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 2 đến 10 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(5\\)",
+    "\\(2\\)",
+    "\\(9\\)",
+    "\\(7\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The group size must be a factor of 48 between 2 and 10: 2, 3, 4, 6, 8.",
+   "explain_vi": "Đáp án b. Số bạn mỗi nhóm phải là ước của 48 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 2 đến 10: 2; 3; 4; 6; 8.",
+   "images": [],
+   "id": "57cea16aa8ec",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#-#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(312+420-460\\) is divisible by 12.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(312+420-460\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 12 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 12</span><span class=\"vi\">Không chia hết cho 12</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 12</span><span class=\"vi\">Chia hết cho 12</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 12 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 12 nếu kết quả là số chẵn</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. 312 and 420 are divisible by 12; 460 is not, so the result is not divisible.",
+   "explain_vi": "Đáp án a. 312 và 420 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 12; 460 không chia hết nên kết quả không chia hết.",
+   "images": [],
+   "id": "0670c93d5cd3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(63\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(63\\) là",
+   "options": [
+    "\\(\\{1; 3; 7; 9; 21; 63\\}\\)",
+    "\\(\\{1; 3; 7; 9; 21\\}\\)",
+    "\\(\\{3; 7; 9; 21; 63\\}\\)",
+    "\\(\\{1; 3; 7; 9; 21; 32; 63\\}\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Write \\(63\\) as products of two numbers: \\(1\\cdot 63\\), \\(3\\cdot 21\\), \\(7\\cdot 9\\).",
+   "explain_vi": "Đáp án a. Viết \\(63\\) thành tích hai số: \\(1\\cdot 63\\), \\(3\\cdot 21\\), \\(7\\cdot 9\\).",
+   "images": [],
+   "id": "7d0262a7f935",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 48?",
+   "vi": "Số nào là ước của 48?",
+   "options": [
+    "\\(17\\)",
+    "\\(25\\)",
+    "\\(18\\)",
+    "\\(2\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. \\(48=2\\cdot 24\\).",
+   "explain_vi": "Đáp án d. \\(48=2\\cdot 24\\).",
+   "images": [],
+   "id": "a320ecea79de",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a multiple of #?",
+   "en": "Which number is a multiple of 6?",
+   "vi": "Số nào là bội của 6?",
+   "options": [
+    "\\(136\\)",
+    "\\(132\\)",
+    "\\(137\\)",
+    "\\(133\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(132=6\\cdot 22\\).",
+   "explain_vi": "Đáp án b. \\(132=6\\cdot 22\\).",
+   "images": [],
+   "id": "079bb1f99952",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "# is a factor of every natural number.",
+   "en": "1 is a factor of every natural number.",
+   "vi": "Số 1 là ước của mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"natural numbers\">số tự nhiên</b>.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "b8b45f1f1ab4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "# is a multiple of #.",
+   "en": "114 is a multiple of 5.",
+   "vi": "114 là bội của 5.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(114=5\\cdot 22+4\\).",
+   "explain_vi": "Sai. \\(114=5\\cdot 22+4\\).",
+   "images": [],
+   "id": "bc35fec3ad4f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 40 have?",
+   "vi": "Số 40 có bao nhiêu ước?",
+   "options": [],
+   "answer": "8",
+   "explain_en": "Answer: 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40.",
+   "explain_vi": "Đáp số: 8. Các ước: 1; 2; 4; 5; 8; 10; 20; 40.",
+   "images": [],
+   "id": "3d7a51205bba",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "How many multiples of # are less than #? (count # too)",
+   "en": "How many multiples of 6 are less than 142? (count 0 too)",
+   "vi": "Có bao nhiêu bội của 6 nhỏ hơn 142? (kể cả số 0)",
+   "options": [],
+   "answer": "24",
+   "explain_en": "Answer: 24. \\(0, 6, \\ldots, 138\\): 24 numbers.",
+   "explain_vi": "Đáp số: 24. \\(0; 6; \\ldots; 138\\): 24 số.",
+   "images": [],
+   "id": "7798acd9e6dc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(60\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(60\\) là",
+   "options": [
+    "\\(\\{1; 2; 3; 4; 5; 6; 10; 12; 15; 20; 30; 31; 60\\}\\)",
+    "\\(\\{1; 2; 3; 4; 5; 6; 10; 12; 15; 20; 30\\}\\)",
+    "\\(\\{1; 2; 3; 4; 5; 6; 10; 12; 15; 20; 30; 60\\}\\)",
+    "\\(\\{2; 3; 4; 5; 6; 10; 12; 15; 20; 30; 60\\}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Write \\(60\\) as products of two numbers: \\(1\\cdot 60\\), \\(2\\cdot 30\\), \\(3\\cdot 20\\), \\(4\\cdot 15\\), \\(5\\cdot 12\\), \\(6\\cdot 10\\).",
+   "explain_vi": "Đáp án c. Viết \\(60\\) thành tích hai số: \\(1\\cdot 60\\), \\(2\\cdot 30\\), \\(3\\cdot 20\\), \\(4\\cdot 15\\), \\(5\\cdot 12\\), \\(6\\cdot 10\\).",
+   "images": [],
+   "id": "4f47d26fb9a6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(9\\) that are less than \\(41\\)?",
+   "vi": "Các bội của \\(9\\) nhỏ hơn \\(41\\) là",
+   "options": [
+    "\\(0; 9; 18; 27\\)",
+    "\\(0; 9; 18; 27; 36; 45\\)",
+    "\\(0; 9; 18; 27; 36\\)",
+    "\\(9; 18; 27; 36\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Multiply 9 by 0, 1, 2, … and stop before 41. Do not forget 0.",
+   "explain_vi": "Đáp án c. Nhân 9 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 41. Đừng quên số 0.",
+   "images": [],
+   "id": "22d041d842e5",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which number is a multiple of #?",
+   "en": "Which number is a multiple of 8?",
+   "vi": "Số nào là bội của 8?",
+   "options": [
+    "\\(67\\)",
+    "\\(64\\)",
+    "\\(66\\)",
+    "\\(69\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(64=8\\cdot 8\\).",
+   "explain_vi": "Đáp án b. \\(64=8\\cdot 8\\).",
+   "images": [],
+   "id": "21ee427963e3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 28 have?",
+   "vi": "Số 28 có bao nhiêu ước?",
+   "options": [
+    "\\(6\\)",
+    "\\(4\\)",
+    "\\(7\\)",
+    "\\(5\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factors: 1, 2, 4, 7, 14, 28.",
+   "explain_vi": "Đáp án a. Các ước: 1; 2; 4; 7; 14; 28.",
+   "images": [],
+   "id": "38178fa7f695",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(12\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(12\\) là",
+   "options": [
+    "\\(\\{1; 2; 3; 4; 6\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 12\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 7; 12\\}\\)",
+    "\\(\\{2; 3; 4; 6; 12\\}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Write \\(12\\) as products of two numbers: \\(1\\cdot 12\\), \\(2\\cdot 6\\), \\(3\\cdot 4\\).",
+   "explain_vi": "Đáp án b. Viết \\(12\\) thành tích hai số: \\(1\\cdot 12\\), \\(2\\cdot 6\\), \\(3\\cdot 4\\).",
+   "images": [],
+   "id": "b91807125915",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(3\\) that are less than \\(23\\)?",
+   "vi": "Các bội của \\(3\\) nhỏ hơn \\(23\\) là",
+   "options": [
+    "\\(0; 3; 6; 9; 12; 15; 18; 21; 24\\)",
+    "\\(0; 3; 6; 9; 12; 15; 18; 21\\)",
+    "\\(3; 6; 9; 12; 15; 18; 21\\)",
+    "\\(0; 3; 6; 9; 12; 15; 18\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Multiply 3 by 0, 1, 2, … and stop before 23. Do not forget 0.",
+   "explain_vi": "Đáp án b. Nhân 3 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 23. Đừng quên số 0.",
+   "images": [],
+   "id": "bd1600f30d16",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 60 have?",
+   "vi": "Số 60 có bao nhiêu ước?",
+   "options": [
+    "\\(10\\)",
+    "\\(11\\)",
+    "\\(13\\)",
+    "\\(12\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.",
+   "explain_vi": "Đáp án d. Các ước: 1; 2; 3; 4; 5; 6; 10; 12; 15; 20; 30; 60.",
+   "images": [],
+   "id": "68e3f73add0b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#+#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(360+396+270\\) is divisible by 12.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(360+396+270\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 12 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 12 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 12 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 12</span><span class=\"vi\">Chia hết cho 12</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 12</span><span class=\"vi\">Không chia hết cho 12</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. 360 and 396 are divisible by 12; 270 is not, so the result is not divisible.",
+   "explain_vi": "Đáp án c. 360 và 396 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 12; 270 không chia hết nên kết quả không chia hết.",
+   "images": [],
+   "id": "58ff6780f61e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#-#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(63+56-27\\) is divisible by 7.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(63+56-27\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 7 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 7</span><span class=\"vi\">Chia hết cho 7</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 7</span><span class=\"vi\">Không chia hết cho 7</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 7 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 7 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 63 and 56 are divisible by 7; 27 is not, so the result is not divisible.",
+   "explain_vi": "Đáp án b. 63 và 56 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 7; 27 không chia hết nên kết quả không chia hết.",
+   "images": [],
+   "id": "a890c8b2ed8b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 45 students into equal groups with 2 to 10 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 45 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 2 đến 10 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(4\\)",
+    "\\(2\\)",
+    "\\(9\\)",
+    "\\(6\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The group size must be a factor of 45 between 2 and 10: 3, 5, 9.",
+   "explain_vi": "Đáp án c. Số bạn mỗi nhóm phải là ước của 45 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 2 đến 10: 3; 5; 9.",
+   "images": [],
+   "id": "124373baed6c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 40 students into equal groups with 3 to 12 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 40 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 3 đến 12 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(5\\)",
+    "\\(3\\)",
+    "\\(6\\)",
+    "\\(7\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The group size must be a factor of 40 between 3 and 12: 4, 5, 8, 10.",
+   "explain_vi": "Đáp án a. Số bạn mỗi nhóm phải là ước của 40 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 3 đến 12: 4; 5; 8; 10.",
+   "images": [],
+   "id": "d411113d44dd",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#+#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(84+186+174\\) is divisible by 6.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(84+186+174\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 6 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 6 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 6 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 6</span><span class=\"vi\">Chia hết cho 6</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 6</span><span class=\"vi\">Không chia hết cho 6</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. 84 and 186 are divisible by 6; 174 is too, so the result is divisible.",
+   "explain_vi": "Đáp án b. 84 và 186 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 6; 174 cũng chia hết nên kết quả chia hết.",
+   "images": [],
+   "id": "498f810a39f6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(42\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(42\\) là",
+   "options": [
+    "\\(\\{2; 3; 6; 7; 14; 21; 42\\}\\)",
+    "\\(\\{1; 2; 3; 6; 7; 14; 21; 42\\}\\)",
+    "\\(\\{1; 2; 3; 6; 7; 14; 21\\}\\)",
+    "\\(\\{1; 2; 3; 6; 7; 14; 21; 22; 42\\}\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Write \\(42\\) as products of two numbers: \\(1\\cdot 42\\), \\(2\\cdot 21\\), \\(3\\cdot 14\\), \\(6\\cdot 7\\).",
+   "explain_vi": "Đáp án b. Viết \\(42\\) thành tích hai số: \\(1\\cdot 42\\), \\(2\\cdot 21\\), \\(3\\cdot 14\\), \\(6\\cdot 7\\).",
+   "images": [],
+   "id": "ec2c42857427",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 99?",
+   "vi": "Số nào là ước của 99?",
+   "options": [
+    "\\(3\\)",
+    "\\(19\\)",
+    "\\(5\\)",
+    "\\(13\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(99=3\\cdot 33\\).",
+   "explain_vi": "Đáp án a. \\(99=3\\cdot 33\\).",
+   "images": [],
+   "id": "f512b693bde4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 65?",
+   "vi": "Số nào là ước của 65?",
+   "options": [
+    "\\(5\\)",
+    "\\(6\\)",
+    "\\(20\\)",
+    "\\(11\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. \\(65=5\\cdot 13\\).",
+   "explain_vi": "Đáp án a. \\(65=5\\cdot 13\\).",
+   "images": [],
+   "id": "10cda36235a4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "# is a multiple of #.",
+   "en": "42 is a multiple of 3.",
+   "vi": "42 là bội của 3.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(42=3\\cdot 14+0\\).",
+   "explain_vi": "Đúng. \\(42=3\\cdot 14+0\\).",
+   "images": [],
+   "id": "5e0d027ddc82",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "If \\(a\\ \\vdots\\ m\\) and \\(b\\ \\vdots\\ m\\) then \\((a+b)\\ \\vdots\\ m\\).",
+   "en": "If \\(a\\ \\vdots\\ m\\) and \\(b\\ \\vdots\\ m\\) then \\((a+b)\\ \\vdots\\ m\\).",
+   "vi": "Nếu \\(a\\ \\vdots\\ m\\) và \\(b\\ \\vdots\\ m\\) thì \\((a+b)\\ \\vdots\\ m\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "c0ebe568ac30",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 80 have?",
+   "vi": "Số 80 có bao nhiêu ước?",
+   "options": [],
+   "answer": "10",
+   "explain_en": "Answer: 10. Factors: 1, 2, 4, 5, 8, 10, 16, 20, 40, 80.",
+   "explain_vi": "Đáp số: 10. Các ước: 1; 2; 4; 5; 8; 10; 16; 20; 40; 80.",
+   "images": [],
+   "id": "43606df053f4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "How many multiples of # are less than #? (count # too)",
+   "en": "How many multiples of 6 are less than 49? (count 0 too)",
+   "vi": "Có bao nhiêu bội của 6 nhỏ hơn 49? (kể cả số 0)",
+   "options": [],
+   "answer": "9",
+   "explain_en": "Answer: 9. \\(0, 6, \\ldots, 48\\): 9 numbers.",
+   "explain_vi": "Đáp số: 9. \\(0; 6; \\ldots; 48\\): 9 số.",
+   "images": [],
+   "id": "2ed812481e39",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(28\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(28\\) là",
+   "options": [
+    "\\(\\{1; 2; 4; 7; 14; 15; 28\\}\\)",
+    "\\(\\{1; 2; 4; 7; 14\\}\\)",
+    "\\(\\{1; 2; 4; 7; 14; 28\\}\\)",
+    "\\(\\{2; 4; 7; 14; 28\\}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Write \\(28\\) as products of two numbers: \\(1\\cdot 28\\), \\(2\\cdot 14\\), \\(4\\cdot 7\\).",
+   "explain_vi": "Đáp án c. Viết \\(28\\) thành tích hai số: \\(1\\cdot 28\\), \\(2\\cdot 14\\), \\(4\\cdot 7\\).",
+   "images": [],
+   "id": "b0cee38d774c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(11\\) that are less than \\(70\\)?",
+   "vi": "Các bội của \\(11\\) nhỏ hơn \\(70\\) là",
+   "options": [
+    "\\(11; 22; 33; 44; 55; 66\\)",
+    "\\(0; 11; 22; 33; 44; 55\\)",
+    "\\(0; 11; 22; 33; 44; 55; 66; 77\\)",
+    "\\(0; 11; 22; 33; 44; 55; 66\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Multiply 11 by 0, 1, 2, … and stop before 70. Do not forget 0.",
+   "explain_vi": "Đáp án d. Nhân 11 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 70. Đừng quên số 0.",
+   "images": [],
+   "id": "f7509f2fc080",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which number is a factor of #?",
+   "en": "Which number is a factor of 33?",
+   "vi": "Số nào là ước của 33?",
+   "options": [
+    "\\(7\\)",
+    "\\(3\\)",
+    "\\(16\\)",
+    "\\(8\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. \\(33=3\\cdot 11\\).",
+   "explain_vi": "Đáp án b. \\(33=3\\cdot 11\\).",
+   "images": [],
+   "id": "7eabcf35ab15",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 30 have?",
+   "vi": "Số 30 có bao nhiêu ước?",
+   "options": [
+    "\\(8\\)",
+    "\\(9\\)",
+    "\\(6\\)",
+    "\\(7\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factors: 1, 2, 3, 5, 6, 10, 15, 30.",
+   "explain_vi": "Đáp án a. Các ước: 1; 2; 3; 5; 6; 10; 15; 30.",
+   "images": [],
+   "id": "ce7526b768a1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the factors of \\(#\\)?",
+   "en": "Which list gives all the factors of \\(36\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"set\">Tập hợp</b> các ước của \\(36\\) là",
+   "options": [
+    "\\(\\{1; 2; 3; 4; 6; 9; 12; 18\\}\\)",
+    "\\(\\{2; 3; 4; 6; 9; 12; 18; 36\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 9; 12; 18; 36\\}\\)",
+    "\\(\\{1; 2; 3; 4; 6; 9; 12; 18; 19; 36\\}\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Write \\(36\\) as products of two numbers: \\(1\\cdot 36\\), \\(2\\cdot 18\\), \\(3\\cdot 12\\), \\(4\\cdot 9\\), \\(6\\cdot 6\\).",
+   "explain_vi": "Đáp án c. Viết \\(36\\) thành tích hai số: \\(1\\cdot 36\\), \\(2\\cdot 18\\), \\(3\\cdot 12\\), \\(4\\cdot 9\\), \\(6\\cdot 6\\).",
+   "images": [],
+   "id": "cf72836d247e",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Which list gives all the multiples of \\(#\\) that are less than \\(#\\)?",
+   "en": "Which list gives all the multiples of \\(12\\) that are less than \\(61\\)?",
+   "vi": "Các bội của \\(12\\) nhỏ hơn \\(61\\) là",
+   "options": [
+    "\\(12; 24; 36; 48; 60\\)",
+    "\\(0; 12; 24; 36; 48; 60\\)",
+    "\\(0; 12; 24; 36; 48\\)",
+    "\\(0; 12; 24; 36; 48; 60; 72\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Multiply 12 by 0, 1, 2, … and stop before 61. Do not forget 0.",
+   "explain_vi": "Đáp án b. Nhân 12 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"respectively\">lần lượt</b> với 0; 1; 2; … đến khi được số lớn hơn hoặc bằng 61. Đừng quên số 0.",
+   "images": [],
+   "id": "9e1a54b00516",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "How many factors does # have?",
+   "en": "How many factors does 20 have?",
+   "vi": "Số 20 có bao nhiêu ước?",
+   "options": [
+    "\\(7\\)",
+    "\\(4\\)",
+    "\\(5\\)",
+    "\\(6\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factors: 1, 2, 4, 5, 10, 20.",
+   "explain_vi": "Đáp án d. Các ước: 1; 2; 4; 5; 10; 20.",
+   "images": [],
+   "id": "2654d90dc5c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#+#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(270+60+380\\) is divisible by 10.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(270+60+380\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 10 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 10 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 10 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 10</span><span class=\"vi\">Chia hết cho 10</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 10</span><span class=\"vi\">Không chia hết cho 10</span></span>"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. 270 and 60 are divisible by 10; 380 is too, so the result is divisible.",
+   "explain_vi": "Đáp án c. 270 và 60 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 10; 380 cũng chia hết nên kết quả chia hết.",
+   "images": [],
+   "id": "1f3b7eaefb00",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#-#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(429+407-440\\) is divisible by 11.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(429+407-440\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 11 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 11 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 11 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 11</span><span class=\"vi\">Không chia hết cho 11</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 11</span><span class=\"vi\">Chia hết cho 11</span></span>"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. 429 and 407 are divisible by 11; 440 is too, so the result is divisible.",
+   "explain_vi": "Đáp án d. 429 và 407 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 11; 440 cũng chia hết nên kết quả chia hết.",
+   "images": [],
+   "id": "479b6c299344",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 36 students into equal groups with 4 to 15 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 36 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 4 đến 15 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(5\\)",
+    "\\(7\\)",
+    "\\(4\\)",
+    "\\(8\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. The group size must be a factor of 36 between 4 and 15: 4, 6, 9, 12.",
+   "explain_vi": "Đáp án c. Số bạn mỗi nhóm phải là ước của 36 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 4 đến 15: 4; 6; 9; 12.",
+   "images": [],
+   "id": "588995217a98",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "A coach divides # students into equal groups with # to # students in each group. Which group size is possible?",
+   "en": "A coach divides 40 students into equal groups with 4 to 15 students in each group. Which group size is possible?",
+   "vi": "Huấn luyện viên chia 40 học sinh thành các nhóm bằng nhau, mỗi nhóm từ 4 đến 15 bạn. Mỗi nhóm có thể có bao nhiêu bạn?",
+   "options": [
+    "\\(9\\)",
+    "\\(7\\)",
+    "\\(6\\)",
+    "\\(8\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The group size must be a factor of 40 between 4 and 15: 4, 5, 8, 10.",
+   "explain_vi": "Đáp án d. Số bạn mỗi nhóm phải là ước của 40 trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 4 đến 15: 4; 5; 8; 10.",
+   "images": [],
+   "id": "be3c1a5fcaf3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Without calculating, decide whether \\(#+#+#\\) is divisible by #.",
+   "en": "Without calculating, decide whether \\(125+120+130\\) is divisible by 5.",
+   "vi": "Không <b class=\"mbl-term\" tabindex=\"0\" data-en=\"evaluate\">tính giá trị</b>, cho biết \\(125+120+130\\) có <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 5 không.",
+   "options": [
+    "<span class=\"txi\"><span class=\"en\">Divisible by 5</span><span class=\"vi\">Chia hết cho 5</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Not divisible by 5</span><span class=\"vi\">Không chia hết cho 5</span></span>",
+    "<span class=\"txi\"><span class=\"en\">Divisible by 5 only if the result is even</span><span class=\"vi\">Chỉ chia hết cho 5 nếu kết quả là số chẵn</span></span>",
+    "<span class=\"txi\"><span class=\"en\">It cannot be decided without calculating</span><span class=\"vi\">Không thể biết nếu không tính</span></span>"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. 125 and 120 are divisible by 5; 130 is too, so the result is divisible.",
+   "explain_vi": "Đáp án a. 125 và 120 <b class=\"mbl-term\" tabindex=\"0\" data-en=\"divisible by (⋮)\">chia hết cho</b> 5; 130 cũng chia hết nên kết quả chia hết.",
+   "images": [],
+   "id": "1846bb2038ca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

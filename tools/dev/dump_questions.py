@@ -8,7 +8,8 @@ def items(path):
     h = open(path, encoding='utf-8').read(); out = []
     for m in re.finditer(r'<div class="mbl-item" data-type="(\w+)"(?: data-kind="\w+")? data-answer="([^"]*)">(.*?)(?=<div class="mbl-item"|<p class="mbl-group"|<div class="mbl-actions")', h, re.S):
         typ, ans, body = m.groups()
-        en = html.unescape(re.search(r'<p class="en"[^>]*>(.*?)</p>', body, re.S).group(1))
+        m_ = re.search(r'<p class="en"[^>]*>(.*?)</p>', body, re.S) or re.search(r'class="en"[^>]*>(.*?)</(?:p|div|span)>', body, re.S)
+        en = html.unescape(m_.group(1)) if m_ else '?'
         opts = []
         for v, o in re.findall(r'<label><input type="radio" name="[^"]*" value="(\w)"><span>(.*?)</span></label>', body, re.S):
             mm = re.search(r'<span class="en">(.*?)</span>', o, re.S)

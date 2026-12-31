@@ -1,0 +1,1260 @@
+{
+ "lesson": "g6-divisibility-05",
+ "grade": 6,
+ "no": 12,
+ "title": "Bội chung. Bội chung nhỏ nhất",
+ "path": "lessons/grade6/divisibility/lcm.html",
+ "items": [
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(21, 14)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(21, 14)\\).",
+   "options": [
+    "\\(42\\)",
+    "\\(294\\)",
+    "\\(7\\)",
+    "\\(63\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize and take every prime with its largest exponent: \\(42\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(42\\).",
+   "images": [],
+   "id": "d2e611ad96f6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(30, 12)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(30, 12)\\).",
+   "options": [
+    "\\(90\\)",
+    "\\(60\\)",
+    "\\(6\\)",
+    "\\(360\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize and take every prime with its largest exponent: \\(60\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(60\\).",
+   "images": [],
+   "id": "37cff0e052df",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 14 and 10 that are less than 260?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 14 và 10 nhỏ hơn 260 là",
+   "options": [
+    "\\(0; 70; 140; 210\\)",
+    "\\(70; 140; 210\\)",
+    "\\(0; 140\\)",
+    "\\(0; 70; 140\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common multiples are the multiples of \\(\\text{LCM}(14, 10)=70\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(14, 10)=70\\).",
+   "images": [],
+   "id": "d467c8b99955",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The LCM of # and # is #.",
+   "en": "The LCM of 4 and 6 is 24.",
+   "vi": "BCNN của 4 và 6 là 24.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Sai. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "0cbe7ed99c69",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "B",
+   "type": "tf",
+   "form": "The LCM of # and # is #.",
+   "en": "The LCM of 26 and 22 is 572.",
+   "vi": "BCNN của 26 và 22 là 572.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\text{LCM}(26, 22)=286\\).",
+   "explain_vi": "Sai. \\(\\text{BCNN}(26, 22)=286\\).",
+   "images": [],
+   "id": "8b92c46a08c3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Bus line A leaves the station every # minutes and bus line B every # minutes. Both leave together at #:#. After how many minutes do they next leave together?",
+   "en": "Bus line A leaves the station every 18 minutes and bus line B every 12 minutes. Both leave together at 8:00. After how many minutes do they next leave together?",
+   "vi": "Xe buýt tuyến A cứ 18 phút xuất bến một lần, tuyến B cứ 12 phút một lần. Lúc 8 giờ hai xe cùng xuất bến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất bến?",
+   "options": [],
+   "answer": "36",
+   "explain_en": "Answer: 36. The answer is \\(\\text{LCM}(18, 12)=36\\).",
+   "explain_vi": "Đáp số: 36. Đáp số là \\(\\text{BCNN}(18, 12)=36\\).",
+   "images": [],
+   "id": "a57cd1f4a76d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(12, 28)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(12, 28)\\).",
+   "options": [],
+   "answer": "84",
+   "explain_en": "Answer: 84. \\(84\\).",
+   "explain_vi": "Đáp số: 84. \\(84\\).",
+   "images": [],
+   "id": "4c4a343d12ff",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(21, 6)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(21, 6)\\).",
+   "options": [
+    "\\(63\\)",
+    "\\(42\\)",
+    "\\(3\\)",
+    "\\(126\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize and take every prime with its largest exponent: \\(42\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(42\\).",
+   "images": [],
+   "id": "471c406336b8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 28 and 8 that are less than 269?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 28 và 8 nhỏ hơn 269 là",
+   "options": [
+    "\\(0; 56; 112; 168\\)",
+    "\\(0; 56; 112; 168; 224\\)",
+    "\\(0; 224\\)",
+    "\\(56; 112; 168; 224\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common multiples are the multiples of \\(\\text{LCM}(28, 8)=56\\).",
+   "explain_vi": "Đáp án b. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(28, 8)=56\\).",
+   "images": [],
+   "id": "4fb4a7a51924",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 22 and 6 that are less than 205?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 22 và 6 nhỏ hơn 205 là",
+   "options": [
+    "\\(0; 66; 132; 198\\)",
+    "\\(66; 132; 198\\)",
+    "\\(0; 132\\)",
+    "\\(0; 66; 132\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common multiples are the multiples of \\(\\text{LCM}(22, 6)=66\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(22, 6)=66\\).",
+   "images": [],
+   "id": "41a328d43a59",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(14, 4)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(14, 4)\\).",
+   "options": [
+    "\\(2\\)",
+    "\\(42\\)",
+    "\\(56\\)",
+    "\\(28\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize and take every prime with its largest exponent: \\(28\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(28\\).",
+   "images": [],
+   "id": "06716f8be041",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #, #)\\).",
+   "en": "Find \\(\\text{LCM}(9, 24, 3)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(9, 24, 3)\\).",
+   "options": [
+    "\\(3\\)",
+    "\\(96\\)",
+    "\\(72\\)",
+    "\\(648\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize and take every prime with its largest exponent: \\(72\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(72\\).",
+   "images": [],
+   "id": "acb089868fa9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D2",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{1}{16}\\) and \\(\\dfrac{3}{14}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{1}{16}\\) và \\(\\dfrac{3}{14}\\) là",
+   "options": [
+    "\\(2\\)",
+    "\\(30\\)",
+    "\\(112\\)",
+    "\\(224\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. It is \\(\\text{LCM}(16, 14)=112\\).",
+   "explain_vi": "Đáp án c. Đó là \\(\\text{BCNN}(16, 14)=112\\).",
+   "images": [],
+   "id": "90086896cf59",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 223 and 342. When they line up in rows of 8, 10 or 12, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 223 đến 342. Khi xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(960\\)",
+    "\\(248\\)",
+    "\\(260\\)",
+    "\\(240\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The number is a multiple of \\(\\text{LCM}(8, 10, 12)=120\\) between 223 and 342.",
+   "explain_vi": "Đáp án d. Số học sinh là bội của \\(\\text{BCNN}(8, 10, 12)=120\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 223 đến 342.",
+   "images": [],
+   "id": "a761a9629bbb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Two lighthouses flash every # seconds and every # seconds. They flash together at # o’clock exactly. After how many seconds do they next flash together?",
+   "en": "Two lighthouses flash every 28 seconds and every 10 seconds. They flash together at 6 o’clock exactly. After how many seconds do they next flash together?",
+   "vi": "Hai ngọn hải đăng cứ 28 giây và 10 giây lại chớp sáng một lần. Đúng 6 giờ hai ngọn cùng chớp. Sau ít nhất bao nhiêu giây chúng lại cùng chớp?",
+   "options": [
+    "\\(140\\)",
+    "\\(2\\)",
+    "\\(280\\)",
+    "\\(38\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The answer is \\(\\text{LCM}(28, 10)=140\\).",
+   "explain_vi": "Đáp án a. Đáp số là \\(\\text{BCNN}(28, 10)=140\\).",
+   "images": [],
+   "id": "0686cb94e2c2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D3",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{9}{16}\\) and \\(\\dfrac{1}{10}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{9}{16}\\) và \\(\\dfrac{1}{10}\\) là",
+   "options": [
+    "\\(80\\)",
+    "\\(2\\)",
+    "\\(160\\)",
+    "\\(26\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. It is \\(\\text{LCM}(16, 10)=80\\).",
+   "explain_vi": "Đáp án a. Đó là \\(\\text{BCNN}(16, 10)=80\\).",
+   "images": [],
+   "id": "592131aa0089",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 221 and 280. When they line up in rows of 10, 12 or 15, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 221 đến 280. Khi xếp hàng 10, hàng 12, hàng 15 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(240\\)",
+    "\\(264\\)",
+    "\\(250\\)",
+    "\\(1800\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The number is a multiple of \\(\\text{LCM}(10, 12, 15)=60\\) between 221 and 280.",
+   "explain_vi": "Đáp án a. Số học sinh là bội của \\(\\text{BCNN}(10, 12, 15)=60\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 221 đến 280.",
+   "images": [],
+   "id": "952972d83306",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Two lighthouses flash every # seconds and every # seconds. They flash together at # o’clock exactly. After how many seconds do they next flash together?",
+   "en": "Two lighthouses flash every 6 seconds and every 4 seconds. They flash together at 8 o’clock exactly. After how many seconds do they next flash together?",
+   "vi": "Hai ngọn hải đăng cứ 6 giây và 4 giây lại chớp sáng một lần. Đúng 8 giờ hai ngọn cùng chớp. Sau ít nhất bao nhiêu giây chúng lại cùng chớp?",
+   "options": [
+    "\\(10\\)",
+    "\\(24\\)",
+    "\\(2\\)",
+    "\\(12\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The answer is \\(\\text{LCM}(6, 4)=12\\).",
+   "explain_vi": "Đáp án d. Đáp số là \\(\\text{BCNN}(6, 4)=12\\).",
+   "images": [],
+   "id": "acfc5c99774f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 1,
+   "section": "D4",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{7}{18}\\) and \\(\\dfrac{1}{9}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{7}{18}\\) và \\(\\dfrac{1}{9}\\) là",
+   "options": [
+    "\\(18\\)",
+    "\\(162\\)",
+    "\\(9\\)",
+    "\\(27\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. It is \\(\\text{LCM}(18, 9)=18\\).",
+   "explain_vi": "Đáp án a. Đó là \\(\\text{BCNN}(18, 9)=18\\).",
+   "images": [],
+   "id": "52fd88c05a29",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(20, 8)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(20, 8)\\).",
+   "options": [
+    "\\(60\\)",
+    "\\(40\\)",
+    "\\(4\\)",
+    "\\(160\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Factorize and take every prime with its largest exponent: \\(40\\).",
+   "explain_vi": "Đáp án b. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(40\\).",
+   "images": [],
+   "id": "10998f336651",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(14, 18)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(14, 18)\\).",
+   "options": [
+    "\\(144\\)",
+    "\\(252\\)",
+    "\\(126\\)",
+    "\\(2\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize and take every prime with its largest exponent: \\(126\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(126\\).",
+   "images": [],
+   "id": "63cdf85d9d48",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 27 and 30 that are less than 973?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 27 và 30 nhỏ hơn 973 là",
+   "options": [
+    "\\(0; 270; 540\\)",
+    "\\(270; 540; 810\\)",
+    "\\(0; 810\\)",
+    "\\(0; 270; 540; 810\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Common multiples are the multiples of \\(\\text{LCM}(27, 30)=270\\).",
+   "explain_vi": "Đáp án d. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(27, 30)=270\\).",
+   "images": [],
+   "id": "9556cd18597b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "If \\(a\\ \\vdots\\ b\\) then the LCM of \\(a\\) and \\(b\\) is \\(a\\).",
+   "en": "If \\(a\\ \\vdots\\ b\\) then the LCM of \\(a\\) and \\(b\\) is \\(a\\).",
+   "vi": "Nếu \\(a\\ \\vdots\\ b\\) thì BCNN của \\(a\\) và \\(b\\) là \\(a\\).",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "25382d6e3ae0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "B",
+   "type": "tf",
+   "form": "The LCM of # and # is #.",
+   "en": "The LCM of 16 and 14 is 224.",
+   "vi": "BCNN của 16 và 14 là 224.",
+   "options": [],
+   "answer": "false",
+   "explain_en": "False. \\(\\text{LCM}(16, 14)=112\\).",
+   "explain_vi": "Sai. \\(\\text{BCNN}(16, 14)=112\\).",
+   "images": [],
+   "id": "c5f7820bcdca",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(18, 22)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(18, 22)\\).",
+   "options": [],
+   "answer": "198",
+   "explain_en": "Answer: 198. \\(198\\).",
+   "explain_vi": "Đáp số: 198. \\(198\\).",
+   "images": [],
+   "id": "0499c0c76ba1",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "C",
+   "type": "short",
+   "form": "Two lighthouses flash every # seconds and every # seconds. They flash together at # o’clock exactly. After how many seconds do they next flash together?",
+   "en": "Two lighthouses flash every 28 seconds and every 10 seconds. They flash together at 7 o’clock exactly. After how many seconds do they next flash together?",
+   "vi": "Hai ngọn hải đăng cứ 28 giây và 10 giây lại chớp sáng một lần. Đúng 7 giờ hai ngọn cùng chớp. Sau ít nhất bao nhiêu giây chúng lại cùng chớp?",
+   "options": [],
+   "answer": "140",
+   "explain_en": "Answer: 140. The answer is \\(\\text{LCM}(28, 10)=140\\).",
+   "explain_vi": "Đáp số: 140. Đáp số là \\(\\text{BCNN}(28, 10)=140\\).",
+   "images": [],
+   "id": "c773b72e8fd8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #, #)\\).",
+   "en": "Find \\(\\text{LCM}(20, 15, 5)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(20, 15, 5)\\).",
+   "options": [
+    "\\(80\\)",
+    "\\(1500\\)",
+    "\\(60\\)",
+    "\\(5\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize and take every prime with its largest exponent: \\(60\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(60\\).",
+   "images": [],
+   "id": "fd8a65654d1d",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 24 and 18 that are less than 329?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 24 và 18 nhỏ hơn 329 là",
+   "options": [
+    "\\(0; 72; 144; 216\\)",
+    "\\(0; 72; 144; 216; 288\\)",
+    "\\(0\\)",
+    "\\(72; 144; 216; 288\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common multiples are the multiples of \\(\\text{LCM}(24, 18)=72\\).",
+   "explain_vi": "Đáp án b. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(24, 18)=72\\).",
+   "images": [],
+   "id": "37ee47f103c9",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 24 and 16 that are less than 148?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 24 và 16 nhỏ hơn 148 là",
+   "options": [
+    "\\(0; 48; 96; 144\\)",
+    "\\(0; 48; 96\\)",
+    "\\(48; 96; 144\\)",
+    "\\(0\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common multiples are the multiples of \\(\\text{LCM}(24, 16)=48\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(24, 16)=48\\).",
+   "images": [],
+   "id": "b8fa3d4c59aa",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(30, 24)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(30, 24)\\).",
+   "options": [
+    "\\(120\\)",
+    "\\(6\\)",
+    "\\(720\\)",
+    "\\(150\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize and take every prime with its largest exponent: \\(120\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(120\\).",
+   "images": [],
+   "id": "a02f30b41c58",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(15, 25)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(15, 25)\\).",
+   "options": [
+    "\\(75\\)",
+    "\\(375\\)",
+    "\\(100\\)",
+    "\\(5\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Factorize and take every prime with its largest exponent: \\(75\\).",
+   "explain_vi": "Đáp án a. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(75\\).",
+   "images": [],
+   "id": "47ca6a7190bb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D2",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{1}{6}\\) and \\(\\dfrac{7}{16}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{1}{6}\\) và \\(\\dfrac{7}{16}\\) là",
+   "options": [
+    "\\(96\\)",
+    "\\(2\\)",
+    "\\(48\\)",
+    "\\(22\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. It is \\(\\text{LCM}(6, 16)=48\\).",
+   "explain_vi": "Đáp án c. Đó là \\(\\text{BCNN}(6, 16)=48\\).",
+   "images": [],
+   "id": "39ba58ede16b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Bus line A leaves the station every # minutes and bus line B every # minutes. Both leave together at #:#. After how many minutes do they next leave together?",
+   "en": "Bus line A leaves the station every 21 minutes and bus line B every 12 minutes. Both leave together at 6:00. After how many minutes do they next leave together?",
+   "vi": "Xe buýt tuyến A cứ 21 phút xuất bến một lần, tuyến B cứ 12 phút một lần. Lúc 6 giờ hai xe cùng xuất bến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất bến?",
+   "options": [
+    "\\(84\\)",
+    "\\(252\\)",
+    "\\(33\\)",
+    "\\(3\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. The answer is \\(\\text{LCM}(21, 12)=84\\).",
+   "explain_vi": "Đáp án a. Đáp số là \\(\\text{BCNN}(21, 12)=84\\).",
+   "images": [],
+   "id": "2619af339fcb",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 320 and 439. When they line up in rows of 8, 10 or 12, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 320 đến 439. Khi xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(368\\)",
+    "\\(360\\)",
+    "\\(960\\)",
+    "\\(380\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The number is a multiple of \\(\\text{LCM}(8, 10, 12)=120\\) between 320 and 439.",
+   "explain_vi": "Đáp án b. Số học sinh là bội của \\(\\text{BCNN}(8, 10, 12)=120\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 320 đến 439.",
+   "images": [],
+   "id": "772af4799de2",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D3",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{8}{9}\\) and \\(\\dfrac{7}{18}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{8}{9}\\) và \\(\\dfrac{7}{18}\\) là",
+   "options": [
+    "\\(162\\)",
+    "\\(27\\)",
+    "\\(9\\)",
+    "\\(18\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. It is \\(\\text{LCM}(9, 18)=18\\).",
+   "explain_vi": "Đáp án d. Đó là \\(\\text{BCNN}(9, 18)=18\\).",
+   "images": [],
+   "id": "1a4a2d9067c3",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Bus line A leaves the station every # minutes and bus line B every # minutes. Both leave together at #:#. After how many minutes do they next leave together?",
+   "en": "Bus line A leaves the station every 22 minutes and bus line B every 10 minutes. Both leave together at 6:00. After how many minutes do they next leave together?",
+   "vi": "Xe buýt tuyến A cứ 22 phút xuất bến một lần, tuyến B cứ 10 phút một lần. Lúc 6 giờ hai xe cùng xuất bến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất bến?",
+   "options": [
+    "\\(2\\)",
+    "\\(110\\)",
+    "\\(220\\)",
+    "\\(32\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The answer is \\(\\text{LCM}(22, 10)=110\\).",
+   "explain_vi": "Đáp án b. Đáp số là \\(\\text{BCNN}(22, 10)=110\\).",
+   "images": [],
+   "id": "9820bbffdc90",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 227 and 286. When they line up in rows of 10, 12 or 15, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 227 đến 286. Khi xếp hàng 10, hàng 12, hàng 15 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(250\\)",
+    "\\(264\\)",
+    "\\(1800\\)",
+    "\\(240\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The number is a multiple of \\(\\text{LCM}(10, 12, 15)=60\\) between 227 and 286.",
+   "explain_vi": "Đáp án d. Số học sinh là bội của \\(\\text{BCNN}(10, 12, 15)=60\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 227 đến 286.",
+   "images": [],
+   "id": "418d005191c8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 2,
+   "section": "D4",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{7}{18}\\) and \\(\\dfrac{7}{16}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{7}{18}\\) và \\(\\dfrac{7}{16}\\) là",
+   "options": [
+    "\\(288\\)",
+    "\\(2\\)",
+    "\\(144\\)",
+    "\\(34\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. It is \\(\\text{LCM}(18, 16)=144\\).",
+   "explain_vi": "Đáp án c. Đó là \\(\\text{BCNN}(18, 16)=144\\).",
+   "images": [],
+   "id": "4f7df020e48b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(8, 26)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(8, 26)\\).",
+   "options": [
+    "\\(2\\)",
+    "\\(130\\)",
+    "\\(208\\)",
+    "\\(104\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize and take every prime with its largest exponent: \\(104\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(104\\).",
+   "images": [],
+   "id": "074a07289b8f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(21, 30)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(21, 30)\\).",
+   "options": [
+    "\\(240\\)",
+    "\\(630\\)",
+    "\\(3\\)",
+    "\\(210\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize and take every prime with its largest exponent: \\(210\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(210\\).",
+   "images": [],
+   "id": "b0bd5cde3f1f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "A",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 4 and 30 that are less than 350?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 4 và 30 nhỏ hơn 350 là",
+   "options": [
+    "\\(0; 60; 120; 180; 240; 300\\)",
+    "\\(60; 120; 180; 240; 300\\)",
+    "\\(0; 60; 120; 180; 240\\)",
+    "\\(0; 120; 240\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. Common multiples are the multiples of \\(\\text{LCM}(4, 30)=60\\).",
+   "explain_vi": "Đáp án a. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(4, 30)=60\\).",
+   "images": [],
+   "id": "5212a6662552",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "# is a common multiple of any two non-zero numbers.",
+   "en": "0 is a common multiple of any two non-zero numbers.",
+   "vi": "Số 0 là <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của hai số khác 0 bất kì.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. Recall the definitions and theorems of the lesson.",
+   "explain_vi": "Đúng. Nhớ lại các định nghĩa, <b class=\"mbl-term\" tabindex=\"0\" data-en=\"theorem\">định lí</b> của bài.",
+   "images": [],
+   "id": "5ad375157485",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "B",
+   "type": "tf",
+   "form": "The LCM of # and # is #.",
+   "en": "The LCM of 26 and 14 is 182.",
+   "vi": "BCNN của 26 và 14 là 182.",
+   "options": [],
+   "answer": "true",
+   "explain_en": "True. \\(\\text{LCM}(26, 14)=182\\).",
+   "explain_vi": "Đúng. \\(\\text{BCNN}(26, 14)=182\\).",
+   "images": [],
+   "id": "346da747c9c6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(12, 20)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(12, 20)\\).",
+   "options": [],
+   "answer": "60",
+   "explain_en": "Answer: 60. \\(60\\).",
+   "explain_vi": "Đáp số: 60. \\(60\\).",
+   "images": [],
+   "id": "5e9a2b4fa416",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "C",
+   "type": "short",
+   "form": "Two lighthouses flash every # seconds and every # seconds. They flash together at # o’clock exactly. After how many seconds do they next flash together?",
+   "en": "Two lighthouses flash every 9 seconds and every 24 seconds. They flash together at 6 o’clock exactly. After how many seconds do they next flash together?",
+   "vi": "Hai ngọn hải đăng cứ 9 giây và 24 giây lại chớp sáng một lần. Đúng 6 giờ hai ngọn cùng chớp. Sau ít nhất bao nhiêu giây chúng lại cùng chớp?",
+   "options": [],
+   "answer": "72",
+   "explain_en": "Answer: 72. The answer is \\(\\text{LCM}(9, 24)=72\\).",
+   "explain_vi": "Đáp số: 72. Đáp số là \\(\\text{BCNN}(9, 24)=72\\).",
+   "images": [],
+   "id": "c66a047129b0",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(4, 26)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(4, 26)\\).",
+   "options": [
+    "\\(104\\)",
+    "\\(2\\)",
+    "\\(52\\)",
+    "\\(78\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Factorize and take every prime with its largest exponent: \\(52\\).",
+   "explain_vi": "Đáp án c. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(52\\).",
+   "images": [],
+   "id": "a75427dbc50b",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 24 and 27 that are less than 1004?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 24 và 27 nhỏ hơn 1004 là",
+   "options": [
+    "\\(216; 432; 648; 864\\)",
+    "\\(0; 216; 432; 648; 864\\)",
+    "\\(0; 648\\)",
+    "\\(0; 216; 432; 648\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. Common multiples are the multiples of \\(\\text{LCM}(24, 27)=216\\).",
+   "explain_vi": "Đáp án b. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(24, 27)=216\\).",
+   "images": [],
+   "id": "299794926a66",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D1",
+   "type": "mcq",
+   "form": "Which list gives all the common multiples of # and # that are less than #?",
+   "en": "Which list gives all the common multiples of 16 and 10 that are less than 381?",
+   "vi": "Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> của 16 và 10 nhỏ hơn 381 là",
+   "options": [
+    "\\(0; 160; 320\\)",
+    "\\(0; 80; 160; 240\\)",
+    "\\(0; 80; 160; 240; 320\\)",
+    "\\(80; 160; 240; 320\\)"
+   ],
+   "answer": "c",
+   "explain_en": "Answer: c. Common multiples are the multiples of \\(\\text{LCM}(16, 10)=80\\).",
+   "explain_vi": "Đáp án c. Các <b class=\"mbl-term\" tabindex=\"0\" data-en=\"common multiple\">bội chung</b> là bội của \\(\\text{BCNN}(16, 10)=80\\).",
+   "images": [],
+   "id": "99ac0b7020be",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(12, 18)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(12, 18)\\).",
+   "options": [
+    "\\(216\\)",
+    "\\(54\\)",
+    "\\(6\\)",
+    "\\(36\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize and take every prime with its largest exponent: \\(36\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(36\\).",
+   "images": [],
+   "id": "9fa684e51295",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "Find \\(\\text{LCM}(#, #)\\).",
+   "en": "Find \\(\\text{LCM}(20, 6)\\).",
+   "vi": "Tìm \\(\\text{BCNN}(20, 6)\\).",
+   "options": [
+    "\\(80\\)",
+    "\\(120\\)",
+    "\\(2\\)",
+    "\\(60\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. Factorize and take every prime with its largest exponent: \\(60\\).",
+   "explain_vi": "Đáp án d. <b class=\"mbl-term\" tabindex=\"0\" data-en=\"prime factorization\">Phân tích ra thừa số nguyên tố</b>, lấy mọi <b class=\"mbl-term\" tabindex=\"0\" data-en=\"factor (of a product)\">thừa số</b> với <b class=\"mbl-term\" tabindex=\"0\" data-en=\"exponent\">số mũ</b> lớn nhất: \\(60\\).",
+   "images": [],
+   "id": "0ef1c3367e5c",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D2",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{1}{8}\\) and \\(\\dfrac{9}{10}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{1}{8}\\) và \\(\\dfrac{9}{10}\\) là",
+   "options": [
+    "\\(80\\)",
+    "\\(18\\)",
+    "\\(2\\)",
+    "\\(40\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. It is \\(\\text{LCM}(8, 10)=40\\).",
+   "explain_vi": "Đáp án d. Đó là \\(\\text{BCNN}(8, 10)=40\\).",
+   "images": [],
+   "id": "9dcd08e0fdbc",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "Bus line A leaves the station every # minutes and bus line B every # minutes. Both leave together at #:#. After how many minutes do they next leave together?",
+   "en": "Bus line A leaves the station every 12 minutes and bus line B every 8 minutes. Both leave together at 6:00. After how many minutes do they next leave together?",
+   "vi": "Xe buýt tuyến A cứ 12 phút xuất bến một lần, tuyến B cứ 8 phút một lần. Lúc 6 giờ hai xe cùng xuất bến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất bến?",
+   "options": [
+    "\\(20\\)",
+    "\\(24\\)",
+    "\\(4\\)",
+    "\\(96\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The answer is \\(\\text{LCM}(12, 8)=24\\).",
+   "explain_vi": "Đáp án b. Đáp số là \\(\\text{BCNN}(12, 8)=24\\).",
+   "images": [],
+   "id": "822693d6db2f",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 432 and 611. When they line up in rows of 12, 15 or 18, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 432 đến 611. Khi xếp hàng 12, hàng 15, hàng 18 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(570\\)",
+    "\\(540\\)",
+    "\\(552\\)",
+    "\\(3240\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The number is a multiple of \\(\\text{LCM}(12, 15, 18)=180\\) between 432 and 611.",
+   "explain_vi": "Đáp án b. Số học sinh là bội của \\(\\text{BCNN}(12, 15, 18)=180\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 432 đến 611.",
+   "images": [],
+   "id": "8c55500c95d6",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D3",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{5}{6}\\) and \\(\\dfrac{8}{9}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{5}{6}\\) và \\(\\dfrac{8}{9}\\) là",
+   "options": [
+    "\\(18\\)",
+    "\\(15\\)",
+    "\\(3\\)",
+    "\\(54\\)"
+   ],
+   "answer": "a",
+   "explain_en": "Answer: a. It is \\(\\text{LCM}(6, 9)=18\\).",
+   "explain_vi": "Đáp án a. Đó là \\(\\text{BCNN}(6, 9)=18\\).",
+   "images": [],
+   "id": "331d803ebcf4",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "Bus line A leaves the station every # minutes and bus line B every # minutes. Both leave together at #:#. After how many minutes do they next leave together?",
+   "en": "Bus line A leaves the station every 14 minutes and bus line B every 21 minutes. Both leave together at 8:00. After how many minutes do they next leave together?",
+   "vi": "Xe buýt tuyến A cứ 14 phút xuất bến một lần, tuyến B cứ 21 phút một lần. Lúc 8 giờ hai xe cùng xuất bến. Sau ít nhất bao nhiêu phút hai xe lại cùng xuất bến?",
+   "options": [
+    "\\(294\\)",
+    "\\(42\\)",
+    "\\(7\\)",
+    "\\(35\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. The answer is \\(\\text{LCM}(14, 21)=42\\).",
+   "explain_vi": "Đáp án b. Đáp số là \\(\\text{BCNN}(14, 21)=42\\).",
+   "images": [],
+   "id": "cd60eb4d11b8",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "The number of students of a school is between # and #. When they line up in rows of #, # or #, there is no one left over. How many students are there?",
+   "en": "The number of students of a school is between 226 and 285. When they line up in rows of 10, 12 or 15, there is no one left over. How many students are there?",
+   "vi": "Số học sinh của một trường trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 226 đến 285. Khi xếp hàng 10, hàng 12, hàng 15 đều vừa đủ. Trường có bao nhiêu học sinh?",
+   "options": [
+    "\\(264\\)",
+    "\\(250\\)",
+    "\\(1800\\)",
+    "\\(240\\)"
+   ],
+   "answer": "d",
+   "explain_en": "Answer: d. The number is a multiple of \\(\\text{LCM}(10, 12, 15)=60\\) between 226 and 285.",
+   "explain_vi": "Đáp án d. Số học sinh là bội của \\(\\text{BCNN}(10, 12, 15)=60\\) trong <b class=\"mbl-term\" tabindex=\"0\" data-en=\"interval\">khoảng</b> từ 226 đến 285.",
+   "images": [],
+   "id": "5e42a0b5d898",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  },
+  {
+   "level": 3,
+   "section": "D4",
+   "type": "mcq",
+   "form": "What is the least common denominator of \\(\\dfrac{#}{#}\\) and \\(\\dfrac{#}{#}\\)?",
+   "en": "What is the least common denominator of \\(\\dfrac{2}{5}\\) and \\(\\dfrac{7}{15}\\)?",
+   "vi": "<b class=\"mbl-term\" tabindex=\"0\" data-en=\"least common denominator\">Mẫu chung nhỏ nhất</b> của hai <b class=\"mbl-term\" tabindex=\"0\" data-en=\"fraction\">phân số</b> \\(\\dfrac{2}{5}\\) và \\(\\dfrac{7}{15}\\) là",
+   "options": [
+    "\\(75\\)",
+    "\\(15\\)",
+    "\\(20\\)",
+    "\\(5\\)"
+   ],
+   "answer": "b",
+   "explain_en": "Answer: b. It is \\(\\text{LCM}(5, 15)=15\\).",
+   "explain_vi": "Đáp án b. Đó là \\(\\text{BCNN}(5, 15)=15\\).",
+   "images": [],
+   "id": "7cf764f24dce",
+   "status": "đang dùng",
+   "sources": [
+    "hiện tại"
+   ]
+  }
+ ]
+}

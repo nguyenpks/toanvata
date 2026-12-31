@@ -7,7 +7,7 @@
   let STAGES = [
     { id: 'th', name: 'Tiểu học', range: 'Lớp 1 – Lớp 5', grades: [1, 2, 3, 4, 5], color: 'mint', hidden: true,
       desc: 'Làm quen số, phép tính và hình học đầu tiên, cùng những từ Toán tiếng Anh đơn giản.' },
-    { id: 'thcs', name: 'Trung học cơ sở', range: 'Lớp 6 – Lớp 9', grades: [6, 7, 8, 9], color: 'blue',
+    { id: 'thcs', name: 'Trung học cơ sở', range: 'Lớp 6 – Lớp 9', grades: [6, 7, 8, 9], color: 'blue', hidden: true,
       desc: 'Xây nền đại số, hình học và thống kê, chuẩn bị bước vào chương trình trung học phổ thông.' },
     { id: 'thpt', name: 'Trung học phổ thông', range: 'Lớp 10 – Lớp 12', grades: [10, 11, 12], color: 'lavender',
       desc: 'Hàm số, giải tích, vectơ, thống kê và xác suất, học song song tiếng Việt và tiếng Anh.' }
@@ -234,7 +234,10 @@
     const gs = GRADES.filter((g) => byGrade(g).length);
     let g = p.get('g') || '';
     if (!g) { const pg = P.get().grade; g = String(gs.indexOf(pg) >= 0 ? pg : (gs[0] || '')); }
-    const inGrade = (v) => g === 'all' || (vidx[v.id] || []).some((id) => { const l = byId(id); return l && String(l.grade) === g && !l.locked; });
+    /* 31/12/2026: "Tất cả" không gồm thuật ngữ chỉ thuộc cấp học đang tạm khóa (config/model.json "hidden") */
+    const openG = ALL_STAGES.reduce((a, x) => a.concat(x.grades), []);
+    const opened = (v) => { const ids = vidx[v.id] || []; if (ids.length) return ids.some((id) => { const l = byId(id); return l && openG.indexOf(l.grade) >= 0; }); const m = /^g(\d+)-/.exec(v.id); return !m || openG.indexOf(+m[1]) >= 0; };
+    const inGrade = (v) => g === 'all' ? opened(v) : (vidx[v.id] || []).some((id) => { const l = byId(id); return l && String(l.grade) === g && !l.locked; });
     const inLesson = (v) => !lid || (vidx[v.id] || []).indexOf(lid) >= 0;
     const match = (v) => !ql || [v.term, v.vi, v.example].join(' ').toLowerCase().includes(ql);
     const base = vocab.filter((v) => inGrade(v) && inLesson(v) && match(v)).sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
