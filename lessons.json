@@ -1,5 +1,374 @@
 [
   {
+    "id": "g1-numbers-01",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "Các số 0, 1, 2, 3, 4, 5",
+    "description": "Bài 1 – Đếm, đọc, viết các số từ 0 đến 5.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [],
+    "path": "lessons/grade1/numbers-0-10/numbers-0-5.html",
+    "tags": [
+      "số",
+      "đếm"
+    ],
+    "no": 1
+  },
+  {
+    "id": "g1-numbers-02",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "Các số 6, 7, 8, 9, 10",
+    "description": "Bài 2 – Đếm, đọc, viết các số từ 6 đến 10.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-01"
+    ],
+    "path": "lessons/grade1/numbers-0-10/numbers-6-10.html",
+    "tags": [
+      "số",
+      "đếm"
+    ],
+    "no": 2
+  },
+  {
+    "id": "g1-numbers-03",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "Nhiều hơn, ít hơn, bằng nhau",
+    "description": "Bài 3 – So sánh số lượng bằng cách nối từng đôi: nhiều hơn, ít hơn, bằng nhau.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-02"
+    ],
+    "path": "lessons/grade1/numbers-0-10/more-fewer-same.html",
+    "tags": [
+      "so sánh",
+      "nhiều hơn",
+      "ít hơn"
+    ],
+    "no": 3
+  },
+  {
+    "id": "g1-numbers-04",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "So sánh số",
+    "description": "Bài 4 – So sánh các số trong phạm vi 10; dấu >, <, =; số lớn nhất, số bé nhất.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-03"
+    ],
+    "path": "lessons/grade1/numbers-0-10/comparing-numbers.html",
+    "tags": [
+      "so sánh số",
+      "dấu lớn",
+      "dấu bé"
+    ],
+    "no": 4
+  },
+  {
+    "id": "g1-numbers-05",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "Mấy và mấy",
+    "description": "Bài 5 – Tách và gộp các số trong phạm vi 10 (mấy và mấy).",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-04"
+    ],
+    "path": "lessons/grade1/numbers-0-10/number-parts.html",
+    "tags": [
+      "tách số",
+      "gộp số"
+    ],
+    "no": 5
+  },
+  {
+    "id": "g1-numbers-06",
+    "grade": 1,
+    "category": "Các số từ 0 đến 10",
+    "title": "Luyện tập chung: Các số từ 0 đến 10",
+    "description": "Bài 6 – Luyện tập đếm, so sánh, tách gộp các số từ 0 đến 10.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-05"
+    ],
+    "path": "lessons/grade1/numbers-0-10/practice.html",
+    "tags": [
+      "luyện tập",
+      "số"
+    ],
+    "no": 6
+  },
+  {
+    "id": "g1-shapes-01",
+    "grade": 1,
+    "category": "Làm quen với một số hình phẳng",
+    "title": "Hình vuông, hình tròn, hình tam giác, hình chữ nhật",
+    "description": "Bài 7 – Nhận dạng hình vuông, hình tròn, hình tam giác, hình chữ nhật.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-02"
+    ],
+    "path": "lessons/grade1/plane-shapes/basic-shapes.html",
+    "tags": [
+      "hình vuông",
+      "hình tròn",
+      "hình tam giác",
+      "hình chữ nhật"
+    ],
+    "no": 7
+  },
+  {
+    "id": "g1-shapes-02",
+    "grade": 1,
+    "category": "Làm quen với một số hình phẳng",
+    "title": "Thực hành lắp ghép, xếp hình",
+    "description": "Bài 8 – Thực hành cắt, ghép, xếp hình.",
+    "level": "Basic",
+    "estimatedMinutes": 20,
+    "prerequisites": [
+      "g1-shapes-01"
+    ],
+    "path": "lessons/grade1/plane-shapes/building-with-shapes.html",
+    "tags": [
+      "xếp hình",
+      "lắp ghép"
+    ],
+    "no": 8
+  },
+  {
+    "id": "g1-shapes-03",
+    "grade": 1,
+    "category": "Làm quen với một số hình phẳng",
+    "title": "Luyện tập chung: Hình phẳng",
+    "description": "Bài 9 – Luyện tập nhận dạng và đếm hình phẳng.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-shapes-02"
+    ],
+    "path": "lessons/grade1/plane-shapes/practice.html",
+    "tags": [
+      "luyện tập",
+      "hình phẳng"
+    ],
+    "no": 9
+  },
+  {
+    "id": "g1-addsub-01",
+    "grade": 1,
+    "category": "Phép cộng, phép trừ trong phạm vi 10",
+    "title": "Phép cộng trong phạm vi 10",
+    "description": "Bài 10 – Ý nghĩa gộp lại, thêm vào của phép cộng; cộng trong phạm vi 10; cộng với 0.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-numbers-05"
+    ],
+    "path": "lessons/grade1/add-subtract-10/addition-10.html",
+    "tags": [
+      "phép cộng",
+      "cộng trong phạm vi 10"
+    ],
+    "no": 10
+  },
+  {
+    "id": "g1-addsub-02",
+    "grade": 1,
+    "category": "Phép cộng, phép trừ trong phạm vi 10",
+    "title": "Phép trừ trong phạm vi 10",
+    "description": "Bài 11 – Ý nghĩa bớt đi, tách ra của phép trừ; trừ trong phạm vi 10; trừ với 0.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-addsub-01"
+    ],
+    "path": "lessons/grade1/add-subtract-10/subtraction-10.html",
+    "tags": [
+      "phép trừ",
+      "trừ trong phạm vi 10"
+    ],
+    "no": 11
+  },
+  {
+    "id": "g1-addsub-03",
+    "grade": 1,
+    "category": "Phép cộng, phép trừ trong phạm vi 10",
+    "title": "Bảng cộng, bảng trừ trong phạm vi 10",
+    "description": "Bài 12 – Bảng cộng, bảng trừ trong phạm vi 10; quan hệ giữa phép cộng và phép trừ.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-addsub-02"
+    ],
+    "path": "lessons/grade1/add-subtract-10/facts-10.html",
+    "tags": [
+      "bảng cộng",
+      "bảng trừ"
+    ],
+    "no": 12
+  },
+  {
+    "id": "g1-addsub-04",
+    "grade": 1,
+    "category": "Phép cộng, phép trừ trong phạm vi 10",
+    "title": "Luyện tập chung: Cộng, trừ trong phạm vi 10",
+    "description": "Bài 13 – Luyện tập cộng, trừ trong phạm vi 10 và bài toán gộp, thêm, bớt.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-addsub-03"
+    ],
+    "path": "lessons/grade1/add-subtract-10/practice.html",
+    "tags": [
+      "luyện tập",
+      "phép cộng",
+      "phép trừ"
+    ],
+    "no": 13
+  },
+  {
+    "id": "g1-solids-01",
+    "grade": 1,
+    "category": "Làm quen với một số hình khối",
+    "title": "Khối lập phương, khối hộp chữ nhật",
+    "description": "Bài 14 – Nhận dạng khối lập phương, khối hộp chữ nhật.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-shapes-01"
+    ],
+    "path": "lessons/grade1/solid-shapes/cubes-cuboids.html",
+    "tags": [
+      "khối lập phương",
+      "khối hộp chữ nhật"
+    ],
+    "no": 14
+  },
+  {
+    "id": "g1-solids-02",
+    "grade": 1,
+    "category": "Làm quen với một số hình khối",
+    "title": "Vị trí, định hướng trong không gian",
+    "description": "Bài 15 – Trên, dưới, trái, phải, trước, sau, ở giữa.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-solids-01"
+    ],
+    "path": "lessons/grade1/solid-shapes/positions.html",
+    "tags": [
+      "vị trí",
+      "trái phải",
+      "trên dưới"
+    ],
+    "no": 15
+  },
+  {
+    "id": "g1-solids-03",
+    "grade": 1,
+    "category": "Làm quen với một số hình khối",
+    "title": "Luyện tập chung: Hình khối và vị trí",
+    "description": "Bài 16 – Luyện tập hình khối và vị trí.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-solids-02"
+    ],
+    "path": "lessons/grade1/solid-shapes/practice.html",
+    "tags": [
+      "luyện tập",
+      "hình khối",
+      "vị trí"
+    ],
+    "no": 16
+  },
+  {
+    "id": "g1-review1-01",
+    "grade": 1,
+    "category": "Ôn tập học kì 1",
+    "title": "Ôn tập các số trong phạm vi 10",
+    "description": "Bài 17 – Ôn tập đọc, viết, đếm, so sánh các số trong phạm vi 10.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-numbers-06"
+    ],
+    "path": "lessons/grade1/review-1/numbers-10.html",
+    "tags": [
+      "ôn tập",
+      "số trong phạm vi 10"
+    ],
+    "no": 17
+  },
+  {
+    "id": "g1-review1-02",
+    "grade": 1,
+    "category": "Ôn tập học kì 1",
+    "title": "Ôn tập phép cộng, phép trừ trong phạm vi 10",
+    "description": "Bài 18 – Ôn tập cộng, trừ trong phạm vi 10.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-addsub-04"
+    ],
+    "path": "lessons/grade1/review-1/add-subtract-10.html",
+    "tags": [
+      "ôn tập",
+      "phép cộng",
+      "phép trừ"
+    ],
+    "no": 18
+  },
+  {
+    "id": "g1-review1-03",
+    "grade": 1,
+    "category": "Ôn tập học kì 1",
+    "title": "Ôn tập hình học",
+    "description": "Bài 19 – Ôn tập hình phẳng, hình khối, vị trí.",
+    "level": "Basic",
+    "estimatedMinutes": 12,
+    "prerequisites": [
+      "g1-shapes-03",
+      "g1-solids-03"
+    ],
+    "path": "lessons/grade1/review-1/shapes.html",
+    "tags": [
+      "ôn tập",
+      "hình học"
+    ],
+    "no": 19
+  },
+  {
+    "id": "g1-review1-04",
+    "grade": 1,
+    "category": "Ôn tập học kì 1",
+    "title": "Ôn tập chung",
+    "description": "Bài 20 – Ôn tập chung học kì 1.",
+    "level": "Basic",
+    "estimatedMinutes": 15,
+    "prerequisites": [
+      "g1-review1-01",
+      "g1-review1-02",
+      "g1-review1-03"
+    ],
+    "path": "lessons/grade1/review-1/mixed-review.html",
+    "tags": [
+      "ôn tập",
+      "học kì 1"
+    ],
+    "no": 20
+  },
+  {
     "id": "g6-natural-01",
     "grade": 6,
     "category": "Tập hợp các số tự nhiên",

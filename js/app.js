@@ -193,6 +193,8 @@
   }
   function completeUI() {
     const b = $('#completeBox'); if (!b || !currentId) return;
+    const kid = (byId(currentId) || {}).grade <= 5;   // bài Tiểu học: hoàn thành khi làm xong phần Thử sức (js/kid-kit.js)
+    if (kid) { b.innerHTML = P.isComplete(currentId) ? '<span class="chip ok big">✓ Em đã học xong bài này</span>' : '<small class="muted">Em làm xong phần <b>Thử sức</b> là hoàn thành bài.</small>'; return; }
     b.innerHTML = P.isComplete(currentId)
       ? '<span class="chip ok big">✓ Em đã qua bài này (Kiểm tra qua bài đạt từ 70%)</span>'
       : `<span class="chip">Chưa hoàn thành</span><small class="muted">Bài được ghi hoàn thành khi em đạt từ 70% bài <a href="#" data-action="gotest">Kiểm tra qua bài</a> ở cuối bài học.</small>`;

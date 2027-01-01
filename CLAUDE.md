@@ -14,6 +14,13 @@ Tệp này dành cho Claude Code: quy ước và quy trình làm việc trong d�
 - `docs/DAN-Y-LOP-8.md`, `docs/DAN-Y-LOP-9.md` — dàn ý theo SGK Kết nối tri thức, trạng thái đã soạn và kết quả từng đợt.
 - `docs/MODEL.md`, `docs/GRAPH.md` — mô hình trang chung, đồ thị/hình vẽ.
 
+## Tiểu học (từ 01/01/2027) – khung riêng, không dùng `mb_model.lesson`
+- Bài tiểu học chỉ khai báo dữ liệu: `content/grade1/*.py` gọi `begin(mã)` rồi `kid_lesson(...)` (`tools/mb_kid.py`). Hình và hoạt động do `js/kid-kit.js`, `css/kid-kit.css` vẽ. Hình đồ vật: `img/kid/` (Fluent Emoji, MIT).
+- **Trước khi thêm hình, đọc `docs/CHUAN-HINH-TIEU-HOC.md`;** thầy góp ý gì về hình thì ghi vào sổ rút kinh nghiệm ở tệp đó.
+- Dựng: `python tools/dev/build_some.py content/grade1/*.py`. Kiểm thử: `python tests/test-kid.py 1` (không dùng test-lessons-g11.py).
+- Thêm dạng câu hỏi mới thì thêm cách giải lại trong hàm `answer()` của `tests/test-kid.py`.
+- Lớp 1: `docs/DAN-Y-LOP-1.md`, đã soạn Bài 1–20. Thứ tự thầy chọn: lớp 1, lớp 2 trước.
+
 ## Tiến độ (cập nhật 04/12/2026)
 - Lớp 6: dàn ý `docs/DAN-Y-LOP-6.md` (43 bài, 9 chương; GV đã duyệt Q1–Q12, Q14; Q13 theo SGK – Chương 4 dùng góc bình thường); đã soạn xong **Bài 1–43 (Chương 1–9)**; Q15–Q19 (Ch. 5–6, 9) đang theo đề xuất. Bộ sinh câu hỏi: `tools/sp_g6.py` (Bài 1–12), `sp_g6b.py` (13–17), `sp_g6c.py` (18–20), `sp_g6d.py` (21–22), `sp_g6e.py` (23–27), `sp_g6f.py` (28–31), `sp_g6g.py` (32–37), `sp_g6h.py` (38–43, biểu đồ bằng `chart_g8.py`); hình: `tools/fig_g6.py` (tứ giác, đối xứng, thanh phân số, điểm – tia – góc, thước đo góc, đồng hồ, vòng quay).
 - Lớp 7: dàn ý `docs/DAN-Y-LOP-7.md`; đã soạn xong **Bài 1–37 (Chương I–X)**; GV đã duyệt Q1–Q7, Q8 (xác suất) đa dạng tình huống. Bộ sinh câu hỏi: `tools/sp_g7.py` (Ch. I–II), `sp_g7b.py` (III–IV), `sp_g7c.py` (V–VI), `sp_g7d.py` (VII), `sp_g7e.py` (VIII), `sp_g7f.py` (IX), `sp_g7g.py` (X); hình: `tools/fig_g7.py` (trục số, viết gọn GEO, bảng `TBL`).

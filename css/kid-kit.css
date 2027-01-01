@@ -1,0 +1,118 @@
+/* Khung bài Tiểu học (lớp 1–5). Đi cùng js/kid-kit.js. Mọi lớp CSS chỉ dùng trong trang bài tiểu học.
+   Chuẩn hình: docs/CHUAN-HINH-TIEU-HOC.md (vật rời nhau, không bị che, một màu khay cho một nhóm). */
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap");
+:root{--ink:#123428;--muted:#4b675c;--leaf:#046b4d;--leaf2:#0f7a55;--line:#d3e5dc;--bg:#f3f9f6;--a:#1f6fd1;--a-bg:#eaf3ff;--a-ln:#9cc3f0;--b:#c65a00;--b-bg:#fff2df;--b-ln:#f1b96b;--no:#a33a12;--s:50px}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.4 "Baloo 2","Segoe UI","Be Vietnam Pro",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+button:focus-visible{outline:4px solid var(--a);outline-offset:2px}
+img{display:block;-webkit-user-drag:none;user-select:none}
+.kk{max-width:720px;margin:auto;padding:12px 12px 20px}
+.kk-top{display:flex;gap:8px 12px;align-items:flex-start;justify-content:space-between}.kk-top>div:first-child{flex:1}
+h1{font-size:clamp(20px,5.2vw,32px);line-height:1.15;font-weight:700}
+h1 .en{display:none}
+[data-level="2"] h1 .en,[data-level="3"] h1 .en{display:block;font-size:.62em;font-weight:500;color:var(--muted)}
+.kk-sub{color:var(--muted);font-size:15px}
+.kk-lv{flex:none;display:flex;border:2px solid var(--line);border-radius:14px;background:#fff;padding:2px}
+.kk-lv button{min-height:44px;padding:0 10px;border-radius:10px;font-size:15px}
+.kk-lv [aria-pressed=true]{background:var(--leaf);color:#fff;font-weight:700}
+/* Thanh các bước */
+.kk-steps{display:flex;margin:12px 0 10px}
+.kk-steps button{flex:1;display:grid;justify-items:center;gap:2px;font-size:clamp(11px,3vw,14px);line-height:1.1;color:var(--muted);position:relative;min-height:62px;align-content:start}
+.kk-steps button::before{content:"";position:absolute;top:21px;left:-50%;width:100%;height:4px;background:var(--line)}
+.kk-steps button:first-child::before{display:none}
+.kk-steps i{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;background:#fff;border:3px solid var(--line);display:grid;place-items:center}
+.kk-steps img{width:26px;height:26px}
+.kk-steps .on i{border-color:var(--leaf);box-shadow:0 0 0 4px #c9ecdc}
+.kk-steps .on{color:var(--ink);font-weight:700}
+.kk-steps .did i{border-color:var(--leaf2);background:#d9f3e6}
+.kk-steps .did::after{content:"✓";position:absolute;top:-3px;z-index:2;left:calc(50% + 10px);width:20px;height:20px;border-radius:50%;background:var(--leaf2);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+/* Thẻ hoạt động */
+.kk-card{background:#fff;border:2px solid var(--line);border-radius:22px;padding:14px 14px 18px;min-height:380px;display:flex;flex-direction:column;gap:12px}
+.ask{display:flex;gap:8px;align-items:flex-start}
+.ask>div{flex:1;font-size:clamp(20px,5vw,25px);line-height:1.3;font-weight:700;padding-top:6px}
+.en{font-weight:500;color:var(--muted)}
+.ask .en,.txt .en,.say .en{display:block;font-size:.78em}
+.ask>.ears{flex:none;display:grid;gap:6px;padding:0}
+.ear{flex:none;height:48px;min-width:48px;border-radius:24px;border:2px solid var(--line);background:var(--bg);display:flex;align-items:center;justify-content:center;gap:4px;padding:0 8px;font-size:14px;font-weight:700}
+.ears .ear{height:44px;justify-content:flex-start}
+.ear svg{width:24px}
+.mid{flex:1;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center}
+.say{min-height:28px;text-align:center;font-weight:700;font-size:19px;color:var(--muted)}
+.say.ok{color:var(--leaf)}.say.no{color:var(--no)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:52px}
+.go,.alt{min-height:52px;padding:4px 24px;border-radius:16px;font-weight:700;font-size:19px}
+.go{background:var(--leaf2);color:#fff;box-shadow:0 4px 0 #0a5a3e}.go:active{transform:translateY(3px);box-shadow:0 1px 0 #0a5a3e}
+.alt{background:#fff;border:2px solid var(--line)}
+.dots{display:flex;gap:6px;justify-content:center}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots .on{background:var(--b)}.dots .did{background:var(--leaf2)}
+/* Vật để đếm: mỗi vật một ô riêng, không chồng lên nhau, tối đa 5 vật một hàng */
+.set{display:inline-grid;grid-template-columns:repeat(var(--c),var(--s));gap:8px 10px;justify-content:center;vertical-align:middle}
+.ob{position:relative;width:var(--s);display:block;font-style:normal}
+.ob>img{width:var(--s);height:var(--s)}
+.ob .tag{display:block;margin:3px auto 0;width:26px;height:26px;border-radius:50%;background:var(--a);color:#fff;font:700 16px/26px "Baloo 2",sans-serif;text-align:center}
+.ob .tag:empty{visibility:hidden}
+.ob.cut>img{opacity:.42}
+.ob.cut::after{content:"";position:absolute;left:4%;top:calc(var(--s)/2 - 2px);width:92%;height:5px;border-radius:3px;background:#c5221f;transform:rotate(-45deg)}
+.mat{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px;border-radius:18px;border:3px solid var(--a-ln);background:var(--a-bg);min-height:calc(var(--s) + 30px);min-width:calc(var(--s) + 30px)}
+.mat.b{border-color:var(--b-ln);background:var(--b-bg)}
+.mat.z{border-color:var(--line);background:#fff;width:100%;max-width:460px;align-items:stretch}
+.mat .lab{font-size:15px;color:var(--muted)}
+.duo{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:stretch}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+/* Khung 10 ô */
+.ten{display:inline-grid;grid-template-columns:repeat(5,40px);border:3px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--ink);gap:2px}
+.ten i{width:40px;height:40px;background:#fff;display:grid;place-items:center}
+.ten i::before{content:"";width:28px;height:28px;border-radius:50%}
+.ten .p::before{background:var(--a)}
+.ten .q::before{background:#fff;border:8px solid #ee8a1c}
+/* So sánh từng đôi */
+.cmp{display:grid;grid-template-columns:repeat(var(--c),minmax(0,var(--s)));gap:0 8px;justify-content:center;width:100%}
+.cmp .ob{width:auto}.cmp .ob>img{width:100%;height:auto;aspect-ratio:1}
+.cmp u{height:30px;width:5px;margin:auto;border-radius:3px;background:transparent;text-decoration:none}
+.cmp u.on{background:var(--leaf2)}
+.cmp .left>img{outline:4px solid #ee8a1c;outline-offset:3px;border-radius:12px}
+.big{font-size:clamp(44px,13vw,72px);line-height:1.05;font-weight:700;letter-spacing:.01em}
+.ex{font-size:clamp(36px,10.5vw,56px);font-weight:700;line-height:1.1;display:inline-flex;gap:.28em;align-items:center;white-space:nowrap}
+.ex q{quotes:none;display:inline-grid;place-items:center;min-width:1.25em;height:1.25em;border:3px dashed var(--b);border-radius:12px;color:var(--b);background:var(--b-bg)}
+.ex q.f{border-style:solid}
+.fig{display:block;max-width:100%;height:auto}
+.txt{font-size:20px;text-align:center;font-weight:700;line-height:1.3;max-width:32ch}
+.who{display:flex;gap:10px;align-items:center;justify-content:center}.who>img{width:64px;height:64px}
+/* Phương án trả lời */
+.opts{display:grid;gap:12px;width:100%;grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}
+.opts.wide,.opts.four{grid-template-columns:1fr 1fr}
+.opts.wide .opt:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:560px){.opts.wide{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.opts.wide .opt:last-child:nth-child(odd){grid-column:auto}.opts.four{grid-template-columns:repeat(4,1fr)}}
+.opt{min-height:72px;border:3px solid var(--line);border-radius:18px;background:#fff;font-size:30px;font-weight:700;padding:8px;display:grid;place-items:center;--s:36px;box-shadow:0 4px 0 var(--line)}
+.opt.t{font-size:21px;line-height:1.2}
+.opt .ten{grid-template-columns:repeat(5,22px);border-width:2px}.opt .ten i{width:22px;height:22px}.opt .ten i::before{width:15px;height:15px}.opt .ten .q::before{border-width:4px}
+.opt .set{gap:5px 6px}.opt .ex{font-size:25px}
+.opt .mat{padding:0;border:0;background:none;min-height:0;min-width:0}
+.opt[aria-pressed=true]{border-color:var(--a);background:var(--a-bg);box-shadow:0 4px 0 var(--a-ln)}
+.opt.good{border-color:var(--leaf2);background:#dcf5e8;box-shadow:0 4px 0 #8fd0b0}
+.opt.bad{opacity:.45;box-shadow:none}
+.opt.used{opacity:.55;border-style:dashed;box-shadow:none}
+.pad{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;width:100%;max-width:440px}
+.pad button{min-height:54px;border-radius:14px;border:2px solid var(--line);background:#fff;font-size:26px;font-weight:700;box-shadow:0 3px 0 var(--line)}
+.pad button.good{background:#dcf5e8;border-color:var(--leaf2)}
+.tap{cursor:pointer;border-radius:14px}.tap:active{transform:scale(.94)}
+button.ob{padding:0}
+.pop{animation:pop .3s ease-out}
+@keyframes pop{from{transform:scale(.5)}70%{transform:scale(1.12)}}
+/* Thẻ nhớ */
+.flip{width:min(320px,100%);min-height:230px;border:4px solid var(--b-ln);border-radius:24px;background:#fff;box-shadow:7px 8px 0 -1px var(--b-bg),7px 8px 0 1px var(--b-ln);display:grid;place-items:center;align-content:center;gap:10px;padding:14px;--s:44px;animation:turn .25s ease-out}
+.flip.back{border-color:#7cc8a4;background:#f1fbf6;box-shadow:7px 8px 0 -1px #d9f3e6,7px 8px 0 1px #7cc8a4}
+.flip .w{font-size:34px;font-weight:700;line-height:1.15}.flip .w .en{display:block;color:var(--ink);font-weight:700}.flip .w small{display:block;font-size:20px;font-weight:500;color:var(--muted)}
+@keyframes turn{from{transform:scaleX(.06)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips span{border:2px solid var(--line);border-radius:12px;padding:2px 12px;font-weight:700;background:var(--bg)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;width:100%}
+.cols>div{display:grid;gap:10px;align-content:start}
+.draw{fill:none;stroke:var(--a);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.end{display:grid;gap:14px;justify-items:center;text-align:center;padding:20px 0}
+.end img{width:96px}
+@media(min-width:560px){:root{--s:68px}.kk-card{padding:18px 22px 22px}.ten{grid-template-columns:repeat(5,46px)}.ten i{width:46px;height:46px}}
+@media(max-width:350px){:root{--s:42px}.ten{grid-template-columns:repeat(5,36px)}.ten i{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
