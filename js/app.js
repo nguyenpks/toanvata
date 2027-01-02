@@ -124,7 +124,7 @@
       <div class="card mint"><h3>Lời giải hai thứ tiếng</h3><p>Mỗi câu luyện tập có đáp án và lời giải bằng tiếng Việt và tiếng Anh.</p></div>
       <div class="card lavender"><h3>Kiểm tra qua bài</h3><p>Đề 20 câu (Nhận biết – Thông hiểu – Vận dụng), đạt từ 70% mới qua bài; chưa đạt thì làm đề mới tương đương.</p></div></div>
     <h2>Lộ trình học</h2><ol class="steps"><li>Chọn cấp học, lớp và chủ đề.</li><li>Học từng bài theo thứ tự gợi ý.</li><li>Làm phần Luyện tập: mỗi câu xem ngay đáp án và lời giải.</li><li>Làm bài Kiểm tra qua bài: đạt từ 70% là hoàn thành bài học.</li></ol>
-    <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div></div>`;
+    <h2>Tiến độ của bạn</h2><div class="card lavender">${bar(all.pct)}<p>${all.done}/${all.total} bài đã hoàn thành (${all.pct}%). Lưu trên trình duyệt này.</p></div>${window.AppInstall ? window.AppInstall.home() : ''}</div>`;
   }
 
   function dashboard() {
@@ -336,7 +336,7 @@
         <div class="gate-or"><span>hoặc</span></div>
         <button class="btn ghost gate-guest" type="button" data-action="guest">Vào học với tư cách khách</button>
         <p class="gate-note">Khách: tiến độ chỉ lưu trên máy này. Tài khoản do giáo viên cấp: lưu tiến độ, học tiếp trên máy khác.</p>
-      </div>
+      </div>${window.AppInstall ? window.AppInstall.gate() : ''}
     </section>`;
   }
   function acctUI() {
