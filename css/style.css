@@ -403,3 +403,13 @@ body.ci-lock{overflow:hidden}
 .ci-cicon{font-size:28px}.ci-ctext{display:flex;flex-direction:column;flex:1;min-width:0}.ci-ctext small{color:#5c6c66}
 .ci-mini{width:70px;height:8px;border-radius:5px;background:#e3ebe8;flex:none;overflow:hidden}.ci-mini span{display:block;height:100%;background:#42c494}
 @media (prefers-reduced-motion:reduce){.ci-btn,.ci-giftbig.shake,.ci-pop,.ci-conf{animation:none}}
+
+/* Ứng dụng cài trên máy (js/pwa.js, 02/01/2027) */
+#pwaBar{display:flex;align-items:center;gap:12px;max-width:1140px;margin:12px auto 0;padding:10px 12px;background:var(--mint);border:1px solid var(--line);border-radius:var(--r)}
+#pwaBar p{margin:0;flex:1;min-width:0;line-height:1.35}#pwaBar small{display:block}#pwaBar img{border-radius:9px;flex:none}
+.pwa-x{min-width:44px;min-height:44px;border:0;background:none;color:var(--muted);font-size:18px;cursor:pointer}
+#netBar{padding:8px 16px;background:var(--yellow);border-bottom:1px solid var(--line);font-size:14.5px;text-align:center}
+#pwaBar[hidden],#netBar[hidden],#pwaLink[hidden],body.gated #pwaBar{display:none}
+.pwa-dlg{width:min(420px,calc(100vw - 32px));padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);color:var(--text)}.pwa-dlg::backdrop{background:rgba(18,52,40,.45)}
+.pwa-dlg h2{margin:0 0 8px}.pwa-dlg ol{margin:0 0 14px;padding-left:22px}.pwa-dlg li{margin:6px 0}
+@media (max-width:1172px){#pwaBar{margin:12px 14px 0}}

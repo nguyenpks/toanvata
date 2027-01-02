@@ -52,3 +52,8 @@ Tệp này dành cho Claude Code: quy ước và quy trình làm việc trong d�
 - `js/mathjax-config.js` có `mbSplitMath`: trước khi MathJax vẽ, tự chia công thức nội dòng dài tại `=`, `⇒`, `+`, `−`, `:`, `×`, dấu phẩy… để xuống dòng trên điện thoại. Công thức dùng `&`, `\\`, `\over`, `\color`… thì không chia. Khi viết công thức dài, **tránh `\over`/`\atop`**, dùng `\dfrac`; viết `{b^{\prime}}^2` chứ không `b^{\prime}^2` (lỗi "Double exponent").
 - `js/lesson-kit-v2.js`: `wrapWide()` đo lại độ rộng khi đổi Mức, mở lời giải, xoay màn hình. Bảng/công thức hiển thị rộng được bọc cuộn ngang.
 - `tools/dev/` là các công cụ phụ trợ của quá trình soạn (không phải phần của website).
+
+## Ứng dụng cài trên máy (02/01/2027)
+- Gồm `manifest.webmanifest`, `sw.js`, `offline.html`, `js/pwa.js`, `img/app/`. `sw.js` luôn lấy bản mới từ mạng trước, chỉ dùng bản lưu khi mất mạng (hoặc chờ quá 8 giây); không lưu đăng nhập, đề kiểm tra, điểm danh.
+- Thêm tệp JS/CSS vào `index.html` thì thêm vào danh sách `CORE` trong `sw.js`. Đổi cách lưu thì tăng `V`. Cách gỡ ghi ở đầu `sw.js`.
+- Kiểm thử: `python tests/test-app.py`.
